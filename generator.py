@@ -18,10 +18,13 @@ from pypdf import PdfReader
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-PRO_MODEL = "gemini-2.5-pro"
-FLASH_MODEL = "gemini-2.5-flash"
+MODEL_CANDIDATES = [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash",
+    "gemini-2.5-flash",
+]
 AOL_ARCHIVE_URL = "https://aol.meb.gov.tr/www/cikmis-sinav-sorulari/icerik/15"
-MAX_APPROVED_PER_RUN = 20
+MAX_APPROVED_PER_RUN = 40  # Her cron turunda 2 tam test (40 onayli soru)
 DATA_DIR = "docs/data"
 CATALOG_PATH = "docs/catalog.json"
 SOURCES_PATH = "kaynaklar.json"
@@ -43,7 +46,7 @@ class SoruAdayi(BaseModel):
     choices: List[str] = Field(description="Tam 4 adet şık metni (başında A, B, C, D harfi olmadan).")
     correct: int = Field(description="Doğru şıkkın 0 tabanlı indeksi (0, 1, 2 veya 3).")
     explanation: str = Field(description="Doğru cevabın kısa ve net açıklaması.")
-    hint: str = Field(description="'İpucu: ' ile başlayan, cevabı doğrudan vermeden yol gösteren kısa ipucu.")
+    hint: str = Field(description="'pucu: ' ile başlayan, cevabı doğrudan vermeden yol gösteren kısa ipucu.")
 
 
 class SoruPaketi(BaseModel):
@@ -57,7 +60,7 @@ class DenetimSonucu(BaseModel):
 
 
 def tr_upper(text: str) -> str:
-    return text.replace("i", "İ").replace("ı", "I").upper()
+    return text.replace("i", "").replace("ı", "I").upper()
 
 
 def get_api_keys() -> List[str]:
@@ -68,33 +71,60 @@ def get_api_keys() -> List[str]:
     return keys
 
 
-class KeyRotator:
+class ApiManager:
     def __init__(self, keys: List[str]):
         self.keys = keys
-        self.idx = 0
+        self.key_idx = 0
+        self.models = list(MODEL_CANDIDATES)
+        self.model_idx = 0
         self.client = genai.Client(api_key=self.keys[0])
 
-    def rotate(self) -> bool:
+    @property
+    def current_model(self) -> str:
+        return self.models[self.model_idx]
+
+    def rotate_key(self) -> bool:
         if len(self.keys) <= 1:
             return False
-        self.idx = (self.idx + 1) % len(self.keys)
-        self.client = genai.Client(api_key=self.keys[self.idx])
-        print(f"API anahtarı değiştirildi (index: {self.idx})")
+        self.key_idx = (self.key_idx + 1) % len(self.keys)
+        self.client = genai.Client(api_key=self.keys[self.key_idx])
+        print(f"API anahtarı değiştirildi (index: {self.key_idx})")
         return True
 
-
-def call_with_retry(rotator: KeyRotator, fn):
-    for attempt in range(len(rotator.keys) * 2 + 2):
+    def next_model(self) -> bool:
+        if self.model_idx + 1 < len(self.models):
+            self.model_idx += 1
+            print(f"Yedek modele geçildi: {self.current_model}")
+            return True
+        # Listeden uygun aktif flash/pro model kesfet
         try:
-            return fn(rotator.client)
+            for m in self.client.models.list():
+                name = (m.name or "").replace("models/", "")
+                if "gemini" in name and "flash" in name and name not in self.models:
+                    self.models.append(name)
+                    self.model_idx = len(self.models) - 1
+                    print(f"Otomatik keşfedilen modele geçildi: {self.current_model}")
+                    return True
+        except Exception:
+            pass
+        return False
+
+
+def call_with_retry(api: ApiManager, fn):
+    for attempt in range(len(api.keys) * 2 + 4):
+        try:
+            return fn(api.client, api.current_model)
         except Exception as e:
             err = str(e).lower()
-            if "429" in err or "quota" in err or "resource_exhausted" in err:
-                if not rotator.rotate():
-                    time.sleep(30)
+            if "404" in err or "not_found" in err:
+                if not api.next_model():
+                    raise RuntimeError(f"Uygun Gemini modeli bulunamadı: {e}")
+            elif "429" in err or "quota" in err or "resource_exhausted" in err:
+                if not api.rotate_key():
+                    time.sleep(25)
             else:
                 print(f"API uyarısı (deneme {attempt + 1}): {e}")
-                time.sleep(8)
+                time.sleep(5)
     return None
 
 
@@ -140,7 +170,7 @@ def cikmis_soru_metni_ayikla(ders: dict, pdf_urls: List[str]) -> str:
     aranacaklar = [tr_upper(ders["name"])] + [tr_upper(a) for a in ders.get("aliases", [])]
     toplanan_parcalar = []
 
-    for url in pdf_urls[:4]:
+    for url in pdf_urls[:5]:
         if len(toplanan_parcalar) >= 2:
             break
         tmp_path = f"/tmp/aol_exam_{random.randint(1000, 9999)}.pdf"
@@ -167,7 +197,7 @@ def cikmis_soru_metni_ayikla(ders: dict, pdf_urls: List[str]) -> str:
                 ders_sorulari = tum_metin[bulunan_konum : bulunan_konum + 11000]
                 cevap_anahtari = tum_metin[-4500:]
                 toplanan_parcalar.append(
-                    f"--- SINAV KİTAPÇIĞI BÖLÜMÜ ---\n{ders_sorulari}\n--- CEVAP ANAHTARI ---\n{cevap_anahtari}"
+                    f"--- SINAV KTAPÇII BÖLÜMÜ ---\n{ders_sorulari}\n--- CEVAP ANAHTARI ---\n{cevap_anahtari}"
                 )
                 print(f"PDF içinden '{ders['name']}' soruları ayıklandı: {url.split('/')[-1]}")
         except Exception as e:
@@ -203,16 +233,16 @@ def kopya_mi(yeni_prompt: str, mevcut_sorular: List[dict], esik: float = 0.80) -
     return False
 
 
-def kor_cozucu_onayi(rotator: KeyRotator, s: SoruAdayi) -> bool:
+def kor_cozucu_onayi(api: ApiManager, s: SoruAdayi) -> bool:
     sik_metni = "\n".join([f"{i}: {c}" for i, c in enumerate(s.choices)])
     prompt = (
         "Aşağıdaki Açık Lise (MEB) sorusunu seçeneklere bakarak çöz ve kalite denetimi yap.\n"
         f"Soru: {s.prompt}\nSeçenekler:\n{sik_metni}"
     )
 
-    def _run(client):
+    def _run(client, model):
         return client.models.generate_content(
-            model=FLASH_MODEL,
+            model=model,
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
@@ -221,7 +251,7 @@ def kor_cozucu_onayi(rotator: KeyRotator, s: SoruAdayi) -> bool:
             ),
         )
 
-    res = call_with_retry(rotator, _run)
+    res = call_with_retry(api, _run)
     if not res or not res.text:
         return False
     try:
@@ -231,10 +261,10 @@ def kor_cozucu_onayi(rotator: KeyRotator, s: SoruAdayi) -> bool:
         return False
 
 
-def uret_adaylar(rotator: KeyRotator, ders: dict, kaynak_metin: str, son_sorular: List[str], adet: int = 10) -> List[SoruAdayi]:
+def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: List[str], adet: int = 12) -> List[SoruAdayi]:
     yasakli_ornekler = "\n".join([f"- {p[:120]}" for p in son_sorular[-15:]]) or "Yok"
     kaynak_blogu = (
-        f"MEB AÖL ÇIKMIŞ SINAV SORULARI VE CEVAP ANAHTARI (BU KAZANIMLARIN İKİZ/TÜREV SORULARINI ÜRET):\n{kaynak_metin}\n"
+        f"MEB AÖL ÇIKMIŞ SINAV SORULARI VE CEVAP ANAHTARI (BU KAZANIMLARIN KZ/TÜREV SORULARINI ÜRET):\n{kaynak_metin}\n"
         if kaynak_metin
         else f"KAYNAK: MEB Açık Öğretim Lisesi '{ders['name']}' güncel müfredat kazanımları ve çıkmış sınav kalıpları.\n"
     )
@@ -246,9 +276,9 @@ def uret_adaylar(rotator: KeyRotator, ders: dict, kaynak_metin: str, son_sorular
         "Kurallar:\n"
         "1. Tam 4 şık üret; şıkların başına A), B) gibi harf koyma.\n"
         "2. Şık uzunluklarını dengeli tut; doğru cevabı bariz uzun yazma.\n"
-        "3. Olumsuz soru köklerini (DEĞİLDİR, ULAŞILAMAZ, YANLIŞTIR vb.) BÜYÜK HARFLE yaz.\n"
+        "3. Olumsuz soru köklerini (DELDR, ULAŞILAMAZ, YANLIŞTIR vb.) BÜYÜK HARFLE yaz.\n"
         "4. Her pakette soru tiplerini dağıt: kavram yorumlama, öncüllü (I-II-III), kısa paragraf/alıntı analizi ve olumsuz kök.\n"
-        "5. 'hint' alanı mutlaka 'İpucu: ' ile başlamalı ve cevabı ele vermeden düşünme yönü göstermeli."
+        "5. 'hint' alanı mutlaka 'pucu: ' ile başlamalı ve cevabı ele vermeden düşünme yönü göstermeli."
     )
 
     user_prompt = (
@@ -258,9 +288,9 @@ def uret_adaylar(rotator: KeyRotator, ders: dict, kaynak_metin: str, son_sorular
         f"Bu kurallara göre {adet} adet özgün AÖL test sorusu üret."
     )
 
-    def _run(client):
+    def _run(client, model):
         return client.models.generate_content(
-            model=PRO_MODEL,
+            model=model,
             contents=user_prompt,
             config=types.GenerateContentConfig(
                 system_instruction=system_inst,
@@ -270,7 +300,7 @@ def uret_adaylar(rotator: KeyRotator, ders: dict, kaynak_metin: str, son_sorular
             ),
         )
 
-    res = call_with_retry(rotator, _run)
+    res = call_with_retry(api, _run)
     if not res or not res.text:
         return []
     try:
@@ -302,7 +332,7 @@ def katalog_guncelle(sources: List[dict]):
 
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
-    rotator = KeyRotator(get_api_keys())
+    api = ApiManager(get_api_keys())
 
     with open(SOURCES_PATH, "r", encoding="utf-8") as f:
         sources = json.load(f)
@@ -333,31 +363,31 @@ def main():
     deneme_turu = 0
     hedef_kalan = min(MAX_APPROVED_PER_RUN, aktif_ders["target_count"] - len(mevcut_sorular))
 
-    while eklenen < hedef_kalan and deneme_turu < 4:
+    while eklenen < hedef_kalan and deneme_turu < 8:
         deneme_turu += 1
         son_promptlar = [x["prompt"] for x in mevcut_sorular]
-        adaylar = uret_adaylar(rotator, aktif_ders, kaynak_metin, son_promptlar, adet=10)
-        time.sleep(5)
+        adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=12)
+        time.sleep(2)
 
         for aday in adaylar:
             if eklenen >= hedef_kalan:
                 break
 
             aday.choices = [sik_temizle(c) for c in aday.choices]
-            if not aday.hint.startswith("İpucu:"):
-                aday.hint = f"İpucu: {aday.hint.strip()}"
+            if not aday.hint.startswith("pucu:"):
+                aday.hint = f"pucu: {aday.hint.strip()}"
 
             if not yapisal_ve_uzunluk_uygun_mu(aday):
-                print("ELENDİ (Uzunluk/Format):", aday.prompt[:45])
+                print("ELEND (Uzunluk/Format):", aday.prompt[:45])
                 continue
 
             if kopya_mi(aday.prompt, mevcut_sorular):
-                print("ELENDİ (Tekrar):", aday.prompt[:45])
+                print("ELEND (Tekrar):", aday.prompt[:45])
                 continue
 
-            time.sleep(4)
-            if not kor_cozucu_onayi(rotator, aday):
-                print("ELENDİ (Kör Çözücü / Ezber):", aday.prompt[:45])
+            time.sleep(1.5)
+            if not kor_cozucu_onayi(api, aday):
+                print("ELEND (Kör Çözücü / Ezber):", aday.prompt[:45])
                 continue
 
             yeni_indeks = len(mevcut_sorular)

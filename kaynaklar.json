@@ -1,56 +1,77 @@
 [
-  {
-    "key": "EDEBIYAT1",
-    "name": "Türk Dili ve Edebiyatı 1",
-    "aliases": ["TÜRK DİLİ VE EDEBİYATI 1", "TÜRK DİLİ VE EDEBİYATI - 1"],
-    "target_count": 300
-  },
-  {
-    "key": "EDEBIYAT2",
-    "name": "Türk Dili ve Edebiyatı 2",
-    "aliases": ["TÜRK DİLİ VE EDEBİYATI 2", "TÜRK DİLİ VE EDEBİYATI - 2"],
-    "target_count": 300
-  },
-  {
-    "key": "TARIH1",
-    "name": "Tarih 1",
-    "aliases": ["TARİH 1", "TARİH - 1"],
-    "target_count": 300
-  },
-  {
-    "key": "TARIH2",
-    "name": "Tarih 2",
-    "aliases": ["TARİH 2", "TARİH - 2"],
-    "target_count": 300
-  },
-  {
-    "key": "COGRAFYA1",
-    "name": "Coğrafya 1",
-    "aliases": ["COĞRAFYA 1", "COĞRAFYA - 1"],
-    "target_count": 300
-  },
-  {
-    "key": "COGRAFYA2",
-    "name": "Coğrafya 2",
-    "aliases": ["COĞRAFYA 2", "COĞRAFYA - 2"],
-    "target_count": 300
-  },
-  {
-    "key": "DINKULTURU1",
-    "name": "Din Kültürü ve Ahlak Bilgisi 1",
-    "aliases": ["DİN KÜLTÜRÜ VE AHLAK BİLGİSİ 1", "DİN KÜLTÜRÜ VE AHLAK BİLGİSİ - 1"],
-    "target_count": 300
-  },
-  {
-    "key": "FELSEFE1",
-    "name": "Felsefe 1",
-    "aliases": ["FELSEFE 1", "FELSEFE - 1"],
-    "target_count": 300
-  },
-  {
-    "key": "INGILIZCE1",
-    "name": "İngilizce 1",
-    "aliases": ["İNGİLİZCE 1", "İNGİLİZCE - 1", "YABANCI DİL 1"],
-    "target_count": 300
-  }
+  { "key": "EDEBIYAT1", "name": "Türk Dili ve Edebiyatı 1", "aliases": ["TÜRK DL VE EDEBYATI 1", "TÜRK DL VE EDEBYATI - 1"], "target_count": 300 },
+  { "key": "EDEBIYAT2", "name": "Türk Dili ve Edebiyatı 2", "aliases": ["TÜRK DL VE EDEBYATI 2", "TÜRK DL VE EDEBYATI - 2"], "target_count": 300 },
+  { "key": "EDEBIYAT3", "name": "Türk Dili ve Edebiyatı 3", "aliases": ["TÜRK DL VE EDEBYATI 3", "TÜRK DL VE EDEBYATI - 3"], "target_count": 300 },
+  { "key": "EDEBIYAT4", "name": "Türk Dili ve Edebiyatı 4", "aliases": ["TÜRK DL VE EDEBYATI 4", "TÜRK DL VE EDEBYATI - 4"], "target_count": 300 },
+  { "key": "EDEBIYAT5", "name": "Türk Dili ve Edebiyatı 5", "aliases": ["TÜRK DL VE EDEBYATI 5", "TÜRK DL VE EDEBYATI - 5"], "target_count": 300 },
+  { "key": "EDEBIYAT6", "name": "Türk Dili ve Edebiyatı 6", "aliases": ["TÜRK DL VE EDEBYATI 6", "TÜRK DL VE EDEBYATI - 6"], "target_count": 300 },
+  { "key": "EDEBIYAT7", "name": "Türk Dili ve Edebiyatı 7", "aliases": ["TÜRK DL VE EDEBYATI 7", "TÜRK DL VE EDEBYATI - 7"], "target_count": 300 },
+  { "key": "EDEBIYAT8", "name": "Türk Dili ve Edebiyatı 8", "aliases": ["TÜRK DL VE EDEBYATI 8", "TÜRK DL VE EDEBYATI - 8"], "target_count": 300 },
+
+  { "key": "TARIH1", "name": "Tarih 1", "aliases": ["TARH 1", "TARH - 1"], "target_count": 300 },
+  { "key": "TARIH2", "name": "Tarih 2", "aliases": ["TARH 2", "TARH - 2"], "target_count": 300 },
+  { "key": "TARIH3", "name": "Tarih 3", "aliases": ["TARH 3", "TARH - 3"], "target_count": 300 },
+  { "key": "TARIH4", "name": "Tarih 4", "aliases": ["TARH 4", "TARH - 4"], "target_count": 300 },
+  { "key": "INKILAP1", "name": "T.C. nkılap Tarihi ve Atatürkçülük 1", "aliases": ["NKILAP TARH VE ATATÜRKÇÜLÜK 1", "NKILAP TARH 1"], "target_count": 300 },
+  { "key": "INKILAP2", "name": "T.C. nkılap Tarihi ve Atatürkçülük 2", "aliases": ["NKILAP TARH VE ATATÜRKÇÜLÜK 2", "NKILAP TARH 2"], "target_count": 300 },
+
+  { "key": "COGRAFYA1", "name": "Coğrafya 1", "aliases": ["CORAFYA 1", "CORAFYA - 1"], "target_count": 300 },
+  { "key": "COGRAFYA2", "name": "Coğrafya 2", "aliases": ["CORAFYA 2", "CORAFYA - 2"], "target_count": 300 },
+  { "key": "COGRAFYA3", "name": "Coğrafya 3", "aliases": ["CORAFYA 3", "CORAFYA - 3"], "target_count": 300 },
+  { "key": "COGRAFYA4", "name": "Coğrafya 4", "aliases": ["CORAFYA 4", "CORAFYA - 4"], "target_count": 300 },
+
+  { "key": "DINKULTURU1", "name": "Din Kültürü ve Ahlak Bilgisi 1", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 1"], "target_count": 300 },
+  { "key": "DINKULTURU2", "name": "Din Kültürü ve Ahlak Bilgisi 2", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 2"], "target_count": 300 },
+  { "key": "DINKULTURU3", "name": "Din Kültürü ve Ahlak Bilgisi 3", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 3"], "target_count": 300 },
+  { "key": "DINKULTURU4", "name": "Din Kültürü ve Ahlak Bilgisi 4", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 4"], "target_count": 300 },
+  { "key": "DINKULTURU5", "name": "Din Kültürü ve Ahlak Bilgisi 5", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 5"], "target_count": 300 },
+  { "key": "DINKULTURU6", "name": "Din Kültürü ve Ahlak Bilgisi 6", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 6"], "target_count": 300 },
+  { "key": "DINKULTURU7", "name": "Din Kültürü ve Ahlak Bilgisi 7", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 7"], "target_count": 300 },
+  { "key": "DINKULTURU8", "name": "Din Kültürü ve Ahlak Bilgisi 8", "aliases": ["DN KÜLTÜRÜ VE AHLAK BLGS 8"], "target_count": 300 },
+
+  { "key": "FELSEFE1", "name": "Felsefe 1", "aliases": ["FELSEFE 1", "FELSEFE - 1"], "target_count": 300 },
+  { "key": "FELSEFE2", "name": "Felsefe 2", "aliases": ["FELSEFE 2", "FELSEFE - 2"], "target_count": 300 },
+  { "key": "FELSEFE3", "name": "Felsefe 3", "aliases": ["FELSEFE 3", "FELSEFE - 3"], "target_count": 300 },
+  { "key": "FELSEFE4", "name": "Felsefe 4", "aliases": ["FELSEFE 4", "FELSEFE - 4"], "target_count": 300 },
+
+  { "key": "INGILIZCE1", "name": "ngilizce 1", "aliases": ["NGLZCE 1", "YABANCI DL 1"], "target_count": 300 },
+  { "key": "INGILIZCE2", "name": "ngilizce 2", "aliases": ["NGLZCE 2", "YABANCI DL 2"], "target_count": 300 },
+  { "key": "INGILIZCE3", "name": "ngilizce 3", "aliases": ["NGLZCE 3", "YABANCI DL 3"], "target_count": 300 },
+  { "key": "INGILIZCE4", "name": "ngilizce 4", "aliases": ["NGLZCE 4", "YABANCI DL 4"], "target_count": 300 },
+  { "key": "INGILIZCE5", "name": "ngilizce 5", "aliases": ["NGLZCE 5", "YABANCI DL 5"], "target_count": 300 },
+  { "key": "INGILIZCE6", "name": "ngilizce 6", "aliases": ["NGLZCE 6", "YABANCI DL 6"], "target_count": 300 },
+  { "key": "INGILIZCE7", "name": "ngilizce 7", "aliases": ["NGLZCE 7", "YABANCI DL 7"], "target_count": 300 },
+  { "key": "INGILIZCE8", "name": "ngilizce 8", "aliases": ["NGLZCE 8", "YABANCI DL 8"], "target_count": 300 },
+
+  { "key": "MATEMATIK1", "name": "Matematik 1", "aliases": ["MATEMATK 1", "MATEMATK - 1"], "target_count": 300 },
+  { "key": "MATEMATIK2", "name": "Matematik 2", "aliases": ["MATEMATK 2", "MATEMATK - 2"], "target_count": 300 },
+  { "key": "MATEMATIK3", "name": "Matematik 3", "aliases": ["MATEMATK 3", "MATEMATK - 3"], "target_count": 300 },
+  { "key": "MATEMATIK4", "name": "Matematik 4", "aliases": ["MATEMATK 4", "MATEMATK - 4"], "target_count": 300 },
+
+  { "key": "FIZIK1", "name": "Fizik 1", "aliases": ["FZK 1", "FZK - 1"], "target_count": 300 },
+  { "key": "FIZIK2", "name": "Fizik 2", "aliases": ["FZK 2", "FZK - 2"], "target_count": 300 },
+  { "key": "FIZIK3", "name": "Fizik 3", "aliases": ["FZK 3", "FZK - 3"], "target_count": 300 },
+  { "key": "FIZIK4", "name": "Fizik 4", "aliases": ["FZK 4", "FZK - 4"], "target_count": 300 },
+
+  { "key": "KIMYA1", "name": "Kimya 1", "aliases": ["KMYA 1", "KMYA - 1"], "target_count": 300 },
+  { "key": "KIMYA2", "name": "Kimya 2", "aliases": ["KMYA 2", "KMYA - 2"], "target_count": 300 },
+  { "key": "KIMYA3", "name": "Kimya 3", "aliases": ["KMYA 3", "KMYA - 3"], "target_count": 300 },
+  { "key": "KIMYA4", "name": "Kimya 4", "aliases": ["KMYA 4", "KMYA - 4"], "target_count": 300 },
+
+  { "key": "BIYOLOJI1", "name": "Biyoloji 1", "aliases": ["BYOLOJ 1", "BYOLOJ - 1"], "target_count": 300 },
+  { "key": "BIYOLOJI2", "name": "Biyoloji 2", "aliases": ["BYOLOJ 2", "BYOLOJ - 2"], "target_count": 300 },
+  { "key": "BIYOLOJI3", "name": "Biyoloji 3", "aliases": ["BYOLOJ 3", "BYOLOJ - 3"], "target_count": 300 },
+  { "key": "BIYOLOJI4", "name": "Biyoloji 4", "aliases": ["BYOLOJ 4", "BYOLOJ - 4"], "target_count": 300 },
+
+  { "key": "SAGLIK1", "name": "Sağlık Bilgisi ve Trafik Kültürü 1", "aliases": ["SALIK BLGS VE TRAFK KÜLTÜRÜ 1", "SALIK BLGS 1"], "target_count": 200 },
+  { "key": "SAGLIK2", "name": "Sağlık Bilgisi ve Trafik Kültürü 2", "aliases": ["SALIK BLGS VE TRAFK KÜLTÜRÜ 2", "SALIK BLGS 2"], "target_count": 200 },
+  { "key": "PSIKOLOJI1", "name": "Psikoloji 1", "aliases": ["PSKOLOJ 1", "SEÇMEL PSKOLOJ 1"], "target_count": 200 },
+  { "key": "PSIKOLOJI2", "name": "Psikoloji 2", "aliases": ["PSKOLOJ 2", "SEÇMEL PSKOLOJ 2"], "target_count": 200 },
+  { "key": "SOSYOLOJI1", "name": "Sosyoloji 1", "aliases": ["SOSYOLOJ 1", "SEÇMEL SOSYOLOJ 1"], "target_count": 200 },
+  { "key": "SOSYOLOJI2", "name": "Sosyoloji 2", "aliases": ["SOSYOLOJ 2", "SEÇMEL SOSYOLOJ 2"], "target_count": 200 },
+  { "key": "MANTIK1", "name": "Mantık 1", "aliases": ["MANTIK 1", "SEÇMEL MANTIK 1"], "target_count": 200 },
+  { "key": "MANTIK2", "name": "Mantık 2", "aliases": ["MANTIK 2", "SEÇMEL MANTIK 2"], "target_count": 200 },
+  { "key": "DEMOKRASI1", "name": "Demokrasi ve nsan Hakları 1", "aliases": ["DEMOKRAS VE NSAN HAKLARI 1"], "target_count": 200 },
+  { "key": "EKONOMI1", "name": "Ekonomi 1", "aliases": ["EKONOM 1", "SEÇMEL EKONOM 1"], "target_count": 200 },
+  { "key": "GIRISIMCILIK1", "name": "Girişimcilik 1", "aliases": ["GRŞMCLK 1", "SEÇMEL GRŞMCLK 1"], "target_count": 200 }
 ]
