@@ -1,0 +1,56 @@
+[
+  {
+    "key": "EDEBIYAT1",
+    "name": "Türk Dili ve Edebiyatı 1",
+    "aliases": ["TÜRK DİLİ VE EDEBİYATI 1", "TÜRK DİLİ VE EDEBİYATI - 1"],
+    "target_count": 300
+  },
+  {
+    "key": "EDEBIYAT2",
+    "name": "Türk Dili ve Edebiyatı 2",
+    "aliases": ["TÜRK DİLİ VE EDEBİYATI 2", "TÜRK DİLİ VE EDEBİYATI - 2"],
+    "target_count": 300
+  },
+  {
+    "key": "TARIH1",
+    "name": "Tarih 1",
+    "aliases": ["TARİH 1", "TARİH - 1"],
+    "target_count": 300
+  },
+  {
+    "key": "TARIH2",
+    "name": "Tarih 2",
+    "aliases": ["TARİH 2", "TARİH - 2"],
+    "target_count": 300
+  },
+  {
+    "key": "COGRAFYA1",
+    "name": "Coğrafya 1",
+    "aliases": ["COĞRAFYA 1", "COĞRAFYA - 1"],
+    "target_count": 300
+  },
+  {
+    "key": "COGRAFYA2",
+    "name": "Coğrafya 2",
+    "aliases": ["COĞRAFYA 2", "COĞRAFYA - 2"],
+    "target_count": 300
+  },
+  {
+    "key": "DINKULTURU1",
+    "name": "Din Kültürü ve Ahlak Bilgisi 1",
+    "aliases": ["DİN KÜLTÜRÜ VE AHLAK BİLGİSİ 1", "DİN KÜLTÜRÜ VE AHLAK BİLGİSİ - 1"],
+    "target_count": 300
+  },
+  {
+    "key": "FELSEFE1",
+    "name": "Felsefe 1",
+    "aliases": ["FELSEFE 1", "FELSEFE - 1"],
+    "target_count": 300
+  },
+  {
+    "key": "INGILIZCE1",
+    "name": "İngilizce 1",
+    "aliases": ["İNGİLİZCE 1", "İNGİLİZCE - 1", "YABANCI DİL 1"],
+    "target_count": 300
+  }
+]
