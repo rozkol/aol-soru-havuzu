@@ -2468,5 +2468,83 @@
     "correct": 2,
     "explanation": "\"Eski (ev)\", \"birkaç (öğrenci)\" ve \"sıcak (çorba)\" sözcükleri bir ismi nitelediği veya belirttiği için sıfattır. \"Sessizce (oturuyordu)\" sözcüğü ise bir fiilin durumunu bildirdiği için zarftır (belirteçtir).",
     "hint": "pucu: İpucu: Sözcüğün bir ismi mi yoksa eylemi/fiili mi etkilediğini kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S11",
+    "prompt": "Bir doktorun ameliyathanede hemşireye \"Hastaya acil desatürasyon gelişti, entübe edelim.\" demesi üzerine hemşirenin gerekli tıbbi cihazları hazırlaması, iletişim sürecine bir örnektir.\n\nBu iletişim sürecinde doktor ve hemşire arasındaki mesleki terimler ve tıp dili, iletişimin hangi ögesini oluşturur?",
+    "choices": [
+      "Bağlam",
+      "Dönüt",
+      "Kanal",
+      "Kod (Şifre)"
+    ],
+    "correct": 3,
+    "explanation": "İletişimde mesajın iletilmesini sağlayan ortak dil, alfabe, terimler veya işaret sistemine 'kod (şifre)' adı verilir.",
+    "hint": "pucu: İpucu: Mesajın oluşturulmasında ve anlaşılmasında kullanılan ortak göstergeler ya da özel dil dizgesi kastedilmektedir."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S12",
+    "prompt": "\"Geniş meydanın ortasındaki çınar ağacının altına tahta bir sandalye koymuştu. Başındaki solgun kasketi çıkarıp dizine koydu. Çevreden geçen yayaları, dükkânların önünü süpüren çırakları sessizce seyretti. Yanına gelen sokak köpeğinin başını usulca okşadı.\"\n\nBu parçanın anlatımında hangi bakış açısı kullanılmıştır?",
+    "choices": [
+      "İlahi (Hâkim) bakış açısı",
+      "Gözlemci (Kamera) bakış açısı",
+      "Kahraman anlatıcı bakış açısı",
+      "Çoğulcu bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı olaylara dışarıdan tanıklık etmiş, kişilerin aklından geçenleri veya hislerini bilmeden sadece bir kamera gibi görüneni aktarmıştır.",
+    "hint": "pucu: İpucu: Anlatıcı üçüncü tekil kişidir ve kahramanın iç dünyasına veya düşüncelerine girmeden sadece gördüklerini aktarmaktadır."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S13",
+    "prompt": "\"Açılan bir gülsün sen yaprak yaprak,\nBen aşkımla bahar getirdim sana.\nTozlu yollarından geçtiğim toprak,\nSolmasın yüzün hiç, benzemesin hazana.\"\n\nBu dörtlükle ilgili olarak aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "1. ve 3. dizeler arasında tam uyak kullanılmıştır.",
+      "2. ve 4. dizelerde \"-a\" sesleri redif görevindedir.",
+      "Çapraz uyak düzenine (abab) göre kafiyelenmiştir.",
+      "Tüm dizelerde zengin kafiye kullanılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "yaprak/toprak sözcüklerinde \"-rak\" üç ses benzerliğiyle zengin uyaktır ancak sana/hazana sözcüklerinde kökler farklı yapıda olup tüm dizelerde zengin kafiye bulunmamaktadır.",
+    "hint": "pucu: İpucu: Farklı dize çiftlerindeki kafiye türlerinin ses benzerliği sayılarını karşılaştırınız."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S14",
+    "prompt": "\"Dumanlı yaylalar, serin pınarlar,\nSürüler otluyor yemyeşil kırda.\nKavalıyla dertli çoban ne arar,\nRüzgârlar esiyor ıssız bayırda.\"\n\nBu dörtlüğün teması ve konusu dikkate alındığında aşağıdaki şiir türlerinden hangisine örnek olduğu söylenebilir?",
+    "choices": [
+      "Pastoral şiir",
+      "Didaktik şiir",
+      "Epik şiir",
+      "Dramatik şiir"
+    ],
+    "correct": 0,
+    "explanation": "Doğa güzelliklerini, çoban ve köy yaşamını anlatan şiirler pastoral şiir olarak adlandırılır.",
+    "hint": "pucu: İpucu: Kır, yayla, çoban ve sürü gibi doğa hayatına ait kavramlar ön plandadır."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S15",
+    "prompt": "\"Bahçedeki yaslı salkımsöğüt, rüzgâr estikçe kederinden boynunu büküp sessizce ağlıyordu.\"\n\nBu cümlede insana ait özelliklerin doğadaki bir varlığa aktarılmasıyla gerçekleştirilen söz sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tezat (Karşıtlık)",
+      "Teşhis (Kişileştirme)",
+      "Mübalağa (Abartma)",
+      "Tenasüp (Uygunluk)"
+    ],
+    "correct": 1,
+    "explanation": "Salkımsöğüde 'yaslı olmak, kederlenmek, boynunu büküp ağlamak' gibi insani özellikler yüklenerek teşhis (kişileştirme) sanatı yapılmıştır.",
+    "hint": "pucu: İpucu: İnsana özgü his ve davranışların cansız bir varlığa veya bitkiye aktarılması sanatıdır."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S16",
+    "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük \"topluluk adı\"dır?",
+    "choices": [
+      "Parktaki büyük ağaçların gölgesinde oturduk.",
+      "Komutanın emriyle askerler hazır bekliyordu.",
+      "Meclis, yeni yasa tasarısını görüşmek üzere toplandı.",
+      "Yaz mevsiminde yaylalara doğru göç başlardı."
+    ],
+    "correct": 2,
+    "explanation": "'Meclis' sözcüğü çoğul eki almadığı hâlde birden çok kişiden oluşan bir kurulu/topluluğu ifade ettiği için topluluk adıdır.",
+    "hint": "pucu: İpucu: Biçimce tekil olmasına rağmen anlamca birden fazla varlığı ya da bireyi karşılayan sözcüğü aramalısınız."
   }
 ]
