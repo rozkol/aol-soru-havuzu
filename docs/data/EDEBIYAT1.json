@@ -1389,5 +1389,148 @@
     "correct": 1,
     "explanation": "Geçmişteki olayları ve dönem zihniyetini inceleyen bilim dalı tarih olduğu için edebiyat tarih bilimiyle doğrudan ilişkilidir.",
     "hint": "pucu: Geçmiş zaman olaylarını ve belgelerini inceleyen bilim dalını arayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S08",
+    "prompt": "Edebiyat; resim, heykel ve mimariden farklı olarak malzemesi dil olan, ses ve söze dayanan bir sanat dalıdır. Güzel sanatlar geleneksel olarak sınıflandırıldığında edebiyat bu özelliğinden dolayı hangi sanat grubu içerisinde yer alır?",
+    "choices": [
+      "Plastik (Görsel) sanatlar",
+      "Fonetik (İşitsel) sanatlar",
+      "Ritmik (Dramatik) sanatlar",
+      "Uygulamalı (Zanaat) sanatlar"
+    ],
+    "correct": 1,
+    "explanation": "Edebiyat ve müzik, malzemesi ses ve söz olan fonetik (işitsel) sanatlar grubunda yer alır. Heykel, resim ve mimari ise plastik (görsel) sanatlardandır.",
+    "hint": "pucu: İpucu: Edebiyatın temel anlatım aracı olan dilin kulağa ve sese hitap eden yapısını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S09",
+    "prompt": "\"Sıfatlar; isimlerin önüne gelerek onları renk, şekil ve durum yönünden niteleyen ya da işaret, sayı, soru yoluyla belirten sözcük türüdür.\"\n\nBu cümlede dil, hangi işlevinde KULLANILMIŞTIR?",
+    "choices": [
+      "Alıcıyı harekete geçirme işlevi",
+      "Heyecana bağlı işlev",
+      "Dil ötesi işlev",
+      "Kanalı kontrol işlevi"
+    ],
+    "correct": 2,
+    "explanation": "Dille ilgili kuralların aktarıldığı, dilin yine dili açıklamak amacıyla kullanıldığı ifadelerde dil ötesi işlev söz konusudur.",
+    "hint": "pucu: İpucu: İletide doğrudan Türkçe dil kuralları hakkında bilgi verilmektedir."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S10",
+    "prompt": "Aynı meslek veya topluluktaki insanların kendi aralarında kullandıkları, dışarıdakilerin kolayca anlayamayacağı özel söz dağarcığına ve terimlere \"jargon\" adı verilir.\n\nBuna göre aşağıdakilerin hangisinde jargona örnek olabilecek bir kullanım vardır?",
+    "choices": [
+      "Hasta ameliyat sırasında aniden desatüre olunca cerrah hemen müdahale etti.",
+      "Giresun yaylalarında hava bu mevsimde pek bir serin olur uşağım.",
+      "Aynasızlar peşimize düşmeden çabucak buralardan uzaklaşmamız gerek.",
+      "Dünkü şiddetli yağmur sebebiyle şehrin ana caddeleri sular altında kaldı."
+    ],
+    "correct": 0,
+    "explanation": "Tıp mensuplarının kendi aralarında kullandığı 'desatüre olmak' ifadesi mesleki bir terim olup jargona örnektir. 'Aynasız' kelimesi ise argoya örnektir.",
+    "hint": "pucu: İpucu: Belirli bir meslek grubuna özgü mesleki terim kullanımını arayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S11",
+    "prompt": "Yazar, insanı ele alırken onun varoluşsal kaygılarını, hayatın anlamını sorgulamasını ve ahlaki ikilemlerini derinlemesine işler. Bir roman kahramanının \"Ben kimim ve bu dünyadaki amacım nedir?\" sorusuna yanıt araması, edebiyatın felsefi bir derinlik kazanmasını sağlar.\n\nBu parçadan hareketle edebiyatın hangi bilim ya da alanla ilişkisi vurgulanmaktadır?",
+    "choices": [
+      "Sosyoloji",
+      "Coğrafya",
+      "Felsefe",
+      "Tarih"
+    ],
+    "correct": 2,
+    "explanation": "Varlık, bilgi, ahlak ve hayatın anlamı gibi varoluşsal sorgulamalar felsefenin alanına girer. Parçada edebiyatın felsefeyle olan ilişkisi vurgulanmaktadır.",
+    "hint": "pucu: İpucu: Metinde varoluş, anlam arayışı ve sorgulama gibi kavramlar öne çıkmaktadır."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S12",
+    "prompt": "Bir romancının, eserinde roman kahramanlarının yaşadığı coğrafi çevrenin iklim koşullarını, iklimin insan karakteri üzerindeki etkilerini ve bölgenin yeryüzü şekillerini ayrıntılarıyla işlemesi edebiyatın hangi bilim dalıyla ilişkisini gösterir?",
+    "choices": [
+      "Coğrafya",
+      "Tarih",
+      "Sosyoloji",
+      "Psikoloji"
+    ],
+    "correct": 0,
+    "explanation": "Eserinde mekânı, iklimi ve yeryüzü şekillerini ele alan yazar edebiyatın coğrafya bilimi ile olan ilişkisinden yararlanmış olur.",
+    "hint": "pucu: İpucu: Yeryüzü şekillerini ve iklimin insan üzerindeki etkilerini inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S13",
+    "prompt": "Bir trafik polisinin 'Dur' işareti yapması üzerine bir sürücünün aracını durdurup beklemesi sürecinde, sürücünün aracını durdurması eylemi iletişimin hangi ögesine karşılık gelir?",
+    "choices": [
+      "Dönüt (Geri bildirim)",
+      "Gönderici (Kaynak)",
+      "Kanal (Araç)",
+      "Bağlam (Ortam)"
+    ],
+    "correct": 0,
+    "explanation": "Alıcının (sürücü) göndericiden (polis) gelen iletiye (dur işareti) verdiği tepki iletişimde 'dönüt' olarak adlandırılır.",
+    "hint": "pucu: İpucu: İletişimde alıcının iletiye karşılık olarak verdiği tepkiyi veya cevabı anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S14",
+    "prompt": "Sanatsal (edebî) metinlerle ilgili olarak aşağıda verilen yargılardan hangisi YANLIŞTIR?",
+    "choices": [
+      "Okuyucuda estetik zevk ve duygu uyandırmak amaçlanır.",
+      "Sözcükler sıklıkla mecaz ve yan anlamlarıyla kullanılır.",
+      "Okuyucuya nesnel bilgiler aktarmak temel esastır.",
+      "Çağrışım gücü yüksek, imgesel bir anlatım tercih edilir."
+    ],
+    "correct": 2,
+    "explanation": "Okuyucuya nesnel bilgiler aktarmak öğretici metinlerin temel amacıdır; sanatsal metinlerde estetik haz ön plandadır.",
+    "hint": "pucu: İpucu: Sanatsal metinlerin duygu ve estetik odaklı olduğunu, bilgi verme amacının öğretici metinlere ait olduğunu unutmayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S15",
+    "prompt": "'Ahmet çantasını yavaşça masaya bıraktı. Pencereye doğru yürüdü ve dışarıdaki kar yağışını izlemeye başladı. Yüzünde yorgun bir ifade vardı.' Bu parçada kullanılan anlatıcı bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gözlemci bakış açısı",
+      "İlahi (Hâkim) bakış açısı",
+      "Kahraman bakış açısı",
+      "Toplumcu bakış açısı"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcı olayları bir kamera tarafsızlığıyla dışarıdan gözlemlemiş, kahramanın zihninden geçenleri okumadığı için gözlemci bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının olaylara dâhil olmadan sadece gördüklerini aktarıp aktarmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S16",
+    "prompt": "Türkçede 'k' ünsüzüyle biten bazı kelimeler küçültme eki aldığında bu ünsüz düşer. Aşağıdaki cümlelerin hangisinde bu açıklamayı örneklendiren bir sözcük vardır?",
+    "choices": [
+      "Yol kenarındaki minicik kulübe herkesin dikkatini çekti.",
+      "İncecik bir çizgi çekerek resmi tamamlamayı başardı.",
+      "Daracık sokaklardan geçerek eski konağa ulaştılar.",
+      "Kısacık bir mola verip yolculuğa kaldıkları yerden devam ettiler."
+    ],
+    "correct": 0,
+    "explanation": "'Minicik' sözcüğü 'minik' kelimesine '-cik' küçültme eki getirilerek türetilmiştir ve sonundaki 'k' ünsüzü düşmüştür.",
+    "hint": "pucu: İpucu: Kelime kökü 'k' ile biten ve küçültme eki alırken ses kaybına uğrayan sözcüğü bulunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S17",
+    "prompt": "Aşağıdaki cümlelerin hangisinde 'de / da' bağlacının yazımı ile ilgili bir YANLIŞLIK yapılmıştır?",
+    "choices": [
+      "Yanında getirdiği önemli dosyaları da masaya bıraktı.",
+      "Sınavı başarıyla kazandığını duyunca gözleride doldu.",
+      "Aradığın kitap kütüphanenin üst rafında bulunuyor.",
+      "O dönemin şartlarında bu karar oldukça makuldü."
+    ],
+    "correct": 1,
+    "explanation": "'Gözleride' sözcüğündeki 'de' bağlaçtır ve cümleden çıkarıldığında anlam bozulmaz. Ayrı yazılması gerekirken bitişik yazılarak yazım hatası yapılmıştır.",
+    "hint": "pucu: İpucu: Cümleden çıkarıldığında cümlenin anlamlı yapısını bozmayan ve ayrı yazılması gereken 'de/da' ekini kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S18",
+    "prompt": "I. Masalara ikişer tabak koyuldu.\nII. Hangi yoldan gitmemiz gerektiğini sordum.\nIII. Bu kitap sınavda en çok yardımcı olan eserdi.\n\nYukarıdaki numaralanmış cümlelerde yer alan altı çizili sözcük türleri sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+    "choices": [
+      "Üleştirme sayı sıfatı - Soru sıfatı - İşaret sıfatı",
+      "Asıl sayı sıfatı - Niteleme sıfatı - Belgisiz sıfat",
+      "Sıra sayı sıfatı - Soru zamiri - İşaret zamiri",
+      "Topluluk sayı sıfatı - Niteleme sıfatı - İşaret sıfatı"
+    ],
+    "correct": 0,
+    "explanation": "'İkişer' üleştirme sayı sıfatı, 'Hangi' ismi belirttiği için soru sıfatı, 'Bu' ismi işaret ettiği için işaret sıfatıdır.",
+    "hint": "pucu: İpucu: İsimlerin önüne gelerek onları paylaştıran, soru yoluyla belirten ve gösteren sıfat çeşitlerini sırasıyla değerlendiriniz."
   }
 ]
