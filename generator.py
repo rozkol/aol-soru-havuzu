@@ -60,6 +60,10 @@ class DenetimSonucu(BaseModel):
     gecerli_mi: bool = Field(description="Soru bilimsel/müfredat açısından tek ve net doğru cevaba sahip mi?")
 
 
+class DenetimPaketi(BaseModel):
+    sonuclar: List[DenetimSonucu]
+
+
 def tr_upper(text: str) -> str:
     return text.replace("i", "").replace("ı", "I").upper()
 
@@ -257,7 +261,7 @@ def grubu_denetle(api, grup, prompt):
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
-                response_schema=List[DenetimSonucu],
+                response_schema=DenetimPaketi,
                 temperature=0.1,
             ),
         )
@@ -269,6 +273,7 @@ def grubu_denetle(api, grup, prompt):
         satirlar = json.loads(res.text)
     except ValueError:
         return
+    satirlar = satirlar.get('sonuclar') if isinstance(satirlar, dict) else None
     if not isinstance(satirlar, list):
         return
     sonuclar = {}
@@ -436,6 +441,9 @@ def main():
 
             if eklenen >= hedef_kalan:
                 break
+
+    if eklenen == 0:
+        raise RuntimeError('Denetimden geçen yeni soru yok. Katalog güncellenmedi.')
 
     if eklenen > 0:
         hedef_dosya = os.path.join(DATA_DIR, f"{aktif_ders['key']}.json")
