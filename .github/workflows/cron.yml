@@ -2,8 +2,12 @@ name: AOL Otomatik Soru Uretimi
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: aol-soru-uretimi
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,6 +23,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: "pip"
 
       - name: Bagimliliklari Yukle
         run: pip install -r requirements.txt
@@ -35,6 +40,7 @@ jobs:
           git add docs/
           if ! git diff --staged --quiet; then
             git commit -m "chore: yeni onayli AOL sorulari eklendi"
+            git pull --rebase
             git push
           else
             echo "Yeni soru eklenmedi."
