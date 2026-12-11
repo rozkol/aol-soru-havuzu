@@ -54,6 +54,7 @@ class SoruPaketi(BaseModel):
 
 
 class DenetimSonucu(BaseModel):
+    soru_no: int
     bulunan_indeks: int = Field(description="Sorunun doğru cevabının 0 tabanlı indeksi (0, 1, 2 veya 3).")
     ezber_mi: bool = Field(description="Soru hiçbir akıl yürütme gerektirmeyen aşırı basit/yüzeysel bir ezber sorusu mu?")
     gecerli_mi: bool = Field(description="Soru bilimsel/müfredat açısından tek ve net doğru cevaba sahip mi?")
@@ -233,32 +234,60 @@ def kopya_mi(yeni_prompt: str, mevcut_sorular: List[dict], esik: float = 0.80) -
     return False
 
 
-def kor_cozucu_onayi(api: ApiManager, s: SoruAdayi) -> bool:
-    sik_metni = "\n".join([f"{i}: {c}" for i, c in enumerate(s.choices)])
-    prompt = (
-        "Aşağıdaki Açık Lise (MEB) sorusunu seçeneklere bakarak çöz ve kalite denetimi yap.\n"
-        f"Soru: {s.prompt}\nSeçenekler:\n{sik_metni}"
-    )
+def onayli_adaylar(api, adaylar):
+    for bas in range(0, len(adaylar), 4):
+        grup = adaylar[bas:bas + 4]
+        sorular = [
+            {"soru_no": i, "soru": aday.prompt, "secenekler": aday.choices}
+            for i, aday in enumerate(grup, start=1)
+        ]
+        prompt = (
+            "Her Açık Lise sorusunu bağımsız çöz ve kalite denetimi yap. "
+            "Her soru_no için tek sonuç ver. Şık indeksleri 0 tabanlıdır.\n"
+            + json.dumps(sorular, ensure_ascii=False)
+        )
+        for aday in grubu_denetle(api, grup, prompt):
+            yield aday
 
+
+def grubu_denetle(api, grup, prompt):
     def _run(client, model):
         return client.models.generate_content(
             model=model,
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
-                response_schema=DenetimSonucu,
+                response_schema=List[DenetimSonucu],
                 temperature=0.1,
             ),
         )
 
     res = call_with_retry(api, _run)
     if not res or not res.text:
-        return False
+        return
     try:
-        denetim = DenetimSonucu.model_validate_json(res.text)
-        return denetim.gecerli_mi and not denetim.ezber_mi and denetim.bulunan_indeks == s.correct
-    except Exception:
-        return False
+        satirlar = json.loads(res.text)
+    except ValueError:
+        return
+    if not isinstance(satirlar, list):
+        return
+    sonuclar = {}
+    for satir in satirlar:
+        if not isinstance(satir, dict) or type(satir.get("soru_no")) is not int:
+            continue
+        no = satir["soru_no"]
+        if no in sonuclar:
+            sonuclar[no] = None
+            continue
+        try:
+            sonuclar[no] = DenetimSonucu.model_validate(satir, strict=True)
+        except ValueError:
+            sonuclar[no] = None
+    for no, aday in enumerate(grup, start=1):
+        sonuc = sonuclar.get(no)
+        if sonuc and sonuc.gecerli_mi and not sonuc.ezber_mi and sonuc.bulunan_indeks == aday.correct:
+            yield aday
+
 
 
 def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: List[str], adet: int = 12) -> List[SoruAdayi]:
@@ -369,9 +398,8 @@ def main():
         adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=12)
         time.sleep(2)
 
+        uygun_adaylar = []
         for aday in adaylar:
-            if eklenen >= hedef_kalan:
-                break
 
             aday.choices = [sik_temizle(c) for c in aday.choices]
             if not aday.hint.startswith("pucu:"):
@@ -385,11 +413,11 @@ def main():
                 print("ELEND (Tekrar):", aday.prompt[:45])
                 continue
 
-            time.sleep(1.5)
-            if not kor_cozucu_onayi(api, aday):
-                print("ELEND (Kör Çözücü / Ezber):", aday.prompt[:45])
-                continue
+            uygun_adaylar.append(aday)
 
+        for aday in onayli_adaylar(api, uygun_adaylar):
+            if kopya_mi(aday.prompt, mevcut_sorular):
+                continue
             yeni_indeks = len(mevcut_sorular)
             test_no = (yeni_indeks // 20) + 1
             soru_no = (yeni_indeks % 20) + 1
@@ -405,6 +433,9 @@ def main():
             })
             eklenen += 1
             print(f"ONAYLANDI [{soru_id}]: {aday.prompt[:45]}")
+
+            if eklenen >= hedef_kalan:
+                break
 
     if eklenen > 0:
         hedef_dosya = os.path.join(DATA_DIR, f"{aktif_ders['key']}.json")
