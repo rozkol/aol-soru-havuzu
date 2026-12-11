@@ -80,6 +80,7 @@ class ApiManager:
     def __init__(self, keys: List[str]):
         self.keys = keys
         self.key_idx = 0
+        self.rate_limited = False
         self.models = list(MODEL_CANDIDATES)
         self.model_idx = 0
         self.client = genai.Client(api_key=self.keys[0])
@@ -116,6 +117,9 @@ class ApiManager:
 
 
 def call_with_retry(api: ApiManager, fn):
+    if api.rate_limited:
+        return None
+    limit_count = 0
     for attempt in range(len(api.keys) * 2 + 4):
         try:
             return fn(api.client, api.current_model)
@@ -125,8 +129,15 @@ def call_with_retry(api: ApiManager, fn):
                 if not api.next_model():
                     raise RuntimeError(f"Uygun Gemini modeli bulunamadı: {e}")
             elif "429" in err or "quota" in err or "resource_exhausted" in err:
-                if not api.rotate_key():
-                    time.sleep(25)
+                limit_count += 1
+                if limit_count >= 3:
+                    api.rate_limited = True
+                    print('Gemini kota/hız sınırı üç denemede sürdü. Onaylanan sorular kaydedilecek.')
+                    return None
+                delay = 30 * limit_count
+                print(f'Gemini kota/hız sınırı. Yeniden deneme: {delay} saniye sonra.')
+                time.sleep(delay)
+                api.rotate_key()
             else:
                 print(f"API uyarısı (deneme {attempt + 1}): {e}")
                 time.sleep(5)
@@ -239,8 +250,8 @@ def kopya_mi(yeni_prompt: str, mevcut_sorular: List[dict], esik: float = 0.80) -
 
 
 def onayli_adaylar(api, adaylar):
-    for bas in range(0, len(adaylar), 4):
-        grup = adaylar[bas:bas + 4]
+    for bas in range(0, len(adaylar), 12):
+        grup = adaylar[bas:bas + 12]
         sorular = [
             {"soru_no": i, "soru": aday.prompt, "secenekler": aday.choices}
             for i, aday in enumerate(grup, start=1)
@@ -397,7 +408,7 @@ def main():
     deneme_turu = 0
     hedef_kalan = min(MAX_APPROVED_PER_RUN, aktif_ders["target_count"] - len(mevcut_sorular))
 
-    while eklenen < hedef_kalan and deneme_turu < 8:
+    while eklenen < hedef_kalan and deneme_turu < 8 and not api.rate_limited:
         deneme_turu += 1
         son_promptlar = [x["prompt"] for x in mevcut_sorular]
         adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=12)
@@ -443,6 +454,8 @@ def main():
                 break
 
     if eklenen == 0:
+        if api.rate_limited:
+            raise RuntimeError('Gemini kota/hız sınırı nedeniyle bu turda soru kaydedilemedi.')
         raise RuntimeError('Denetimden geçen yeni soru yok. Katalog güncellenmedi.')
 
     if eklenen > 0:
