@@ -1038,5 +1038,356 @@
     "correct": 3,
     "explanation": "Kafiye şeması a-b-a-b biçimindedir (yer / çiçekler ve dumanı / dumanı), yani çapraz uyaktır. 'yer' ve 'çiçek-ler' sözcüklerinde '-er' sesleri iki ses benzerliği oluşturarak tam kafiyeyi oluşturur ('yayla dumanı' sözleri ise rediftir).",
     "hint": "pucu: İpucu: Dörtlüğün mısra sonlarındaki eşleşme biçimine (abab) ve iki ses benzerliğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S01",
+    "prompt": "\"Mehmet, masadaki evrakları sessizce çantasına koydu. Pardösüsünü askılıktan alırken bir an aynaya baktı. Kapıyı çekip merdivenlerden hızlı adımlarla indi. Köşe başındaki taksiye binip uzaklaştı.\"\n\nBu parçanın anlatımında aşağıdaki bakış açılarından hangisi kullanılmıştır?",
+    "choices": [
+      "İlahi (hâkim) bakış açısı",
+      "Kahraman anlatıcının bakış açısı",
+      "Gözlemci (müşahit) bakış açısı",
+      "Çoklu bakış açısı"
+    ],
+    "correct": 2,
+    "explanation": "Anlatıcı olayları kahramanın zihnine girmeden, yalnızca dışarıdan bir kamera gibi gözlemleyip aktardığı için gözlemci bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın hislerini bilmeyip yalnızca gördüklerini aktarmasına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S02",
+    "prompt": "Kimi sözcükler ünlüyle başlayan bir ek aldığında ya da bir yardımcı eylemle birleştiğinde sözcüğün sonundaki ünsüz harf yinelenir. Buna \"ünsüz türemesi\" (ikizleşme) adı verilir.\n\nBuna göre, aşağıdaki cümlelerin hangisinde ünsüz türemesi vardır?",
+    "choices": [
+      "Konu hakkındaki bütün hislerini bana açıkça anlattı.",
+      "Daracık sokaklardan geçerek meydana doğru yürüdük.",
+      "Şehrin ortasındaki bu küçük köşk zamana meydan okuyordu.",
+      "Genç adam cüzdanını düşürdüğünü az önce fark etti."
+    ],
+    "correct": 0,
+    "explanation": "\"His\" sözcüğü \"-i\" ekini aldığında \"his-s-i\" şeklinde ünsüz türemesi meydana gelir.",
+    "hint": "pucu: İpucu: Ek alırken kökün sonundaki ünsüzün çiftleştiği (ikizleştiği) kelimeyi bulunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S03",
+    "prompt": "Ünsüz ile biten bir sözcükten sonra ünlü ile başlayan bir sözcük geldiğinde bu iki sözcük birbirine bağlanarak okunur. Arada noktalama işareti varsa bu kural uygulanmaz.\n\nBuna göre, aşağıdaki cümlelerin hangisinde ulama kuralına uygun bir kullanım YOKTUR?",
+    "choices": [
+      "Çocuk elindeki küçük defteri öğretmenine uzattı.",
+      "Dün akşam saatlerinde birden şiddetli bir fırtına çıktı.",
+      "Yoldan geçen yaşlı adam dükkânın önünde durdu.",
+      "Bu kış bütün köyler yoğun kar yağışı sebebiyle kapandı."
+    ],
+    "correct": 3,
+    "explanation": "D seçeneğindeki hiçbir ardışık sözcük çiftinde ünsüzle bitip ünlüyle başlama durumu yoktur, dolayısıyla ulama gerçekleşmez.",
+    "hint": "pucu: İpucu: Bir kelimenin ünsüzle bitip hemen ardından gelen kelimenin ünlüyle başlamadığı cümleyi arayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S04",
+    "prompt": "Bulunma durumu eki olan \"-de / -da\" bitişik yazılırken, bağlaç olan \"de / da\" her zaman ayrı yazılır ve hiçbir zaman sertleşerek \"-te / -ta\" biçimine dönüşmez.\n\nBuna göre, aşağıdaki cümlelerin hangisinde \"de / da\"nın yazımıyla ilgili bir YANLIŞLIK yapılmıştır?",
+    "choices": [
+      "Aradığın bütün eski dergiler bizim kütüphanede bulunuyor.",
+      "Bu zor günümüzde sen de mi bizi yalnız bırakacaksın?",
+      "Yarışmaya katılan bütün öğrencilerde büyük bir heyecan vardı.",
+      "Akşamki toplantıya Ahmet'te katılacağını bize bildirdi."
+    ],
+    "correct": 3,
+    "explanation": "D seçeneğindeki \"te\", bağlaç olan \"de\"dir ve ayrı yazılarak \"Ahmet de\" şeklinde yazılmalıdır; bağlaçlar sertleşmez.",
+    "hint": "pucu: İpucu: Bağlaç olan \"de/da\"nın sertleşme kuralına uğramayacağını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S05",
+    "prompt": "Aşağıdakilerden hangisi edebî (sanatsal) metinlerin özelliklerinden biri DEĞİLDİR?",
+    "choices": [
+      "Okuyucuda estetik bir zevk ve heyecan uyandırmayı amaçlaması",
+      "Kelimelerin çoğunlukla ilk ve tek anlamıyla (gerçek anlamıyla) kullanılması",
+      "Öznel bir bakış açısıyla kurgusal bir gerçeklik sunması",
+      "Yan ve mecaz anlamlara, çağrışım gücü yüksek ifadelere yer verilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Kelimelerin yalnızca ilk ve gerçek anlamlarıyla kullanılması öğretici metinlerin özelliğidir. Edebî metinlerde mecaz ve yan anlamlar ağırlıktadır.",
+    "hint": "pucu: İpucu: Edebî metinlerin duyguyu, çağrışımı ve hayal gücünü öne çıkaran yapısını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S06",
+    "prompt": "Bir sınıfta öğretmen öğrencilerine \"Yarınki ders için herkes birer masal örneği getirsin.\" der. Öğrenciler de başlarıyla onaylayarak \"Tamam öğretmenim.\" yanıtını verir. Bu iletişim sürecindeki ögelerle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Gönderici konumundaki kişi öğretmendir.",
+      "İleti, öğrencilerden masal örneği getirmeleridir.",
+      "Alıcı, dersteki öğrencilerdir.",
+      "Dönüt, öğretmenin derste masal anlatmaya başlamasıdır."
+    ],
+    "correct": 3,
+    "explanation": "Öğrencilerin \"Tamam öğretmenim\" demesi veya başlarıyla onaylaması alıcının verdiği cevaptır yani dönüttür. Öğretmenin masal anlatmaya başlaması dönüt değildir.",
+    "hint": "pucu: İpucu: Dönüt, alıcının göndericiden gelen iletiye verdiği yanıt veya tepkidir."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S07",
+    "prompt": "Bir meslek veya uzmanlık grubundaki kişilerin kendi aralarında kullandıkları, dışarıdakilerin anlamakta zorlandığı özel sözcük dağarcığına \"jargon\" denir. Buna göre aşağıdakilerin hangisinde jargon kullanımına örnek gösterilebilecek bir sözcük vardır?",
+    "choices": [
+      "Ameliyata giren cerrah, asistanından bisturiyi uzatmasını istedi.",
+      "Köydeki yaşlı adam, tarladaki ekinleri erken biçtiklerini söyledi.",
+      "Karadeniz bölgesinde konuşulan bazı sözcükler yöreye özgüdür.",
+      "Arkadaşlar akşam kütüphanede buluşup sınavlara çalışacaklar."
+    ],
+    "correct": 0,
+    "explanation": "\"Bisturi\" tıp mensuplarının kendi aralarında kullandıkları mesleki bir terim olup jargon örneğidir.",
+    "hint": "pucu: İpucu: Belirli bir meslek mensuplarının kendi aralarında kullandığı teknik argo/terim ifadelerine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S08",
+    "prompt": "\"Tren garına vardığında hava henüz aydınlanmamıştı. İçinde derin bir pişmanlık hissediyor, keşke o mektubu hiç yazmasaydım diye düşünüyordu. Yine de geriye dönmek için artık çok geç olduğunu biliyordu.\" Bu parçanın anlatıcısı ve bakış açısı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "choices": [
+      "1. tekil anlatıcı - Kahraman bakış açısı",
+      "3. tekil anlatıcı - İlahî (hâkim) bakış açısı",
+      "3. tekil anlatıcı - Gözlemci bakış açısı",
+      "1. çoğul anlatıcı - Gözlemci bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı kahramanın iç dünyasını, pişmanlıklarını ve zihninden geçenleri bilip 3. kişi ağzıyla aktardığı için İlahî (hâkim) bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın gizli duygularına ve düşüncelerine erişip erişemediğini inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S09",
+    "prompt": "\"Edebî eserler sadece estetik zevk vermekle kalmaz, insan ruhunu da iyileştirir. Nitekim Montaigne de 'Kitaplar ömrün en iyi birer dostudur.' diyerek bu gerçeği vurgular. Bu sayede okur, yalnızlığını edebiyatla aşar.\" Bu parçada düşünceyi geliştirme yollarından hangisinden yararlanılmıştır?",
+    "choices": [
+      "Tanımlama",
+      "Tanık gösterme",
+      "Benzetme",
+      "Sayısal verilerden yararlanma"
+    ],
+    "correct": 1,
+    "explanation": "Yazar kendi görüşünü desteklemek amacıyla Montaigne'in sözüne doğrudan yer vererek tanık gösterme yoluna başvurmuştur.",
+    "hint": "pucu: İpucu: Düşünceyi inandırıcı kılmak için tanınmış bir kişinin görüşünün aktarılmasına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S10",
+    "prompt": "Türkçede iki heceli bazı sözcükler ünlü ile başlayan bir ek aldıklarında ikinci hecedeki dar ünlü düşer. Aşağıdaki cümlelerin hangisinde bu kurala örnek olabilecek bir kullanım vardır?",
+    "choices": [
+      "Yağmur başlayınca herkes sığınacak bir yer aradı.",
+      "Olanları duyunca adamın benzi sarardı, ne diyeceğini bilemedi.",
+      "Yüksek dağların tepesinde beyaz kar birikmişti.",
+      "Küçük çocuk koşarken elindeki bardağı düşürdü."
+    ],
+    "correct": 1,
+    "explanation": "\"Beniz\" sözcüğü \"-i\" ekini aldığında ikinci hecedeki \"i\" ünlüsü düşerek \"benzi\" şeklini almıştır.",
+    "hint": "pucu: İpucu: Çekim eki aldığında ikinci hecesindeki ünlüyü kaybeden sözcüğü arayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S11",
+    "prompt": "I. Roman kahramanının yaşadığı iklim şartlarının ve çevre dokusunun detaylı tasvir edilmesi\nII. Olayların geçtiği mekânların fiziksel ve haritasal özelliklerinin esere yansıtılması\nIII. Kahramanın içinde bulunduğu toplumsal sınıfın kültürel değerlerinin incelenmesi\nYukarıdaki numaralanmış öncüllerden hangileri edebiyatın \"coğrafya\" bilimiyle olan doğrudan ilişkisini gösterir?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "İklim, çevre dokusu ve fiziksel mekân harita özellikleri coğrafya bilimi ile ilgilidir. III. öncül ise sosyoloji ile ilgilidir.",
+    "hint": "pucu: İpucu: Fiziki mekân, yer şekilleri ve iklim özellikleri hangi bilim alanının konusudur?"
+  },
+  {
+    "id": "EDEBIYAT1-T05-S12",
+    "prompt": "\"Bizim elde bahar olur, yaz olur,\nGöllerimiz ördek olur, kaz olur.\"\nBu dizelerin ahenk unsurları ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Dizelerin sonunda kafiye ve redif kullanılmıştır.",
+      "\"-olur\" sözcükleri aynı görev ve anlamda kullanıldığı için rediftir.",
+      "\"yaz\" ve \"kaz\" sözcükleri arasındaki \"-az\" sesleri tam kafiyedir.",
+      "Dizelerde zengin kafiye kullanılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "\"yaz\" ve \"kaz\" sözcüklerinde iki ses benzerliği (-az) olduğu için tam kafiyedir. Zengin kafiye üç veya daha fazla ses benzerliğinde olur.",
+    "hint": "pucu: İpucu: İki ses benzerliğinin oluşturduğu kafiye çeşidini değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S13",
+    "prompt": "Karşıt anlamlı ya da birbirine zıt kavramların bir arada kullanılmasıyla yapılan söz sanatına \"tezat\" denir. Buna göre aşağıdaki dizelerin hangisinde tezat sanatına yer verilmiştir?",
+    "choices": [
+      "Rüzgâr esiyor yine penceremin önünde hışır hışır.",
+      "Ağlarım çağlar gibi, gülerim dağlar gibi.",
+      "Yeşillikler içinde bir çeşme akar yalnız başına.",
+      "Güneş ufukta batarken kızıllık yayılır göğe."
+    ],
+    "correct": 1,
+    "explanation": "\"Ağlamak\" ve \"gülmek\" birbirine zıt iki eylemdir. Bu eylemlerin birlikte kullanımı tezat sanatını oluşturur.",
+    "hint": "pucu: İpucu: Mısralarda karşıt duygular ve eylemler ifade eden sözcüklere dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S14",
+    "prompt": "Türk edebiyatındaki tarihî romanlar incelendiğinde, yazarların geçmiş dönemin zihniyetini, siyasal olaylarını ve toplumsal yapısını eserlerine yansıttığı görülür. Bu durum, edebiyatın aşağıdaki bilim dallarından hangisiyle olan doğrudan ilişkisini gösterir?",
+    "choices": [
+      "Felsefe",
+      "Tarih",
+      "Coğrafya",
+      "Psikoloji"
+    ],
+    "correct": 1,
+    "explanation": "Edebî eserlerin geçmişteki siyasal, sosyal ve kültürel olayları yansıtması edebiyatın tarih bilimi ile olan doğrudan ilişkisini gösterir.",
+    "hint": "pucu: İpucu: Geçmişteki olayları ve toplumların geçirdiği evreleri belgeleyip inceleyen bilim dalını düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S15",
+    "prompt": "Bir kütüphaneci, masasına gelen okuyucuya 'Sessiz olmanız gerekmektedir.' uyarısında bulunur. Okuyucu da başını sallayarak okuma salonuna geçer. Bu iletişim olayında okuyucunun uyarıyı alıp başını sallaması iletişimin hangi ögesidir?",
+    "choices": [
+      "Gönderici",
+      "Bağlam",
+      "Dönüt (Geri bildirim)",
+      "Kod"
+    ],
+    "correct": 2,
+    "explanation": "Alıcının göndericinin iletisine verdiği her türlü cevap veya tepki iletişimde 'dönüt (geri bildirim)' olarak adlandırılır.",
+    "hint": "pucu: İpucu: İletinin alıcıya ulaştığını ve anlaşıldığını gösteren tepkiyi temsil eden ögeyi aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S16",
+    "prompt": "'Açılan bir gülsün sen yaprak yaprak,\nBen tecrübesiz bir bahçıvanım.'\n\nBu dizelerle ilgili olarak aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Benzetme sanatından yararlanılmıştır.",
+      "Şair kendisini bahçıvana benzetmiştir.",
+      "Dizelerde sadece tam kafiye kullanılmıştır.",
+      "Serbest bir söyleyiş tercih edilmiştir."
+    ],
+    "correct": 2,
+    "explanation": "Dizelerin sonundaki sözcükler ('yaprak' ve 'bahçıvanım') arasında kafiye yoktur, dolayısıyla tam kafiye kullanıldığı yargısı yanlıştır.",
+    "hint": "pucu: İpucu: Dize sonlarındaki ses benzerliklerini kontrol ederek kafiye dizilimini inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S17",
+    "prompt": "Rüzgâr sararmış yaprağa fısıldadı: 'Artık ayrılık vakti geldi.' Yaprak ise çaresizce başını eğip toprağa süzüldü.\n\nBu parçada öne çıkan edebî sanatlar aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "choices": [
+      "Teşbih - Tezat",
+      "Teşhis - İntak",
+      "Tariz - Kinaye",
+      "Mübalağa - Teşbih"
+    ],
+    "correct": 1,
+    "explanation": "Rüzgâra ve yaprağa insana özgü nitelikler verilmesi 'teşhis' (kişileştirme), rüzgârın konuşturulması ise 'intak' (konuşturma) sanatıdır.",
+    "hint": "pucu: İpucu: İnsan dışındaki varlıklara kişilik kazandırma ve onları konuşturma sanatlarını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S18",
+    "prompt": "Türkçede sert ünsüzle (p, ç, t, k, f, h, s, ş) biten bir sözcükten sonra yumuşak ünsüzle (c, d, g) başlayan bir ek geldiğinde, ekin başındaki yumuşak ünsüz sertleşir.\n\nAşağıdaki cümlelerin hangisinde bu kurala uymamaktan kaynaklanan bir yazım yanlışı vardır?",
+    "choices": [
+      "Çocuk parkta oynarken dizini incitti.",
+      "Saat üçde kütüphanenin önünde buluşalım.",
+      "Sınıftaki öğrenciler öğretmeni dinledi.",
+      "Yaptığı işten her zaman gurur duyardı."
+    ],
+    "correct": 1,
+    "explanation": "'Üç' sözcüğü sert ünsüzle (ç) bittiği için gelen '-de' eki sertleşerek '-te' olmalıdır. 'Üçde' şeklinde yazımı ünsüz sertleşmesi kuralına aykırıdır.",
+    "hint": "pucu: İpucu: 'ç' sert ünsüzünden sonra gelen bulunma ekinin değişimini inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S19",
+    "prompt": "'Sokakta hafif bir yağmur çiselemekteydi. Ahmet, ellerini cebine sokup adımlarını hızlandırdı. Köşedeki eski fırından taze ekmek kokusu geliyordu. Kararını verip fırının ahşap kapısını itti.'\n\nBu parçanın türü ve yapısı dikkate alındığında aşağıdakilerden hangisine ULAŞILAMAZ?",
+    "choices": [
+      "Olay çevresinde gelişen edebî metinden alınmıştır.",
+      "Gerçekleşmesi mümkün bir olay anlatılmıştır.",
+      "Anlatımda nesnel ve bilimsel verilere yer verilmiştir.",
+      "Mekân ve kişi ögelerine yer verilmiştir."
+    ],
+    "correct": 2,
+    "explanation": "Metin bir öykü parçasıdır; kurgusal ve estetik nitelik taşır. Nesnel ve bilimsel verilere yer verilmemiştir.",
+    "hint": "pucu: İpucu: Edebî olay yazıları ile nesnel makale metinleri arasındaki farkı göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T05-S20",
+    "prompt": "Bazı sözcüklere '-cik / -cık' küçültme eki getirildiğinde sözcük ile ek arasında bir ünlü türemesi meydana gelir.\n\nAşağıdaki cümlelerin hangisinde bu açıklamayı örnekleyen bir sözcük KULLANILMASI YANLIŞTIR ya da böyle bir kullanım KULLANILMAMIŞTIR?",
+    "choices": [
+      "Daracık sokaklardan geçerek sahile ulaştık.",
+      "Gencecik yaşta büyük başarılara imza attı.",
+      "Küçücük bir çocuk elimden tutup yolu gösterdi.",
+      "Azıcık sabredersen her şey yoluna girecektir."
+    ],
+    "correct": 2,
+    "explanation": "'Küçücük' sözcüğünde 'küçük-cük' birleşimi sırasında ünsüz düşmesi (k harfi düşmesi) olmuştur, ünlü türemesi yoktur. Diğerlerinde (dar-a-cık, genç-e-cik, az-ı-cık) ünlü türemiştir.",
+    "hint": "pucu: İpucu: 'Küçük' kelimesine eki getirdiğinizde hangi sesin kaybolduğunu tespit ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S01",
+    "prompt": "Bir roman yazarının, kahramanının yaşadığı iç çatışmaları, ruhsal dalgalanmaları ve bilinçaltındaki korkuları ayrıntılı biçimde ele alırken insan davranışlarını inceleyen bilim dalından yararlanması, edebiyatın hangi alanla ilişkisini gösterir?",
+    "choices": [
+      "Tarih",
+      "Sosyoloji",
+      "Psikoloji",
+      "Felsefe"
+    ],
+    "correct": 2,
+    "explanation": "İnsanın iç dünyasını, ruhsal yapısını ve bilinçaltını inceleyen bilim dalı psikolojidir.",
+    "hint": "pucu: İnsan ruhu, duygular ve zihinsel süreçleri inceleyen bilim alanını düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S02",
+    "prompt": "I. Olayların akışı kahraman tarafından kendi ağzıyla aktarılır. II. Anlatıcı, kahramanların zihninden geçenleri ve geçmişlerini bilir. III. Anlatıcı bir kamera gibi sadece dışarıdan gözlemlediklerini nesnel biçimde aktarır. Hikâyedeki anlatıcı türleri ile ilgili verilen bu öncüllerden hangisi 'Gözlemci Bakış Açısı'nı tanımlamaktadır?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 1,
+    "explanation": "Gözlemci bakış açısında anlatıcı, olaylara müdahale etmeden bir kamera tarafsızlığıyla sadece gördüklerini aktarır.",
+    "hint": "pucu: Anlatıcının kahramanların zihnini okuyamadığı, sadece gördüklerini aktardığı seçeneğe odaklanın."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S03",
+    "prompt": "O kadar zayıflamıştı ki hafif bir rüzgâr esse önünde duramayıp savrulacaktı. Bu cümlede belirgin olan söz sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşhis (Kişileştirme)",
+      "Mübalağa (Abartma)",
+      "Tezat (Karşıtlık)",
+      "İntak (Konuşturma)"
+    ],
+    "correct": 1,
+    "explanation": "Bir durumun olduğundan çok daha fazla veya az gösterilmesi mübalağa (abartma) sanatıdır.",
+    "hint": "pucu: Bir durumun abartılarak ifade edilmesini sağlayan sanatı aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S04",
+    "prompt": "Türkçede 'p, ç, t, k' ünsüzleriyle biten bir sözcük ünlü ile başlayan bir ek aldığında bu ünsüzler 'b, c, d, g, ğ' seslerine dönüşür. Aşağıdaki cümlelerin hangisinde bu kurala örnek olabilecek bir kullanım vardır?",
+    "choices": [
+      "Bu akşam sınıftaki öğrencilerle toplantı yaptık.",
+      "Yolcular otobüsün gelmesini sabırla bekledi.",
+      "Derdinize ortak olmak için buraya kadar geldik.",
+      "Okulun bahçesinde büyük bir hareketlilik vardı."
+    ],
+    "correct": 2,
+    "explanation": "'Derdinize' sözcüğünün kökü 'dert' olup ünlü ile başlayan ek aldığında 't' sesi 'd' sesine dönüşmüştür.",
+    "hint": "pucu: Kökü sert ünsüzle bitip ek aldığında yumuşayan sözcüğü içeren cümleyi arayın."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S05",
+    "prompt": "Bir öğretmenin sınıfta öğrencilerine 'Çocuklar, haftaya yapılacak sınavda ilk üç üniteden sorumlusunuz.' demesi ve öğrencilerin başlarıyla onaylaması iletişim sürecini oluşturur. Bu iletişim olayında öğretmenin söylediği söz aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gönderici",
+      "İleti (Mesaj)",
+      "Dönüt (Geri bildirim)",
+      "Bağlam"
+    ],
+    "correct": 1,
+    "explanation": "İletişimde göndericinin alıcıya aktarmak istediği duygu, düşünce veya bilgi 'ileti' olarak adlandırılır.",
+    "hint": "pucu: Aktarılan bilgi veya duyurunun iletişimdeki karşılığını düşünün."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S06",
+    "prompt": "Aşağıdaki cümlelerin hangisinde türetilirken ünlü düşmesine uğramış bir sözcük KULLANILMIŞTIR?",
+    "choices": [
+      "Sınıftaki arkadaşlarıyla çevre temizliği yaptı.",
+      "Yoldaki taşları tek tek kenara topladı.",
+      "Akşam saatlerinde elektrikler aniden kesildi.",
+      "Masadaki defteri çantasına özenle koydu."
+    ],
+    "correct": 0,
+    "explanation": "'Çevre' sözcüğü 'çevir-e' şeklinde yapım eki alarak türetilirken ikinci hecedeki 'i' ünlüsü düşmüştür.",
+    "hint": "pucu: Kökü türetme eki aldığında ses kaybı yaşayan sözcüğü inceleyin."
+  },
+  {
+    "id": "EDEBIYAT1-T06-S07",
+    "prompt": "Edebî eserler yazıldığı dönemin siyasi, sosyal ve kültürel özelliklerini yansıtır. Yazarlar tarihî olayları kurgularken o dönemin belgelerinden yararlanır. Bu durum edebiyatın bilim dallarından hangisiyle olan ilişkisini doğrudan gösterir?",
+    "choices": [
+      "Sosyoloji",
+      "Tarih",
+      "Coğrafya",
+      "Felsefe"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişteki olayları ve dönem zihniyetini inceleyen bilim dalı tarih olduğu için edebiyat tarih bilimiyle doğrudan ilişkilidir.",
+    "hint": "pucu: Geçmiş zaman olaylarını ve belgelerini inceleyen bilim dalını arayınız."
   }
 ]
