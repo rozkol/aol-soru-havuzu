@@ -2052,5 +2052,421 @@
     "correct": 2,
     "explanation": "Edebiyat din ile etkileşim halinde olsa da edebî eserlerin sadece dînî temaları işleme gibi bir kuralı veya zorunluluğu yoktur; sanat hayatın her alanını kapsar.",
     "hint": "pucu: İpucu: Edebiyatın konu çeşitliliğini ve insan yaşamının tüm yönlerini kapsayan geniş yapısını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T08-S19",
+    "prompt": "Doktorun hastasına \"Günde iki defa bu ilacı tok karnına içmelisiniz.\" demesi ve hastanın \"Tamam doktor bey, anladım.\" karşılığını vermesi sürecinde, hastanın verdiği bu cevap iletişimin hangi ögesidir?",
+    "choices": [
+      "Kanal",
+      "Dönüt (Geri bildirim)",
+      "Bağlam",
+      "Kod (Şifre)"
+    ],
+    "correct": 1,
+    "explanation": "Alıcının göndericiye gönderdiği iletiye verdiği tepkiye dönüt (geri bildirim) denir.",
+    "hint": "pucu: İpucu: Alıcının iletiye karşı verdiği tepki veya cevabı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T08-S20",
+    "prompt": "\"Su, deniz seviyesinde ve normal atmosfer basıncı altında 100 °C'de kaynar.\" cümlesinde dil hangi işlevinde KULLANILMIŞTIR?",
+    "choices": [
+      "Alıcıyı harekete geçirme işlevi",
+      "Kanalı kontrol işlevi",
+      "Heyecana bağlı işlev",
+      "Göndergesel işlev"
+    ],
+    "correct": 3,
+    "explanation": "Bilgi vermek, nesnel ve bilimsel gerçekleri aktarmak amacıyla kurulan cümlelerde dil göndergesel işlevde kullanılır.",
+    "hint": "pucu: İpucu: Cümlenin nesnel bir bilgi aktarıp aktarmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S01",
+    "prompt": "\"İhtiyar adam, bastonuna dayanarak parktaki ıslak bankın kenarına oturdu. Başını önüne eğdi, pardösüsünün ceplerini yokladı ve iç çekerek yoldan geçen arabaları izlemeye başladı.\" Bu parçanın anlatımında hangi bakış açısı KULLANILMIŞTIR?",
+    "choices": [
+      "Hâkim (İlahi) bakış açısı",
+      "Gözlemci (Müşahit) bakış açısı",
+      "Kahraman anlatıcı bakış açısı",
+      "Çoğulcu anlatıcı bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı yalnızca bir kamera sessizliğiyle dışarıdan görünenleri, hareketleri aktarmış; kahramanın zihnini okumamış ve 3. tekil kişiyle anlatmıştır. Bu gözlemci bakış açısıdır.",
+    "hint": "pucu: İpucu: Anlatıcının sadece dışarıdan görünen eylemleri mi yoksa iç dünyayı mı bildiğine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S02",
+    "prompt": "I. Dize sonlarındaki ses benzerlikleri kafiye ve redif ile sağlanır.\nII. Şiirde ölçü ve duraklar ritmi oluşturan temel ögelerdendir.\nIII. Her şiirde mutlaka hece ölçüsü kullanılmak zorundadır.\n\nŞiirde ahenk unsurları ile ilgili numaralanmış yargılardan hangileri DOĞRUDUR?",
+    "choices": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correct": 1,
+    "explanation": "I ve II doğru ahenk unsurlarıdır. III yanlıştır çünkü şiirler aruz ölçüsü veya serbest ölçüyle de yazılabilir.",
+    "hint": "pucu: İpucu: Şiirde ölçünün sadece heceyle sınırlı olup olmadığını değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S03",
+    "prompt": "\"Bir ah çeksem dağı taşı eritir, / Gözüm yaşı değirmeni yürütür.\" dizelerinde ağır basan söz sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mübalağa (Abartma)",
+      "Teşhis (Kişileştirme)",
+      "Tezat (Karşıtlık)",
+      "İntak (Konuşturma)"
+    ],
+    "correct": 0,
+    "explanation": "Bir ah ile dağın taşın erimesi ve gözyaşının değirmeni döndürecek kadar çok olması durumu olduğundan çok daha fazla gösterme yani mübalağa (abartma) sanatıdır.",
+    "hint": "pucu: İpucu: Dizelerdeki durumun gerçeğin çok üzerinde, abartılı şekilde sunulup sunulmadığına bakınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S04",
+    "prompt": "Aşağıdaki altı çizili sözcüklerden hangisi topluluk ismi DEĞİLDİR?",
+    "choices": [
+      "Orman",
+      "Deste",
+      "Ağaçlar",
+      "Ordu"
+    ],
+    "correct": 2,
+    "explanation": "\"Ağaçlar\" sözcüğü çoğul eki (-lar) alarak çoğul isim olmuştur; biçimce tekil olup anlamca çokluk bildiren bir topluluk ismi değildir.",
+    "hint": "pucu: İpucu: Biçimce tekil olduğu hâlde çokluk bildiren isimler ile doğrudan çoğul eki almış isimleri ayırt ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S05",
+    "prompt": "Edebiyat araştırmacısı, 13. yüzyılda Anadolu'da gelişen tasavvufi düşüncenin Yunus Emre'nin şiirlerine nasıl yansıdığını incelerken toplumun o dönemdeki inanç yapısından ve dünya görüşünden yararlanmıştır. Bu durum, edebiyatın hangi bilim dalı ile doğrudan ilişkisini gösterir?",
+    "choices": [
+      "Sosyoloji",
+      "Coğrafya",
+      "Psikoloji",
+      "Matematik"
+    ],
+    "correct": 0,
+    "explanation": "Toplumun inanç yapısı, dünya görüşü ve sosyal değerlerinin edebiyata yansımasını incelemek edebiyat-sosyoloji (toplum bilimi) ilişkisiyle doğrudan ilgilidir.",
+    "hint": "pucu: İpucu: Toplumun ortak değerlerini, kültürel yapısını ve yaşayışını inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S06",
+    "prompt": "Bir konferansta konuşmacı sunum yaparken salondaki dinleyicilerin dikkatle konuşmacıyı dinlemesi ve sunum sonunda konuşmacıyı alkışlaması iletişim ögeleri açısından değerlendirildiğinde, dinleyicilerin alkışlaması aşağıdakilerden hangisine karşılık gelir?",
+    "choices": [
+      "Kanal",
+      "Dönüt (Geri bildirim)",
+      "Bağlam",
+      "Kod (Şifre)"
+    ],
+    "correct": 1,
+    "explanation": "İletişim sürecinde alıcının göndericiye verdiği her türlü tepki ve cevap 'dönüt (geri bildirim)' olarak adlandırılır.",
+    "hint": "pucu: İpucu: Alıcının göndericinin iletisine karşılık olarak verdiği tepkiyi düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S07",
+    "prompt": "Şiir türleriyle ilgili aşağıda verilen eşleştirmelerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Epik şiir - Yiğitlik, kahramanlık ve savaş temaları",
+      "Pastoral şiir - Köy, çoban ve doğa yaşantısı",
+      "Didaktik şiir - Bilgi verme ve ahlaki öğüt aktarma",
+      "Lirik şiir - Toplumun veya kişilerin aksak yönlerini yerme"
+    ],
+    "correct": 3,
+    "explanation": "Toplumun veya kişilerin aksak, kusurlu yönlerini eleştiren şiir türü lirik değil, satirik şiirdir. Lirik şiir coşku ve duygu yüklü şiirlerdir.",
+    "hint": "pucu: İpucu: Eleştiri ve yerme içeren şiir türü ile coşkun duyguları anlatan şiir türünü ayırt ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S08",
+    "prompt": "\"Derinden derine ırmaklar ağlar, / Uzaktan uzağa çoban çeşmesi / Ey suyun sesinden anlayan bağlar, / Ne söyler şu dağa çoban çeşmesi\" Bu dizelerde insana özgü olan \"ağlamak\" ve \"anlamak\" eylemlerinin ırmak ve bağlara aktarılmasıyla yapılan söz sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşhis (Kişileştirme)",
+      "Tezat (Karşıtlık)",
+      "Mübalağa (Abartma)",
+      "Tecahülüarif (Bilmezden gelme)"
+    ],
+    "correct": 0,
+    "explanation": "İnsana ait özelliklerin cansız varlıklara ya da doğadaki unsurlara aktarılması sanatına teşhis (kişileştirme) denir.",
+    "hint": "pucu: İpucu: İnsan dışındaki varlıklara insani özelliklerin yüklenmesi sanatını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S09",
+    "prompt": "I. Olaylar kronolojik bir sırayla serim, düğüm ve çözüm bölümlerine uygun olarak gelişir.\nII. Okuyucuda merak, heyecan ve gerilim duygusu ön planda tutulur.\nIII. Fransız yazar Guy de Maupassant bu türün dünya edebiyatındaki öncüsüdür.\n\nÖzellikleri verilen hikâye türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Olay (Klasik) hikâyesi",
+      "Durum (Kesit) hikâyesi",
+      "Modern hikâye",
+      "Benmerkezci hikâye"
+    ],
+    "correct": 0,
+    "explanation": "Serim, düğüm, çözüm planına sıkı sıkıya bağlı olan, merak ögesini diri tutan ve Guy de Maupassant öncülüğünde gelişen türe olay (klasik) hikâyesi denir.",
+    "hint": "pucu: İpucu: Merak ögesinin ön planda olduğu ve Maupassant tarzı olarak bilinen hikâye türünü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S10",
+    "prompt": "Anlatıcının sadece gördüklerini, dışarıdan bir kamera sessizliğiyle ve tamamen tarafsız kalarak aktardığı, kahramanların iç dünyasını veya zihninden geçenleri bilmediği bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İlahi (Hâkim) bakış açısı",
+      "Gözlemci (Müşahit) bakış açısı",
+      "Kahraman anlatıcının bakış açısı",
+      "Çoğulcu bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Olayları bir kamera tarafsızlığıyla, kahramanların iç dünyasına girmeden sadece görünen yönüyle aktaran anlatıcı gözlemci bakış açısına sahiptir.",
+    "hint": "pucu: İpucu: Olayları yalnızca dışarıdan görüldüğü kadarıyla tarafsızca kaydeden kamera benzetmesini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S11",
+    "prompt": "\"Köşkün geniş verandasında oturmuş, eski günlerin tatlı hatıralarını anıyordu.\" cümlesindeki sözcüklerle ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "\"Köşkün\" sözcüğü somut bir isimdir.",
+      "\"Geniş\" sözcüğü bir niteleme sıfatıdır.",
+      "\"Hatıralarını\" sözcüğü soyut bir isimdir.",
+      "\"Eski\" sözcüğü işaret bildiren bir sıfattır."
+    ],
+    "correct": 3,
+    "explanation": "\"Eski\" sözcüğü ismin durumunu belirten bir niteleme sıfatıdır; işaret sıfatı değildir (işaret sıfatları bu, şu, o gibi kelimelerdir).",
+    "hint": "pucu: İpucu: Bir ismin durumunu, rengini veya biçimini niteleyen sıfat türünü gözden geçiriniz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S12",
+    "prompt": "\"Genç şair ilk kitabını yayımladığında ne eleştirmenlerden çekinmiş ne de olumsuz tepkilerden ürkmüştü.\" Bu cümledeki noktalama kullanımı incelendiğinde aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "\"Ne... ne...\" bağlacının arasına virgül konmalıdır.",
+      "Cümlede herhangi bir noktalama yanlışı yoktur.",
+      "\"Kitabını\" sözcüğünden sonra noktalı virgül getirilmelidir.",
+      "Cümlenin sonuna ünlem işareti getirilmelidir."
+    ],
+    "correct": 1,
+    "explanation": "Metinde tekrarlı bağlaç ('ne... ne...') arasına virgül konmaz ve cümlenin yapısı tamamlanmış, yargı bitmiştir; noktalaması tamamen doğrudur.",
+    "hint": "pucu: İpucu: Tekrarlı bağlaçların (ne... ne, hem... hem vb.) arasına noktalama işareti konulup konulmayacağını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S13",
+    "prompt": "\"Yolcular durakta sabırla otobüsün gelmesini bekliyordu.\" Bu cümledeki altı çizili sözcüklerden hangisi veya hangileri soyut anlamlıdır?",
+    "choices": [
+      "Yolcular",
+      "Durakta",
+      "Sabırla",
+      "Otobüsün"
+    ],
+    "correct": 2,
+    "explanation": "'Sabır' kavramı beş duyu organıyla algılanamayan, zihinsel ve duygusal bir durum olduğu için soyut isimdir.",
+    "hint": "pucu: İpucu: Beş duyu organımızdan herhangi biriyle algılanamayan kavramı bulunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S14",
+    "prompt": "\"Türkçede isim köklerine gelen yapım ekleri sözcüğün anlamını ve bazen türünü değiştirir; örneğin 'göz' isminden 'gözlük' türetilmiştir.\"\n\nBu cümlede dil, hangi işleviyle KULLANILMIŞTIR?",
+    "choices": [
+      "Heyecana bağlı işlev",
+      "Kanalı kontrol işlevi",
+      "Dil ötesi işlev",
+      "Alıcıyı harekete geçirme işlevi"
+    ],
+    "correct": 2,
+    "explanation": "Dille ilgili kuralların, dil bilgisi yapılarının bizzat dili kullanarak açıklandığı iletilerde dil 'dil ötesi işlev'de kullanılır.",
+    "hint": "pucu: İpucu: Dilin kendisini, gramer kurallarını veya işleyişini konu edinen kullanımlara ne ad verildiğini düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S15",
+    "prompt": "Bir romancının eserinde kahramanların iç dünyalarını, ruhsal bunalımlarını, bilinçaltı çatışmalarını ve karmaşık duygu durumlarını derinlemesine işlemesi, edebiyatın öncelikle hangi bilim dalıyla olan yakın ilişkisini gösterir?",
+    "choices": [
+      "Coğrafya",
+      "Arkeoloji",
+      "Psikoloji",
+      "Tarih"
+    ],
+    "correct": 2,
+    "explanation": "İnsanın iç dünyasını, ruh halini, duygu ve davranışlarının kökenlerini inceleyen bilim psikolojidir. Bireyin ruhsal tahlilleri edebiyat-psikoloji ilişkisini yansıtır.",
+    "hint": "pucu: İpucu: Ruhsal tahliller, iç dünya ve bilinçaltı kavramlarının hangi bilim dalının uzmanlık alanına girdiğine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S16",
+    "prompt": "\"Vapurdan iner inmez hızlı adımlarla meydana doğru yürüdüm. Yağmur hafifçe çiseliyordu ama aldırmadım; çünkü yıllardır görmediğim eski arkadaşımla nihayet buluşacaktım.\"\n\nBu parçada kullanılan anlatıcı ve bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İlahi (hâkim) bakış açılı anlatıcı",
+      "Kahraman anlatıcı (ben anlatıcı)",
+      "Gözlemci bakış açılı anlatıcı",
+      "Çoğul (topluluk) anlatıcı"
+    ],
+    "correct": 1,
+    "explanation": "Metin birinci tekil kişi ('yürüdüm', 'aldırmadım', 'buluşacaktım') ağzından yazıldığı ve olayı yaşayan kişi anlattığı için 'kahraman anlatıcı' bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Metindeki fiil çekimlerine (ben yaptım, ben gittim) dikkat ederek anlatıcının olayın içinde olup olmadığını belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S17",
+    "prompt": "\"Koyun verdi, kuzu verdi, süt verdi\nYemek verdi, ekmek verdi, et verdi\nKazma ile döğmeyince kıt verdi\nBenim sadık yârim kara topraktır\"\n\nAşık Veysel'e ait bu dörtlük, konusu ve verdiği öğütler bakımından hangi şiir türüne örnek gösterilebilir?",
+    "choices": [
+      "Epik şiir",
+      "Didaktik şiir",
+      "Pastoral şiir",
+      "Dramatik şiir"
+    ],
+    "correct": 1,
+    "explanation": "Toprağın cömertliğini, emeksiz karşılık vermeyeceğini anlatan ve okuyucuya ders/öğüt verme amacı taşıyan bu dörtlük didaktik (öğretici) şiir niteliğindedir.",
+    "hint": "pucu: İpucu: Şiirin bir hayat dersi, bilgi veya öğüt aktarıp aktarmadığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S18",
+    "prompt": "\"Dal bir gün dedi ki tomurcuğuna:\n— Tenimde bir yara gibisin açma!\nTomurcuk gülümsedi rüzgâra doğru:\n— Yaşamak borcumdur güneşe, kaçma!\"\n\nBu dizelerde kişileştirilen varlıkların konuşturulmasıyla gerçekleştirilen edebî sanat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tezat (Karşıtlık)",
+      "İntak (Konuşturma)",
+      "Mübalağa (Abartma)",
+      "Teşbih (Benzetme)"
+    ],
+    "correct": 1,
+    "explanation": "İnsan dışındaki varlıkların (dal ve tomurcuk) insan gibi bizzat konuşturulması sanatına 'intak' denir.",
+    "hint": "pucu: İpucu: İnsan dışındaki varlıkların doğrudan kendi ağızlarından konuşur gibi aktarılmasına ne ad verildiğini düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S19",
+    "prompt": "Trafik polisinin yoldaki sürücülere kırmızı ışık yanarken el işaretiyle 'dur' ihtarı vermesi ve sürücülerin de araçlarını durdurması durumunda, bu iletişim sürecinin 'kod'u (şifresi) aşağıdakilerden hangisidir?",
+    "choices": [
+      "Trafik polisi",
+      "Trafik işaretleri ve el hareketleri",
+      "Trafiğin aktığı cadde ve çevre",
+      "Araç sürücülerinin durması"
+    ],
+    "correct": 1,
+    "explanation": "İletişimde mesajın iletilmesini sağlayan ortak işaret dili veya simgeler bütünü 'kod'dur. Burada el işaretleri ve trafik ışıkları koddur.",
+    "hint": "pucu: İpucu: İletişimin gerçekleşmesini sağlayan semboller veya işaretler dizgesine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T09-S20",
+    "prompt": "I. Olay örgüsünden ziyade günlük yaşamdan bir kesit aktarılır.\nII. Merak unsuru ve gerilim en aza indirgenmiştir.\nIII. Klasik serim, düğüm, çözüm planına sıkı sıkıya bağlı kalınır.\n\nDurum (kesit) hikâyesiyle ilgili yukarıda verilen bilgilerden hangileri DOĞRUDUR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Durum hikâyesinde günlük yaşamdan bir an anlatılır ve merak ögesi zayıftır. Klasik serim, düğüm, çözüm planı ise olay (Maupassant) tarzı hikâyelere aittir.",
+    "hint": "pucu: İpucu: Çehov tarzı hikâyelerde heyecanlı bir son aramak yerine durağan bir ana odaklanıldığını anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S01",
+    "prompt": "\"Masanın başındaki ihtiyar adam, elindeki eski mektubu okurken yıllar önce yaptığı hatayı hatırladı. Kalbinde dayanılmaz bir sızı hissetti; o gün genç kadına haksızlık ettiğini şimdi çok iyi biliyor ve derin bir pişmanlık duyuyordu.\"\n\nBu parçada kullanılan anlatıcı bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gözlemci bakış açısı",
+      "İlahi (hâkim) bakış açısı",
+      "Kahraman anlatıcı bakış açısı",
+      "Çoğulcu bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı, kahramanın iç dünyasını, aklından geçenleri ve geçmişteki pişmanlıklarını bildiği için ilahi (hâkim) bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın zihnindeki düşünceleri ve içsel hislerini bilip bilmediğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S02",
+    "prompt": "\"Gençliğin kıymetini bilmeyen insan,\nSonradan ağlasa fayda vermez bil.\nÇalışıp gayret et geçtiği zaman,\nÖmrünü boş yere harcama eğil.\"\n\nBu dörtlüğün konusu ve yazılış amacı dikkate alındığında şiir türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Lirik şiir",
+      "Pastoral şiir",
+      "Didaktik şiir",
+      "Epik şiir"
+    ],
+    "correct": 2,
+    "explanation": "Dörtlükte nasihat verme, yol gösterme ve öğüt bildirme amaçlandığı için şiir türü didaktiktir.",
+    "hint": "pucu: İpucu: Şiirin öğüt verici ve öğretici yönünü göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S03",
+    "prompt": "\"Karanlık gecelerin ardından güneş gibi aydınlık bir gelecek doğacak.\"\n\nBu cümlede birbirine karşıt kavramların bir arada kullanılmasıyla oluşturulan edebî sanat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşhis (Kişileştirme)",
+      "Tezat (Karşıtlık)",
+      "Mübalağa (Abartma)",
+      "İntak (Konuşturma)"
+    ],
+    "correct": 1,
+    "explanation": "\"Karanlık\" ve \"aydınlık\" zıt anlamlı kavramlarının bir arada kullanılması tezat (karşıtlık) sanatını oluşturur.",
+    "hint": "pucu: İpucu: Cümledeki zıt anlamlı sözcüklerin oluşturduğu anlamsal karşıtlığa odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S04",
+    "prompt": "Bir edebiyat araştırmacısı, Kurtuluş Savaşı döneminde yazılmış romanları incelerken o dönemin toplumsal koşullarını, askerî harekâtlarını ve halkın yaşadığı zorlukları daha iyi kavramak için döneme ait resmî belgelere ve arşiv kayıtlarına başvurmuştur.\n\nBu araştırmacının yaptığı çalışma, edebiyatın öncelikle aşağıdaki bilim dallarından hangisiyle olan ilişkisini ortaya koymaktadır?",
+    "choices": [
+      "Sosyoloji",
+      "Tarih",
+      "Psikoloji",
+      "Coğrafya"
+    ],
+    "correct": 1,
+    "explanation": "Edebî eserlerin yazıldığı dönemin toplumsal ve siyasal olaylarını, arşiv belgelerini ve geçmiş dönem şartlarını aydınlatmada edebiyat en çok tarih biliminden yararlanır.",
+    "hint": "pucu: İpucu: Geçmişte yaşanan olayları, vesikaları ve arşiv kayıtlarını inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S05",
+    "prompt": "Öğretmen: \"Türkçede fiillere getirilen '-mış, -miş' eki hem duyulan geçmiş zaman eki hem de sıfat-fiil eki olarak kullanılabilir.\"\n\nÖğretmenin bu cümlesinde dil, hangi işleviyle kullanılmıştır?",
+    "choices": [
+      "Heyecana bağlı işlev",
+      "Alıcıyı harekete geçirme işlevi",
+      "Dil ötesi işlev",
+      "Kanalı kontrol işlevi"
+    ],
+    "correct": 2,
+    "explanation": "Dille ilgili kuralların, dil bilgisi yapılarının ve kavramlarının açıklanmasında dil 'dil ötesi (üst dil)' işleviyle kullanılır.",
+    "hint": "pucu: İpucu: İletinin bizzat dilin kendi kuralları ve yapısı hakkında bilgi verdiği durumu hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S06",
+    "prompt": "Kütüphane görevlisi, salonda ses çıkaran iki öğrenciye dönerek \"Lütfen kütüphanede alçak sesle konuşunuz.\" der. Öğrenciler de görevliye bakarak \"Özür dileriz, dikkat edeceğiz.\" yanıtını verir ve sessizce çalışmaya devam ederler.\n\nBu iletişim sürecinde öğrencilerin verdiği yanıt, iletişimin hangi temel ögesini oluşturur?",
+    "choices": [
+      "Kanal",
+      "Bağlam",
+      "Dönüt (Geri bildirim)",
+      "Kod (Şifre)"
+    ],
+    "correct": 2,
+    "explanation": "Alıcının göndericiden gelen iletiye verdiği karşılığa 'dönüt' (geri bildirim) denir.",
+    "hint": "pucu: İpucu: Gönderilen mesaja alıcı tarafından iletilen tepki ve cevabı temsil eden kavrama odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S07",
+    "prompt": "\"Güneş batarken gökyüzü kızıla boyanmış, rüzgâr tarladaki ekinleri hafifçe dalgalandırıyordu. Ahmet Bey, elindeki küreği yavaşça duvara yasladı; derin bir iç çekerek eski ahşap evin tahta basamaklarına yöneldi.\"\n\nBu parçayla ilgili olarak aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Zaman ve mekân unsurlarına yer verilmiştir.",
+      "Olay üçüncü kişi ağzıyla anlatılmıştır.",
+      "Olaylar tamamen iç monolog tekniğiyle aktarılmıştır.",
+      "Öyküleyici ve betimleyici anlatımdan yararlanılmıştır."
+    ],
+    "correct": 2,
+    "explanation": "Parçada kahramanın kendi kendine konuştuğu iç konuşma/monolog tekniği değil, dışarıdan gözlenen hareket ve çevrenin aktarıldığı öyküleme ve betimleme kullanılmıştır.",
+    "hint": "pucu: İpucu: Metinde karakterin kendi zihninden geçen iç sesleri doğrudan aktarılıp aktarılmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S08",
+    "prompt": "Bin atlı akınlarda çocuklar gibi şendik\nBin atlı o gün dev gibi bir orduyu yendik\nHaykırdı, ak tolgalı beylerbeyi \"İlerle!\"\nBir yaz günü geçtik Tuna'dan kāfilelerle\n\nBu dizeler, konusuna ve duygusal tonuna göre aşağıdaki şiir türlerinden hangisine örnektir?",
+    "choices": [
+      "Pastoral şiir",
+      "Didaktik şiir",
+      "Epik şiir",
+      "Satirik şiir"
+    ],
+    "correct": 2,
+    "explanation": "Savaş, kahramanlık, cesaret ve akın temalarını coşkulu bir dille işleyen şiirler 'epik şiir' türüne girer.",
+    "hint": "pucu: İpucu: Şiirde yer alan zafer, akın, ordu ve mücadele kavramlarını değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S09",
+    "prompt": "\"Yüce dağların tepesindeki karlar, bir gelin duvağı gibi ovayı örtmüştü.\"\n\nBu cümledeki altı çizili benzetmede 'kendisine benzetilen' unsur aşağıdakilerden hangisidir?",
+    "choices": [
+      "Karlar",
+      "Yüce dağlar",
+      "Gelin duvağı",
+      "Ova"
+    ],
+    "correct": 2,
+    "explanation": "Benzetmede güçlü olan, kendisine benzetilen unsurdur. Burada 'karlar' (benzeyen), 'gelin duvağı'na (kendisine benzetilen) benzetilmiştir.",
+    "hint": "pucu: İpucu: Benzetme edatı olan 'gibi' sözcüğünden hemen önce gelen ve özellikleri aktarılan varlığı bulunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S10",
+    "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük türü bakımından diğerlerinden FARK barbarianIR?",
+    "choices": [
+      "Eski evlerin arasından geçerek sahile ulaştık.",
+      "Birkaç öğrenci teneffüste bahçeye çıkmadı.",
+      "Bugün sınıfta herkes sessizce oturuyordu.",
+      "Sıcak çorba kış günlerinde insana iyi gelir."
+    ],
+    "correct": 2,
+    "explanation": "\"Eski (ev)\", \"birkaç (öğrenci)\" ve \"sıcak (çorba)\" sözcükleri bir ismi nitelediği veya belirttiği için sıfattır. \"Sessizce (oturuyordu)\" sözcüğü ise bir fiilin durumunu bildirdiği için zarftır (belirteçtir).",
+    "hint": "pucu: İpucu: Sözcüğün bir ismi mi yoksa eylemi/fiili mi etkilediğini kontrol ediniz."
   }
 ]
