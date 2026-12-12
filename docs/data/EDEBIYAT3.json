@@ -2754,5 +2754,122 @@
     "correct": 2,
     "explanation": "göç-er / biç-er sözcüklerinde \"-er\" ekleri geniş zaman eki olduğu için rediftir. \"bir gün\" sözcükleri de rediftir. Köklerdeki \"ç\" sesleri tek ses benzeşmesi olduğu için yarım uyaktır. Zengin uyak kullanılmamıştır.",
     "hint": "pucu: İpucu: Dizedeki kafiye türünü bulurken ek ve kök ayrımına dikkat ederek benzeşen ses sayısını sayın."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S13",
+    "prompt": "Türkçede \"ayak\" sözcüğüyle kurulmuş pek çok deyim vardır. Bir yere çok sık uğramaya başlamak veya oraya alışmak anlamında ----, telaşla ve acele bir şekilde iş görmeyi anlatmak için ----, bir yere gitmek istememek ya da gitmeye çekinmek durumunda ise ---- deyimi kullanılır.\n\nBu parçada boş bırakılan yerlerden herhangi birine aşağıdakilerden hangisi GETİRİLEMEZ?",
+    "choices": [
+      "ayağı alışmak",
+      "ayakları suya ermek",
+      "ayağı geri geri gitmek",
+      "ayakları bir pabuca girmek"
+    ],
+    "correct": 1,
+    "explanation": "\"Ayakları suya ermek\" deyimi bir gerçeği anlayarak aklı başına gelmek anlamındadır; parçada verilen durumlardan herhangi birini karşılamaz.",
+    "hint": "pucu: İpucu: Bir gerçeğin sonradan farkına varılıp aklın başa gelmesi durumunu anlatan deyimi aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S14",
+    "prompt": "\"Bir edebî yapıtın asıl değeri, ele aldığı temanın yeniliğinden çok, o temanın nasıl bir dille işlendiğinde saklıdır.\"\n\nBu cümleye anlamca EN YAKIN yargı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sanat eserinin kalıcılığını sağlayan temel unsur üslup ve anlatım biçimidir.",
+      "Özgün bir konu seçmeyen yazarların başarıya ulaşması mümkün değildir.",
+      "Okuyucunun ilgisini çeken yapıtlar her zaman sade bir dille kaleme alınmıştır.",
+      "Toplumsal meseleleri işlemeyen eserler estetik değer kazanamaz."
+    ],
+    "correct": 0,
+    "explanation": "Cümlede konunun (temanın) ne olduğundan ziyade dil ve anlatım özelliklerinin (üslubun) eserin değerini belirlediği vurgulanmaktadır.",
+    "hint": "pucu: İpucu: 'Nasıl anlatıldığı' sorusunun edebiyattaki karşılığı olan kavrama (üslup/biçem) odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S15",
+    "prompt": "Hat sanatı, Arap harfleri temelinde gelişmiş ve İslam medeniyetinde derin bir estetik boyut kazanmış güzel yazı yazma sanatıdır. Bu sanatta harfler belirli ölçü ve kurallara bağlı kalınarak kamış kalem ve is mürekkebi yardımıyla kâğıt üzerine işlenir. Sülüs, nesih, talik ve divanî gibi farklı yazı çeşitleri bulunur. Hat sanatını icra eden ustalara \"hattat\" adı verilir. Hattatlar sabır ve titizlikle eser verirken gelenekten gelen usta-çırak ilişkisiyle yetişir.\n\nBu parçada \"hat sanatı\" ile ilgili aşağıdakilerden hangisine DEĞİNİLMEMİŞTİR?",
+    "choices": [
+      "İcrasında kullanılan temel malzemelere",
+      "Farklı yazı türlerinin bulunduğuna",
+      "Bu sanatı icra edenlere ne ad verildiğine",
+      "Tarihte ilk defa hangi dönemde ortaya çıktığına"
+    ],
+    "correct": 3,
+    "explanation": "Parçada malzemelerden (kamış kalem, is mürekkebi), türlerinden (sülüs, nesih vb.) ve icra edenlere 'hattat' denildiğinden bahsedilmiş ancak ilk kez hangi dönemde ortaya çıktığı belirtilmemiştir.",
+    "hint": "pucu: İpucu: Metinde geçen aletlere, yazı çeşitlerine ve unvanlara dikkat edip tarihsel başlangıç bilgisinin olup olmadığını kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S16",
+    "prompt": "Yaşlı usta ( ) etrafındaki çıraklara şefkatle bakarak sordu ( )\n( ) Bu işin sırrının sabır olduğunu unuttunuz mu ( )\n\nBu parçada yay ayraçla gösterilen yerlere gelmesi gereken noktalama işaretleri sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+    "choices": [
+      "(,) (:) (—) (?)",
+      "(;) (,) (—) (!)",
+      "(,) (;) (“) (?)",
+      "(;) (:) (“) (.)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), konuşma öncesinde iki nokta (:), konuşmayı belirtmek için konuşma çizgisi (—) ve soru bildiren cümlenin sonuna soru işareti (?) getirilmelidir.",
+    "hint": "pucu: İpucu: Konuşma bildiren cümlelerin başına konulan çizgiye ve cümlenin soru anlamına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S17",
+    "prompt": "\"Gülümsemenin insan ilişkilerinde ne kadar büyük bir sihir olduğunu hiç düşündünüz mü? Bana kalırsa bir tebessüm, kilitli kapıları ardına kadar açan en güçlü anahtardır. Sabah evden çıkarken komşunuza içten bir 'Günaydın!' demeyi neden çok görürsünüz sanki? Deneyin bakın, hem siz hafifleyeceksiniz hem de karşınızdaki insanın yüzünde güller açacak.\"\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Sohbet (Söyleşi)",
+      "Makale",
+      "Biyografi",
+      "Eleştiri"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okuyucuyla samimi bir dille, karşısında biri varmış gibi soru-cevap tarzında konuştuğu bu yazı türü 'sohbet'tir.",
+    "hint": "pucu: İpucu: Yazarın okurla konuşuyormuş gibi sorular sorması ve samimi bir üslup kullanması hangi türe aittir?"
+  },
+  {
+    "id": "EDEBIYAT3-T11-S18",
+    "prompt": "Yüce dağlar duman duman\nHâlimiz pek yaman yaman\nAyrılığa ermez aman\nGeçti ömrüm yel misali\n\nBu dörtlükle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Nazım birimi dörtlüktür.",
+      "8'li hece ölçüsüyle yazılmıştır.",
+      "Sarmal kafiye düzeni kullanılmıştır.",
+      "İlk üç dizede zengin uyak vardır."
+    ],
+    "correct": 2,
+    "explanation": "Dörtlüğün uyak düzeni 'aaab' şeklinde olup 'düz kafiye' düzenindedir. Sarmal kafiye düzeni 'abba' şeklindedir.",
+    "hint": "pucu: İpucu: Dize sonlarındaki ses benzerliklerinin eşleşme sırasına (aaab) dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S19",
+    "prompt": "İslamiyet öncesi Türk edebiyatı nazım şekilleri olan \"koşuk\" ve \"sagu\" ile ilgili aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Koşuklarda aşk, tabiat ve kahramanlık temaları işlenir.",
+      "Sagular, \"yuğ\" adı verilen cenaze törenlerinde okunur.",
+      "Her iki tür de aruz ölçüsü ve beyit nazım birimiyle söylenir.",
+      "Şiirler şaman, kam, baksı gibi ozanlarca kopuz eşliğinde icra edilir."
+    ],
+    "correct": 2,
+    "explanation": "İslamiyet öncesi Türk şiirinde aruz ölçüsü ve beyit değil; hece ölçüsü ve dörtlük nazım birimi kullanılmıştır.",
+    "hint": "pucu: İpucu: İslamiyet öncesi dönemin milli ölçüsünü ve nazım birimini anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S20",
+    "prompt": "\"İçin\" edatı cümlelere \"amaç-sonuç, neden-sonuç, özgülük, uğruna\" gibi farklı anlam ilgileri katar.\n\nAşağıdaki cümlelerin hangisinde \"için\" sözcüğü cümleye \"amacıyla / maksadıyla\" anlamı katmıştır?",
+    "choices": [
+      "Üniversite sınavını kazanabilmek için gecesini gündüzüne katarak çalıştı.",
+      "Şiddetli fırtına çıktığı için vapurların tüm seferleri iptal edildi.",
+      "Vatanı için hiçbir fedakârlıktan kaçınmayan kahraman bir milletiz.",
+      "Yeni açılan bu kütüphane mahallemizdeki gençler için büyük bir fırsattır."
+    ],
+    "correct": 0,
+    "explanation": "\"Kazanabilmek için\" ifadesi eylemin yapılma amacını ve maksadını (kazanmak amacıyla) bildirir.",
+    "hint": "pucu: İpucu: 'İçin' yerine 'amacıyla' kelimesini koyduğunuzda cümlenin anlamına tam uyup uymadığını sınayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S01",
+    "prompt": "I. Masalın başında dinleyicinin ilgisini çekmek amacıyla söylenen tekerlemelerin yer aldığı bölümdür.\nII. Olayların geliştiği, çatışmaların ve merak duygusunun doruk noktasına ulaştığı bölümdür.\nIII. \"Onlar ermiş muradına...\" gibi kalıplaşmış iyi dileklerle masalın sonlandırıldığı bölümdür.\n\nNumaralanmış bu özelliklerin karşılık geldiği masal bölümleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "choices": [
+      "Döşeme - Düğüm - Dilek",
+      "Serim - Çözüm - Dilek",
+      "Döşeme - Serim - Çözüm",
+      "Düğüm - Çözüm - Dilek"
+    ],
+    "correct": 0,
+    "explanation": "Tekerlemelerin olduğu giriş bölümüne 'döşeme', olayların karmaşıklaştığı ve merakın arttığı bölüme 'düğüm', iyi dileklerle biten son bölüme ise 'dilek' denir.",
+    "hint": "pucu: İpucu: Masal tekerlemeleriyle başlayan ilk bölümün terimsel adını düşününüz."
   }
 ]
