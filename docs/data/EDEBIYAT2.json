@@ -2078,5 +2078,473 @@
     "correct": 1,
     "explanation": "Günlük günü gününe, olayların sıcaklığı geçmeden ve tarih belirtilerek yazılır; anı ise olayların üzerinden uzun bir süre geçtikten sonra geçmişe dönük olarak kaleme alınır.",
     "hint": "pucu: İpucu: Metnin yazılma zamanı ile olayların gerçekleştiği zaman arasındaki mesafeye dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S01",
+    "prompt": "Biyografi ve otobiyografi türlerinin karşılaştırılmasına ilişkin aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "choices": [
+      "Biyografide nesnel ve tarafsız bir anlatım benimsenirken otobiyografide öznel bir tutum ağır basar.",
+      "Biyografi üçüncü kişi ağzıyla, otobiyografi ise birinci kişi ağzıyla kaleme alınır.",
+      "Biyografilerde kanıtlanabilir belge ve tanıklıklar önemliyken otobiyografilerde yazar kendi belleğine başvurur.",
+      "Otobiyografi yazarın ölümünden sonra başkası tarafından tamamlanan, biyografi ise her zaman kişinin kendisi tarafından yazılan türdür."
+    ],
+    "correct": 3,
+    "explanation": "Otobiyografi kişinin kendi hayatını bizzat kendisinin yazmasıdır. Biyografi ise alanında tanınmış bir kişinin yaşamının başka biri tarafından anlatılmasıdır.",
+    "hint": "pucu: İpucu: 'Oto' ön eki kişinin kendi kendine yaptığı eylemleri ifade eder."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S02",
+    "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük türce ötekilerden FARKLI bir zarf (belirteç) görevindedir?",
+    "choices": [
+      "Sabahtan beri yağan yağmur nihayet dindi.",
+      "Güneş batarken yolcular handan ayrıldı.",
+      "Beklediğimiz misafirler biraz önce içeri girdi.",
+      "Soruları dikkatlice okuyup öyle cevapladı."
+    ],
+    "correct": 3,
+    "explanation": "'Sabahtan beri', 'güneş batarken' ve 'biraz önce' eylemin zamanını belirten zaman zarflarıdır. 'Dikkatlice' sözcüğü ise fiile sorulan 'nasıl?' sorusuna cevap veren bir durum zarfıdır.",
+    "hint": "pucu: İpucu: Eyleme 'ne zaman?' yerine 'nasıl?' sorusunu yönelterek farklı türdeki belirteci bulabilirsiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S03",
+    "prompt": "\"Göre\" edatı (ilgeci) aşağıdaki cümlelerin hangisine \"uygunluk\" anlamı katmıştır?",
+    "choices": [
+      "Anlatılanlara göre bu kış oldukça sert geçecekmiş.",
+      "Boyuna göre bir palto bulmakta oldukça zorlandı.",
+      "Bana göre bu projenin tamamlanması aylar sürer.",
+      "Dünkü sınava göre bugünkü sorular biraz daha zordu."
+    ],
+    "correct": 1,
+    "explanation": "'Boyuna göre bir palto' ifadesinde 'göre' edatı boyuna uygun, elverişli olma anlamı katmıştır. Diğerlerinde ise karşılaştırma, kanaat ve aktarma anlamları bulunmaktadır.",
+    "hint": "pucu: İpucu: Edatın yerine 'ölçüsüne denk, yaraşan' ifadelerini koymayı deneyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S04",
+    "prompt": "Bir fiil kipinin kendi asli anlamı ve zamanı dışında, başka bir kip veya zaman anlamını karşılayacak şekilde kullanılmasına \"fiilde anlam (zaman) kayması\" denir.\n\nBuna göre aşağıdaki cümlelerin hangisinde bir anlam (zaman) kayması VARDIR?",
+    "choices": [
+      "Atatürk, 19 Mayıs 1919'da Samsun'a ayak basar.",
+      "Dün akşam başlayan kar yağışı sabaha kadar aralıksız sürdü.",
+      "Gelecek hafta yapılacak toplantı için hazırlıklar tamamlandı.",
+      "Kardeşim şu anda odasında yarınki sınavına çalışıyor."
+    ],
+    "correct": 0,
+    "explanation": "'Ayak basar' eyleminde geniş zaman eki (-r) kullanılmıştır ancak kastedilen geçmişte tamamlanmış bir olaydır (ayak bastı / basmıştır). Dolayısıyla geniş zaman kipi, geçmiş zaman yerine kullanılarak anlam kaymasına uğramıştır.",
+    "hint": "pucu: İpucu: Cümlede geçmişte yaşanmış tarihi bir olayın anlatımında geniş zaman eki kullanılıp kullanılmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S05",
+    "prompt": "Aşağıdaki cümlelerde yer alan birleşik fiillerden hangisi yapılışı yönüyle \"yardımcı eylemle kurulan birleşik fiil\" grubuna girer?",
+    "choices": [
+      "Tüm çabalarına rağmen beklediği haberi alamayınca sabretti.",
+      "Küçük çocuk annesinin arkasından birdenbire düşeyazdı.",
+      "İşlerini erken bitirebilirse akşama bize uğrayacak.",
+      "Gürültüyü duyunca salondaki herkes bir anda donakaldı."
+    ],
+    "correct": 0,
+    "explanation": "'Sabretti' fiili, 'sabır' ismine 'etmek' yardımcı fiilinin getirilmesiyle kurulmuştur (sabır + etmek). 'Düşeyazmak', 'bitirebilmek' ve 'donakalmak' ise kurallı birleşik fiillerdir.",
+    "hint": "pucu: İpucu: İsim soylu bir sözcüğün 'etmek, eylemek, olmak, kılmak' eylemlerinden biriyle birleştiği seçeneği bulunuz."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S06",
+    "prompt": "Aşağıdaki cümlelerin hangisinde kullanılan fiil, öznenin iradesi dışında kendiliğinden gerçekleşen bir değişimi ifade eden 'oluş fiili'dir?",
+    "choices": [
+      "Güneşte unutulan ekmek dilimleri akşama doğru iyice bayatladı.",
+      "Yolcular serinlemek için yol üstündeki gölgelikte biraz oturdu.",
+      "Öğretmen tahtadaki bütün soruları dikkatlice defterine yazdı.",
+      "Çocuklar bahçedeki salıncakta sırayla neşeyle sallandı."
+    ],
+    "correct": 0,
+    "explanation": "Bayatlamak eylemi öznenin kendi isteğiyle değil, zaman içinde kendiliğinden gerçekleşen bir nitelik değişimini bildirdiğinden oluş fiilidir.",
+    "hint": "pucu: İpucu: Eylemin bir nesne alıp almadığına değil, zaman içinde kendiliğinden meydana gelen bir doğa olayına veya duruma odaklanın."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S07",
+    "prompt": "I. Tiyatro metninde oyuncuların sahnede yapacağı el, kol ve yüz hareketlerine 'jest ve mimik' denir.\nII. Oyuncunun sahnede tek başına konuşmasına 'diyalog' adı verilir.\nIII. Tiyatroda sahne gerisinde bulunup gerektiğinde oyunculara sözlerini hatırlatan kişiye 'suflör' denir.\n\nNumaralanmış tiyatro terimlerinden hangileri DOĞRU tanımlanmıştır?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Oyuncunun sahnede tek başına kendi kendine konuşmasına diyalog değil 'monolog' denir. Diyalog karşılıklı konuşmadır. I ve III numaralı tanımlar doğrudur.",
+    "hint": "pucu: İpucu: İki veya daha fazla kişinin karşılıklı konuşması ile tek kişinin kendi kendine konuşmasını ayırt edin."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S08",
+    "prompt": "\"Fırtına gittikçe şiddetleniyor, sahildeki balıkçı kulübelerinin çatısını zorluyordu. Yaşlı balıkçı, teknesinin iplerini sağlam kazıklara bağlarken bir yandan da yaklaşan kış günlerinde ne yapacağını derin derin tasarlıyordu. İçindeki geçim kaygısı dalgalardan daha büyüktü.\"\n\nBu parçanın anlatımında aşağıdaki bakış açılarından hangisi kullanılmıştır?",
+    "choices": [
+      "Gözlemci bakış açısı",
+      "Hâkim (İlahi / Tanrısal) bakış açısı",
+      "Kahraman bakış açısı",
+      "Çoğulcu bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı kahramanın içinden geçen tasarıları, düşünceleri ve duyguları (geçim kaygısı) bildiği için ilahi (hâkim) bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın zihninden geçenleri ve iç dünyasını bilip bilmediğine dikkat edin."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S09",
+    "prompt": "Aşağıdaki cümlelerin hangisinde 'ek fiil' (ek eylem) diğerlerinden FARKLI bir görevde kullanılmıştır?",
+    "choices": [
+      "Dün gece kasabanın sokakları oldukça sakindi.",
+      "Okulun kütüphanesindeki eski kitapların hepsi ciltliydi.",
+      "Yıllardır görmediği arkadaşını bir anda karşısında görünce şaşırmıştı.",
+      "Bizim köyün en lezzetli suyu bu pınardan akardı değil, şu çeşmeydi."
+    ],
+    "correct": 2,
+    "explanation": "A, B ve D seçeneklerinde ek fiil isim soylu sözcüklere gelerek onları yüklem yapmıştır. C seçeneğinde ise 'şaşır-mış-tı' biçiminde basit zamanlı bir fiile gelerek birleşik zamanlı fiil (öğrenilen geçmiş zamanın hikâyesi) kurmuştur.",
+    "hint": "pucu: İpucu: Ek fiilin iki görevi vardır: İsimleri yüklem yapmak ya da basit zamanlı fiilleri birleşik zamanlı yapmak."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S10",
+    "prompt": "Aşağıdaki cümlelerin hangisinde yer alan altı çizili sözcük bağlaç DEĞİLDİR?",
+    "choices": [
+      "Çok uğraştı ancak istediği sonucu bir türlü alamadı.",
+      "Evden aceleyle çıktı fakat çantasını masada unuttu.",
+      "Bu zorlu yolu ancak senin gibi tecrübeli biri aşabilir.",
+      "Konuyu anlattı ne var ki kimse söylenenleri dinlemedi."
+    ],
+    "correct": 2,
+    "explanation": "\"Ancak\" sözcüğü \"sadece, bir tek\" anlamında kullanıldığında edattır (ilgeçtir). 'Ama, fakat' anlamında kullanıldığında ise bağlaçtır.",
+    "hint": "pucu: İpucu: Sözcüğün yerine 'sadece' kelimesini koyduğunuzda anlam bozulmuyorsa o sözcük edattır."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S11",
+    "prompt": "Dilekçe türünün yazım kuralları ile ilgili aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Dilekçenin sunulacağı makam adı sayfanın en üstüne, ortalanarak veya sağa-sola dengeli şekilde büyük harflerle yazılır.",
+      "Metin bölümünün bitiminde duruma göre 'Gereğini arz ederim.' veya 'Bilgilerinize arz ederim.' gibi saygı ifadeleri yer alır.",
+      "Tarih, ad-soyad ve imza metnin sağ alt kısmında; iletişim ve adres bilgileri ise sol alt kısımda yer alır.",
+      "Dilekçede istekler ayrıntılı bir biçimde, öyküleyici ve sanatsal bir üslup kullanılarak uzun uzadıya anlatılmalıdır."
+    ],
+    "correct": 3,
+    "explanation": "Dilekçeler resmî yazışmalardır; anlatım açık, net, kısa ve öz olmalıdır; öyküleyici veya süslü-sanatsal üslup kullanılmaz.",
+    "hint": "pucu: İpucu: Resmî kurumlara verilen dilekçelerde edebi sanatların ve uzun betimlemelerin yer alıp almayacağını düşünün."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S12",
+    "prompt": "\"Ahmet, elindeki sararmış mektuba bakarken birden yıllar öncesine döndü. O gün okul bahçesinde duyduğu kırgınlığı bugün bile yüreğinde hissediyordu. Mektubu saklamaktan vazgeçip çekmecenin derinliklerine bıraktı; çünkü gerçeğin ortaya çıkmasından çok korkuyordu.\"\n\nBu parçada kullanılan anlatıcı ve bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kahraman anlatıcı - Ben merkezli bakış açısı",
+      "İlahi (hâkim) anlatıcı - Tanrısal bakış açısı",
+      "Gözlemci anlatıcı - Kamera bakış açısı",
+      "Çoğulcu anlatıcı - Devingen bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı üçüncü tekil kişidir (o) ve kahramanın iç dünyasını, aklından geçenleri, yıllar önceki duygularını ve korkusunu bildiği için hâkim (ilahi) bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın kalbinden geçenleri, korkularını ve gizli niyetlerini bilip bilmediğine dikkat et."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S13",
+    "prompt": "\"İçin\" edatı aşağıdaki cümlelerin hangisine diğerlerinden FARKLI bir anlam ilgisi katmıştır?",
+    "choices": [
+      "Sınavı kazanabilmek için geceli gündüzlü çalışıyordu.",
+      "Kardeşine hediye almak için çarşıdaki dükkânları gezdi.",
+      "Yağmur aniden başladığı için piknik planımız ertelendi.",
+      "Sağlıklı bir hayat sürmek için her sabah düzenli yürürdü."
+    ],
+    "correct": 2,
+    "explanation": "A, B ve D seçeneklerinde 'için' edatı eyleme 'amaç-sonuç' (amacıyla) anlamı katarken, C seçeneğinde 'Yağmur aniden başladığı için...' ifadesinde 'neden-sonuç' (sebebiyle) ilgisi kurmuştur.",
+    "hint": "pucu: İpucu: Cümlelerdeki 'amacıyla' ve 'sebebiyle' anlam farkını test et."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S14",
+    "prompt": "Yer-yön zarfları isim çekim eki aldıklarında zarf olma özelliklerini yitirerek 'isim' (ad) olurlar.\n\nAşağıdaki cümlelerin hangisinde bu kurala uygun bir kullanım vardır?",
+    "choices": [
+      "Havanın soğuk olduğunu görünce hızla içeri girdi.",
+      "Çocuklar sıcaktan bunalınca hemen dışarıya koştular.",
+      "Otobüs durağını biraz geçince sola doğru sapmalısın.",
+      "Yaşlı adam merdivenlerden yavaşça yukarı çıktı."
+    ],
+    "correct": 1,
+    "explanation": "'Dışarı' yer-yön bildiren sözcüğü, yönelme hâl eki (-a) alarak 'dışarıya' biçiminde kullanıldığı için isimleşmiştir.",
+    "hint": "pucu: İpucu: Yer-yön bildiren sözcüklerden (aşağı, yukarı, içeri, dışarı, ileri, geri) hangisinin ek aldığına bakmalısın."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S15",
+    "prompt": "Aşağıdaki cümlelerin hangisinde kurallı birleşik fiillerden \"yeterlilik fiili\" kullanılmıştır?",
+    "choices": [
+      "Öğretmenin anlattığı konuyu kısa sürede anlayabildi.",
+      "Kapıyı aniden açınca odadaki kuşlar uçuverdi.",
+      "Sen salondaki masayı toplayadur, ben çayı demlerim.",
+      "Kaldırımda ayağı takılınca yere düşeyazdı."
+    ],
+    "correct": 0,
+    "explanation": "'Anlayabildi' fiili, bir fiile '-ebilmek / -abilmek' getirilerek yapılan 'yeterlilik birleşik fiili'dir. Diğerlerinde tezlik (-ivermek), sürerlik (-edurmak) ve yaklaşma (-eyazmak) fiilleri vardır.",
+    "hint": "pucu: İpucu: Fiile bir işi başarma veya gücü yetme anlamı katan '-ebilmek' ekini ara."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S16",
+    "prompt": "\"Uzun boylu, geniş omuzlu bir gençti. Çatık kaşlarının altındaki çakmak çakmak ela gözleri ve hafif kemerli burnuyla çevresindekilere sert bir intiba bırakırdı. Yüzündeki derin çizgi eski bir hatırayı fısıldar gibiydi.\"\n\nBu parçada ağır basan anlatım türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fizikî portre",
+      "Ruhî portre",
+      "Öz geçmiş",
+      "Monografi"
+    ],
+    "correct": 0,
+    "explanation": "Parçada kişinin boyu, kaşı, gözü ve burnu gibi sadece dış görünüşüne ait nitelikler betimlendiği için 'fizikî portre' yapılmıştır.",
+    "hint": "pucu: Metinde kişinin iç dünyası, karakteri değil; tamamen gözle görülebilen dış görünüş özellikleri tasvir edilmiştir."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S17",
+    "prompt": "Aşağıdaki cümlelerin hangisinde kullanılan fiil diğerlerinden FARKLI bir kiple çekimlenmiştir?",
+    "choices": [
+      "Yarın akşam mutlaka kütüphaneye uğramalısın.",
+      "Bu zorlu projeyi zamanında bitirelim.",
+      "Ders çalışırken düzenli notlar tutuyor.",
+      "Keşke sınavdan önce bütün konuları tekrar etsen."
+    ],
+    "correct": 2,
+    "explanation": "'Uğramalısın' (gereklilik), 'bitirelim' (istek), 'etsen' (şart) tasarlama/dilek kipidir. 'Tutuyor' fiili ise şimdiki zaman haber (bildirme) kipidir.",
+    "hint": "pucu: Fiil kiplerini zaman bildiren (haber) ve dilek/istek bildiren (tasarlama) olarak ikiye ayırmalısın."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S18",
+    "prompt": "Fiile eklenen \"-e/a kalmak, -e/a durmak, -e/a gelmek\" yardımcı fiilleriyle yapılan kurallı birleşik fiillere 'sürerlik fiili' adı verilir.\n\nBuna göre aşağıdaki cümlelerin hangisinde sürerlik fiili kullanılmıştır?",
+    "choices": [
+      "Çocukların neşeli oyununa pencereden bakakaldı.",
+      "Yüksek merdivenden inerken ayağı kayıp düşeyazdı.",
+      "Beklediğimiz önemli haber nihayet geliverdi.",
+      "Bu karmaşık soruyu sadece sen çözebilirsin."
+    ],
+    "correct": 0,
+    "explanation": "'Bakakaldı' fiili eylemin devam ettiğini bildiren sürerlik birleşik fiilidir. 'Düşeyazdı' yaklaşma, 'geliverdi' tezlik, 'çözebilirsin' yeterlilik fiilidir.",
+    "hint": "pucu: Bir eylemin bir süre boyunca kesintisiz şekilde devam ettiğini bildiren yapıyı aramalısın."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S19",
+    "prompt": "Aşağıdaki cümlelerin hangisinde yer alan birleşik fiil \"anlamca kaynaşmış (deyimleşmiş) birleşik fiil\" grubuna girer?",
+    "choices": [
+      "Müdürün sert sözleri karşısında kimse ses çıkarmadı.",
+      "Bütün gayretimize rağmen toplantı saatini kaçırdık.",
+      "Yıllardır görmediği arkadaşını görünce hemen tanıdı.",
+      "Bu konuda bize yardım edeceğini açıkça belirtti."
+    ],
+    "correct": 0,
+    "explanation": "'Ses çıkarmamak' söz öbeği gerçek anlamının dışına çıkarak deyimleşmiş, yani anlamca kaynaşmış birleşik fiil oluşturmuştur.",
+    "hint": "pucu: En az iki sözcüğün kendi anlamından uzaklaşarak deyim niteliği kazandığı eylemi bulmalısın."
+  },
+  {
+    "id": "EDEBIYAT2-T09-S20",
+    "prompt": "Ünlemler bazen isim çekim eki alarak ünlem olma özelliklerini kaybeder ve adlaşırlar.\n\nAşağıdaki cümlelerin hangisinde bu duruma uygun bir kullanım vardır?",
+    "choices": [
+      "Eyvah, ocaktaki yemek taşmak üzere!",
+      "Hey, oradaki görevli hemen buraya gelsin!",
+      "Kimsenin ahı kimsede kalmaz derdi dedem.",
+      "Yazık, zavallı kedi günlerdir aç kalmış."
+    ],
+    "correct": 2,
+    "explanation": "'Ah' ünlemi üçüncü şahıs iyelik ekini (-ı) alarak çekimlenmiş ve adlaşmıştır. Diğer seçeneklerdeki ünlemler ek almamıştır.",
+    "hint": "pucu: Bir ünlem sözcüğünün üzerine iyelik veya durum eki alarak isimleştiği seçeneğe odaklanmalısın."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S01",
+    "prompt": "Aşağıdaki cümlelerin hangisinde bir \"zaman kayması (anlam/kip kayması)\" söz konusudur?",
+    "choices": [
+      "Kardeşim her akşam yatmadan önce kitap okur.",
+      "Yarın sabah erkenden Ankara uçağına biniyorum.",
+      "Dün gece başlayan kar yağışı yolları tamamen kapattı.",
+      "Sınavı kazanmak için her gün düzenli çalışmalısın."
+    ],
+    "correct": 1,
+    "explanation": "'Yarın' sözcüğü geleceği bildirmesine rağmen fiil şimdiki zaman kipi (-iyor) ile çekimlenmiştir; 'bineceğim' yerine 'biniyorum' denilerek kip kayması yapılmıştır.",
+    "hint": "pucu: İpucu: Cümlede geçen zaman bildiren sözcük ile fiildeki kip ekinin birbiriyle uyumsuz olduğu seçeneği arayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S02",
+    "prompt": "I. Günü gününe, üzerinde tarih belirtilerek yazılır.\nII. Yazar, olayları kendi bakış açısıyla içten ve samimi bir dille aktarır.\nIII. Yalnızca toplumun tamamını ilgilendiren bilimsel konular nesnel biçimde ele alınır.\n\nNumaralanmış yargılardan hangileri \"günlük\" (günce) türünün belirleyici özelliklerindendir?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Günlükler günü gününe yazılır ve samimi, öznel bir dil taşır. Bilimsel ve tamamen nesnel konuları işleme zorunluluğu yoktur; bireysel duygu ve gözlemler esastır.",
+    "hint": "pucu: İpucu: Günlüğün en temel iki unsuru olan tarih atılarak günü gününe yazılma ve yazarın iç dünyasını yansıtma özelliklerini değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S03",
+    "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük fiili \"durum\" yönünden tamamlayan bir zarftır?",
+    "choices": [
+      "Soruları dikkatle inceledikten sonra yanıtladı.",
+      "Tiyatro ekibi dün akşam kasabaya ulaştı.",
+      "Beklediği kargo henüz adrese teslim edilmedi.",
+      "Hava güzel olunca çocuklarla dışarı çıktık."
+    ],
+    "correct": 0,
+    "explanation": "'Nasıl yanıtladı?' sorusuna cevap veren 'dikkatle' sözcüğü eylemin durumunu bildiren bir durum zarfıdır. Diğerlerinde zaman ve yer-yön zarfları yer almaktadır.",
+    "hint": "pucu: İpucu: Fiile sorulan 'Nasıl?' sorusunun cevabı durum zarfını verir."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S04",
+    "prompt": "Aşağıdaki cümlelerin hangisinde \"tezlik fiili\" (-ivermek) kullanılmıştır?",
+    "choices": [
+      "Ben gelene kadar siz ödevlerinizi yapadurun.",
+      "Kitaptaki bilmeceleri kolayca çözüverdi.",
+      "Merdivenlerden inerken ayağı kayıp düşeyazdı.",
+      "Bu gelenek yüzyıllardan beri süregelmiştir."
+    ],
+    "correct": 1,
+    "explanation": "'-ivermek' kuralı tezlik bildirir; 'çözüverdi' fiili eylemin çabucak, ansızın yapıldığını gösteren bir tezlik birleşik fiilidir.",
+    "hint": "pucu: İpucu: Eylemin çabuklukla ve ansızın yapıldığını anlatan '-ivermek' kalıbına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S05",
+    "prompt": "Edebî mektuplarla ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "choices": [
+      "Yalnızca resmî kurumlar arasında yapılan yazışmalardır.",
+      "Yazarın dönemin edebiyat ve sanat olayları hakkındaki düşüncelerini yansıtır.",
+      "Sadece alıcıya hitap eden tek tip ve kalıplaşmış basmakalıp sözlerden oluşur.",
+      "Duygu ve sanatsal değer taşımayan soğuk bir anlatıma sahiptir."
+    ],
+    "correct": 1,
+    "explanation": "Edebî mektuplar; yazarlar, şairler veya sanatçılar arasında yazılan, dönemin sanat ve edebiyat ortamına, fikirlerine ışık tutan zengin içerikli metinlerdir.",
+    "hint": "pucu: İpucu: Edebî mektubun edebiyatçılar arasında yazıldığını ve sanatsal/düşünsel değer taşıdığını göz önüne alınız."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S06",
+    "prompt": "Aşağıdaki cümlelerin hangisinde etmek, olmak, eylemek veya kılmak yardımcı fiilleriyle kurulmuş bir birleşik fiil KULLANILMAMIŞTIR?",
+    "choices": [
+      "Tüm uyarılara rağmen kararından vazgeçmedi.",
+      "Yardımları için komşularına teşekkür etti.",
+      "Son haberlerden sonra hepimiz perişan olduk.",
+      "Yetkililer konuyu ayrıntılı biçimde arz eyledi."
+    ],
+    "correct": 0,
+    "explanation": "'Vazgeçmedi' fiili anlamca kaynaşmış (deyimleşmiş) bir birleşik fiildir; 'etmek, olmak, eylemek, kılmak' yardımcı eylemleriyle kurulmamıştır. Diğer şıklarda 'teşekkür etti', 'perişan olduk', 'arz eyledi' yardımcı eylemle kurulmuştur.",
+    "hint": "pucu: İpucu: Yardımcı fiiller olan 'etmek, olmak, eylemek, kılmak' sözcüklerini içermeyen birleşik yapıyı bulunuz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S07",
+    "prompt": "\"İle\" sözcüğü yerine \"ve\" getirilebiliyorsa bağlaç, getirilemiyorsa edattır.\n\nBuna göre aşağıdaki cümlelerin hangisinde \"ile\" (-le / -la) BAĞLAÇ olarak kullanılmıştır?",
+    "choices": [
+      "Gelen misafirleri salondaki koltuklara tebessümle buyur etti.",
+      "Roman ile hikâye arasındaki teknik farkları derste tartıştık.",
+      "Ağır valizleri arkadaşının yardımıyla güçlükle yukarı taşıdı.",
+      "Boya fırçasıyla masanın kenarındaki küçük çizikleri kapattı."
+    ],
+    "correct": 1,
+    "explanation": "'Roman ve hikâye arasındaki teknik farkları...' şeklinde okunabildiği için buradaki 'ile' bağlaçtır. Diğerlerinde ise 've' anlamı olmayıp edat görevindedir.",
+    "hint": "pucu: Cümledeki '-le / ile' yerine zihninizden 've' sözcüğünü koymayı deneyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S08",
+    "prompt": "Aşağıdaki cümlelerin hangisinde kullanılan ek fiil, eyleme \"rivayet\" anlamı katmıştır?",
+    "choices": [
+      "Babam gençliğinde bu tarlaları tek başına sürermiş.",
+      "Dün akşam verilen ödevlerin hepsini bitirmişti.",
+      "Hava sıcaklığı düşerse fidanların üzerini örtmeliyiz.",
+      "Soruları dikkatle okursa sınavı rahatça kazanacaktır."
+    ],
+    "correct": 0,
+    "explanation": "Fiil kipine eklenen '-miş' ek fiili rivayet birleşik zamanı oluşturur. 'Sür-er-miş' geniş zamanın rivayetidir. '-ti' hikâye, '-se' ise şart birleşik zamanı kurar.",
+    "hint": "pucu: Birleşik zamanlarda '-idi' hikâye, '-imiş' rivayet, '-ise' şart anlamı verir."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S09",
+    "prompt": "\"Ahmet, elindeki eski haritayı masanın üzerine dikkatlice serdi. Yıllardır aradığı ipucuna bu kadar yaklaşmış olmak kalbini hızlandırıyordu. Kararını vermişti; ne pahasına olursa olsun yarın sabah yola çıkacaktı.\"\n\nBu parçada aşağıdaki anlatıcı bakış açılarından hangisi kullanılmıştır?",
+    "choices": [
+      "İlahi (Hâkim) bakış açısı",
+      "Gözlemci (Müşahit) bakış açısı",
+      "Kahraman anlatıcının bakış açısı",
+      "Çoğulcu anlatıcı bakış açısı"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcı, kahramanın iç dünyasına, heyecanına ('kalbini hızlandırıyordu') ve zihninden geçen kesin kararına hâkim olduğu için ilahi (hâkim) bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın iç dünyasını, duygularını ve niyetlerini önceden bilip bilemediğine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S10",
+    "prompt": "Aşağıdaki dizelerin hangisinde \"teşhis (kişileştirme)\" sanatı KULLANILMAMIŞTIR?",
+    "choices": [
+      "Hırçın bir rüzgâr dövüyordu pencereleri bütün gece.",
+      "Ağaçlar kış uykusuna yatmış, baharı düşlüyordu.",
+      "Yorgun nehir usulca süzülüp denize kavuştu.",
+      "Kuru yapraklar sararmış çimenlerin üstüne döküldü."
+    ],
+    "correct": 3,
+    "explanation": "Son seçenekteki dizede doğadaki bir olay benzetme ya da insani özellik aktarımı yapılmadan doğrudan verilmiştir; kişileştirme yoktur.",
+    "hint": "pucu: İpucu: İnsana ait duyguların ve özelliklerin (düşlemek, yorulmak, hırçınlık) doğadaki varlıklara aktarılmadığı seçeneği bulunuz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S11",
+    "prompt": "Gezi yazısı (seyahatname) türü ile ilgili aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "choices": [
+      "Gezilip görülen yerlerin tarihî, kültürel ve coğrafi özellikleri anlatılır.",
+      "Yazarın anlatımında tamamen kurmaca ve gerçek dışı olaylar esastır.",
+      "Gözlem gücünden ve görsel ögelerden geniş ölçüde yararlanılır.",
+      "Edebiyatımızda bu türün en önemli örneğini Evliya Çelebi vermiştir."
+    ],
+    "correct": 1,
+    "explanation": "Gezi yazıları yazarın bizzat gezip gördüğü gerçek mekânları anlatır; tamamen kurmaca ya da gerçek dışı olaylara dayanmaz.",
+    "hint": "pucu: İpucu: Gezi yazılarının temel amacının tanıklık edilen gerçek coğrafyaları okuyucuya tanıtmak olduğunu anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S12",
+    "prompt": "I. Teşhis (kişileştirme) ve intak (konuşturma) sanatlarına sıkça başvurulur.\nII. Genellikle manzum şekilde yazılır ve sonunda bir ahlak dersi verilir.\nIII. Dünya edebiyatındaki en bilinen örneklerini La Fontaine ve Ezop vermiştir.\n\nNumaralanmış özellikler aşağıdaki edebî türlerden hangisine aittir?",
+    "choices": [
+      "Fabl",
+      "Efsane",
+      "Destan",
+      "Mesnevi"
+    ],
+    "correct": 0,
+    "explanation": "Hayvanlar veya cansız varlıklar üzerinden ahlak dersi veren, teşhis ve intak sanatlarına dayanan, La Fontaine ve Ezop ile özdeşleşen tür fabldır.",
+    "hint": "pucu: İpucu: Kahramanları çoğunlukla hayvanlar olan ve didaktik ders çıkarma amacı taşıyan türü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S13",
+    "prompt": "Aşağıdaki cümlelerin hangisinde \"yer-yön zarfı\" ek almadığı için zarf görevini sürdürmüştür?",
+    "choices": [
+      "İçeriye giren soğuk hava odayı anında serinletti.",
+      "Gürültüyü duyunca hızla aşağı indi.",
+      "Çocuklar dışarının soğuğuna aldırmadan oynuyordu.",
+      "Yukarıdan gelen sesler giderek artıyordu."
+    ],
+    "correct": 1,
+    "explanation": "Yer-yön bildiren sözcükler (içeri, dışarı, aşağı, yukarı vb.) çekim eki aldıklarında isimleşir; yalın halde fiili veya fiilimsiyi belirttiklerinde zarf olurlar. 'Aşağı indi' ifadesinde 'aşağı' sözcüğü ek almamıştır ve yer-yön zarfıdır.",
+    "hint": "pucu: İpucu: Yer-yön bildiren sözcüklerin hâl ekleri (ismin -e, -de, -den hâlleri) alıp almadığını kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S14",
+    "prompt": "Yeterlilik fiilinin olumsuzunda \"-ebilmek / -abilmek\" yapısındaki \"bilmek\" fiili düşer, onun yerine \"-e / -a\" sesinden sonra olumsuzluk eki gelir.\n\nBuna göre aşağıdaki fiillerden hangisi yeterlilik fiilinin olumsuzuna örnektir?",
+    "choices": [
+      "Çözemez",
+      "Gelmeyecek",
+      "Görmedi",
+      "Aramamış"
+    ],
+    "correct": 0,
+    "explanation": "'Çözemez' fiili, 'çözebilir' yeterlilik fiilinin olumsuzudur. Olumsuzluk ekinden önceki '-e' sesi yeterlilik fiilinin kurallı işaretidir.",
+    "hint": "pucu: İpucu: Fiilin olumlusunu düşündüğünüzde 'gücü yetme, başarabilme' anlamı veren '-ebilmek' kalıbının gizlendiği seçeneğe bakınız."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S15",
+    "prompt": "Resmî mektuplarla ilgili aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "choices": [
+      "Kamu kurumlarının kendi aralarında veya kişilerle yaptıkları yazışmalardır.",
+      "Anlatımda içten, duygusal ve mecazlı bir üslup tercih edilir.",
+      "Çizgisiz, temiz ve beyaz bir kâğıda daktilo veya bilgisayarla yazılır.",
+      "Konu açık, net ve gereksiz ayrıntılardan uzak bir biçimde sunulur."
+    ],
+    "correct": 1,
+    "explanation": "Resmî mektuplarda duygu yüklü, samimi ve mecazlı üslup değil; ciddi, resmî, nesnel ve açık bir anlatım tarzı benimsenir.",
+    "hint": "pucu: İpucu: Devlet daireleri veya resmî kurumlarla yürütülen resmî yazışmalarda hangi anlatım tutumunun beklenmeyeceğini düşününüz."
+  },
+  {
+    "id": "EDEBIYAT2-T10-S16",
+    "prompt": "\"Gözlerimi açtığımda tren küçük bir istasyonda durmuştu. Çantamı alıp kompartımandan çıktım ve peronda bekleyen yaşlı adama doğru yürüdüm.\"\n\nBu parçanın anlatımında aşağıdaki bakış açılarından hangisi kullanılmıştır?",
+    "choices": [
+      "Kahraman anlatıcının bakış açısı",
+      "İlahi (hâkim) bakış açısı",
+      "Gözlemci (müşahit) bakış açısı",
+      "Çoğulcu anlatıcı bakış açısı"
+    ],
+    "correct": 0,
+    "explanation": "Metin birinci tekil kişi ('açtığımda', 'çıktım', 'yürüdüm') ağzıyla aktarılmış olup anlatıcı olayın bizzat içindeki kahramandır.",
+    "hint": "pucu: İpucu: Olayların kimin ağzından ve hangi şahıs ekiyle aktarıldığına dikkat ediniz."
   }
 ]
