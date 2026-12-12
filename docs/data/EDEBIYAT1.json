@@ -2650,5 +2650,70 @@
     "correct": 0,
     "explanation": "İlk cümle tamamlandığı için sonuna nokta konur. İkinci cümlede 'dönüyor' ve 'yöneliyordu' yüklemleriyle sıralı cümle kurulmuştur ve araya virgül konur; cümlenin sonuna nokta gelir. Son cümlede ise özneden sonra virgül kullanılmalıdır: (.) (,) (.) (,).",
     "hint": "pucu: İpucu: Cümlelerin tamamlanıp tamamlanmadığına ve sıralı cümlelerin birbirine virgülle bağlandığı kuralına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S05",
+    "prompt": "Edebî metinler okuyucuda estetik bir zevk uyandırmayı amaçlarken, bilimsel veya felsefi metinler doğrudan bilgi aktarma gayesi taşır. Edebiyat; geçmişteki olayları kurgularken tarihten, insan topluluklarının yaşam tarzını irdelerken sosyolojiden, mekân tasvirlerinde ise coğrafyadan yararlanır.\n\nBu parçadan hareketle edebiyat ile ilgili aşağıdakilerden hangisine ULAŞILAMAZ?",
+    "choices": [
+      "Temel amacının okurda güzellik duygusu oluşturmak olduğuna",
+      "Farklı bilim dallarıyla sıkı bir ilişki içinde bulunduğuna",
+      "Tarihî olayları her zaman bilimsel nesnellikle aktardığına",
+      "Diğer disiplinlerin verilerinden kurgusal düzeyde faydalandığına"
+    ],
+    "correct": 2,
+    "explanation": "Edebiyat tarihî olayları aktarırken bilimsel bir nesnellikle değil, sanatın kurgusal ve estetik süzgecinden geçirerek ele alır.",
+    "hint": "pucu: İpucu: Sanatsal ve edebî metinlerin kurmaca yapısını ve öznelliğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S06",
+    "prompt": "I. Çarpıcı bir sonla ve merak ögesi canlı tutularak sonuçlanır.\nII. Günlük hayatın sıradan bir kesiti serim-düğüm-çözüm planına sıkı sıkıya bağlı kalınmadan sunulur.\nIII. Olay örgüsünden ziyade psikolojik tahlillere ve atmosfere ağırlık verilir.\n\nNumaralanmış özelliklerden hangileri 'durum (kesit) hikâyesi'ne aittir?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+    ],
+    "correct": 3,
+    "explanation": "Durum hikâyesinde klasik serim-düğüm-çözüm planı aranmaz, günlük hayatın bir kesiti verilir ve olaydan çok duygu, atmosfer ile tahliller ön plana çıkar. I numaralı özellik ise olay hikâyesine aittir.",
+    "hint": "pucu: İpucu: Çehov tarzı hikâyelerde olay örgüsünün ve merak ögesinin geri planda kaldığını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S07",
+    "prompt": "Ahmet, odasındaki pencereden dışarıyı izlerken yağmurun başladığını fark etti. Bir an için geçmiş güzel günleri düşündü ve içini derin bir hüzün kapladı. Çocukluğunda babasıyla geçirdiği o yağmurlu günleri yeniden yaşamak için neleri vermezdi! Bu düşüncelerle yatağına uzanıp gözlerini kapattı.\n\nBu parçada kullanılan anlatıcı bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gözlemci bakış açısı",
+      "Kahraman anlatıcı bakış açısı",
+      "İlahi (hâkim) bakış açısı",
+      "Çoğulcu bakış açısı"
+    ],
+    "correct": 2,
+    "explanation": "Anlatıcı, kahramanın zihninden geçenleri, duygularını (içini derin bir hüznün kaplaması, geçmişi özlemesi) ve niyetlerini bildiği için ilahi (hâkim) bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın iç dünyasına, düşüncelerine ve hissettiklerine bütünüyle hâkim olup olmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S08",
+    "prompt": "Yücelerden yüce gördüm başını,\nÇok zamanlar çektim senin yasını.\n\nBu dizelerdeki kafiye (uyak) türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yarım kafiye",
+      "Tam kafiye",
+      "Zengin kafiye",
+      "Cinaslı kafiye"
+    ],
+    "correct": 1,
+    "explanation": "'baş-ı-nı' ve 'yas-ı-nı' sözcüklerinde '-ı-nı' kısımları aynı görevdeki rediflerdir. Köklerde yer alan 'baş' ve 'yas' sözcükleri arasında iki ses benzeşmesi (-aş-) olduğu için tam kafiyedir.",
+    "hint": "pucu: İpucu: Sözcük köklerini ve redif olan ekleri ayırdıktan sonra geriye kalan benzer ses sayısını hesaplayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S09",
+    "prompt": "Edebiyat ( ) duygu ve düşüncelerin estetik bir dille ifade edilmesidir ( ) insan ruhunu zenginleştirir ( ) besler ve geliştirir ( )\n\nBu cümlede yay ayraçla ( ) gösterilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(,) (;) (,) (.)",
+      "(;) (,) (,) (.)",
+      "(,) (.) (,) (...)",
+      "(:) (;) (,) (!)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), sıralı cümleleri ayırmak için arada virgül bulunduğu için noktalı virgül (;), eş görevli sözcükler arasına virgül (,) ve cümlenin sonuna nokta (.) gelmelidir.",
+    "hint": "pucu: İpucu: Kendi içinde virgülle ayrılmış sıralı cümlelerin birbirine hangi noktalama işaretiyle bağlandığını düşününüz."
   }
 ]
