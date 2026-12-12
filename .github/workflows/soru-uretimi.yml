@@ -28,10 +28,28 @@ jobs:
       - name: Bagimliliklari Yukle
         run: pip install -r requirements.txt
 
+      - name: MEB Kaynak Onbellegini Yukle
+        uses: actions/cache/restore@v4
+        with:
+          path: .source-cache
+          key: meb-source-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: meb-source-v1-
+
+      - name: Kaynak Onbellegi Parmak Izi
+        id: source-cache-before
+        run: echo "hash=${{ hashFiles('.source-cache/*.json') }}" >> "$GITHUB_OUTPUT"
+
       - name: Soru Uret ve Ele
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: python generator.py
+
+      - name: MEB Kaynak Onbellegini Kaydet
+        if: ${{ !cancelled() && hashFiles('.source-cache/*.json') != '' && hashFiles('.source-cache/*.json') != steps.source-cache-before.outputs.hash }}
+        uses: actions/cache/save@v4
+        with:
+          path: .source-cache
+          key: meb-source-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Degisiklikleri Kaydet ve Pushla
         run: |

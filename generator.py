@@ -5,6 +5,7 @@ import re
 import time
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
+from pathlib import Path
 from typing import List
 from urllib.parse import urljoin
 
@@ -382,6 +383,52 @@ def katalog_guncelle(sources: List[dict]):
         json.dump(katalog, f, ensure_ascii=False, indent=2)
 
 
+SOURCE_CACHE_DIR = Path(".source-cache")
+SOURCE_MAX_AGE = 24 * 60 * 60
+
+
+def read_source_cache(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def write_source_cache(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    temp.replace(path)
+
+
+def kaynak_metni_hazirla(ders):
+    now = time.time()
+    links_path = SOURCE_CACHE_DIR / "links.json"
+    course_path = SOURCE_CACHE_DIR / f"{ders['key']}.json"
+    links = read_source_cache(links_path)
+    course = read_source_cache(course_path)
+    if now - links.get("checked_at", 0) >= SOURCE_MAX_AGE:
+        started = time.monotonic()
+        refreshed = meb_pdf_linklerini_topla()
+        print(f"MEB kaynak taramasi: {time.monotonic() - started:.1f} saniye")
+        if not refreshed and course.get("text"):
+            return course["text"]
+        if refreshed:
+            links = {"checked_at": now, "urls": sorted(set(refreshed))}
+            write_source_cache(links_path, links)
+    urls = links.get("urls", [])
+    if course.get("text") and course.get("urls") == urls:
+        print("Ders kaynak metni onbellekten kullanildi.")
+        return course["text"]
+    started = time.monotonic()
+    text = cikmis_soru_metni_ayikla(ders, urls)
+    print(f"MEB PDF metin ayiklama: {time.monotonic() - started:.1f} saniye")
+    if text.strip():
+        write_source_cache(course_path, {"urls": urls, "text": text})
+        return text
+    return course.get("text", "")
+
+
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     api = ApiManager(get_api_keys())
@@ -408,8 +455,7 @@ def main():
         return
 
     print(f"Aktif ders: {aktif_ders['name']} ({len(mevcut_sorular)}/{aktif_ders['target_count']})")
-    pdf_linkleri = meb_pdf_linklerini_topla()
-    kaynak_metin = cikmis_soru_metni_ayikla(aktif_ders, pdf_linkleri)
+    kaynak_metin = kaynak_metni_hazirla(aktif_ders)
 
     eklenen = 0
     deneme_turu = 0
