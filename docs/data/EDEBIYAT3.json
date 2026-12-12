@@ -1038,5 +1038,278 @@
     "correct": 3,
     "explanation": "Parçada Karagöz'ün bölümlerine (mukaddime, muhavere vb.), figürlerin yapısına, sanatçıya verilen adlara (hayalî) ve başkişilerin özelliklerine değinilmiştir; ancak ilk olarak hangi padişah döneminde sergilendiğinden bahsedilmemiştir.",
     "hint": "pucu: İpucu: Metinde tarihsel bir hükümdar veya dönem bilgisi verilip verilmediğini araştırınız."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S01",
+    "prompt": "Türkçede \"baş\" sözcüğüyle türetilmiş pek çok deyim bulunmaktadır. Örneğin zor veya sıkıntılı bir durumu savuşturmak anlamında - - - - deyimini; bir kimseye söz geçiremez veya buyruğunu yürütemez hâle gelmek durumunda - - - - deyimini; başkasına danışmadan, kendi isteğine göre davranmaya başlamak durumunda ise - - - - deyimini kullanırız.\n\nAşağıdakilerden hangisi bu parçada boş bırakılan yerlerden herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "başından savmak",
+      "başa çıkamamak",
+      "başına buyruk olmak",
+      "baş göz etmek"
+    ],
+    "correct": 3,
+    "explanation": "\"Başından savmak\" savuşturmak, \"başa çıkamamak\" söz geçirememek/gücü yetmemek, \"başına buyruk olmak\" ise kendi bildiğine göre hareket etmek anlamındadır. \"Baş göz etmek\" deyimi ise 'evlendirmek' anlamına geldiği için parçadaki boşlukların hiçbirine uymaz.",
+    "hint": "pucu: İpucu: Seçenekler arasında 'evlendirmek' anlamına gelen ve aile kurmayla ilişkilendirilen deyimi aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S02",
+    "prompt": "\"Karanlıktan şikâyet etmek yerine küçük de olsa bir mum yakmak, etrafı aydınlatmanın en gerçekçi yoludur.\"\n\nAşağıdakilerden hangisi bu cümleye anlamca en yakındır?",
+    "choices": [
+      "Zorluklar karşısında sızlanmak yerine somut bir çözüm üretmeye çalışılmalıdır.",
+      "Büyük başarılara ancak sabırlı ve uzun süreli planlamalarla ulaşılabilir.",
+      "İnsanlar tek başlarına çevresindeki olumsuzlukları değiştirmekte zorlanırlar.",
+      "Sorunun kaynağını doğru belirlemek başarıyı kendiliğinden ortaya çıkarır."
+    ],
+    "correct": 0,
+    "explanation": "Cümlede karanlıktan yakınmanın faydasız olduğu, bunun yerine küçük de olsa bir eylemde bulunmanın (mum yakmanın) gerekliliği vurgulanmıştır. Bu da zorluklara yakınmak yerine somut çözüm üretme düşüncesiyle örtüşür.",
+    "hint": "pucu: İpucu: Şikâyet etmek ile çözüm için harekete geçmek arasındaki karşıtlığı veren seçeneğe odaklanın."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S03",
+    "prompt": "Ala gözlerini sevdiğim dilber\nŞu gelip geçtiğin yollar övünsün\nKadir Mevlam seni övmüş yaratmış\nKıvrım kıvrım olan teller övünsün\n\nBu dörtlükle ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "11'li hece ölçüsüyle kaleme alınmıştır.",
+      "Dizelerin sonunda redife yer verilmiştir.",
+      "Kafiyesinde tam uyak tercih edilmiştir.",
+      "Lirik bir temada sevgiliye övgü işlenmiştir."
+    ],
+    "correct": 2,
+    "explanation": "\"yol-lar övünsün\" ve \"tel-ler övünsün\" dizelerinde \"-ler övünsün\" kısımları rediftir. Kalan \"yol\" ve \"tel\" kelimelerinde sadece tek ses olan \"l\" benzeştiği için yarım uyak vardır; tam uyak yoktur.",
+    "hint": "pucu: İpucu: Redifleri çıkardıktan sonra köklerde benzeşen ses sayısını sayın."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S04",
+    "prompt": "I. Şairin mahlasının yer aldığı ve genellikle son beyit olan bölüme \"makta\" denir.\nII. Gazelin ilk beytine \"matla\" adı verilir ve bu beytin dizeleri birbiriyle uyaklıdır (aa).\nIII. Her beyti kendi arasında bağımsız uyaklanan (aa, bb, cc...) divan edebiyatı nazım şeklidir.\n\nDivan şiirindeki \"gazel\" nazım biçimiyle ilgili numaralanmış yargılardan hangileri DOĞRUDUR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Gazelin ilk beytine matla (aa), mahlasın geçtiği son beytine makta denir; dolayısıyla I ve II doğrudur. III. öncüldeki her beyti kendi arasında uyaklanan nazım biçimi ise gazel değil, mesnevidir. Gazel aa, ba, ca... şeklinde kafiyelenir.",
+    "hint": "pucu: İpucu: Beyitleri kendi arasında bağımsız kafiyelenen türün mesnevi olduğunu hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S05",
+    "prompt": "\"Sanat eserinin tek amacının topluma ahlaki öğütler vermek olduğunu savunanlara pek katılamıyorum. Peki, estetik haz nerede kalacak o zaman? Bir tabloyu seyrederken ya da bir şiiri okurken sadece bir ders çıkarmaya mı odaklanmalıyız? Bana kalırsa gerçek bir sanat eseri, öncelikle içimizde güzellik duygusu uyandırmalıdır; öğüt vermek ise ikinci planda kalmalıdır.\"\n\nBu parça, yazarın üslubu ve anlatım özellikleri dikkate alındığında aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Deneme",
+      "Biyografi",
+      "Tiyatro",
+      "Makale"
+    ],
+    "correct": 0,
+    "explanation": "Yazar, sanat anlayışıyla ilgili kişisel görüşlerini samimi bir dille, kanıtlama amacı gütmeden ve kendi düşüncelerini sorgulayarak ortaya koymuştur. Bu nitelikler deneme türünün belirgin özellikleridir.",
+    "hint": "pucu: İpucu: Yazarın kişisel görüşlerini iddiacı ve kanıtlayıcı olmayan, içten bir üslupla serbestçe dile getirdiği türü düşünün."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S06",
+    "prompt": "Bahçedeki erik ağaçları beyaz çiçeklerini açmıştı ( ) Pembe ( ) beyaz yapraklar yavaşça toprağa dökülüyordu. Yaşlı adam pencereden bakarak gülümsedi ( )\n( ) Bahar nihayet yüzünü gösterdi.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla getirilmesi gereken noktalama işaretleri aşağıdakilerin hangisinde verilmiştir?",
+    "choices": [
+      "(.) (,) (:) (—)",
+      "(;) (,) (,) (“)",
+      "(.) (;) (:) (—)",
+      "(,) (,) (.) (”)"
+    ],
+    "correct": 0,
+    "explanation": "İlk cümle tamamlandığı için nokta (.), eş görevli sözcüklerin arasına virgül (,), konuşmadan önceki ifadeye iki nokta (:), konuşma çizgisini belirtmek için de uzun çizgi (—) gelmelidir.",
+    "hint": "pucu: İpucu: Tamamlanan cümlenin sonunu, eş görevli sözcükleri ve konuşma öncesindeki işareti sırasıyla değerlendirin."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S07",
+    "prompt": "Aşağıdaki cümlelerin hangisinde \"gibi\" edatı cümleye \"hemen ardından, tezlik\" anlamı katmıştır?",
+    "choices": [
+      "Kapı zili çaldığı gibi merdivenlerden aşağıya doğru koştu.",
+      "Çocuğun yüzünde melekler gibi masum ve sakin bir ifade vardı.",
+      "Akşama doğru beklediğimiz misafirler de gelecek gibi duruyor.",
+      "Bu projeyi daha önce planladığımız gibi eksiksiz tamamladık."
+    ],
+    "correct": 0,
+    "explanation": "\"Kapı zili çaldığı gibi...\" ifadesinde \"gibi\" edatı, eylemin zilin çalmasının hemen arkasından, anında yapıldığını belirterek cümleye tezlik anlamı katmıştır.",
+    "hint": "pucu: İpucu: Edatın zaman bildiren ve 'o anda, derhâl' anlamı taşıyan kullanımına bakın."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S08",
+    "prompt": "\"Sabahın erken saatlerinde vadiyi kaplayan sis, güneşin ilk ışıklarıyla birlikte yavaşça çekildi. Kıvrılarak akan coşkun nehir, berrak sularıyla devasa kayaların arasından adeta gümüş bir şerit gibi uzanıyordu. Çevredeki kuşların cıvıltısı suyun uğultusuna karışırken mis kokulu dağ çiçekleri esen hafif rüzgârla dalgalanıyordu.\"\n\nBu parçanın anlatımında aşağıdakilerden hangisine YER VERİLMEMİŞTİR?",
+    "choices": [
+      "Benzetmeye",
+      "Sayısal verilere",
+      "İşitme duyusuna",
+      "Betimleyici ögelere"
+    ],
+    "correct": 1,
+    "explanation": "Parçada \"gümüş bir şerit gibi\" ifadesiyle benzetme yapılmış; derenin uğultusu ve kuş cıvıltılarıyla işitme duyusuna seslenilmiş; sıfatlarla betimleme yapılmıştır. Ancak herhangi bir istatistiki veya sayısal veriye yer verilmemiştir.",
+    "hint": "pucu: İpucu: Metinde istatistik, ölçüm veya rakamsal bir bilgi bulunup bulunmadığını kontrol edin."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S09",
+    "prompt": "I. Döşeme bölümünde kalıplaşmış tekerlemelere yer verilerek dinleyicinin ilgisi toplanır.\nII. Serim bölümünde kişiler tanıtılır, zaman ve mekân belirtilerek olaya giriş yapılır.\nIII. Dilek bölümünde masala konu olan olaylar çözüme kavuşturulur ve çatışmalar sonlanır.\n\nMasalın bölümleriyle ilgili numaralanmış yargılardan hangileri DOĞRUDUR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "I. yargı (döşeme) ve II. yargı (serim) doğrudur. III. yargıda belirtilen çatışmaların sonlanıp olayların sonuca kavuştuğu bölüm \"çözüm\" bölümüdür; \"dilek\" bölümünde ise iyi temenniler ve dualar yer alır.",
+    "hint": "pucu: İpucu: Masalın sonunda söylenen iyi dilekler ile olayların sonuçlandığı bölümü birbirinden ayırt edin."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S10",
+    "prompt": "Gazelde her beytin ikinci dizesi ilk beyitle kafiyeli devam ederken ilk beyit kendi arasında kafiyelenir (aa, ba, ca...).\n\nBuna göre aşağıdaki beyitlerden hangisi bir gazelin \"matla\" (ilk) beytidir?",
+    "choices": [
+      "Beni candan usandırdı cefâdan yâr usanmaz mı\nFelekler yandı âhımdan murâdım şem'i yanmaz mı",
+      "Kamu bîmârına cânân devâ-yı derd eder ihsân\nNiçin kılmaz bana dermân beni bîmâr sanmaz mı",
+      "Değildim ben sana mâil sen ettin aklımı zâil\nBana ta'n eyleyen gâfil seni görgeç utanmaz mı",
+      "Fuzûlî rind-i şeydâdır hemîşe halka rüsvâdır\nSorun kim bu ne sevdâdır bu sevdâdan usanmaz mı"
+    ],
+    "correct": 0,
+    "explanation": "Gazelin ilk beyti olan matla beyti \"aa\" şeklinde kendi arasında uyaklıdır. Birinci seçenekteki dizeler \"...usanmaz mı / ...yanmaz mı\" şeklinde birbiriyle tam kafiyeli ve rediflidir.",
+    "hint": "pucu: İpucu: İlk beytin (matla) iki dizesi de birbiriyle uyaklı olmalı, yani 'aa' şemasını göstermelidir."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S11",
+    "prompt": "\"Kadar\" edatı aşağıdaki cümlelerin hangisinde \"ölçüsünde, derecesinde\" anlamı katmıştır?",
+    "choices": [
+      "Akşama kadar kütüphanede sınav için kaynak taraması yaptı.",
+      "Buralarda onun kadar sabırlı ve anlayışlı bir usta bulamazsınız.",
+      "Dün gece yüz kadar koyun ağıldan çıkarılıp otlağa götürüldü.",
+      "Haberi duyar duymaz kuş kadar hafifleyip sevinçle koştu."
+    ],
+    "correct": 1,
+    "explanation": "\"Onun kadar sabırlı\" ifadesinde sabrın derecesi ve ölçüsü karşılaştırılarak belirtilmiştir. Diğerlerinde ise sırasıyla süre/zaman, yaklaşık olma ve benzetme anlamları vardır.",
+    "hint": "pucu: İpucu: Bir niteliğin miktarını, derecesini ya da ölçütünü bildiren cümleye odaklanın."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S12",
+    "prompt": "Yeşil kurbağalar öter göllerde\nBülbül feryat eder gonca güllerde\nBizim eğlencemiz gurbet ellerde\nSular akar ben boynumu bükerim\n\nBu dörtlüğün yapı ve biçim özellikleriyle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "11'li hece ölçüsüyle söylenmiştir.",
+      "Uyak düzeni \"aaab\" şeklindedir.",
+      "İlk üç dizede tam uyak ve redif vardır.",
+      "Dörtlükte sarma kafiye düzeni tercih edilmiştir."
+    ],
+    "correct": 3,
+    "explanation": "Dörtlüğün kafiye düzeni \"aaab\" yani koşma tipi düz kafiyedir. Sarma kafiye ise \"abba\" biçiminde olur.",
+    "hint": "pucu: İpucu: 'Göllerde', 'güllerde' ve 'ellerde' dizelerinin kafiye sıralanışına (düz mü sarma mı) bakınız."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S13",
+    "prompt": "Genç ressam heyecanla tuvalin başına geçti ( ) Renkleri ustalıkla karıştırdı ( ) mavi ( ) sarı ve beyaz tonları yan yana getirdi. Fırçayı eline alırken mırıldandı ( ) Doğanın ruhunu yakalayabilir miyim dersiniz?\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(.) (:) (,) (:)",
+      "(;) (,) (,) (—)",
+      "(:) (;) (,) (.)",
+      "(.) (,) (;) (:)"
+    ],
+    "correct": 0,
+    "explanation": "İlk cümle tamamlandığı için nokta (.), ardından örnekler geleceği için iki nokta (:), eş görevli sözcükler arasında virgül (,), alıntı cümleden önce ise iki nokta (:) konmalıdır.",
+    "hint": "pucu: İpucu: Kendisinden sonra açıklama veya örnek sıralanacak yerlerde iki nokta kullanılır."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S14",
+    "prompt": "Gecenin karanlığı kasabanın üzerine ağır bir yorgan gibi örtülmüştü. Sokak lambalarının titrek ışığı, ıslak parke taşlarında parıldıyordu. Rüzgâr, kepenkleri hırçınca sarsıyor; denizin dalgaları kıyıdaki kayaları döverken derin bir inilti çıkarıyordu. Ahmet, pencerenin kenarında elleri cebinde kıpırdamadan duruyor, geçmişin hüznünü yüreğinde taşıyarak sokağı izliyordu.\n\nBu parçanın anlatımında aşağıdakilerden hangisine YER VERİLMEMİŞTİR?",
+    "choices": [
+      "Benzetmeye",
+      "Kişileştirmeye",
+      "Betimleyici ögelere",
+      "Tanık göstermeye"
+    ],
+    "correct": 3,
+    "explanation": "Metinde benzetme (\"yorgan gibi örtülmüştü\"), kişileştirme (\"rüzgârın hırçınca sarsması\", \"kayaların iniltisi\") ve betimleyici ögeler vardır. Ancak alanında uzman birinin görüşünü aktaran tanık gösterme yoktur.",
+    "hint": "pucu: İpucu: Bir düşünceyi desteklemek için başka bir yazarın ya da uzmanın sözüne başvurulup başvurulmadığını kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S15",
+    "prompt": "Türkçede \"el\" sözcüğüyle kurulmuş birçok deyim bulunmaktadır. Başkalarının yardımına ihtiyaç duymak anlamında ----, sahip olduğu olanakları kaybetmek anlamında ----, bir işi yapamaz veya bırakmak zorunda kalmak anlamında da ---- deyimi kullanılır.\n\nAşağıdakilerden hangisi bu parçada boş bırakılan yerlerden herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "ele avuca sığmamak",
+      "elden ayaktan düşmek",
+      "elden çıkarmak",
+      "eli böğründe kalmak"
+    ],
+    "correct": 0,
+    "explanation": "\"Ele avuca sığmamak\" deyimi söz dinlemez, yaramaz, zapt edilemez olmak anlamına gelir; parçadaki tanımlardan hiçbirini karşılamaz.",
+    "hint": "pucu: İpucu: Verilen deyimlerden biri genellikle çok hareketli veya yaramaz çocuklar için kullanılır."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S16",
+    "prompt": "Türkçede \"göz\" sözcüğüyle türetilmiş pek çok deyim vardır. Bir kimseyi veya durumu koruyup kollamak, dikkat etmek anlamında ----, aşırı öfke ya da hırsla sağduyusunu yitirmek anlamında ----, birine karşı duyulan sevgi ve itibarı kaybetmek anlamında ise ---- deyimi kullanılır.\n\nAşağıdakilerden hangisi bu parçada boş bırakılan yerlerden herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "göz kulak olmak",
+      "gözü dönmek",
+      "gözden düşmek",
+      "göz boyamak"
+    ],
+    "correct": 3,
+    "explanation": "\"Göz boyamak\" deyimi bir şeyi iyi ve kusursuz göstererek kandırmak veya aldatmak anlamına gelir; parçada bu deyimin açıklamasına yer verilmemiştir.",
+    "hint": "pucu: İpucu: Gösterişle bir kusuru örtmeyi ve başkalarını yanıltmayı anlatan deyimi aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S17",
+    "prompt": "\"Düşüncelerini eyleme dönüştüremeyen bir zihin, yalnızca kendi sınırları içinde yankılanan bir sesten ibarettir.\"\n\nAşağıdakilerden hangisi bu cümleye anlamca EN YAKINDIR?",
+    "choices": [
+      "Uygulamaya dökülmeyen fikirler, sahibine somut bir yarar sağlamaz.",
+      "Her yeni düşünce mutlaka toplumun onayından geçirilmelidir.",
+      "Eylemlerin doğruluğu, düşüncelerin derinliği ile doğrudan ilişkilidir.",
+      "İnsan, zihnini dış dünyanın karmaşasından korumayı öğrenmelidir."
+    ],
+    "correct": 0,
+    "explanation": "Cümlede hayata geçirilmeyen fikirlerin yalnızca bireyin içinde kalacağı ve somut bir sonuç doğurmayacağı vurgulanmaktadır.",
+    "hint": "pucu: İpucu: Düşüncenin sadece teoride kalmayıp somut olarak hayata geçirilmesi gerektiğine odaklanın."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S18",
+    "prompt": "Hat sanatı, Arap harfleri çevresinde oluşmuş estetik yazı yazma sanatıdır. İslamiyet’in kabulüyle birlikte Türkler arasında büyük bir gelişme göstermiş, Osmanlı döneminde ise en parlak devrini yaşamıştır. Bu sanatı icra eden kişilere \"hattat\" denir. Hattatlar eserlerinde kâğıt, mürekkep ve kamış kalemi ustalıkla bir araya getirir. Harflerin oranları ve simetrisi geleneksel \"nokta\" ölçüsü esas alınarak titizlikle belirlenir. Bu incelik, hattı sadece bir yazı olmaktan çıkarıp derin bir görsel disipline dönüştürmüştür.\n\nBu parçada \"hat sanatı\" ile ilgili aşağıdakilerden hangisine DEĞİNİLMEMİŞTİR?",
+    "choices": [
+      "Kullandığı temel araç ve gereçlere",
+      "Tarihsel olarak ulaştığı en parlak döneme",
+      "Harf ölçülerinin hangi esasa göre belirlendiğine",
+      "Batı resim sanatı üzerindeki kalıcı etkilerine"
+    ],
+    "correct": 3,
+    "explanation": "Parçada malzemelerden, Osmanlı'daki zirve döneminden ve nokta ölçüsünden bahsedilmiş ancak Batı resmi üzerindeki etkisine değinilmemiştir.",
+    "hint": "pucu: İpucu: Metinde geçen tarihsel dönemleri, aletleri ve ölçüleri seçeneklerle karşılaştırın."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S19",
+    "prompt": "Usta yazar ( ) genç edebiyatçıya dönerek şöyle dedi ( ) ( ) Sanat yolculuğunda sabırlı olmayı bilmelisin ( ) çünkü başarı aceleye gelmez.\n\nBu cümlede yay ayraçla belirtilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(,) (:) (—) (,)",
+      "(;) (,) (\") (.)",
+      "(,) (;) (—) (;)",
+      "(;) (:) (\") (,)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), konuşma bildiren ifadeden sonra iki nokta (:), konuşmanın başında uzun çizgi (—) ve sıralı/bağlı cümle arasında virgül (,) getirilmelidir.",
+    "hint": "pucu: İpucu: Konuşma cümlesinden önceki aktarım ifadesi ile konuşma çizgisinin kullanımına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T05-S20",
+    "prompt": "\"Herkes gibi ben de zaman zaman geçmişe özlem duyarım. Ancak geçmişe saplanıp kalmak bugünü yaşamamıza engel olmaz mı sizce de? Bence olur. İnsan anı biriktirmeli ama o anların gölgesinde kaybolup gitmemeli. Siz ne dersiniz, geçmişi yad ederken bugünün güzelliklerini kaçırıyor olabilir miyiz?\"\n\nYazarın okuyucuyla karşılıklı konuşuyormuş gibi sorular yönelterek içten bir dille kaleme aldığı bu metin, aşağıdaki türlerin hangisinden alınmıştır?",
+    "choices": [
+      "Makale",
+      "Sohbet (Söyleşi)",
+      "Biyografi",
+      "Otobiyografi"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın okuyucuyla samimi bir dille, karşılıklı konuşma havası içinde sorular sorarak düşüncelerini paylaştığı metin türü sohbettir (söyleşi).",
+    "hint": "pucu: İpucu: Yazarın 'sizce de', 'bence' diyerek okuyucuya hitap etmesi hangi türe özgüdür?"
+  },
+  {
+    "id": "EDEBIYAT3-T06-S01",
+    "prompt": "\"Yüce dağlar birbirine göz eder\nRüzgâr eser dertli bağrım köz eder\nBir ayrılık bir de ölüm az eder\nEller güler ben ağlarım burada\"\n\nBu dörtlükle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Düz kafiye düzeninde (aaab) oluşturulmuştur.",
+      "11'li hece ölçüsüyle kaleme alınmıştır.",
+      "İlk üç dizede \"eder\" sözcükleri rediftir.",
+      "Dizelerde zengin kafiye kullanılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "\"Göz / köz / az\" sözcüklerinde yalnızca tek ses olan \"z\" benzeşmektedir, bu nedenle yarım kafiye vardır; zengin kafiye kullanılmamıştır.",
+    "hint": "pucu: İpucu: Uyak oluşturan köklerde kaç sesin benzeştiğini inceleyiniz."
   }
 ]
