@@ -90,9 +90,11 @@ def kitapcik_bolumleri(text, headings):
     start = None
     active = None
     for i, line in enumerate(lines):
-        heading = baslik_anahtari(line)
+        code_prefix = re.match(r"^\s*\([0-9]{3}\)\s*", line)
+        title = line[code_prefix.end():] if code_prefix else line
+        heading = baslik_anahtari(title)
         owner = headings.get(heading)
-        if owner or heading in {"cevap anahtari", "test bitti", "test bitmistir", "pdf page unreadable"}:
+        if code_prefix or owner or heading in {"cevap anahtari", "test bitti", "test bitmistir", "pdf page unreadable"}:
             if start is not None:
                 body = "\n".join(lines[start:i]).strip()
                 if heading != "pdf page unreadable" and len(re.findall(r"(?m)^\s*1[.)]\s", body)) == 1 and re.search(r"(?m)^\s*[a-dA-D][.)]\s", body):
