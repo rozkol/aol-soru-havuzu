@@ -3755,5 +3755,148 @@
     "correct": 2,
     "explanation": "\"Yelken\" ve \"erken\" sözcüklerinde herhangi bir ek benzerliği (redif) yoktur; kelime köklerindeki ortak sesler \"-elken\" (dört ses) olduğu için zengin kafiyedir.",
     "hint": "pucu: İpucu: Dize sonlarındaki sözcüklerde benzer olan ses sayısını sayınız; üç ve daha fazla ses benzerliğinde hangi kafiye türü oluşur?"
+  },
+  {
+    "id": "EDEBIYAT1-T15-S10",
+    "prompt": "Bir kasaba pazarında sebze satan esnafın müşteriye hitaben \"Abla, bu domatesler bugün tarladan yeni geldi, çok tazedir!\" demesi üzerine müşterinin domatesleri inceleyip iki kilo tarttırması olayında \"alıcı\" ögesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pazardaki esnaf",
+      "Kasaba pazarı",
+      "Alışveriş yapan müşteri",
+      "Tartılan domatesler"
+    ],
+    "correct": 2,
+    "explanation": "İletişim sürecinde göndericinin iletisine hedef olan, iletiyi alıp anlamlandıran kişiye 'alıcı' denir. Bu olayda alıcı müşteridir.",
+    "hint": "pucu: İpucu: Mesajın kime yöneltildiğine ve kim tarafından dinlenip yanıtlandığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S11",
+    "prompt": "Bir edebiyat araştırmacısı, Kurtuluş Savaşı döneminde kaleme alınan romanları incelerken dönemin toplumsal yapısını, sınıflar arası ilişkileri, göç hareketlerini ve halkın yaşam tarzını çözümlemek amacıyla edebiyat ile bir sosyal bilim dalı arasındaki bağdan yararlanır.\n\nBu araştırmacının yararlandığı bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sosyoloji",
+      "Arkeoloji",
+      "Biyoloji",
+      "Coğrafya"
+    ],
+    "correct": 0,
+    "explanation": "Edebiyat; toplumun yapısını, aile, göç ve sınıf ilişkilerini konu edindiğinde toplumbilim yani sosyoloji biliminden doğrudan faydalanır.",
+    "hint": "pucu: İpucu: Toplum hayatını, sosyal kurumları ve insanlar arası toplumsal ilişkileri inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S12",
+    "prompt": "\"İhtiyar balıkçı, ağlarını sabahın ilk ışıklarıyla toplamaya başladı. Deniz sakindi ancak içinde beliren garip huzursuzluk dalgaların değil, yıllar önce kaybettiği oğlunun hatırasından kaynaklanıyordu. Kendi kendine bu kasabadan gitmenin vaktinin geldiğini düşündü.\"\n\nBu parçada kullanılan anlatıcı ve bakış açısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kahraman anlatıcı - Birinci kişili bakış açısı",
+      "Hâkim (İlahi) anlatıcı - Hâkim bakış açısı",
+      "Gözlemci anlatıcı - Üçüncü kişili bakış açısı",
+      "Çoğulcu anlatıcı - Nesnel bakış açısı"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı; kahramanın içinden geçenleri, duygularını, hatıralarını ve düşüncelerini bildiği için ilahi (hâkim) bakış açısına sahiptir.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın sadece dışarıdan görünen hareketlerini mi yoksa zihnini ve iç dünyasını da mı bildiğini değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S13",
+    "prompt": "Olay hikâyesi (Maupassant tarzı) ile durum hikâyesi (Çehov tarzı) karşılaştırıldığında aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Olay hikâyelerinde serim, düğüm ve çözüm planına sıkı sıkıya bağlı kalınır.",
+      "Durum hikâyelerinde merak ögesi ve gerilim her zaman en üst noktadadır.",
+      "Olay hikâyelerinde olayların gelişiminde neden-sonuç ilişkisi belirgindir.",
+      "Durum hikâyelerinde günlük hayattan bir kesit ya da insanlık durumu işlenir."
+    ],
+    "correct": 1,
+    "explanation": "Durum hikâyelerinde merak ve gerilim ögesi geri plandadır; olay örgüsünden ziyade psikolojik tahliller ve yaşamdan bir an yansıtılır.",
+    "hint": "pucu: İpucu: Merak uyandırma ve çarpıcı bir sonla bitme özelliği durum hikâyesine değil, olay hikâyesine aittir."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S14",
+    "prompt": "\"Toplantı odasında şirketin geleceği konuşulurken kurul üyeleri yeni projeleri heyecanla tartışıyordu.\"\n\nBu cümledeki \"kurul\" sözcüğü yapı ve anlam özelliklerine göre ne tür bir isimdir?",
+    "choices": [
+      "Özel isim",
+      "Soyut isim",
+      "Topluluk ismi",
+      "Çoğul isim"
+    ],
+    "correct": 2,
+    "explanation": "\"Kurul\" sözcüğü biçimce tekil olmasına rağmen (-ler/-lar çoğul eki almamıştır) birden fazla kişiden oluşan bir grubu karşıladığı için topluluk ismidir.",
+    "hint": "pucu: İpucu: Çoğul eki almadığı hâlde birden çok varlığın oluşturduğu bir bütünü karşılayan isimleri hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S15",
+    "prompt": "Güzel sanatlar; kullandıkları malzemelere ve kendilerini ifade ediş biçimlerine göre işitsel (fonetik), görsel (plastik) ve dramatik (ritmik) sanatlar olmak üzere üçe ayrılır.\n\nBuna göre, aşağıdakilerden hangisi edebiyat ile aynı sanat dalı grubunda yer alır?",
+    "choices": [
+      "Heykel",
+      "Müzik",
+      "Mimari",
+      "Tiyatro"
+    ],
+    "correct": 1,
+    "explanation": "Edebiyat ve müzik, ses ve sözü temel malzeme olarak kullandıkları için fonetik (işitsel) sanatlar grubunda yer alır.",
+    "hint": "pucu: İpucu: Malzemesi ses ve söz olan, kulak yoluyla algılanan sanat dalını düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S16",
+    "prompt": "Tarih öğretmeni, derste öğrencilerine \"Malazgirt Meydan Muharebesi hangi yılda gerçekleşmiştir?\" diye sormuş; öğrencilerden biri parmak kaldırarak \"1071 yılında gerçekleşmiştir öğretmenim.\" cevabını vermiştir.\n\nBu iletişim sürecinde öğrencinin verdiği cevap, iletişimin hangi temel ögesini oluşturur?",
+    "choices": [
+      "Kanal",
+      "Bağlam",
+      "Dönüt (Geri bildirim)",
+      "Kod (Şifre)"
+    ],
+    "correct": 2,
+    "explanation": "İletişim sürecinde alıcının göndericinin iletisine verdiği her türlü yanıt veya tepki 'dönüt (geri bildirim)' olarak adlandırılır.",
+    "hint": "pucu: İpucu: İletiye karşılık alıcının verdiği tepki veya yanıt üzerinde durunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S17",
+    "prompt": "\"Türkçede fiillere getirilen '-di, -miş, -yor, -ecek, -r' ekleri zaman anlamı taşıyan haber kipleridir.\"\n\nBu cümlede dil, hangi işlevinde kullanılmıştır?",
+    "choices": [
+      "Heyecana bağlı işlev",
+      "Dil ötesi işlev",
+      "Alıcıyı harekete geçirme işlevi",
+      "Kanalı kontrol işlevi"
+    ],
+    "correct": 1,
+    "explanation": "Dille ilgili kuralların aktarıldığı, dili açıklamak ve öğretmek amacıyla kurulan cümlelerde dil, dil ötesi işlevde kullanılır.",
+    "hint": "pucu: İpucu: İletinin doğrudan dil kurallarını ve dil bilgisini açıklayıp açıklamadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S18",
+    "prompt": "Bir yazar, romanında geçen olayların geçtiği bozkır coğrafyasını, bölgenin iklim koşullarını, dağların ve nehirlerin yerleşim yerlerine etkisini ayrıntılarıyla tasvir etmiştir.\n\nBu durum edebiyatın doğrudan hangi bilim dalıyla ilişkisini göstermektedir?",
+    "choices": [
+      "Coğrafya",
+      "Psikoloji",
+      "Sosyoloji",
+      "Tarih"
+    ],
+    "correct": 0,
+    "explanation": "Edebî eserlerde mekânın fiziksel özelliklerinin, yeryüzü şekillerinin ve iklim unsurlarının tasviri edebiyatın coğrafya bilimiyle olan ilişkisini gösterir.",
+    "hint": "pucu: İpucu: Mekânın yeryüzü şekilleri ve fiziki özellikleriyle ilgilenen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S19",
+    "prompt": "Türkçenin dünya dilleri arasındaki yeri ve yapısal özellikleri ile ilgili aşağıda verilen bilgilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Köken bakımından Ural-Altay dil ailesinin Altay koluna mensuptur.",
+      "Yapı bakımından eklemeli (bitişken) diller grubunda yer alır.",
+      "Sözcük kökleri ek aldığında kökte genellikle ses değişimi meydana gelmez.",
+      "Yapı bakımından tek heceli diller ailesi içinde değerlendirilir."
+    ],
+    "correct": 3,
+    "explanation": "Türkçe yapı bakımından tek heceli değil, eklemeli (sondan eklemeli/bitişken) bir dildir. Tek heceli diller grubunda Çince ve Tibetçe gibi diller yer alır.",
+    "hint": "pucu: İpucu: Türkçede yeni kelimelerin köklere ekler getirilerek türetildiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T15-S20",
+    "prompt": "I. Olay örgüsü merak ve heyecan unsurlarına dayandırılır.\nII. Serim, düğüm ve çözüm planına sıkı sıkıya bağlı kalınır.\nIII. Günlük hayatın sıradan bir kesiti durağan biçimde yansıtılır.\n\nNumaralanmış özelliklerden hangileri \"olay hikâyesi\" (Maupassant tarzı) için GEÇERLİDİR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Olay hikâyesinde merak unsuru ön plandadır (I) ve serim-düğüm-çözüm planı esas alınır (II). Günlük hayatın bir kesitini durağan biçimde vermek ise durum (Çehov tarzı) hikâyesinin özelliğidir (III).",
+    "hint": "pucu: İpucu: Olay hikâyelerinde klasik olay akışı ve merak unsurunun temel oluşturduğunu hatırlayınız."
   }
 ]
