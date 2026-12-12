@@ -2572,5 +2572,187 @@
     "correct": 1,
     "explanation": "Doğrudan aktarma cümlesinden önce iki nokta (:), seslenme bildiren sözcükten sonra virgül (,) ve aktarılan hümlesi tamamlandığı için tırnak içindeki cümlenin sonuna nokta (.) getirilmelidir.",
     "hint": "pucu: İpucu: Alıntı cümleden önceki açıklama işaretine ve tırnak içindeki seslenmeden sonra gelmesi gereken işarete odaklanın."
+  },
+  {
+    "id": "EDEBIYAT3-T10-S19",
+    "prompt": "Divan edebiyatında gazel nazım şeklinin yapı özellikleri ve terimleriyle ilgili aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "choices": [
+      "Gazelin ilk beytine \"matla\", son beytine ise \"makta\" adı verilir.",
+      "Şairin mahlasının geçtiği beyte divan şiirinde genellikle \"taç beyit\" denir.",
+      "Gazelin en güzel beytine \"matla\", diğer tüm beyitlerine ise \"musammat\" adı verilir.",
+      "Matla beytinin dizeleri kendi arasında uyaklı olup kafiye düzeni \"aa\" şeklindedir."
+    ],
+    "correct": 2,
+    "explanation": "Gazelin en güzel beytine matla değil, 'beytü'l-gazel' veya 'şah beyit' denir. Matla ise gazelin ilk beytidir.",
+    "hint": "pucu: İpucu: Bir nazım biçiminde ilk beyit ile 'en güzel' olarak nitelendirilen beytin kavramsal adları birbirinden farklıdır."
+  },
+  {
+    "id": "EDEBIYAT3-T10-S20",
+    "prompt": "I. Kahramanların karşılaştığı engellerin çözüme kavuştuğu, iyilerin ödüllendirilip kötülerin cezalandırıldığı bölümdür.\nII. Olayların geliştiği, çatışmaların ve merak ögesinin en üst düzeye ulaştığı asıl anlatı bölümüdür.\n\nMasalın planını oluşturan bu açıklamalar sırasıyla hangi bölümlere aittir?",
+    "choices": [
+      "Çözüm - Düğüm",
+      "Döşeme - Serim",
+      "Dilek - Çözüm",
+      "Serim - Döşeme"
+    ],
+    "correct": 0,
+    "explanation": "Masallarda olayların çözüldüğü ve adaletin sağlandığı kısım 'çözüm', merak ve çatışmanın düğümlendiği ana bölüm ise 'düğüm' bölümüdür.",
+    "hint": "pucu: İpucu: Olayların karmaşıklaştığı aşama ile sonuca varılıp her şeyin açıklığa kavuştuğu aşamayı göz önüne getiriniz."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S01",
+    "prompt": "Bozkırın ortasında yükselen bu tepe ( ) geçmişin tüm izlerini saklıyordu ( ) Yaşlı rehber durdu ve fısıldadı ( ) \"İşte aradığımız yer tam burası ( )\"\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (:) (.)",
+      "(;) (.) (;) (!)",
+      "(,) (;) (:) (...)",
+      "(,) (...) (,) (!)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), tamamlanan cümlenin sonuna nokta (.), konuşma aktarılmadan önce iki nokta (:), alıntı cümlenin sonuna nokta (.) gelmelidir.",
+    "hint": "pucu: İpucu: Özneyi vurgulamak, tamamlanmış yargıları kapatmak ve doğrudan aktarılan bir sözden önce açıklama bildirmek için hangi işaretler kullanılır?"
+  },
+  {
+    "id": "EDEBIYAT3-T11-S02",
+    "prompt": "\"Kusursuz insan aramak, çölde su aramaya benzer derler. Haklılar mı acaba? Bana sorarsanız insanı olgunlaştıran, hatalarını kabullenip onlardan ders çıkarabilmesidir. Siz hiç hatasız birine rastladınız mı ömrünüzde? Elbette hayır, çünkü hiçbirimiz kusursuz yaratılmadık.\"\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Sohbet (Söyleşi)",
+      "Makale",
+      "Biyografi",
+      "Tiyatro"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okuyucuyla konuşuyormuş gibi sorular sorması, samimi ve içten bir dille kişisel düşüncelerini aktarması sohbet (söyleşi) türünün özelliğidir.",
+    "hint": "pucu: İpucu: Yazarın karşısında biri varmış gibi sorular sorarak samimi bir üslupla yazdığı düzyazı türünü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S03",
+    "prompt": "\"Vapur iskeleye yanaşırken rüzgâr gittikçe sertleşiyordu. Akşamın loşluğunda paltosunun yakasını kaldıran Selim, rıhtımda bekleşen kalabalığa tedirgin gözlerle baktı. Yıllardır görmediği kardeşini bu kalabalıkta nasıl bulacağını düşünerek bir an duraksadı.\"\n\nBu metnin yapı unsurlarıyla ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Mekân unsuru vapur iskelesi ve rıhtımdır.",
+      "Olaylar üçüncü kişi ağzından anlatılmıştır.",
+      "Zaman unsuru akşam saatleri olarak belirtilmiştir.",
+      "Anlatıcı, olayları yaşayan birinci kişidir."
+    ],
+    "correct": 3,
+    "explanation": "Metinde olaylar 'baktı, duraksadı' gibi üçüncü kişi (o) ağzıyla aktarılmıştır; birinci kişi anlatıcı yoktur.",
+    "hint": "pucu: İpucu: Fiillerin hangi şahıs ekiyle çekimlendiğine ve anlatıcının olayların içinde bizzat yer alıp almadığına bakınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S04",
+    "prompt": "İslâmiyet öncesi Türk edebiyatında yer alan \"sagu\" nazım şekliyle ilgili aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "\"Yuğ\" adı verilen cenaze törenlerinde ölen kişinin ardından söylenir.",
+      "Ölen kişinin kahramanlığı, erdemleri ve yokluğundan duyulan acı işlenir.",
+      "Aruz ölçüsüyle ve divan edebiyatındaki beyit nazım birimiyle söylenmiştir.",
+      "Halk edebiyatındaki karşılığı \"ağıt\", divan edebiyatındaki karşılığı \"mersiye\"dir."
+    ],
+    "correct": 2,
+    "explanation": "Sagu, İslâmiyet öncesi sözlü dönem ürünüdür; hece ölçüsü ve dörtlük nazım birimiyle söylenir. Aruz ölçüsü ve beyit İslâm sonrası divan şiirine aittir.",
+    "hint": "pucu: İpucu: İslâmiyet öncesi sözlü Türk şiirinde hece ölçüsü ve dörtlük biriminin esas olduğunu unutmayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S05",
+    "prompt": "Türkçede \"el\" sözcüğüyle kurulmuş birçok deyim bulunmaktadır. Çok cimri olmayı anlatmak için ----, bir işe girişmek veya karışmak anlamında ----, artık o işle ilgilenmemek ve her şeyden vazgeçmek anlamında ise ---- deyimi kullanılır.\n\nAşağıdakilerden hangisi bu parçada boş bırakılan yerlerden herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "eli bayraklı olmak",
+      "eli sıkı olmak",
+      "el atmak",
+      "elini eteğini çekmek"
+    ],
+    "correct": 0,
+    "explanation": "\"Eli bayraklı olmak\" kavgacı, edepsiz kimseler için kullanılan bir deyimdir; parçadaki cimrilik, işe girişme veya vazgeçme anlamlarıyla uyuşmaz.",
+    "hint": "pucu: İpucu: Parçada tanımlanan üç farklı durumun dışında kalan ve 'kavgacı kimse' anlamına gelen deyimi belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S06",
+    "prompt": "Aşağıdaki cümlelerin hangisinde bir eylem gerekçesiyle (nedeniyle) birlikte verilmiştir?",
+    "choices": [
+      "Yoğun kar yağışı nedeniyle köy yolları kapandığından taşımalı eğitime iki gün ara verildi.",
+      "Yeni açılan kültür merkezindeki sergiyi görmek için sabah erkenden yola çıktık.",
+      "Güneş tepelerin ardında kaybolunca vadideki küçük dere daha gürültülü akmaya başladı.",
+      "Yarınki mülakata vaktinde yetişmek üzere gece treniyle başkente doğru hareket etti."
+    ],
+    "correct": 0,
+    "explanation": "Eğitime ara verilmesinin gerekçesi, yoğun kar yağışı yüzünden köy yollarının kapanmış olmasıdır (-dığından ekiyle gerekçe kurulmuştur).",
+    "hint": "pucu: İpucu: Cümledeki temel yargıya 'Hangi gerekçeyle / neden?' sorusunu yönelterek cevabı arayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S07",
+    "prompt": "Türkçede \"göz\" sözcüğüyle kurulmuş birçok deyim bulunmaktadır. Başkalarına sezdirmeden birini korumak, gözetmek anlamında ---- deyimini; gelebilecek her türlü tehlike veya zararı önceden kabullenmek anlamında ---- deyimini; bir kişinin veya nesnenin değerini, itibarını yitirmesini belirtmek için de ---- deyimini kullanırız.\n\nBu parçada boş bırakılan yerlerden herhangi birine aşağıdaki deyimlerden hangisi GETİRİLEMEZ?",
+    "choices": [
+      "göze almak",
+      "göz kulak olmak",
+      "gözden düşmek",
+      "göz boyamak"
+    ],
+    "correct": 3,
+    "explanation": "\"Göz boyamak\", bir şeyi iyi ve güzel gibi göstererek aldatmak, kandırmak anlamındadır ve metindeki boşlukların hiçbirine uymaz.",
+    "hint": "pucu: İpucu: Kandırmak, gösterişle aldatmak anlamına gelen deyimi aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S08",
+    "prompt": "\"Bir fikrin ne kadar yüksek sesle savunulduğu değil, zihinlerde ne kadar derin iz bıraktığı önemlidir.\"\n\nAşağıdakilerden hangisi bu cümleye anlamca EN YAKINDIR?",
+    "choices": [
+      "Sözlerin doğruluğu, onların toplum tarafından ne kadar çabuk benimsendiğiyle ölçülür.",
+      "Bir düşüncenin gücü ve değeri, ortaya konuş biçimindeki gürültüden ziyade yarattığı kalıcı etkide saklıdır.",
+      "İnsanlar fikirlerini açık ve anlaşılır bir dille ifade etmedikçe çevrelerini ikna edemezler.",
+      "Etkili bir konuşma yapabilmek için düşüncelerin tutarlı bir temele oturtulması gerekir."
+    ],
+    "correct": 1,
+    "explanation": "Cümlede savunmanın gürültülü (yüksek sesle) olmasının değil, zihinde derin ve kalıcı bir iz bırakmasının değerli olduğu belirtilmektedir. Bu düşünce, ikinci şıkta doğrudan ifade edilmiştir.",
+    "hint": "pucu: İpucu: Yüksek ses ve gürültü yerine kalıcılık ve derin etki ilişkisine odaklanın."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S09",
+    "prompt": "Geleneksel Türk kitap sanatlarının başında gelen ebru, kitreyle yoğunlaştırılmış suyun üzerine fırça darbeleriyle boyaların serpilmesi ve bu desenlerin kâğıda aktarılmasıyla yapılır. Ebruda kullanılan boyalar topraktan elde edilir ve suyun üstünde kalabilmeleri için sığır ödüyle karıştırılır. Öd, boyaların suyun dibine çökmesini engeller ve renklerin birbirine karışmadan yayılmasını sağlar. Hazırlanan ebru kâğıtları geçmişte yazma eserlerin cilt kapaklarında, hat levhalarının iç pervazlarında ve resmî belgelerin zemininde kullanılmıştır.\n\nBu parçada \"ebru sanatı\" ile ilgili aşağıdakilerden hangisine DEĞİNİLMEMİŞTİR?",
+    "choices": [
+      "Kullanılan malzemelere ve yapılış şekline",
+      "Tarihsel süreçte hangi alanlarda değerlendirildiğine",
+      "Boyaların yüzeyde tutunmasında ödün işlevine",
+      "Dünyada ilk kez hangi bölgede ortaya çıktığına"
+    ],
+    "correct": 3,
+    "explanation": "Parçada ebrunun yapılış tekniği, malzemeleri (kitre, toprak boya, öd), ödün işlevi ve kullanım alanları belirtilmiş fakat nerede ortaya çıktığına değinilmemiştir.",
+    "hint": "pucu: İpucu: Metinde ebrunun kökeni veya ilk icat edildiği coğrafyaya dair bir bilgi olup olmadığını kontrol edin."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S10",
+    "prompt": "Roman (I) öykü ve masal gibi olay çevresinde gelişen edebî türlerdendir (II) Ancak romanda olaylar daha geniş (III) kişiler daha derinlemesine işlenir (IV)\n\nBu parçadaki numaralanmış yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (,) (.)",
+      "(;) (.) (,) (!)",
+      "(,) (;) (,) (...)",
+      "(;) (:) (,) (.)"
+    ],
+    "correct": 0,
+    "explanation": "I. yere eş görevli sözcükleri ayırmak için virgül (,), II. yere cümlenin bitimi için nokta (.), III. yere sıralanan unsurlar arasına virgül (,), IV. yere cümlenin bitimi için nokta (.) getirilmelidir.",
+    "hint": "pucu: İpucu: Eş görevli sözcükleri ayıran ve tamamlanmış cümlelerin sonuna gelen temel işaretleri düşünün."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S11",
+    "prompt": "Siz hiç baharın ortasında birdenbire bastıran bir kış ayazıyla karşılaştınız mı? Ben ne zaman böyle bir gün yaşasam hayatın hiç de planladığımız gibi akıp gitmediğini bir kez daha hatırlarım. İnsan geleceğe dair kesin hesaplar yaparken bazen küçücük bir rüzgâr tüm planları altüst ediverir. Haksız mıyım? Bana öyle geliyor ki hayatı güzel kılan da biraz bu sürprizler değil midir zaten?\n\nBu parça aşağıdaki metin türlerinden hangisine örnektir?",
+    "choices": [
+      "Makale",
+      "Sohbet (Söyleşi)",
+      "Biyografi",
+      "Fabl"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi sorular sorarak samimi ve içten bir dille kaleme aldığı bu metin sohbet (söyleşi) türüne örnektir.",
+    "hint": "pucu: İpucu: Yazarın samimi bir dille doğrudan okuyucuya hitap edip soru-cevap havası kurduğu türe odaklanın."
+  },
+  {
+    "id": "EDEBIYAT3-T11-S12",
+    "prompt": "Yürü bre yalan dünya\nSana konan göçer bir gün\nİnsan bir ekin misali\nSeni eken biçer bir gün\n\nBu dörtlükle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "8'li hece ölçüsüyle söylenmiştir.",
+      "\"bir gün\" sözcükleri rediftir.",
+      "Zengin uyak kullanılmıştır.",
+      "Düz uyak düzeni (abcb) görülmektedir."
+    ],
+    "correct": 2,
+    "explanation": "göç-er / biç-er sözcüklerinde \"-er\" ekleri geniş zaman eki olduğu için rediftir. \"bir gün\" sözcükleri de rediftir. Köklerdeki \"ç\" sesleri tek ses benzeşmesi olduğu için yarım uyaktır. Zengin uyak kullanılmamıştır.",
+    "hint": "pucu: İpucu: Dizedeki kafiye türünü bulurken ek ve kök ayrımına dikkat ederek benzeşen ses sayısını sayın."
   }
 ]
