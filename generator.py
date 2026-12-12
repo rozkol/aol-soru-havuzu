@@ -256,7 +256,11 @@ def pdf_sinav_tarihi(url: str) -> date:
 def cikmis_soru_metni_ayikla(ders, pdf_urls, headings):
     sections = []
     ordered = sorted(pdf_urls, key=pdf_sinav_tarihi, reverse=True)
-    for url in ordered[:5]:
+    for index, url in enumerate(ordered[:10]):
+        if index == 5:
+            if sections:
+                break
+            print("Ilk 5 PDF'de ders bolumu bulunamadi. Tarama 10 PDF'ye genisletiliyor.")
         print(f"MEB PDF adayi: {pdf_sinav_tarihi(url)} / {url.rsplit('/', 1)[-1]}")
         try:
             response = requests.get(url, headers=BROWSER_HEADERS, verify=False, timeout=25)
