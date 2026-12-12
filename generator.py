@@ -94,6 +94,14 @@ def kitapcik_bolumleri(text, headings):
         title = line[code_prefix.end():] if code_prefix else line
         heading = baslik_anahtari(title)
         owner = headings.get(heading)
+        if code_prefix and not owner and i + 1 < len(lines):
+            continuation = lines[i + 1]
+            if not re.match(r"^\s*(?:\([0-9]{3}\)|[0-9]+[.)])", continuation):
+                owner = headings.get(baslik_anahtari(f"{title} {continuation}"))
+        if code_prefix and owner and owner.startswith("EDEBIYAT"):
+            code = int(re.search(r"[0-9]{3}", code_prefix[0])[0])
+            if 541 <= code <= 548 and owner != f"EDEBIYAT{code - 540}":
+                owner = None
         if code_prefix or owner or heading in {"cevap anahtari", "test bitti", "test bitmistir", "pdf page unreadable"}:
             if start is not None:
                 body = "\n".join(lines[start:i]).strip()
