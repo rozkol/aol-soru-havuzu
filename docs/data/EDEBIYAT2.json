@@ -3261,5 +3261,525 @@
     "correct": 2,
     "explanation": "İlk boşluk sıralı cümleyi bağlar: virgül (,). İkinci cümle tamamlanmıştır: nokta (.). Üçüncü boşluk soru anlamının devam ettiği küçük harfle başlayan yere virgül (,), cümlenin sonu soru işareti (?) olmalıdır. Sıralama: (,) (.) (,) (?) şeklindedir.",
     "hint": "pucu: İpucu: Soru anlamı taşıyan söz dizisinde küçük harfle devam edildiğinde araya virgül konup soru işareti cümlenin sonuna bırakılır."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S12",
+    "prompt": "Salondaki kalabalığın arasında yapayalnız olduğunu düşünüyordu. Gülümseyen yüzlerin arkasında gizlenen yapaylıktan iyiden iyiye bıkmıştı. Birazdan konuşma sırası ona gelecekti ama içindeki sıkıntı bir türlü dağılmıyordu. Kendisine haksızlık yapıldığını, yıllardır harcadığı onca emeğin görmezden gelindiğini hissediyor fakat bunu kimseye açıkça söyleyememenin ezikliğini yüreğinde taşıyordu.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi kullanılmıştır?",
+    "choices": [
+      "İç çözümleme",
+      "Bilinç akışı",
+      "Geriye dönüş",
+      "Pastiş"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının üçüncü tekil kişi ağzıyla kahramanın iç dünyasını, zihninden geçenleri ve duygusal çatışmalarını doğrudan tahlil edip aktarmasına 'iç çözümleme' denir.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın kafasının içindekileri ve duygularını dışarıdan bir gözlemci olarak çözümleyip aktarmasını değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S13",
+    "prompt": "Köşkün emektar kalfası telaşla sordu ( ) Beyefendi nerede kaldı acaba ( ) Bahçıvan elindeki küreği bırakarak cevap verdi ( ) Kasabaya indi ( ) akşama doğru ancak döner.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(,) (?) (:) (,)",
+      "(:) (?) (:) (,)",
+      "(:) (!) (;) (.)",
+      "(,) (!) (,) (;)"
+    ],
+    "correct": 1,
+    "explanation": "İlk boşlukta konuşma öncesi açıklama için iki nokta (:), soru anlamı taşıyan cümleden sonra soru işareti (?), ardından konuşma açıklaması için tekrar iki nokta (:) ve sıralı cümleleri ayırmak için virgül (,) getirilmelidir.",
+    "hint": "pucu: İpucu: Konuşma bildiren cümlelerin öncesinde kullanılan işaret ile soru anlamı taşıyan cümlenin sonundaki işareti belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S14",
+    "prompt": "I. Edebiyatımızda Batılı anlamda ilk hikâye örnekleri Tanzimat Dönemi'nde verilmiştir.\nII. Ömer Seyfettin, durum (kesit) hikâyeciliğinin Türk edebiyatındaki en önemli temsilcisidir.\nIII. Durum hikâyelerinde olay örgüsünden ziyade günlük hayattan bir kesit veya insan psikolojisi öne çıkar.\n\nBu cümleler \"Türk edebiyatında hikâye\" konusu bakımından doğru (D) - yanlış (Y) olarak değerlendirildiğinde sıralama aşağıdakilerden hangisi olur?",
+    "choices": [
+      "D - Y - D",
+      "Y - D - D",
+      "D - D - Y",
+      "Y - Y - D"
+    ],
+    "correct": 0,
+    "explanation": "I doğru (Tanzimat'ta Letaif-i Rivayat ilk örnektir), II yanlış (Ömer Seyfettin olay/Maupassant tarzı hikâyecidir, durum hikâyecisi değildir), III doğru (durum hikâyesinde kesit ve psikoloji esastır). Dolayısıyla D - Y - D sıralaması doğrudur.",
+    "hint": "pucu: İpucu: Ömer Seyfettin'in olay hikâyesi mi yoksa durum hikâyesi mi yazdığını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S15",
+    "prompt": "1940'lı yılların başıydı. İstanbul Üniversitesi Edebiyat Fakültesine ilk adım attığım günü dün gibi hatırlarım. Ahmet Hamdi Tanpınar kürsüde ders anlatıyor, bizler büyülenmiş gibi onu dinliyorduk. Aradan elli koca yıl geçti ama hocamızın o günkü dersindeki coşku, söyledikleri ve yüzündeki heyecan hâlâ hafızamda dipdiri duruyor.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Anı (Hatıra)",
+      "Gezi yazısı",
+      "Günlük",
+      "Biyografi"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın geçmişte yaşadığı, tanık olduğu olayları aradan uzun yıllar geçtikten sonra kendi bakış açısıyla kaleme aldığı metin türü anı (hatıra)dır.",
+    "hint": "pucu: İpucu: Yazarın aradan elli yıl geçtikten sonra geçmişte bizzat yaşadığı bir deneyimi aktardığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S16",
+    "prompt": "Aşağıdaki parçaların hangisinde ilahi (hâkim) bakış açısı KULLANILMIŞTIR?",
+    "choices": [
+      "Bavulunu yerden aldı, istasyonun çıkışına doğru hızla yürüdü. Kapının önünde bekleyen taksilerden birine işaret edip bindi.",
+      "Ahmet, karşısındakilerin onun söylediklerine inanmadığını ve gizliden gizliye kendisiyle alay ettiğini düşünüyor, büyük bir öfke duyuyordu.",
+      "Pencerenin kenarındaki masaya oturdum. Garsonun getirdiği sıcak çayı yudumlarken dışarıda yağan yağmuru seyretmeye başladım.",
+      "Sokak lambasının solgun ışığı altında iki kişi alçak sesle bir şeyler konuşuyordu. Biri ara sıra etrafı kontrol ediyordu."
+    ],
+    "correct": 1,
+    "explanation": "İkinci seçenekte anlatıcı, kahramanın içinden geçenleri, zihnindeki düşünceleri ('alay edildiğini düşünmesi') ve hissettiği duyguyu ('büyük bir öfke') bilmektedir; bu durum ilahi (hâkim) bakış açısının özelliğidir.",
+    "hint": "pucu: İpucu: Anlatıcının kahramanın sadece dış hareketlerini mi yoksa zihninden geçenleri ve duygularını da mı bildiğini araştırınız."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S17",
+    "prompt": "Mardin’in dar ve dolambaçlı sokaklarında yürürken taş evlerin gölgesi insanı sıcaktan koruyor. Mezopotamya ovasına tepeden bakan bu kadim şehirde, yüzyılların birikimi olan taş işçiliği her kemerde ve duvarda kendini belli ediyor. Çarşıda gezinirken kulağınıza gelen bakırcı çekiçlerinin ritmik sesleri, sizi bambaşka bir zamana alıp götürüyor. Yöreye özgü lezzetleri tattığımız küçük handa soluklandıktan sonra kaleye doğru tırmanışa geçiyoruz.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Biyografi",
+      "Gezi yazısı",
+      "Hatıra",
+      "Deneme"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın gezip gördüğü yerlerin mimari, kültürel ve tarihî özelliklerini izlenimleriyle harmanlayarak anlattığı yazılar gezi yazısıdır.",
+    "hint": "pucu: İpucu: Metinde yazarın gittiği bir kentin sokaklarını, mimarisini ve atmosferini okura tanıtması üzerinde durulmuştur."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S18",
+    "prompt": "Ağaçlar sarardı, döküldü yaprak,\nBağrıma basayım kara bir toprak.\nGözümden dökülen yaşlara bir bak,\nErir mi yürekte bu acı keder?\n\nBu dörtlükle ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Düz kafiye düzeninde yazılmıştır.",
+      "11'li hece ölçüsüyle kaleme alınmıştır.",
+      "İlk üç dizede zengin kafiye kullanılmıştır.",
+      "Nazım birimi dörtlüktür."
+    ],
+    "correct": 2,
+    "explanation": "İlk üç dizedeki 'yaprak', 'toprak' ve 'bak' sözcüklerinde ortak olan sesler '-ak' olup iki ses benzerliğine dayandığı için tam kafiyedir; zengin kafiye değildir.",
+    "hint": "pucu: İpucu: Dize sonlarındaki ses benzerliklerinin sayısına dikkat ederek kafiye türünü belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S19",
+    "prompt": "Pazardan aldığı filesini güçlükle taşıyarak merdivenleri tırmandı. Kapıyı açıp içeri girdiğinde salondaki tahta sandalyeye yığılırcasına oturdu. Duvardaki soluk çerçeveye ilişti gözleri. Kırk yıl evvel bu eve ilk taşındıkları o bahar sabahına gitti aklı. Gençti, heyecanlıydı; eşiyle birlikte sandıkları açıp eşyaları yerleştirirken nasıl da neşeyle şarkılar söylerlerdi. Kapının rüzgârdan çarpmasıyla birden irkildi, tekrar bugüne döndü.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi KULLANILMIŞTIR?",
+    "choices": [
+      "Geriye dönüş",
+      "Bilinç akışı",
+      "Montaj",
+      "İç monolog"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının şimdiki zamandan ayrılarak karakterin geçmişte yaşadığı bir anıyı ve zaman dilimini aktarması 'geriye dönüş' tekniğidir.",
+    "hint": "pucu: İpucu: Kahramanın şimdiki zamandan sıyrılarak kırk yıl önceki hatırasına gitmesi anlatılmıştır."
+  },
+  {
+    "id": "EDEBIYAT2-T13-S20",
+    "prompt": "Genç yazar heyecanla sordu ( ) Kitabımı okuma fırsatı bulabildiniz mi ( ) Usta eleştirmen gözlüğünü çıkarıp masaya bıraktı ve gülümsedi ( ) Evet, dili oldukça akıcı ve duru ( )\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(:) (?) (:) (.)",
+      "(,) (.) (;) (!)",
+      "(:) (!) (,) (...)",
+      "(;) (?) (.) (.)"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma öncesinde iki nokta (:), soru cümlesinin sonuna soru işareti (?), aktarılan söz öncesine iki nokta (:) ve tamamlanmış cümlenin sonuna nokta (.) konmalıdır.",
+    "hint": "pucu: İpucu: Bir konuşmanın başlayacağını bildiren ifadelerden sonra iki nokta ve soru anlamı taşıyan sözün sonuna soru işareti gelmelidir."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S01",
+    "prompt": "Aşağıdaki cümlelerin hangisinde kullanılan deyim, yay ayraç içindeki anlamıyla UYUŞMAMAKTADIR?",
+    "choices": [
+      "Çocuğun başına bir şey gelmesin diye gözünü üstünden ayırmıyordu. (sürekli koruyup kollamak)",
+      "Son günlerde yaptığı hatalardan ötürü müdürün gözünden düştü. (değerini ve sevgisini yitirmek)",
+      "Yeni açılan sergideki tabloları yarım saat boyunca gözden geçirdi. (beğenmeyip küçümsemek)",
+      "Olayın iç yüzünü öğrenince birdenbire gözü açıldı. (gerçeği kavrayıp aldanmaz olmak)"
+    ],
+    "correct": 2,
+    "explanation": "'Gözden geçirmek' deyimi bir şeyi dikkatle incelemek veya kontrol etmek anlamına gelir; 'küçümsemek' anlamı taşımaz.",
+    "hint": "pucu: İpucu: 'Gözden geçirmek' eyleminin bir eşyayı ya da yazıyı kontrol etmek için yapıldığını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S02",
+    "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük, ayraç içinde verilen anlama uygun KULLANILMAMIŞTIR?",
+    "choices": [
+      "Sözleriyle salondaki herkesi kırmış, ortamı germişti. (incitmek, gücendirmek)",
+      "Ağır adımlarla merdivenleri çıkarken oldukça yorgun görünüyordu. (yavaş, temkinli)",
+      "Bu kuru vaatlerle insanları kandıramayacağını o da biliyordu. (içi boş, etkisiz)",
+      "Gazetedeki son yazısında konuyu oldukça derin ele almıştı. (okunması imkânsız olan)"
+    ],
+    "correct": 3,
+    "explanation": "'Derin ele almak' söz öbeğinde 'derin' sözcüğü 'ayrıntılı, kapsamlı, esaslı' anlamındadır; 'okunması imkânsız' anlamına gelmez.",
+    "hint": "pucu: İpucu: Bir konunun 'derin' ele alınması, onun yüzeysel değil kapsamlı incelendiğini ifade eder."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S03",
+    "prompt": "Düşman yine sarmış vatan bağını,\nYıkmışlar milletin gençlik dağını.\nKaldır ey yiğidim al bayrağını,\nKılıçlar çekilsin, er meydanına!\n\nBu dörtlüğün konusu ve duygusu dikkate alındığında aşağıdaki şiir türlerinden hangisine örnek olduğu söylenebilir?",
+    "choices": [
+      "Lirik şiir",
+      "Epik şiir",
+      "Pastoral şiir",
+      "Didaktik şiir"
+    ],
+    "correct": 1,
+    "explanation": "Dörtlükte yiğitlik, vatan savunması, bayrak ve savaş teması coşkulu bir dille işlendiğinden epik şiir türüne örnektir.",
+    "hint": "pucu: İpucu: Şiirde geçen 'yiğit', 'bayrak', 'kılıç' ve 'er meydanı' sözcüklerinin yansıttığı kahramanlık duygusuna odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S04",
+    "prompt": "I. Türk edebiyatında Batılı anlamda ilk hikâye örnekleri Tanzimat Dönemi'nde verilmiştir.\nII. Millî Edebiyat Dönemi'nde hikâyelerin dili ağırlaşmış, konular tamamen bireysel alana çekilmiştir.\nIII. Durum hikâyelerinde serim, düğüm, çözüm planı yerine günlük yaşamdan bir kesit aktarılır.\n\nYukarıdaki numaralanmış yargılardan hangileri DOĞRUDUR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "I ve III numaralı bilgiler doğrudur. II numaralı bilgi yanlıştır çünkü Millî Edebiyat Dönemi'nde Yeni Lisan hareketiyle dil sadeleşmiş ve memleket sorunları işlenmiştir.",
+    "hint": "pucu: İpucu: Millî Edebiyat Dönemi'nin Yeni Lisan hareketiyle dilde sadeleşmeyi savunduğunu hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S05",
+    "prompt": "• Göze girmek\n• Gözden düşmek\n• Göz ardı etmek\n• Gözü ısırmak\n\nAşağıdaki açıklamalardan hangisi bu deyimlerden herhangi biriyle İLİŞKİLENDİRİLEMEZ?",
+    "choices": [
+      "Bir kimseyi daha önceden tanır gibi olmak",
+      "Davranışlarıyla birinin sevgi ve güvenini kazanmak",
+      "Önemsememek, dikkate almamak veya yok saymak",
+      "İstemeden de olsa bir sırrı başkasına açık etmek"
+    ],
+    "correct": 3,
+    "explanation": "\"İstemeden de olsa bir sırrı başkasına açık etmek\" açıklaması \"açık vermek\" veya \"ağzından kaçırmak\" deyimine aittir; verilen deyimler arasında yer almaz.",
+    "hint": "pucu: İpucu: Şıklardaki ifadeleri verilen deyimlerle tek tek eşleştirip dışarıda kalan anlamı bulmaya çalışınız."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S06",
+    "prompt": "Aşağıdaki cümlelerin hangisinde birleşik sözcüklerin yazımıyla ilgili bir YAZIM YANLIŞI vardır?",
+    "choices": [
+      "Toplantıda alınan kararları hiç kimse tek başına değiştiremez.",
+      "Kasabanın girişindeki tarihî köprü bir çok ressama ilham vermiştir.",
+      "Herhangi bir aksilik çıkmazsa yarın akşam yola çıkacağız.",
+      "Sanatçı, birtakım eleştirilere rağmen kendi çizgisini korudu."
+    ],
+    "correct": 1,
+    "explanation": "\"Birçok\" sözcüğü belgisiz sıfat olarak bitişik yazılmalıdır. Cümlede ayrı yazılarak yazım yanlışı yapılmıştır.",
+    "hint": "pucu: İpucu: Belgisizlik bildiren sıfat ve zamirlerin bitişik mi yoksa ayrı mı yazıldığını gözden geçiriniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S07",
+    "prompt": "Kitap fuarları kitapseverleri ortak bir paydada buluşturur ( ) yeni çıkan eserleri tanıtarak edebiyat dünyasına canlılık katar ( ) Romanlar ( ) şiir kitapları ve denemeler raflarda yan yana durur. Bu canlılığı yerinde görmek istemez misiniz ( )\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (,) (?)",
+      "(;) (.) (,) (!)",
+      "(,) (...) (;) (?)",
+      "(;) (!) (,) (.)"
+    ],
+    "correct": 0,
+    "explanation": "İlk boşluk sıralı cümleyi ayırmak için virgüldür; ikinci boşluk cümlenin bitiminde noktadır; üçüncü boşluk eş görevli sözcükleri ayırmak için virgüldür; son boşluk ise soru cümlesi olduğu için soru işaretidir.",
+    "hint": "pucu: İpucu: Sıralı cümleleri bağlayan işaret ile soru anlamı taşıyan cümlenin sonundaki işareti belirleyerek seçenekleri eleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S08",
+    "prompt": "Trene bineli henüz birkaç dakika olmuştu. Cam kenarındaki yerine oturup başını koltuğa yasladı. Dışarıda hızla akıp giden manzaraya bakarken zihni birdenbire on beş yıl öncesine gitti. Yine böyle yağmurlu bir sonbahar günüydü; elinde eski bir bavulla aynı istasyondan ayrılırken annesinin nemli gözlerle arkasından el sallayışı dün gibi gözlerinin önüne geldi. O gün hissettiği o çaresizlik hissi yeniden boğazına düğümlendi.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi kullanılmıştır?",
+    "choices": [
+      "Bilinç akışı",
+      "İç monolog",
+      "Geriye dönüş",
+      "Özetleme"
+    ],
+    "correct": 2,
+    "explanation": "Anlatıcının şimdiki zamandan koparak karakterin geçmişine (on beş yıl öncesine) dönmesi ve o anı canlandırması geriye dönüş tekniğidir.",
+    "hint": "pucu: İpucu: Karakterin şimdiki andan geçmişteki bir anıya veya zamana dönmesine dayanan tekniği düşününüz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S09",
+    "prompt": "Kalktı göç eyledi Avşar elleri,\nAğır ağır giden eller bizimdir.\nArap atlar yakın eder ırağı,\nYüce dağdan aşan yollar bizimdir.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "11'li hece ölçüsüyle yazılmıştır.",
+      "Nazım birimi dörtlüktür.",
+      "Konusuna göre lirik-epik nitelik taşır.",
+      "Dizelerde tam kafiye kullanılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "Dörtlükte 2. ve 4. dizelerdeki \"el-ler bizimdir\" ve \"yol-lar bizimdir\" sözcüklerinde \"-ler bizimdir\" redif, kökteki \"-l\" sesleri ise yarım kafiyedir; tam kafiye bulunmamaktadır.",
+    "hint": "pucu: İpucu: Dörtlüğün 2. ve 4. dizelerindeki kafiyeli sözcüklerin köklerindeki ses benzerliği sayısını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S10",
+    "prompt": "I. Edebiyatımızda Batılı anlamda ilk hikâye örnekleri Tanzimat Dönemi'nde verilmiştir.\nII. Durum hikâyesinde serim, düğüm ve çözüm planına sıkı sıkıya bağlı kalınarak merak unsuru ön planda tutulur.\nIII. Millî Edebiyat Dönemi'nde Ömer Seyfettin, dilde sadeleşme hareketine öncülük ederek hikâyeciliğin gelişmesinde büyük rol oynamıştır.\n\nNumaralanmış bu yargılardan hangileri DOĞRUDUR?",
+    "choices": [
+      "Yalnız I",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correct": 1,
+    "explanation": "I ve III. yargılar doğrudur. II. yargı yanlıştır çünkü serim-düğüm-çözüm ve merak ögesi durum (Çehov tarzı) hikâyesinde değil, olay (Maupassant tarzı) hikâyesinde ön plandadır.",
+    "hint": "pucu: İpucu: Merak ögesinin ve serim-düğüm-çözüm planının hangi hikâye türüne özgü olduğunu anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S11",
+    "prompt": "Sabahın erken saatlerinde Safranbolu sokaklarına adım attığınızda ahşap evlerin cumbaları sizi karşılar. Arnavutkaldırımı dar sokaklarda ilerlerken yüzyıllık konakların pencerelerinden sarkan sardunyalar kente ayrı bir sıcaklık katar. Bakırcılar Çarşısı'ndan yükselen çekiç sesleri, sizi zamanda bir yolculuğa çıkarır âdeta. Yerel lezzetleri tatmak için girdiğiniz küçük dükkânda ikram edilen bağlar gazozu ve safranlı lokum ise damağınızda unutulmaz bir tat bırakır.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Biyografi",
+      "Gezi yazısı",
+      "Otobiyografi",
+      "Hatıra (Anı)"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın gezip gördüğü bir yeri (Safranbolu) mimarisi, sokakları, havası ve yerel tatlarıyla tanıttığı bu metin tipik bir gezi yazısı örneğidir.",
+    "hint": "pucu: İpucu: Bir şehrin mekânlarının, sokaklarının ve kültürünün gezilip görülerek tanıtıldığı türü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S12",
+    "prompt": "Vapurun güvertesinde oturmuş, köpüren suları izliyordu. Rüzgâr yüzünü yalayıp geçerken burnuna çalınan ıslak yosun kokusu onu bir anda yirmi yıl öncesine, çocukluğunun geçtiği balıkçı kasabasına götürdü. Dedesiyle birlikte sabah ayazında denize açıldıkları, küçük ahşap sandalda ağları çektikleri o sisli sabahı dün gibi hatırladı. Martıların çığlıkları arasında dedesinin o bilge sesi yeniden kulaklarında yankılandı. Yanındaki yolcunun gazetesini hışırtıyla katlamasıyla daldığı o eski günlerden sıyrılarak yeniden vapurdaki yerine döndü.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi KULLANILMIŞTIR?",
+    "choices": [
+      "Geriye dönüş",
+      "Bilinç akışı",
+      "İç monolog",
+      "Özetleme"
+    ],
+    "correct": 0,
+    "explanation": "Kahramanın şimdiki zamanda bulunurken bir koku veya ses aracılığıyla geçmişteki bir anısına gitmesi ve o anı canlandırdıktan sonra tekrar şimdiki zamana dönmesi 'geriye dönüş' tekniğidir.",
+    "hint": "pucu: İpucu: Anlatıcının şimdiki zamandaki olay akışını kesip kahramanın geçmişte yaşadığı bir olaya veya zamana gitmesini sağlayan tekniğe odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S13",
+    "prompt": "I. Romanlarında yalın ve duru bir Türkçeyi benimsediğinden geniş bir okur kitlesine ulaşmayı başardı.\nII. Projeyi vaktinde tamamlayıp jüriye sunmak amacıyla gece gündüz demeden aralıksız çalıştı.\nIII. Eleştirmenin yaptığı uyarıları dikkate alırsa sonraki kitabında çok daha başarılı bir kurgu oluşturabilir.\nIV. Yağmur aniden şiddetlendiği için açık havadaki tiyatro gösterisi yarıda kesilmek zorunda kaldı.\n\nNumaralanmış cümlelerin hangilerinde \"neden-sonuç\" ilişkisi vardır?",
+    "choices": [
+      "I ve IV",
+      "I ve II",
+      "II ve III",
+      "III ve IV"
+    ],
+    "correct": 0,
+    "explanation": "I. cümlede geniş okur kitlesine ulaşmanın nedeni Türkçeyi yalın benimsemesidir. IV. cümlede gösterinin yarıda kalmasının nedeni yağmurun şiddetlenmesidir. II. cümle amaç-sonuç, III. cümle ise koşul-sonuç bildirmektedir.",
+    "hint": "pucu: İpucu: Yargının hangi gerekçeyle gerçekleştiğini bildiren (-dığı için, -den dolayı) cümleleri tespit ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S14",
+    "prompt": "Genç ressam atölyesindeki tuvallere gururla baktı ( ) eserlerini tek tek gözden geçirdi ( ) Ne kadar da büyük bir emek vardı her bir çizgide ( ) Gelecek sergi sanatseverlerin beğenisini kazanabilecek miydi ( )\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (!) (?)",
+      "(;) (,) (?) (.)",
+      "(,) (!) (.) (?)",
+      "(;) (.) (!) (...)"
+    ],
+    "correct": 0,
+    "explanation": "İlk ayraç sıralı cümleleri ayırmak için virgüldür (,). İkinci ayraç tamamlanmış cümlenin sonu olduğu için noktadır (.). Üçüncü ayraç duygu ve hayranlık belirten cümlenin sonu olduğu için ünlemdir (!). Son ayraç soru anlamı taşıdığı için soru işaretidir (?).",
+    "hint": "pucu: İpucu: Sıralı cümle ayrımı, biten cümle, hayranlık/heyecan bildiren cümle ve soru anlamı taşıyan cümleye uygun işaretleri sırayla belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S15",
+    "prompt": "Güneş, Floransa'nın tarihî Arno Nehri üzerinde batarken köprülerin kemerleri kızıla boyanıyordu. Eski kentin Arnavut kaldırımlı sokaklarında yürürken Rönesans döneminden kalma saraylar ve heykeller sizi bambaşka bir çağa davet ediyor. Çevredeki kafelerden yükselen taze kahve kokusuna meydandaki sokak müzisyenlerinin keman ezgileri karışıyor. Uffizi Meydanı'ndan geçerken asırlık taş duvarların fısıldadığı tarihe kulak kabartmamak elde değil.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Gezi yazısı",
+      "Biyografi",
+      "Anı (Hatıra)",
+      "Günlük"
+    ],
+    "correct": 0,
+    "explanation": "Metinde gezilip görülen bir yerin (Floransa) tarihî, mimari ve kültürel özellikleri anlatıcı tarafından canlı ve betimleyici bir dille aktarıldığı için bu metin bir gezi yazısıdır.",
+    "hint": "pucu: İpucu: Yazarın bir kenti bizzat gezip görerek oranın tarihini, mekânlarını ve atmosferini okura aktardığı metin türünü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S16",
+    "prompt": "• Pabucu dama atılmak\n• Ağzı kulaklarına varmak\n• Burnundan kıl aldırmamak\n• Göze batmak\n\nAşağıdaki açıklamalardan hangisi bu deyimlerden herhangi birine ait DEĞİLDİR?",
+    "choices": [
+      "Aşırı sevinmek, mutluluğu yüzünden açıkça belli olmak",
+      "Kendini çok üstün görmek, huysuz davranıp en küçük eleştiriyi kabul etmemek",
+      "Davranışları veya hâliyle çevresindekileri rahatsız etmek, dikkat çekmek",
+      "Beklenmedik bir tehlike karşısında ne yapacağını şaşırıp büyük telaşa düşmek"
+    ],
+    "correct": 3,
+    "explanation": "\"Aşırı sevinmek\" ağzı kulaklarına varmak, \"huysuz davranıp eleştiri kabul etmemek\" burnundan kıl aldırmamak, \"rahatsız edici biçimde dikkat çekmek\" göze batmak deyiminin karşılığıdır. 'Pabucu dama atılmak' ise değerini kaybetmek demektir. 'Büyük telaşa düşmek' etekleri tutuşmak deyiminin karşılığıdır ve verilenler arasında yoktur.",
+    "hint": "pucu: İpucu: Şıklarda tanımı verilen 'telaşa düşmek, paniklemek' anlamının yukarıdaki deyimlerden herhangi birini karşılayıp karşılamadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S17",
+    "prompt": "Sabahın ilk ışıklarıyla birlikte eski tahta bavulumu toparladım. Küçük kasaba istasyonuna vardığımda rayların üzerinde biriken kırağı henüz erimemişti. Cebimden buruşuk tren biletini çıkarıp saate baktım. İçimde bilinmezliğe doğru yola çıkmanın verdiği derin bir kaygı vardı; geride bıraktığım çocukluğuma son kez bakıp derin bir iç çektim.\n\nBu parçanın anlatıcısı ve bakış açısıyla ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+    "choices": [
+      "Kahraman anlatıcı - Birinci kişili bakış açısı",
+      "İlahi (hâkim) anlatıcı - Üçüncü kişili bakış açısı",
+      "Gözlemci anlatıcı - Üçüncü kişili bakış açısı",
+      "Çoğulcu anlatıcı - İkinci kişili bakış açısı"
+    ],
+    "correct": 0,
+    "explanation": "Metinde olayları yaşayan kişi kendi ağzından anlatmaktadır ('toparladım', 'baktım', 'çektim'). Olay örgüsünün içinde bizzat yer alan kahraman anlatıcı ve 1. tekil kişi anlatımı kullanılmıştır.",
+    "hint": "pucu: İpucu: Metindeki yüklemlerin hangi şahıs ekiyle çekimlendiğine (-m, -dim) ve anlatıcının olayların içinde bizzat bulunup bulunmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S18",
+    "prompt": "• İçi cız etmek\n• İçine ateş düşmek\n• İçi kan ağlamak\n• İçini dökmek\n\nAşağıdaki açıklamalardan hangisi bu deyimlerden herhangi birine ait DEĞİLDİR?",
+    "choices": [
+      "Çok büyük bir acı ve üzüntü içinde bulunmak",
+      "Dert ve sıkıntılarını birine çekinmeden anlatıp rahatlamak",
+      "Ansızın içi sızlamak, birdenbire derin bir acıma duymak",
+      "Bir duruma ya da kişiye karşı yoğun öfke ve hınç beslemek"
+    ],
+    "correct": 3,
+    "explanation": "\"İçi cız etmek\" ansızın acıma duymak, \"içine ateş düşmek\" veya \"içi kan ağlamak\" çok büyük acı içinde olmak, \"içini dökmek\" dertlerini rahatça anlatmaktır. Yoğun öfke ve hınç beslemeyi karşılayan bir deyim verilmemiştir.",
+    "hint": "pucu: İpucu: Verilen deyimlerin hepsi üzüntü, acıma ve dertleşme duygularıyla ilgilidir."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S19",
+    "prompt": "Bir köy okulunun bahçesine fidan diken dört köylüye ne yaptıkları sorulur. Birinci köylü, \"Toprağı kazıp fidanı çukura yerleştiriyorum.\" der. İkinci köylü, \"Yıllar sonra çocukların gölgesinde dinleneceği bir koruluk kuruyorum.\" cevabını verir. Üçüncü köylü, \"Muhtarın verdiği görevi yerine getiriyorum.\" derken dördüncü köylü, \"Köklerin hava almaması için toprağı hangi kıvamda sıkıştırmamız gerektiğini deniyorum.\" diye konuşur.\n\nBu parçadaki köylülerle ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Birinci köylü, yaptığı işi yalnızca fiziksel boyutuyla tanımlamıştır.",
+      "İkinci köylü, yaptığı işin gelecekteki faydasının bilincindedir.",
+      "Üçüncü köylü, işi kendi iradesinden ziyade bir görev sorumluluğuyla yapmaktadır.",
+      "Dördüncü köylü, doğaya duyduğu sevgiyi her şeyin üstünde tutmaktadır."
+    ],
+    "correct": 3,
+    "explanation": "Dördüncü köylü işin doğa sevgisinden değil, işin yapılış yöntemi ve tekniğinden (toprağın sıkıştırılma kıvamı) bahsetmektedir.",
+    "hint": "pucu: İpucu: Dördüncü köylünün cümlesinde duygulardan mı yoksa işin yapılış tarzından mı bahsedildiğine odaklanın."
+  },
+  {
+    "id": "EDEBIYAT2-T14-S20",
+    "prompt": "14 Mart 1923’de İzmir’de toplanan İktisat Kongresi, ülkenin ekonomik bağımsızlığı için çok önemli adımların atıldığı bir dönüm noktasıdır. Kongrede alınan kararlar yalnızca sanayiyi değil, tarım ve ticareti de derinden etkilemiştir.\n\nBu parçadaki yazım yanlışını düzeltmek için aşağıdaki değişikliklerden hangisi yapılmalıdır?",
+    "choices": [
+      "\"1923’de\" ifadesi \"1923’te\" şeklinde yazılmalıdır.",
+      "\"İzmir’de\" sözcüğü kesme işareti olmadan yazılmalıdır.",
+      "\"İktisat Kongresi\" ifadesinin ilk harfleri küçük yazılmalıdır.",
+      "\"ticareti de\" ifadesindeki \"de\" bitişik yazılmalıdır."
+    ],
+    "correct": 0,
+    "explanation": "\"1923\" sayısı sert ünsüzle (ç) bittiği için gelen bulunma durumu eki ünsüz benzeşmesine uğrayarak \"1923'te\" şeklinde yazılmalıdır.",
+    "hint": "pucu: İpucu: Sert ünsüzle biten kelime ve sayılara gelen eklerin uğradığı ses olayını göz önünde bulundurun."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S01",
+    "prompt": "Eski konağın taşlığında durup etrafına hayretle baktı ( ) Duvarlardaki solmuş resimler ( ) tırabzanları aşınmış ahşap merdiven ( ) odaya açılan kilitli kapılar ( ) Bütün bu sessizlik, geçmiş zamanın izlerini taşıyordu.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?",
+    "choices": [
+      "(.) (,) (,) (...)",
+      "(:) (,) (,) (.)",
+      "(.) (;) (,) (...)",
+      "(:) (;) (,) (.)"
+    ],
+    "correct": 0,
+    "explanation": "İlk cümle tamamlandığı için nokta (.), devamında eş görevli ögeler arasında virgül (,) ve yüklemi bulunmayan eksiltili cümlenin sonuna üç nokta (...) konmalıdır.",
+    "hint": "pucu: İpucu: İlk cümlenin tamamlanmış bir yargı olduğuna ve sonraki sayılan ögelerin bir yükleme bağlanıp bağlanmadığına bakın."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S02",
+    "prompt": "Vapur Boğaz’ın serin sularında ağır ağır ilerlerken martıların çığlıkları duyuluyordu. Ahmet Bey çayından bir yudum aldı. Gözleri birden güvertedeki yaşlı adama takıldı. Kırk yıl öncesine, üniversite yıllarına gidiverdi bir anda. Yine böyle rüzgârlı bir sonbahar günüydü. Fakültenin amfisinde sınav sonuçlarını beklerken yaşadığı o tatlı heyecanı, cebindeki son parayla aldıkları simidi arkadaşıyla bölüşünü hatırladı. Yüzüne hüzünlü ama sıcak bir tebessüm yayıldı. Çay bardağının tabağa çarparken çıkardığı sesle irkilip Boğaz’ın mavi sularına geri döndü.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi kullanılmıştır?",
+    "choices": [
+      "Geriye dönüş",
+      "İç monolog",
+      "Bilinç akışı",
+      "Pastiş"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcı, karakterin şimdiki zamanından kopup kırk yıl önceki üniversite hatıralarına geçmiş, ardından tekrar şimdiki zamana dönmüştür. Bu teknik 'geriye dönüş' (flashback) tekniğidir.",
+    "hint": "pucu: İpucu: Karakterin anlık bir çağrışımla geçmişte yaşadığı bir güne gidip o anları hatırlamasına odaklanın."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S03",
+    "prompt": "I. Edebiyatımızda Batılı tarzda ilk hikâye örnekleri Tanzimat Dönemi'nde verilmeye başlanmıştır.\nII. Millî Edebiyat Dönemi'nde dilde sadeleşme savunulmuş, hikâyelerde Anadolu insanının yaşamı işlenmiştir.\nIII. Türk edebiyatında hikâye türünün ilk örneği Divan edebiyatındaki mesneviler kabul edildiğinden Tanzimat'ta bu türe hiç yer verilmemiştir.\n\nTürk edebiyatında hikâye türünün gelişimiyle ilgili numaralanmış bu yargılar Doğru (D) - Yanlış (Y) olarak değerlendirildiğinde doğru sıralama aşağıdakilerden hangisidir?",
+    "choices": [
+      "D - D - Y",
+      "Y - D - D",
+      "D - Y - D",
+      "Y - Y - D"
+    ],
+    "correct": 0,
+    "explanation": "Tanzimat'ta Batılı hikâye örnekleri verilmiştir (Letaif-i Rivayat vb.), bu nedenle I doğrudur. Millî Edebiyat'ta sade dil ve Anadolu konusu işlenmiştir, bu nedenle II doğrudur. Tanzimat'ta hikâye türüne yer verilmediği iddiası yanlıştır (III yanlıştır). Sıralama D - D - Y olur.",
+    "hint": "pucu: İpucu: Tanzimat yazarlarının Batılı anlamda ilk hikâye kitaplarını yazıp yazmadığını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S04",
+    "prompt": "Pencerenin kenarındaki tahta iskemleye oturdum. Yağmur damlaları camı döverken eski günlerin yorgunluğu üzerime çöktü. Duvardaki saatin tıkırtısı bile odanın sessizliğini dağıtmaya yetmiyordu. Çantamdan defterimi çıkardım, içimi dökmek için yazmaktan başka bir çarem kalmamıştı.\n\nAşağıdaki metinlerin hangisi bu parçadakiyle AYNI bakış açısıyla yazılmıştır?",
+    "choices": [
+      "Güneş tepeye vardığında sırtındaki ağır yükle patika yola yöneldi, akşam olmadan köye yetişmek istiyordu.",
+      "Sabahın erken vaktinde limana indim; balıkçıların ağları toplayışını seyrederken çocukluğumu düşündüm.",
+      "Otobüs terminaline adım attığında valizini sıkıca kavradı; içinde tarif edemediği derin bir kuşku vardı.",
+      "Dar sokaktan hızla geçti, köşeyi dönünce karşısına çıkacak olan eski konağın kapısını çalmaya karar verdi."
+    ],
+    "correct": 1,
+    "explanation": "Soru kökündeki metin kahraman anlatıcının birinci tekil kişi (\"oturdum, çöktü, çıkardım, kalmamıştı\") bakış açısıyla yazılmıştır. Seçeneklerden sadece ikincisinde (\"indim, düşündüm\") kahraman anlatıcı (birinci kişi) bakış açısı vardır.",
+    "hint": "pucu: İpucu: Olayları yaşayan kişinin kendi ağzından (ben/biz) anlatıp anlatmadığına dikkat edin."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S05",
+    "prompt": "Kapadokya’ya sabahın erken saatlerinde ulaştığınızda sislerin arasından yükselen peri bacaları sizi masalsı bir dünyaya davet eder. Vadileri adımlarken binlerce yıllık kaya oyma kiliselerin duvar resimleriyle karşılaşırsınız. Gökyüzüne baktığınızda rengârenk sıcak hava balonlarının oluşturduğu görsel şölen nefesinizi keser. Güvercinlik Vadisi boyunca yürümek, bölgenin tarihini ve coğrafi dokusunu solumak insana hem derin bir huzur hem de unutulmaz anlar yaşatır.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Gezi yazısı",
+      "Biyografi",
+      "Günlük",
+      "Anı (Hatıra)"
+    ],
+    "correct": 0,
+    "explanation": "Gezilip görülen bir yerin (Kapadokya) doğal güzelliklerini, tarihi ve coğrafi özelliklerini okuyucuya tanıtmak amacıyla yazılan bu metin tipik bir gezi yazısıdır.",
+    "hint": "pucu: İpucu: Bir yörenin coğrafi ve kültürel mekânlarını tanıtıcı bir anlatımla aktaran türe yönelin."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S06",
+    "prompt": "Gelişen teknolojiyle birlikte hayatımıza giren akıllı telefonlar ve tabletler, özellikle uyku öncesinde yoğun şekilde kullanıldığında ciddi biyolojik problemlere yol açmaktadır. Ekranlardan yayılan mavi ışık, vücudun uyku hormonu olan melatonin salgılamasını baskılamakta; bu da uykuya dalış süresini uzatmaktadır. Yetersiz ve kalitesiz uyku çeken bireylerde ertesi gün odaklanma güçlüğü, dikkat dağınıklığı ve tahammülsüzlük gibi sorunlar baş göstermektedir. Uzmanlar, zihinsel dinlenmenin tam olarak gerçekleşebilmesi için yatmadan en az bir saat önce dijital ekranlarla ilişkinin kesilmesini önermektedir.\n\nBu parçaya getirilebilecek en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teknolojinin Günlük Yaşama Faydaları",
+      "Mavi Işığın ve Ekranların Uykuya Olumsuz Etkisi",
+      "Zihinsel Gelişimi Destekleyen Alışkanlıklar",
+      "Akıllı Cihazların İletişimdeki Önemi"
+    ],
+    "correct": 1,
+    "explanation": "Metinde akıllı cihazların yaydığı mavi ışığın uyku düzenini bozması ve bunun doğurduğu zihinsel/fiziksel aksaklıklar anlatılmaktadır. Bu doğrultuda en kapsamlı başlık 'Mavi Işığın ve Ekranların Uykuya Olumsuz Etkisi'dir.",
+    "hint": "pucu: İpucu: Metnin genelinde ekran ışığının melatonin hormonu ve uyku kalitesi üzerindeki zararlarına odaklanılmıştır."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S07",
+    "prompt": "• Baş kaldırmak\n• Baş tacı etmek\n• Başına çorap örmek\n• Başının etini yemek\n\nAşağıdaki açıklamalardan hangisi bu deyimlerden herhangi birine ait DEĞİLDİR?",
+    "choices": [
+      "Bir kimseye veya buyruğa karşı gelerek isyan etmek",
+      "Bir kimseyi sürekli konuşup söylenerek bezdirmek",
+      "Birine sezdirmeden, arkasından gizlice tuzak hazırlamak",
+      "Bir tehlike karşısında ne yapacağını bilemeyip şaşırmak"
+    ],
+    "correct": 3,
+    "explanation": "'Baş kaldırmak' isyan etmek; 'baş tacı etmek' çok değer vermek; 'başına çorap örmek' gizlice tuzak hazırlamak; 'başının etini yemek' sürekli söylenerek bezdirmektir. 'Bir tehlike karşısında ne yapacağını bilemeyip şaşırmak' (başını kaybetmek / eli ayağı dolaşmak) bu deyimlerin açıklaması değildir.",
+    "hint": "pucu: İpucu: Verilen deyimlerin anlamlarını eşleştirdiğinizde açıkta kalan çaresizlik/şaşkınlık bildiren ifadeye dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S08",
+    "prompt": "Fabrikanın akşam paydosu düdüğü acı bir çığlıkla öttü. Tezgâhın başındaki usta elindeki eğeyi usulca bıraktı, alnındaki teri sildi. Bir anda gözünün önünde yirmi yıl öncesi canlandı. Henüz on iki yaşında bir çocukken babasının elinden tutup kasabadaki bu atölyeye ilk adım attığı o yağmurlu sabahı hatırladı. Babası ustasına dönüp 'Eti senin, kemiği benim.' demişti. O gün duyduğu heyecan ve ürperti yeniden tüm bedenini sardı.\n\nBu parçada öne çıkan anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilinç akışı",
+      "Geriye dönüş",
+      "İç monolog",
+      "Özetleme"
+    ],
+    "correct": 1,
+    "explanation": "Parçada karakterin şimdiki zamandan sıyrılarak geçmişteki bir anıya (yirmi yıl önceki çocukluk gününe) dönmesi ve o olayı zihninde yeniden yaşaması 'geriye dönüş' tekniğiyle sağlanmıştır.",
+    "hint": "pucu: İpucu: Olayın akışı kesilerek karakterin geçmişte yaşadığı bir güne gidilmesine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S09",
+    "prompt": "Eski konağın bahçe kapısını yavaşça itti ( ) Nemli taşların üzerinde bir süre yürüdükten sonra durdu ( ) Karşısında boylu boyunca uzanan bu yapı gerçekten dedesinin evi miydi ( ) Doğrusu, hafızasında kalan görüntülerle burası pek örtüşmüyordu ( )\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(.) (.) (?) (.)",
+      "(,) (;) (!) (.)",
+      "(.) (,) (?) (...)",
+      "(;) (.) (!) (?)"
+    ],
+    "correct": 0,
+    "explanation": "Birinci ve ikinci cümlenin sonuna yargı tamamlandığı ve büyük harfle başlandığı için nokta (.) getirilir. Üçüncü cümle soru anlamı taşıdığından soru işareti (?), son cümle ise tamamlanmış bir yargı bildirdiğinden nokta (.) alır.",
+    "hint": "pucu: İpucu: Cümlelerin soru anlamı taşıyıp taşımadığına ve sonrasında gelen kelimelerin büyük harfle başlayıp başlamadığına bakınız."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S10",
+    "prompt": "1940 yılında Eskişehir'in Çifteler köyünde dünyaya geldim. Çocukluğum bozkırın ortasında, toprağın ve sarı ekinlerin kokusu arasında geçti. İlköğrenimimi köyümde tamamladıktan sonra eğitimime devam etmek için yatılı okula kaydoldum. Edebiyata ve özellikle halk hikâyelerine olan ilgim de bu yatılı okul yıllarında kütüphanedeki kitaplarla başladı.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Biyografi",
+      "Gezi yazısı",
+      "Otobiyografi",
+      "Deneme"
+    ],
+    "correct": 2,
+    "explanation": "Yazar kendi hayatını, çocukluğunu ve eğitim sürecini birinci kişi ('dünyaya geldim', 'tamamladım') ağzıyla anlattığı için bu metin bir otobiyografidir.",
+    "hint": "pucu: İpucu: Anlatıcının kendi yaşam öyküsünü bizzat birinci kişi ağzından aktardığı türe dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S11",
+    "prompt": "I. Şiirlerinde halkın kullandığı sade dili benimsediğinden geniş kitlelerce sevilerek okundu.\nII. Akşam saatlerinde başlayan şiddetli tipi yüzünden köy yolları ulaşıma kapandı.\nIII. Romanındaki karakterleri gerçekçi kılmak amacıyla aylarca kasaba kahvelerinde gözlem yaptı.\n\nNumaralanmış cümlelerin bildirdiği anlam ilişkileri aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "choices": [
+      "Koşul-sonuç / Amaç-sonuç / Neden-sonuç",
+      "Neden-sonuç / Neden-sonuç / Amaç-sonuç",
+      "Amaç-sonuç / Koşul-sonuç / Neden-sonuç",
+      "Neden-sonuç / Koşul-sonuç / Amaç-sonuç"
+    ],
+    "correct": 1,
+    "explanation": "I. cümlede geniş kitlelerce sevilmenin gerekçesi belirtilmiştir (Neden-sonuç). II. cümlede yolların kapanması tipiye bağlanmıştır (Neden-sonuç). III. cümlede ise gözlem yapmanın gayesi 'karakterleri gerçekçi kılmak amacıyla' ifadesiyle verilmiştir (Amaç-sonuç).",
+    "hint": "pucu: İpucu: Eylemin hangi gerekçeyle yapıldığını (neden) ve hangi gaye doğrultusunda hedeflendiğini (amaç) ayırt ediniz."
   }
 ]
