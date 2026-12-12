@@ -1,8 +1,10 @@
+import io
 import json
 import os
 import random
 import re
 import time
+import unicodedata
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -65,8 +67,35 @@ class DenetimPaketi(BaseModel):
     sonuclar: List[DenetimSonucu]
 
 
-def tr_upper(text: str) -> str:
-    return text.replace("i", "").replace("ı", "I").upper()
+def baslik_anahtari(text: str) -> str:
+    text = unicodedata.normalize("NFKD", text.replace("ı", "i").casefold())
+    text = "".join(char for char in text if not unicodedata.combining(char))
+    return " ".join(re.findall(r"[a-z0-9]+", text))
+
+
+def ders_basliklari(sources):
+    headings = {}
+    for course in sources:
+        for label in [course["name"], *course.get("aliases", [])]:
+            normalized = baslik_anahtari(label)
+            if normalized in headings and headings[normalized] != course["key"]:
+                raise ValueError(f"Birden fazla derse ait baslik: {label}")
+            headings[normalized] = course["key"]
+    return headings
+
+
+def kitapcik_bolumleri(text, headings, course_key):
+    lines = text.splitlines()
+    start = None
+    for i, line in enumerate(lines):
+        heading = baslik_anahtari(line)
+        owner = headings.get(heading)
+        if owner or heading in {"cevap anahtari", "test bitti", "test bitmistir", "pdf page unreadable"}:
+            if start is not None:
+                body = "\n".join(lines[start:i]).strip()
+                if heading != "pdf page unreadable" and len(re.findall(r"(?m)^\s*1[.)]\s", body)) == 1 and re.search(r"(?m)^\s*[a-dA-D][.)]\s", body):
+                    yield body
+            start = i + 1 if owner == course_key else None
 
 
 def get_api_keys() -> List[str]:
@@ -188,49 +217,30 @@ def meb_pdf_linklerini_topla() -> List[str]:
     return sonuc
 
 
-def cikmis_soru_metni_ayikla(ders: dict, pdf_urls: List[str]) -> str:
-    if not pdf_urls:
-        return ""
-    aranacaklar = [tr_upper(ders["name"])] + [tr_upper(a) for a in ders.get("aliases", [])]
-    toplanan_parcalar = []
-
+def cikmis_soru_metni_ayikla(ders, pdf_urls, headings):
+    sections = []
     for url in pdf_urls[:5]:
-        if len(toplanan_parcalar) >= 2:
-            break
-        tmp_path = f"/tmp/aol_exam_{random.randint(1000, 9999)}.pdf"
         try:
-            r = requests.get(url, headers=BROWSER_HEADERS, verify=False, timeout=25)
-            if r.status_code != 200 or len(r.content) < 5000:
+            response = requests.get(url, headers=BROWSER_HEADERS, verify=False, timeout=25)
+            if response.status_code != 200 or len(response.content) < 5000:
                 continue
-            with open(tmp_path, "wb") as f:
-                f.write(r.content)
-
-            reader = PdfReader(tmp_path)
-            sayfalar = [page.extract_text() or "" for page in reader.pages]
-            tum_metin = "\n".join(sayfalar)
-            tum_metin_buyuk = tr_upper(tum_metin)
-
-            bulunan_konum = -1
-            for etiket in aranacaklar:
-                idx = tum_metin_buyuk.find(etiket, 2000)
-                if idx != -1:
-                    bulunan_konum = idx
+            reader = PdfReader(io.BytesIO(response.content))
+            pages = []
+            for page in reader.pages:
+                try:
+                    pages.append(page.extract_text() or "PDF PAGE UNREADABLE")
+                except Exception as error:
+                    print(f"PDF sayfasi atlandi: {error}")
+                    pages.append("PDF PAGE UNREADABLE")
+            matches = list(kitapcik_bolumleri("\n".join(pages), headings, ders["key"]))
+            if matches:
+                sections.append(matches[0])
+                print(f"Ders bolumu ayiklandi: {ders['key']} / {url.split('/')[-1]}")
+                if len(sections) == 2:
                     break
-
-            if bulunan_konum != -1:
-                ders_sorulari = tum_metin[bulunan_konum : bulunan_konum + 11000]
-                cevap_anahtari = tum_metin[-4500:]
-                toplanan_parcalar.append(
-                    f"--- SINAV KTAPÇII BÖLÜMÜ ---\n{ders_sorulari}\n--- CEVAP ANAHTARI ---\n{cevap_anahtari}"
-                )
-                print(f"PDF içinden '{ders['name']}' soruları ayıklandı: {url.split('/')[-1]}")
-        except Exception as e:
-            print(f"PDF işleme atlandı: {e}")
-        finally:
-            if os.path.exists(tmp_path):
-                os.remove(tmp_path)
-
-    return "\n\n".join(toplanan_parcalar)[:22000]
+        except Exception as error:
+            print(f"PDF isleme atlandi: {error}")
+    return "\n\n".join(sections)[:22000]
 
 
 def sik_temizle(s: str) -> str:
@@ -317,7 +327,7 @@ def grubu_denetle(api, grup, prompt):
 def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: List[str], adet: int = 12) -> List[SoruAdayi]:
     yasakli_ornekler = "\n".join([f"- {p[:120]}" for p in son_sorular[-15:]]) or "Yok"
     kaynak_blogu = (
-        f"MEB AÖL ÇIKMIŞ SINAV SORULARI VE CEVAP ANAHTARI (BU KAZANIMLARIN KZ/TÜREV SORULARINI ÜRET):\n{kaynak_metin}\n"
+        f"MEB AÖL ÇIKMIŞ SINAV SORULARI (BU KAZANIMLARIN KZ/TÜREV SORULARINI ÜRET):\n{kaynak_metin}\n"
         if kaynak_metin
         else f"KAYNAK: MEB Açık Öğretim Lisesi '{ders['name']}' güncel müfredat kazanımları ve çıkmış sınav kalıpları.\n"
     )
@@ -401,7 +411,7 @@ def write_source_cache(path, data):
     temp.replace(path)
 
 
-def kaynak_metni_hazirla(ders):
+def kaynak_metni_hazirla(ders, headings):
     now = time.time()
     links_path = SOURCE_CACHE_DIR / "links.json"
     course_path = SOURCE_CACHE_DIR / f"{ders['key']}.json"
@@ -421,7 +431,7 @@ def kaynak_metni_hazirla(ders):
         print("Ders kaynak metni onbellekten kullanildi.")
         return course["text"]
     started = time.monotonic()
-    text = cikmis_soru_metni_ayikla(ders, urls)
+    text = cikmis_soru_metni_ayikla(ders, urls, headings)
     print(f"MEB PDF metin ayiklama: {time.monotonic() - started:.1f} saniye")
     if text.strip():
         write_source_cache(course_path, {"urls": urls, "text": text})
@@ -455,7 +465,7 @@ def main():
         return
 
     print(f"Aktif ders: {aktif_ders['name']} ({len(mevcut_sorular)}/{aktif_ders['target_count']})")
-    kaynak_metin = kaynak_metni_hazirla(aktif_ders)
+    kaynak_metin = kaynak_metni_hazirla(aktif_ders, ders_basliklari(sources))
 
     eklenen = 0
     deneme_turu = 0

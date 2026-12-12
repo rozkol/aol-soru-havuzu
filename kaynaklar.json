@@ -12,8 +12,8 @@
   { "key": "TARIH2", "name": "Tarih 2", "aliases": ["TARH 2", "TARH - 2"], "target_count": 300 },
   { "key": "TARIH3", "name": "Tarih 3", "aliases": ["TARH 3", "TARH - 3"], "target_count": 300 },
   { "key": "TARIH4", "name": "Tarih 4", "aliases": ["TARH 4", "TARH - 4"], "target_count": 300 },
-  { "key": "INKILAP1", "name": "T.C. nkılap Tarihi ve Atatürkçülük 1", "aliases": ["NKILAP TARH VE ATATÜRKÇÜLÜK 1", "NKILAP TARH 1"], "target_count": 300 },
-  { "key": "INKILAP2", "name": "T.C. nkılap Tarihi ve Atatürkçülük 2", "aliases": ["NKILAP TARH VE ATATÜRKÇÜLÜK 2", "NKILAP TARH 2"], "target_count": 300 },
+  { "key": "INKILAP1", "name": "T.C. İnkılap Tarihi ve Atatürkçülük 1", "aliases": ["NKILAP TARH VE ATATÜRKÇÜLÜK 1", "NKILAP TARH 1"], "target_count": 300 },
+  { "key": "INKILAP2", "name": "T.C. İnkılap Tarihi ve Atatürkçülük 2", "aliases": ["NKILAP TARH VE ATATÜRKÇÜLÜK 2", "NKILAP TARH 2"], "target_count": 300 },
 
   { "key": "COGRAFYA1", "name": "Coğrafya 1", "aliases": ["CORAFYA 1", "CORAFYA - 1"], "target_count": 300 },
   { "key": "COGRAFYA2", "name": "Coğrafya 2", "aliases": ["CORAFYA 2", "CORAFYA - 2"], "target_count": 300 },
@@ -34,14 +34,14 @@
   { "key": "FELSEFE3", "name": "Felsefe 3", "aliases": ["FELSEFE 3", "FELSEFE - 3"], "target_count": 300 },
   { "key": "FELSEFE4", "name": "Felsefe 4", "aliases": ["FELSEFE 4", "FELSEFE - 4"], "target_count": 300 },
 
-  { "key": "INGILIZCE1", "name": "ngilizce 1", "aliases": ["NGLZCE 1", "YABANCI DL 1"], "target_count": 300 },
-  { "key": "INGILIZCE2", "name": "ngilizce 2", "aliases": ["NGLZCE 2", "YABANCI DL 2"], "target_count": 300 },
-  { "key": "INGILIZCE3", "name": "ngilizce 3", "aliases": ["NGLZCE 3", "YABANCI DL 3"], "target_count": 300 },
-  { "key": "INGILIZCE4", "name": "ngilizce 4", "aliases": ["NGLZCE 4", "YABANCI DL 4"], "target_count": 300 },
-  { "key": "INGILIZCE5", "name": "ngilizce 5", "aliases": ["NGLZCE 5", "YABANCI DL 5"], "target_count": 300 },
-  { "key": "INGILIZCE6", "name": "ngilizce 6", "aliases": ["NGLZCE 6", "YABANCI DL 6"], "target_count": 300 },
-  { "key": "INGILIZCE7", "name": "ngilizce 7", "aliases": ["NGLZCE 7", "YABANCI DL 7"], "target_count": 300 },
-  { "key": "INGILIZCE8", "name": "ngilizce 8", "aliases": ["NGLZCE 8", "YABANCI DL 8"], "target_count": 300 },
+  { "key": "INGILIZCE1", "name": "İngilizce 1", "aliases": ["NGLZCE 1", "YABANCI DL 1"], "target_count": 300 },
+  { "key": "INGILIZCE2", "name": "İngilizce 2", "aliases": ["NGLZCE 2", "YABANCI DL 2"], "target_count": 300 },
+  { "key": "INGILIZCE3", "name": "İngilizce 3", "aliases": ["NGLZCE 3", "YABANCI DL 3"], "target_count": 300 },
+  { "key": "INGILIZCE4", "name": "İngilizce 4", "aliases": ["NGLZCE 4", "YABANCI DL 4"], "target_count": 300 },
+  { "key": "INGILIZCE5", "name": "İngilizce 5", "aliases": ["NGLZCE 5", "YABANCI DL 5"], "target_count": 300 },
+  { "key": "INGILIZCE6", "name": "İngilizce 6", "aliases": ["NGLZCE 6", "YABANCI DL 6"], "target_count": 300 },
+  { "key": "INGILIZCE7", "name": "İngilizce 7", "aliases": ["NGLZCE 7", "YABANCI DL 7"], "target_count": 300 },
+  { "key": "INGILIZCE8", "name": "İngilizce 8", "aliases": ["NGLZCE 8", "YABANCI DL 8"], "target_count": 300 },
 
   { "key": "MATEMATIK1", "name": "Matematik 1", "aliases": ["MATEMATK 1", "MATEMATK - 1"], "target_count": 300 },
   { "key": "MATEMATIK2", "name": "Matematik 2", "aliases": ["MATEMATK 2", "MATEMATK - 2"], "target_count": 300 },
@@ -71,7 +71,7 @@
   { "key": "SOSYOLOJI2", "name": "Sosyoloji 2", "aliases": ["SOSYOLOJ 2", "SEÇMEL SOSYOLOJ 2"], "target_count": 200 },
   { "key": "MANTIK1", "name": "Mantık 1", "aliases": ["MANTIK 1", "SEÇMEL MANTIK 1"], "target_count": 200 },
   { "key": "MANTIK2", "name": "Mantık 2", "aliases": ["MANTIK 2", "SEÇMEL MANTIK 2"], "target_count": 200 },
-  { "key": "DEMOKRASI1", "name": "Demokrasi ve nsan Hakları 1", "aliases": ["DEMOKRAS VE NSAN HAKLARI 1"], "target_count": 200 },
+  { "key": "DEMOKRASI1", "name": "Demokrasi ve İnsan Hakları 1", "aliases": ["DEMOKRAS VE NSAN HAKLARI 1"], "target_count": 200 },
   { "key": "EKONOMI1", "name": "Ekonomi 1", "aliases": ["EKONOM 1", "SEÇMEL EKONOM 1"], "target_count": 200 },
   { "key": "GIRISIMCILIK1", "name": "Girişimcilik 1", "aliases": ["GRŞMCLK 1", "SEÇMEL GRŞMCLK 1"], "target_count": 200 }
 ]
