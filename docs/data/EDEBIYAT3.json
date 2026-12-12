@@ -2949,5 +2949,70 @@
     "correct": 2,
     "explanation": "Önemsememek 'kulak ardı etmek', gizlice dinlemek 'kulak kabartmak', dikkatle dinlemek ise 'can kulağıyla dinlemek' ile karşılanır. 'Kulak misafiri olmak' ise yanında konuşulanları istemeden duymaktır, parçada tanımı verilmemiştir.",
     "hint": "pucu: İpucu: İstemsizce, rastlantı sonucu duymak anlamına gelen deyimi seçenekler arasından ayırt ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S08",
+    "prompt": "Ebru, kitreyle yoğunlaştırılmış suyun üzerine boyaların serpilmesi ve bu desenlerin kâğıda aktarılmasıyla yapılan geleneksel bir Türk sanatıdır. Bu sanatta kullanılan fırçalar genellikle at kılından ve gül dalından yapılır. Sanatçı, teknenin başına geçtiğinde suyun üzerindeki her damlanın oluşturduğu desene tam olarak müdahale edemez; bu nedenle ebru, sanatçının sabrını ve teslimiyetini simgeler. Her ebrudan yalnızca bir adet üretilebilir, aynı desenin tıpatıp ikincisini yapmak imkânsızdır. Bu parçada \"ebru sanatı\" ile ilgili aşağıdakilerden hangisine DEĞİNİLMEMİŞTİR?",
+    "choices": [
+      "Yapımında yararlanılan özel malzemelere",
+      "Hangi yüzyılda ve nerede doğduğuna",
+      "Her eserin benzersiz ve tek olduğuna",
+      "Sanatçıya kazandırdığı manevi duygulara"
+    ],
+    "correct": 1,
+    "explanation": "Parçada ebrunun yapılış şekline, kullanılan malzemelere, biricikliğine ve simgelediği sabır gibi duygulara yer verilmiş fakat hangi yüzyılda ve nerede ortaya çıktığına değinilmemiştir.",
+    "hint": "pucu: Paragrafta tarihsel kökene ve ilk ortaya çıkış zamanına dair bir bilgi bulunup bulunmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S09",
+    "prompt": "Usta yazar ( ) genç edebiyatçıya bakıp şöyle dedi ( ) ( ) Yazmak ( ) kelimelerle sabırla inşa edilen sonsuz bir yolculuktur. Bu parçada yay ayraçla gösterilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(,) (:) (—) (,)",
+      "(;) (,) (—) (;)",
+      "(,) (;) (\") (,)",
+      "(:) (:) (—) (!)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), konuşma bildiren ifadeden sonra iki nokta (:), konuşmanın başında konuşma çizgisi (—) ve özneyi vurgulamak için virgül (,) getirilmelidir.",
+    "hint": "pucu: Alıntı konuşmanın hemen öncesinde kullanılan işaret ile konuşma çizgisinin kullanımını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S10",
+    "prompt": "Yeşil kurbağalar öter göllerde / Kırıldı kanadım kaldım çöllerde / Uçurdum kuşkumu gurbet ellerde / Bülbülün figânı bağlar içindir. Bu dörtlükle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Nazım birimi dörtlüktür.",
+      "Redif kullanılmamıştır.",
+      "11'li hece ölçüsüyle söylenmiştir.",
+      "Düz uyak düzeni (aaab) kullanılmıştır."
+    ],
+    "correct": 1,
+    "explanation": "İlk üç dizede geçen \"göl-ler-de\", \"çöl-ler-de\" ve \"el-ler-de\" sözcüklerindeki \"-ler\" çoğul eki ve \"-de\" bulunma hâli eki görevdeş olduğu için rediftir. Dolayısıyla redif kullanılmadığı yargısı yanlıştır.",
+    "hint": "pucu: Dize sonlarındaki aynı görev ve anlamdaki eklerin redif oluşturup oluşturmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S11",
+    "prompt": "Küçük kasabanın sokakları ikindi vaktinde derin bir sessizliğe bürünmüştü. Rüzgâr, kepenkleri inik dükkânların önünden geçerken yorgun bir derviş gibi inildiyordu. Taş duvarlara yaslanmış sararmış asmalar, yaklaşan kışın ayak seslerini dinlercesine titriyordu. Ahmet Efendi bastonuna dayanarak kahvehanenin kapısına doğru yavaş adımlarla ilerledi; zihninde geçmiş yılların acı tatlı anıları canlanıyordu. Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Olaylar birinci kişi ağzından anlatılmıştır.",
+      "Benzetmeye yer verilmiştir.",
+      "Kişileştirmeden yararlanılmıştır.",
+      "Karşıt anlamlı sözcükler kullanılmıştır."
+    ],
+    "correct": 0,
+    "explanation": "Parçada anlatım olayları dışarıdan gözlemleyen üçüncü kişi (o) ağzıyla yapılmıştır (\"ilerledi, bürünmüştü\"); birinci kişi anlatımı yoktur.",
+    "hint": "pucu: Anlatıcının olayları kendi başından geçmiş gibi mi yoksa bir gözlemci olarak dışarıdan mı aktardığına bakınız."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S12",
+    "prompt": "Türkçede \"göz\" sözcüğüyle kurulmuş birçok deyim bulunmaktadır. Kusurlu bir durumu görmezlikten gelmek anlamında - - - - deyimini, beklenmedik bir davranışla birinin güvenini ve sevgisini yitirmek anlamında - - - - deyimini, çok değer verilen bir şeyi aşırı korumak anlamında ise - - - - deyimini kullanırız. Aşağıdaki deyimlerden hangisi bu parçada boş bırakılan yerlerden herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "göz yummak",
+      "gözden düşmek",
+      "gözü gibi sakınmak",
+      "gözünü karartmak"
+    ],
+    "correct": 3,
+    "explanation": "Metinde sırasıyla \"göz yummak\", \"gözden düşmek\" ve \"gözü gibi sakınmak\" deyimleri tanımlanmıştır; tehlikeleri hiçe sayıp atılgan davranmak anlamına gelen \"gözünü karartmak\" deyimi dışarıda kalır.",
+    "hint": "pucu: Tehlike veya engelleri umursamadan cüretkâr davranmayı ifade eden deyimi seçenekler arasında arayınız."
   }
 ]
