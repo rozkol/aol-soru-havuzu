@@ -462,7 +462,9 @@ def kaynak_bolumlerini_hazirla(ders, headings):
         print(f"MEB kaynak taramasi: {time.monotonic() - started:.1f} saniye")
         if refreshed:
             links = {"checked_at": now, "urls": sorted(set(links.get("urls", [])) | set(refreshed))}
-            write_source_cache(links_path, links)
+        else:
+            links["checked_at"] = now - SOURCE_MAX_AGE + 20 * 60
+        write_source_cache(links_path, links)
 
     dated = [(pdf_sinav_tarihi(url), url) for url in links.get("urls", [])]
     ordered = [url for exam_date, url in sorted(dated, reverse=True) if exam_date != date.min]
@@ -503,36 +505,35 @@ def kaynak_sec(bolumler, sira):
     return "\n\n".join(bolumler[(sira + i) % len(bolumler)][:budget] for i in range(count))
 
 
+def uretilmeye_hazir_ders(sources):
+    headings = ders_basliklari(sources)
+    eksik_ders = False
+    for ders in sources:
+        path = Path(DATA_DIR) / f"{ders['key']}.json"
+        questions = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+        if len(questions) >= ders["target_count"]:
+            continue
+        eksik_ders = True
+        sections = kaynak_bolumlerini_hazirla(ders, headings)
+        if sections:
+            return ders, questions, sections
+        print(f"{ders['key']}: dogrulanmis MEB bolumu yok, sonraki ders deneniyor.")
+    print("Kaynak bulunan eksik ders yok." if eksik_ders else "Tum ders hedefleri tamamlandi.")
+    return None
+
+
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
-    api = ApiManager(get_api_keys())
 
     with open(SOURCES_PATH, "r", encoding="utf-8") as f:
         sources = json.load(f)
 
-    aktif_ders = None
-    mevcut_sorular = []
-    for s in sources:
-        yol = os.path.join(DATA_DIR, f"{s['key']}.json")
-        if os.path.exists(yol):
-            with open(yol, "r", encoding="utf-8") as f:
-                mevcut_sorular = json.load(f)
-        else:
-            mevcut_sorular = []
-
-        if len(mevcut_sorular) < s["target_count"]:
-            aktif_ders = s
-            break
-
-    if not aktif_ders:
-        print("Tüm ders hedefleri %100 tamamlandı.")
+    secim = uretilmeye_hazir_ders(sources)
+    if secim is None:
         return
-
+    aktif_ders, mevcut_sorular, kaynak_bolumleri = secim
     print(f"Aktif ders: {aktif_ders['name']} ({len(mevcut_sorular)}/{aktif_ders['target_count']})")
-    kaynak_bolumleri = kaynak_bolumlerini_hazirla(aktif_ders, ders_basliklari(sources))
-    if not kaynak_bolumleri:
-        print(f"{aktif_ders['key']} icin dogrulanmis MEB bolumu yok. Bu tur soru uretilmedi.")
-        return
+    api = ApiManager(get_api_keys())
     kaynak_baslangici = len(mevcut_sorular) // 20
 
     eklenen = 0
