@@ -2871,5 +2871,83 @@
     "correct": 0,
     "explanation": "Tekerlemelerin olduğu giriş bölümüne 'döşeme', olayların karmaşıklaştığı ve merakın arttığı bölüme 'düğüm', iyi dileklerle biten son bölüme ise 'dilek' denir.",
     "hint": "pucu: İpucu: Masal tekerlemeleriyle başlayan ilk bölümün terimsel adını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S02",
+    "prompt": "Ağacınız yapraklarla donanır\nTaşlarınız birer birer boyanır\nUykusuz gözleriniz uyanır\nBahar gelir güzelliğin yayılır\n\nBu dörtlükle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Düz uyak düzeniyle (aaab) yazılmıştır.",
+      "11'li hece ölçüsüyle kaleme alınmıştır.",
+      "\"-ır\" ekleri redif görevindedir.",
+      "Dizelerde zengin kafiye kullanılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "Kelimelerin kökü donan-, boyan- ve uyan- olup geniş zaman eki olan '-ır' rediftir. Köklerde ortak olan iki ses (-an) tam kafiye oluşturur; dolayısıyla zengin kafiye yoktur.",
+    "hint": "pucu: İpucu: Kafiyeyi oluşturan ses sayısına (tek ses mi, iki ses mi, üç veya daha fazla ses mi) dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S03",
+    "prompt": "Köyün girişindeki asırlık çınar, yorgunluğunu derenin serin sularında dindiriyor gibiydi. Güneş sıcak ışınlarını toprağın üzerine cömertçe serperken sararmış başaklar rüzgârın fısıltısıyla dalgalanıyordu. Uzaklardaki sıradağlar, gökyüzüne meydan okurcasına dimdik ve mağrur yükseliyordu.\n\nBu parçanın anlatımında aşağıdakilerden hangisine YER VERİLMEMİŞTİR?",
+    "choices": [
+      "Kişileştirmeye",
+      "Benzetmeye",
+      "Betimleyici ögelere",
+      "Tanık göstermeye"
+    ],
+    "correct": 3,
+    "explanation": "Metinde doğa unsurlarına insani özellikler verilmiş (kişileştirme), 'gibiydi' ve 'meydan okurcasına' ile benzetme yapılmış, görsel ögeler betimlenmiştir. Bir kişinin görüşünü doğrudan aktarma (tanık gösterme) yoktur.",
+    "hint": "pucu: İpucu: Bir düşünceyi kanıtlamak için tanınmış bir kişinin sözünün aktarılıp aktarılmadığını kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S04",
+    "prompt": "Genç adam ( ) elindeki eski haritayı masaya sererek ihtiyar kaptana sordu ( )\n( ) Bu adaya fırtınaya yakalanmadan ulaşmak mümkün mü ( )\n\nBu parçada yay ayraçla gösterilen yerlere gelmesi gereken noktalama işaretleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "choices": [
+      "(;) (:) (“) (!)",
+      "(,) (,) (“) (?)",
+      "(,) (:) (—) (?)",
+      "(;) (.) (—) (.)"
+    ],
+    "correct": 2,
+    "explanation": "Özneden sonra virgül (,), konuşma öncesinde iki nokta (:), konuşmanın başında uzun çizgi (—) ve soru bildiren cümlenin sonunda soru işareti (?) kullanılır.",
+    "hint": "pucu: İpucu: Konuşma cümlesinin başlamasından önce ve konuşma çizgisinden sonra cümlenin soru anlamı taşımasına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S05",
+    "prompt": "\"Zamanın ne kadar hızlı akıp gittiğini fark ettiğinizde içinizi bir telaş kaplamaz mı? Sanki dün çocuktuk da bir gecede büyüyüvermişiz gibi gelir insana. Çoğumuz geçmişe dönüp baktığımızda 'Keşke şu anı daha iyi değerlendirseydim.' deriz. Siz de bazen günlerin nasıl bittiğini anlayamadığınız hissine kapılmıyor musunuz? Bence ömür, yakalamaya çalıştıkça elimizden kayan bir avuç kum gibidir.\"\n\nBu parça aşağıdaki metin türlerinin hangisine örnektir?",
+    "choices": [
+      "Makale",
+      "Sohbet",
+      "Biyografi",
+      "Tiyatro"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi içten bir üslupla sorular sorarak kendi düşüncelerini paylaştığı bu metin türü sohbettir (söyleşidir).",
+    "hint": "pucu: İpucu: Yazarın okuyucuya doğrudan sorular yönelttiği, samimi ve senli benli bir dille yazılmış türü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S06",
+    "prompt": "\"İçin\" edatı aşağıdaki cümlelerin hangisinde \"özgü, ayrılmış\" anlamı katmıştır?",
+    "choices": [
+      "Vatanı için her türlü zorluğa göğüs germişti.",
+      "Hava aniden soğuduğu için yürüyüşümüzü yarıda kestik.",
+      "Benim için arkadaşlarımın düşünceleri her şeyden önce gelir.",
+      "Bu geniş oda konağa gelecek yabancı konuklar için hazırlandı."
+    ],
+    "correct": 3,
+    "explanation": "Son cümlede 'konuklar için' ifadesi odanın o kişilere tahsis edildiğini, onlara özgü ve ayrılmış olduğunu ifade eder.",
+    "hint": "pucu: İpucu: Cümledeki 'için' yerine 'birine tahsis edilmiş, ona özel kılınmış' anlamının gelip gelmediğine bakınız."
+  },
+  {
+    "id": "EDEBIYAT3-T12-S07",
+    "prompt": "Türkçede \"kulak\" sözcüğüyle kurulmuş birçok deyim bulunmaktadır. Yapılan uyarıları duymazdan gelmek veya önemsememek anlamında - - - - deyimini, başkalarının konuştuğunu gizlice ve belli etmeden dinlemek anlamında - - - - deyimini, bir konuşmayı büyük bir dikkat ve istekle dinlemek anlamında da - - - - deyimini kullanırız.\n\nAşağıdakilerden hangisi bu parçada boş bırakılan yerlerin herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "kulak kabartmak",
+      "kulak ardı etmek",
+      "kulak misafiri olmak",
+      "can kulağıyla dinlemek"
+    ],
+    "correct": 2,
+    "explanation": "Önemsememek 'kulak ardı etmek', gizlice dinlemek 'kulak kabartmak', dikkatle dinlemek ise 'can kulağıyla dinlemek' ile karşılanır. 'Kulak misafiri olmak' ise yanında konuşulanları istemeden duymaktır, parçada tanımı verilmemiştir.",
+    "hint": "pucu: İpucu: İstemsizce, rastlantı sonucu duymak anlamına gelen deyimi seçenekler arasından ayırt ediniz."
   }
 ]
