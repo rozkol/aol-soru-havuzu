@@ -73,13 +73,14 @@ def get_api_keys() -> List[str]:
     keys = [k.strip() for k in raw.split(",") if k.strip()]
     if not keys:
         raise RuntimeError("GEMINI_API_KEYS veya GEMINI_API_KEY ortam değişkeni tanımlı değil.")
-    return keys
+    return list(dict.fromkeys(keys))
 
 
 class ApiManager:
     def __init__(self, keys: List[str]):
         self.keys = keys
         self.key_idx = 0
+        self.ready_at = [0.0] * len(keys)
         self.rate_limited = False
         self.models = list(MODEL_CANDIDATES)
         self.model_idx = 0
@@ -89,13 +90,20 @@ class ApiManager:
     def current_model(self) -> str:
         return self.models[self.model_idx]
 
-    def rotate_key(self) -> bool:
-        if len(self.keys) <= 1:
-            return False
-        self.key_idx = (self.key_idx + 1) % len(self.keys)
-        self.client = genai.Client(api_key=self.keys[self.key_idx])
-        print(f"API anahtarı değiştirildi (index: {self.key_idx})")
-        return True
+    def select_ready_key(self) -> None:
+        count = len(self.keys)
+        order = [(self.key_idx + offset) % count for offset in range(count)]
+        now = time.monotonic()
+        ready = next((idx for idx in order if self.ready_at[idx] <= now), None)
+        if ready is None:
+            ready = min(order, key=self.ready_at.__getitem__)
+            delay = self.ready_at[ready] - now
+            print(f"Tüm Gemini anahtarları beklemede. Yeniden deneme: {delay:.1f} saniye sonra.")
+            time.sleep(delay)
+        if ready != self.key_idx:
+            self.key_idx = ready
+            self.client = genai.Client(api_key=self.keys[ready])
+            print(f"Gemini anahtarı değiştirildi (index: {ready})")
 
     def next_model(self) -> bool:
         if self.model_idx + 1 < len(self.models):
@@ -119,9 +127,10 @@ class ApiManager:
 def call_with_retry(api: ApiManager, fn):
     if api.rate_limited:
         return None
-    limit_count = 0
+    quota_hits = 0
     for attempt in range(len(api.keys) * 2 + 4):
         try:
+            api.select_ready_key()
             return fn(api.client, api.current_model)
         except Exception as e:
             err = str(e).lower()
@@ -129,15 +138,13 @@ def call_with_retry(api: ApiManager, fn):
                 if not api.next_model():
                     raise RuntimeError(f"Uygun Gemini modeli bulunamadı: {e}")
             elif "429" in err or "quota" in err or "resource_exhausted" in err:
-                limit_count += 1
-                if limit_count >= 3:
+                quota_hits += 1
+                api.ready_at[api.key_idx] = time.monotonic() + 60
+                print(f"Gemini kota/hız sınırı (index: {api.key_idx}). Anahtar 60 saniye beklemede.")
+                if quota_hits >= max(3, len(api.keys) * 2):
                     api.rate_limited = True
-                    print('Gemini kota/hız sınırı üç denemede sürdü. Onaylanan sorular kaydedilecek.')
+                    print("Gemini kota denemeleri tükendi. Onaylanan sorular kaydedilecek.")
                     return None
-                delay = 30 * limit_count
-                print(f'Gemini kota/hız sınırı. Yeniden deneme: {delay} saniye sonra.')
-                time.sleep(delay)
-                api.rotate_key()
             else:
                 print(f"API uyarısı (deneme {attempt + 1}): {e}")
                 time.sleep(5)
