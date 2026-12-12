@@ -357,9 +357,10 @@ def grubu_denetle(api, grup, prompt):
 def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: List[str], adet: int = 12) -> List[SoruAdayi]:
     yasakli_ornekler = "\n".join([f"- {p[:120]}" for p in son_sorular[-15:]]) or "Yok"
     kaynak_blogu = (
-        f"MEB AÖL ÇIKMIŞ SINAV SORULARI (BU KAZANIMLARIN KZ/TÜREV SORULARINI ÜRET):\n{kaynak_metin}\n"
-        if kaynak_metin
-        else f"KAYNAK: MEB Açık Öğretim Lisesi '{ders['name']}' güncel müfredat kazanımları ve çıkmış sınav kalıpları.\n"
+        f"HEDEF DERS: {ders['name']} (ders kodu: {ders['key']}). "
+        "Bu dersin numarasini ve kapsamını koru. Baska ders veya ders numarasindan soru uretme. "
+        "Yalnizca asagidaki dogrulanmis MEB kitapcik bolumlerinde olculen kazanımları kullan.\n"
+        f"{kaynak_metin}\n"
     )
 
     system_inst = (
@@ -453,7 +454,8 @@ def kaynak_bolumlerini_hazirla(ders, headings):
             links = {"checked_at": now, "urls": sorted(set(links.get("urls", [])) | set(refreshed))}
             write_source_cache(links_path, links)
 
-    ordered = sorted(links.get("urls", []), key=pdf_sinav_tarihi, reverse=True)
+    dated = [(pdf_sinav_tarihi(url), url) for url in links.get("urls", [])]
+    ordered = [url for exam_date, url in sorted(dated, reverse=True) if exam_date != date.min]
     selected = []
     for index, url in enumerate(ordered[:10]):
         if index == 5 and selected:
@@ -518,6 +520,9 @@ def main():
 
     print(f"Aktif ders: {aktif_ders['name']} ({len(mevcut_sorular)}/{aktif_ders['target_count']})")
     kaynak_bolumleri = kaynak_bolumlerini_hazirla(aktif_ders, ders_basliklari(sources))
+    if not kaynak_bolumleri:
+        print(f"{aktif_ders['key']} icin dogrulanmis MEB bolumu yok. Bu tur soru uretilmedi.")
+        return
     kaynak_baslangici = len(mevcut_sorular) // 20
 
     eklenen = 0
