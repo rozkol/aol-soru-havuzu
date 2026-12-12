@@ -3781,5 +3781,122 @@
     "correct": 1,
     "explanation": "I. cümlede geniş kitlelerce sevilmenin gerekçesi belirtilmiştir (Neden-sonuç). II. cümlede yolların kapanması tipiye bağlanmıştır (Neden-sonuç). III. cümlede ise gözlem yapmanın gayesi 'karakterleri gerçekçi kılmak amacıyla' ifadesiyle verilmiştir (Amaç-sonuç).",
     "hint": "pucu: İpucu: Eylemin hangi gerekçeyle yapıldığını (neden) ve hangi gaye doğrultusunda hedeflendiğini (amaç) ayırt ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S12",
+    "prompt": "• Göz yummak\n• Gözü ısırmak\n• Gözden düşmek\n• Göz kulak olmak\n\nAşağıdaki açıklamalardan hangisi bu deyimlerden herhangi birine ait DEĞİLDİR?",
+    "choices": [
+      "Birini korumak, gözetmek veya sahip çıkmak",
+      "Kusurları görmezlikten gelmek, hoşgörü göstermek",
+      "Değerini ve saygınlığını yitirmek, ilgiyi kaybetmek",
+      "Bir şeye aşırı derecede özenip gıpta etmek"
+    ],
+    "correct": 3,
+    "explanation": "\"Göz kulak olmak\" koruyup kollamak, \"göz yummak\" kusurları görmezlikten gelmek, \"gözden düşmek\" ise değerini yitirmek anlamındadır. \"Gözü ısırmak\" ise birini tanır gibi olmak demektir. Aşırı derecede özenmek veya gıpta etmek anlamına gelen bir deyim listede yer almamaktadır.",
+    "hint": "pucu: İpucu: Verilen deyimler arasında birini önceden hatırlar gibi olmak, kusurları affetmek ya da birine sahip çıkmak anlamları varken kıskanma veya imrenme anlamı taşıyan bir söz yoktur."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S13",
+    "prompt": "Bir köy çeşmesinin başında su dolduran dört köylüye ne yaptıkları sorulur. Birinci köylü, \"Evdeki testileri doldurup mutfağa su taşıyorum.\" der. İkinci köylü, \"Çeşmenin musluğundaki arızayı giderip suyun boşa akmasını engelliyorum.\" der. Üçüncü köylü, \"Kuraklıktan kuruyan bostanımı sulayıp ailemi doyuracak mahsulü yetiştiriyorum.\" der. Dördüncü köylü ise \"Bu suyun kaynağını temiz tutmazsak yarın çocuklarımız içecek temiz su bulamaz.\" yanıtını verir.\n\nBu parçadaki kişilerle ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Birinci kişi, yalnızca anlık ve gündelik bir ihtiyacını karşılamaya odaklanmıştır.",
+      "İkinci kişi, mevcut bir aksaklığı gidererek kaynak israfını önlemeye çalışmaktadır.",
+      "Üçüncü kişi, yaptığı işi doğrudan ekonomik ve ailesel faydayla ilişkilendirmiştir.",
+      "Dördüncü kişi, sadece kişisel çıkarlarını güvenceye almanın telaşı içindedir."
+    ],
+    "correct": 3,
+    "explanation": "Dördüncü köylü geleceği, toplumu ve sonraki nesilleri düşünen sorumlu bir anlayış sergilemektedir; dolayısıyla sadece kişisel çıkarlarını güvenceye almaya çalıştığı söylenemez.",
+    "hint": "pucu: İpucu: Dördüncü köylünün 'çocuklarımız' diyerek gelecek kuşakları düşünmesi bencillikle bağdaşır mı?"
+  },
+  {
+    "id": "EDEBIYAT2-T15-S14",
+    "prompt": "Cumhuriyet Dönemi Türk edebiyatında 1923'den sonra Anadolu'ya yöneliş hız kazanmış, pek çok yazar eserlerinde köy gerçekliğini başarıyla işlemiştir.\n\nBu cümledeki yazım yanlışının nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sert ünsüz benzeşmesi kuralına uyulmaması",
+      "Büyük harflerin kullanımında hata yapılması",
+      "Belgisiz sıfatın ayrı yazılması",
+      "Birleşik sözcüğün yanlış yazılması"
+    ],
+    "correct": 0,
+    "explanation": "\"1923\" sayısı sert ünsüz olan \"ç\" ile biter. Bu nedenle gelen bulunma/ayrılma hâl eki sertleşerek \"-ten\" şeklinde yazılmalıdır (1923'ten). \"1923'den\" yazımı ünsüz benzeşmesi kuralına aykırıdır.",
+    "hint": "pucu: İpucu: Sayılara getirilen eklerin okunuşundaki son sesin sert veya yumuşak olmasına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S15",
+    "prompt": "Eski konağın selamlığında toplanan misafirler merakla etrafa bakındı ( ) Duvardaki hat levhaları ( ) pirinç mangal ( ) sedirlerin üzerindeki el dokuması yastıklar ( ) Hepsi geçmiş zamanın sessiz tanıkları gibiydi.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(.) (,) (,) (?)",
+      "(:) (,) (,) (…)",
+      "(;) (,) (,) (.)",
+      "(:) (;) (,) (…)"
+    ],
+    "correct": 1,
+    "explanation": "İlk yay ayraçtan sonra örnekler sıralandığı için iki nokta (:), eş görevli sözcükler arasında virgül (,), örneklerin devam edebileceğini göstermek için cümlenin sonunda üç nokta (…) kullanılmalıdır.",
+    "hint": "pucu: İpucu: Kendisinden sonra örnekler sayılan bir ifadeden sonra hangi işaret konur ve eksiltili kalan cümlenin sonuna ne gelir?"
+  },
+  {
+    "id": "EDEBIYAT2-T15-S16",
+    "prompt": "Vapur kıyıdan ayrılırken küpeşteye yaslanıp köpüren sulara baktı. Birdenbire çocukluğuna, dedesinin o büyük ceviz ağaçlarıyla dolu bahçesine gitti. O bahçede dizlerini kanata kanata koştuğu o yaz ikindisi dün gibi canlandı gözünde. Dedesinin şefkatli sesi kulaklarında çınladı yine: \"Yavaş koş oğlum, taşlar kaygandır!\" İçini ince bir sızı kapladı; günümüzün gürültülü kentine dönmek onu yine kederlendirmişti.\n\nBu parçada ağırlıklı olarak başvurulan anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilinç akışı",
+      "Geriye dönüş",
+      "Pastiş",
+      "Montaj"
+    ],
+    "correct": 1,
+    "explanation": "Anlatıcı şimdiki zamandan sıyrılarak karakterin çocukluk günlerine ve dedesinin bahçesinde yaşadığı bir anıya dönmüştür. Bu teknik edebiyatta \"geriye dönüş\" olarak adlandırılır.",
+    "hint": "pucu: İpucu: Karakterin bugünden kopup geçmişte yaşadığı bir olayı ve anıyı zihninde yeniden canlandırması hangi tekniktir?"
+  },
+  {
+    "id": "EDEBIYAT2-T15-S17",
+    "prompt": "Dağlar başı duman duman \nYollar kapalı ne yaman \nBize mesken oldu gurbet \nGeçti ömrüm zaman zaman \n\nBu dörtlükle ilgili olarak aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "8'li hece ölçüsüyle yazılmıştır.",
+      "Düz kafiye düzeninde (aaba) örülmüştür.",
+      "Tam kafiye ve redif kullanılmıştır.",
+      "Nazım birimi beyittir."
+    ],
+    "correct": 3,
+    "explanation": "Şiir dört dizeden meydana geldiği için nazım birimi beyit değil, dörtlüktür. Şiir 8'li hece ölçüsüyle kaleme alınmış ve düz uyak şemasıyla yazılmıştır.",
+    "hint": "pucu: İpucu: İki dizeden oluşan nazım birimine beyit, dört dizeden oluşanına dörtlük denir."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S18",
+    "prompt": "I. Tanzimat Dönemi'nde Letaif-i Rivayat serisiyle ilk yerli hikâye örneklerini Ahmet Mithat Efendi vermiştir.\nII. Millî Edebiyat Dönemi'nde hikâyeler sade bir dille yazılmış ve Anadolu insanı konu edilmiştir.\nIII. Cumhuriyet Dönemi'nin ilk yıllarında hikâye türü tamamen terk edilmiş, sadece roman yazılmıştır.\n\nBu cümleler \"Türk edebiyatında hikâye\" konusu bakımından doğru (D) - yanlış (Y) olarak değerlendirildiğinde doğru sıralama aşağıdakilerden hangisi olur?",
+    "choices": [
+      "D - D - Y",
+      "Y - D - D",
+      "D - Y - D",
+      "Y - Y - D"
+    ],
+    "correct": 0,
+    "explanation": "I. cümle doğrudur (Ahmet Mithat Efendi'nin Letaif-i Rivayat'ı ilk yerli hikâyelerdir). II. cümle doğrudur (Millî Edebiyat'ta sade dil ve Anadolu işlenmiştir). III. cümle yanlıştır çünkü Cumhuriyet Dönemi'nde hikâye terk edilmemiş, aksine büyük bir gelişim göstermiştir.",
+    "hint": "pucu: İpucu: Cumhuriyet Dönemi'nde Sait Faik, Memduh Şevket Esendal gibi yazarların hikâye alanında çok önemli eserler verdiğini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S19",
+    "prompt": "Eski taş konağın avlusuna adımımı attığımda içimi garip bir heyecan kapladı. Çocukluğumun geçtiği o geniş merdivenleri birer birer çıkarken tahtaların gıcırtısı bana eski günleri fısıldıyordu. Duvarda asılı duran saat hâlâ aynı yorgun sesle tıkırdıyordu. Çantamı bir kenara bırakıp pencereden bahçeye baktım; her şey bıraktığım gibiydi.\n\nBu parçadaki anlatıcı ve bakış açısı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "choices": [
+      "Birinci kişili anlatım - Kahraman bakış açısı",
+      "Üçüncü kişili anlatım - Gözlemci bakış açısı",
+      "Üçüncü kişili anlatım - İlahi (hâkim) bakış açısı",
+      "Birinci kişili anlatım - Çoğulcu bakış açısı"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcı olayı bizzat yaşayan kişidir (\"attığımda\", \"kapladı\", \"baktım\"); bu nedenle birinci kişili anlatım ve kahraman bakış açısı kullanılmıştır.",
+    "hint": "pucu: İpucu: Fiil çekimlerine (\"çıktım, baktım, bıraktım\") ve olayların bizzat yaşayan kişinin dilinden aktarılmasına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT2-T15-S20",
+    "prompt": "Sabahın ilk ışıklarıyla birlikte Safranbolu sokaklarına çıktık. Arnavut kaldırımlı dar sokaklar boyunca sıralanan geleneksel ahşap konaklar, geçmiş yüzyılların estetiğini günümüze taşıyordu. Pencerelerdeki ferforje parmaklıklar ve saçakların altındaki işlemeler insanı hayran bırakacak güzellikteydi. Tarihî çarşıdaki bakırcıların çekiç sesleri arasında taze demlenmiş çayımızı yudumlarken bu kentin zamanı nasıl durdurduğunu düşündük.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Gezi yazısı",
+      "Biyografi",
+      "Mektup",
+      "Makale"
+    ],
+    "correct": 0,
+    "explanation": "Gezilip görülen bir yerin (Safranbolu) tarihî, mimari ve kültürel özelliklerinin izlenimlerle harmanlanarak anlatıldığı bu metin gezi yazısına (seyahatname) örnektir.",
+    "hint": "pucu: İpucu: Yazarın yeni gördüğü bir şehri ve oradaki izlenimlerini okuyucuya aktardığı türü hatırlayınız."
   }
 ]
