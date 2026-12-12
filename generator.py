@@ -5,11 +5,11 @@ import random
 import re
 import time
 import unicodedata
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import List
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin, urlsplit
 
 import requests
 import urllib3
@@ -217,9 +217,47 @@ def meb_pdf_linklerini_topla() -> List[str]:
     return sonuc
 
 
+SINAV_AYLARI = {
+    name: number for number, name in enumerate(
+        "ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik".split(), 1
+    )
+}
+SINAV_TARIHI = re.compile(
+    r"(?<![0-9])([0-3]?[0-9])\s*(nisan|nysan|" + "|".join(SINAV_AYLARI) +
+    r")(?:\s*(20[0-9]{2}))?(?![0-9])"
+)
+
+
+def pdf_sinav_tarihi(url: str) -> date:
+    path = unquote(urlsplit(url).path)
+    filename = baslik_anahtari(path.rsplit("/", 1)[-1])
+    upload = re.search(r"/(20[0-9]{2})_(0[1-9]|1[0-2])/", path)
+    match = SINAV_TARIHI.search(filename)
+    if match:
+        day, month_name, year = match.groups()
+        month = SINAV_AYLARI["nisan" if month_name == "nysan" else month_name]
+        if year is None and upload:
+            year = int(upload[1]) - (month > int(upload[2]))
+        if year:
+            try:
+                return date(int(year), month, int(day))
+            except ValueError:
+                pass
+    numeric = re.search(r"(?<![0-9])([0-3]?[0-9]) ([01]?[0-9]) (20[0-9]{2})(?![0-9])", filename)
+    if numeric:
+        day, month, year = map(int, numeric.groups())
+        try:
+            return date(year, month, day)
+        except ValueError:
+            pass
+    return date.min
+
+
 def cikmis_soru_metni_ayikla(ders, pdf_urls, headings):
     sections = []
-    for url in pdf_urls[:5]:
+    ordered = sorted(pdf_urls, key=pdf_sinav_tarihi, reverse=True)
+    for url in ordered[:5]:
+        print(f"MEB PDF adayi: {pdf_sinav_tarihi(url)} / {url.rsplit('/', 1)[-1]}")
         try:
             response = requests.get(url, headers=BROWSER_HEADERS, verify=False, timeout=25)
             if response.status_code != 200 or len(response.content) < 5000:
