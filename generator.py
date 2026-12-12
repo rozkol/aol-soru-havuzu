@@ -1,3 +1,4 @@
+import hashlib
 import io
 import json
 import os
@@ -84,9 +85,10 @@ def ders_basliklari(sources):
     return headings
 
 
-def kitapcik_bolumleri(text, headings, course_key):
+def kitapcik_bolumleri(text, headings):
     lines = text.splitlines()
     start = None
+    active = None
     for i, line in enumerate(lines):
         heading = baslik_anahtari(line)
         owner = headings.get(heading)
@@ -94,8 +96,9 @@ def kitapcik_bolumleri(text, headings, course_key):
             if start is not None:
                 body = "\n".join(lines[start:i]).strip()
                 if heading != "pdf page unreadable" and len(re.findall(r"(?m)^\s*1[.)]\s", body)) == 1 and re.search(r"(?m)^\s*[a-dA-D][.)]\s", body):
-                    yield body
-            start = i + 1 if owner == course_key else None
+                    yield active, body
+            active = owner
+            start = i + 1 if owner else None
 
 
 def get_api_keys() -> List[str]:
@@ -253,36 +256,21 @@ def pdf_sinav_tarihi(url: str) -> date:
     return date.min
 
 
-def cikmis_soru_metni_ayikla(ders, pdf_urls, headings):
-    sections = []
-    ordered = sorted(pdf_urls, key=pdf_sinav_tarihi, reverse=True)
-    for index, url in enumerate(ordered[:10]):
-        if index == 5:
-            if sections:
-                break
-            print("Ilk 5 PDF'de ders bolumu bulunamadi. Tarama 10 PDF'ye genisletiliyor.")
-        print(f"MEB PDF adayi: {pdf_sinav_tarihi(url)} / {url.rsplit('/', 1)[-1]}")
+def pdf_bolumlerini_ayikla(url, headings):
+    response = requests.get(url, headers=BROWSER_HEADERS, timeout=25)
+    response.raise_for_status()
+    reader = PdfReader(io.BytesIO(response.content))
+    pages = []
+    for page in reader.pages:
         try:
-            response = requests.get(url, headers=BROWSER_HEADERS, verify=False, timeout=25)
-            if response.status_code != 200 or len(response.content) < 5000:
-                continue
-            reader = PdfReader(io.BytesIO(response.content))
-            pages = []
-            for page in reader.pages:
-                try:
-                    pages.append(page.extract_text() or "PDF PAGE UNREADABLE")
-                except Exception as error:
-                    print(f"PDF sayfasi atlandi: {error}")
-                    pages.append("PDF PAGE UNREADABLE")
-            matches = list(kitapcik_bolumleri("\n".join(pages), headings, ders["key"]))
-            if matches:
-                sections.append(matches[0])
-                print(f"Ders bolumu ayiklandi: {ders['key']} / {url.split('/')[-1]}")
-                if len(sections) == 2:
-                    break
+            pages.append(page.extract_text() or "PDF PAGE UNREADABLE")
         except Exception as error:
-            print(f"PDF isleme atlandi: {error}")
-    return "\n\n".join(sections)[:22000]
+            print(f"PDF sayfasi atlandi: {error}")
+            pages.append("PDF PAGE UNREADABLE")
+    sections = {}
+    for course, text in kitapcik_bolumleri("\n".join(pages), headings):
+        sections.setdefault(course, text)
+    return sections
 
 
 def sik_temizle(s: str) -> str:
@@ -453,32 +441,54 @@ def write_source_cache(path, data):
     temp.replace(path)
 
 
-def kaynak_metni_hazirla(ders, headings):
+def kaynak_bolumlerini_hazirla(ders, headings):
     now = time.time()
     links_path = SOURCE_CACHE_DIR / "links.json"
-    course_path = SOURCE_CACHE_DIR / f"{ders['key']}.json"
     links = read_source_cache(links_path)
-    course = read_source_cache(course_path)
     if now - links.get("checked_at", 0) >= SOURCE_MAX_AGE:
         started = time.monotonic()
         refreshed = meb_pdf_linklerini_topla()
         print(f"MEB kaynak taramasi: {time.monotonic() - started:.1f} saniye")
-        if not refreshed and course.get("text"):
-            return course["text"]
         if refreshed:
-            links = {"checked_at": now, "urls": sorted(set(refreshed))}
+            links = {"checked_at": now, "urls": sorted(set(links.get("urls", [])) | set(refreshed))}
             write_source_cache(links_path, links)
-    urls = links.get("urls", [])
-    if course.get("text") and course.get("urls") == urls:
-        print("Ders kaynak metni onbellekten kullanildi.")
-        return course["text"]
-    started = time.monotonic()
-    text = cikmis_soru_metni_ayikla(ders, urls, headings)
-    print(f"MEB PDF metin ayiklama: {time.monotonic() - started:.1f} saniye")
-    if text.strip():
-        write_source_cache(course_path, {"urls": urls, "text": text})
-        return text
-    return course.get("text", "")
+
+    ordered = sorted(links.get("urls", []), key=pdf_sinav_tarihi, reverse=True)
+    selected = []
+    for index, url in enumerate(ordered[:10]):
+        if index == 5 and selected:
+            break
+        doc_id = hashlib.sha256(url.encode("utf-8")).hexdigest()
+        path = SOURCE_CACHE_DIR / f"pdf-{doc_id}.json"
+        cached = read_source_cache(path)
+        sections = cached.get("sections", {})
+        if "sections" not in cached or (
+            not cached.get("complete") and now - cached.get("checked_at", 0) >= SOURCE_MAX_AGE
+        ):
+            print(f"MEB PDF ayiklaniyor: {pdf_sinav_tarihi(url)} / {url.rsplit('/', 1)[-1]}")
+            try:
+                found = pdf_bolumlerini_ayikla(url, headings)
+                sections.update(found)
+                complete = bool(found)
+            except Exception as error:
+                print(f"PDF isleme atlandi: {error}")
+                complete = False
+            write_source_cache(path, {"url": url, "checked_at": now,
+                                     "complete": complete, "sections": sections})
+        else:
+            print(f"MEB PDF onbellekten: {url.rsplit('/', 1)[-1]}")
+        if ders["key"] in sections:
+            selected.append(sections[ders["key"]])
+    print(f"{ders['key']} icin {len(selected)} dogrulanmis kitapcik bolumu hazir.")
+    return selected
+
+
+def kaynak_sec(bolumler, sira):
+    count = min(2, len(bolumler))
+    if not count:
+        return ""
+    budget = (22000 - 2 * (count - 1)) // count
+    return "\n\n".join(bolumler[(sira + i) % len(bolumler)][:budget] for i in range(count))
 
 
 def main():
@@ -507,7 +517,8 @@ def main():
         return
 
     print(f"Aktif ders: {aktif_ders['name']} ({len(mevcut_sorular)}/{aktif_ders['target_count']})")
-    kaynak_metin = kaynak_metni_hazirla(aktif_ders, ders_basliklari(sources))
+    kaynak_bolumleri = kaynak_bolumlerini_hazirla(aktif_ders, ders_basliklari(sources))
+    kaynak_baslangici = len(mevcut_sorular) // 20
 
     eklenen = 0
     deneme_turu = 0
@@ -516,6 +527,7 @@ def main():
     while eklenen < hedef_kalan and deneme_turu < 8 and not api.rate_limited:
         deneme_turu += 1
         son_promptlar = [x["prompt"] for x in mevcut_sorular]
+        kaynak_metin = kaynak_sec(kaynak_bolumleri, kaynak_baslangici + deneme_turu - 1)
         adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=12)
         time.sleep(2)
 

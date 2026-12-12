@@ -32,8 +32,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .source-cache
-          key: meb-source-v3-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: meb-source-v3-
+          key: meb-source-v4-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: meb-source-v4-
 
       - name: Kaynak Onbellegi Parmak Izi
         id: source-cache-before
@@ -49,7 +49,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .source-cache
-          key: meb-source-v3-${{ github.run_id }}-${{ github.run_attempt }}
+          key: meb-source-v4-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Degisiklikleri Kaydet ve Pushla
         run: |
