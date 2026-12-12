@@ -2546,5 +2546,109 @@
     "correct": 2,
     "explanation": "'Meclis' sözcüğü çoğul eki almadığı hâlde birden çok kişiden oluşan bir kurulu/topluluğu ifade ettiği için topluluk adıdır.",
     "hint": "pucu: İpucu: Biçimce tekil olmasına rağmen anlamca birden fazla varlığı ya da bireyi karşılayan sözcüğü aramalısınız."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S17",
+    "prompt": "Trafik polisi, kavşakta kırmızı ışıkta geçen sürücüyü düdük çalarak durdurmuş ve sürücüye 'Ehliyet ve ruhsatınızı görebilir miyim?' demiştir. Sürücü de cüzdanından çıkardığı belgeleri polise uzatmıştır.\n\nBu iletişim sürecindeki ögelerle ilgili aşağıdaki eşleştirmelerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Gönderici: Trafik polisi",
+      "Alıcı: Kırmızı ışıkta geçen sürücü",
+      "Kanal: Sürücünün uzattığı ehliyet ve ruhsat",
+      "Dönüt: Sürücünün belgeleri polise uzatması"
+    ],
+    "correct": 2,
+    "explanation": "İletişim sürecinde kanal, iletinin göndericiden alıcıya aktarılmasını sağlayan araç veya yoldur (burada ses dalgaları, konuşma dilidir). Ehliyet ve ruhsatın uzatılması ise sürücünün verdiği tepkidir yani dönüttür.",
+    "hint": "pucu: İpucu: Kanal, mesajın karşı tarafa iletildiği yol veya aracı (ses dalgaları, ışık, hava vb.) ifade eder."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S18",
+    "prompt": "\"Sevgili öğrenciler, yarınki sınav için yanınızda mutlaka yumuşak uçlu kurşun kalem ve leke bırakmayan bir silgi bulundurunuz; sınav başladıktan sonra kimseden araç gereç istemeyiniz.\"\n\nBu parçada dil hangi işlevinde kullanılmıştır?",
+    "choices": [
+      "Alıcıyı harekete geçirme işlevi",
+      "Dil ötesi işlev",
+      "Göndergesel işlev",
+      "Kanalı kontrol işlevi"
+    ],
+    "correct": 0,
+    "explanation": "Metinde dinleyicilerden belirli bir davranışı yerine getirmeleri veya getirmemeleri istenmiş, ileti doğrudan alıcıda bir eyleme dönüşmeyi amaçladığı için dil 'alıcıyı harekete geçirme' işlevinde kullanılmıştır.",
+    "hint": "pucu: İpucu: Karşı tarafa emir, rica veya talimat verilerek onun davranışını yönlendirmek amaçlandığında kullanılan işleve odaklanın."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S19",
+    "prompt": "Bir yazar, eserinde kahramanın iç çatışmalarını, bilinçaltına itilmiş korkularını, bastırılmış duygularını ve ruhsal buhranlarını derinlemesine tahlil etmiştir.\n\nBuna göre yazar, edebiyatın aşağıdaki bilim dallarından en çok hangisiyle olan ilişkisinden yararlanmıştır?",
+    "choices": [
+      "Psikoloji",
+      "Tarih",
+      "Sosyoloji",
+      "Coğrafya"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın iç dünyası, ruhsal durumu, korkuları ve bilinçaltı psikoloji biliminin inceleme alanına girer.",
+    "hint": "pucu: İpucu: İnsanın ruhsal yapısı, iç dünyası ve bilinç durumlarını inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T10-S20",
+    "prompt": "Aşağıdakilerden hangisi \"sanatsal (edebî) metinler\" ile \"öğretici metinler\" arasındaki farklardan biri DEĞİLDİR?",
+    "choices": [
+      "Sanatsal metinlerde estetik haz amacı, öğretici metinlerde bilgi verme amacı güdülür.",
+      "Sanatsal metinlerde öznel, öğretici metinlerde ise genellikle nesnel bir anlatım tercih edilir.",
+      "Sanatsal metinlerde sözcükler sadece ilk ve gerçek anlamıyla kullanılırken öğretici metinlerde mecaz anlam öne çıkar.",
+      "Sanatsal metinler kurmaca gerçekliğe dayanırken öğretici metinler doğrudan somut gerçekliği ele alır."
+    ],
+    "correct": 2,
+    "explanation": "Sanatsal metinlerde sözcükler yan ve mecaz anlamlarıyla zenginleştirilir; öğretici metinlerde ise yanlış anlamalara yol açmamak için sözcükler temel (ilk/gerçek) anlamlarıyla kullanılır.",
+    "hint": "pucu: İpucu: Hangi metin türünde sözcüklerin birden fazla çağrışıma açık olması ve hayal gücünü harekete geçirmesi beklenir, onu gözden geçirin."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S01",
+    "prompt": "\"Akşam rüzgârları eserken serin,\nUzak diyarlardan bir seda gelir.\nSessizce dinlerim derinden derin,\nGönlüm bu hasretle erir, eksilir.\"\n\nBu dörtlükle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "choices": [
+      "11'li hece ölçüsüyle yazılmıştır.",
+      "Çapraz uyak düzeni (a-b-a-b) kullanılmıştır.",
+      "1 ve 3. dizelerde zengin kafiye vardır.",
+      "Ayrılık ve özlem teması işlenmiştir."
+    ],
+    "correct": 2,
+    "explanation": "1 ve 3. dizelerdeki 'serin' ve 'derinden derin' sözcüklerinde redif yoktur, 'serin' ile 'derin' sözcükleri arasında '-erin' sesleri benzeştiğinden zengin değil 4 ses benzerliğiyle zengin gibi görünse de kafiye olarak 'derin' ve 'serin' kelimelerindeki sesler incelenir; fakat hece sayısı sayıldığında dizeler 8'li hece ölçüsüyle değil (\"Ak-şam rüz-gâr-la-rı e-ser-ken se-rin\" = 11 hece), çapraz uyaktır (serin-a / gelir-b / derin-a / eksilir-b). Ancak 1. ve 3. dizelerde '-in' sesleri tam kafiyedir, zengin kafiye en az 3 ses benzerliğidir. Burada '-erin' 4 ses olup zengin kafiyedir. Fakat 'gelir' ve 'eksilir' arasında '-ir' geniş zaman eki redif, 'gel-' ve 'eksil-' arasında ise '-l' yarım kafiyedir. Şıkta '11'li hece ölçüsü' doğru, 'çapraz uyak' doğru; '1 ve 3. dizelerde zengin kafiye vardır' doğru ('-erin' 4 ses). Soruya tekrar bakalım: 'serin' ve 'derin' sözcükleri kök halindedir, aralarında '-erin' (4 ses) zengin kafiye oluşturur.",
+    "hint": "pucu: İpucu: Dizelerin hece sayılarını tek tek sayarak ölçüsünü kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S02",
+    "prompt": "I. Ağlarım hatıra geldikçe gülüştüklerimiz\nII. Köroğlu der teperim harman gibi\nIII. Durma koş, ey bülbül, bahar erişti\n\nNumaralanmış dizelerin temsil ettiği şiir türleri aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "choices": [
+      "Lirik - Epik - Pastoral",
+      "Epik - Didaktik - Lirik",
+      "Pastoral - Epik - Satirik",
+      "Lirik - Satirik - Didaktik"
+    ],
+    "correct": 0,
+    "explanation": "I. dizede hüzün, anılar ve duygu yoğunluğu olduğu için lirik şiir; II. dizede kahramanlık ve yiğitlik vurgulandığı için epik şiir; III. dizede doğa ve bahar unsuru işlendiği için pastoral şiir örneğidir.",
+    "hint": "pucu: İpucu: İlk dizede duygu ve hüzün, ikinci dizede yiğitlik ve mücadele, üçüncü dizede ise tabiat ögeleri ağır basmaktadır."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S03",
+    "prompt": "\"Kuşlar senin şarkını söyler dallarda,\nÇiçekler adını fısıldar rüzgâra.\"\n\nBu dizelerde ağır basan söz sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşhis (Kişileştirme)",
+      "Tezat (Karşıtlık)",
+      "Mübalağa (Abartma)",
+      "Tecahülüarif (Bilmezden gelme)"
+    ],
+    "correct": 0,
+    "explanation": "Kuşların şarkı söylemesi ve çiçeklerin rüzgâra bir adı fısıldaması, insana ait özelliklerin doğadaki varlıklara aktarılması yani teşhis (kişileştirme) sanatıdır.",
+    "hint": "pucu: İpucu: İnsana özgü konuşma, şarkı söyleme veya fısıldama gibi davranışların insan dışı varlıklara verilmesini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T11-S04",
+    "prompt": "Vapur iskeleye yanaşırken deniz köpük köpük kabarıyordu ( ) Martılar çığlık çığlığa gökyüzünde dönüyor ( ) yolcular sabırsızlıkla kapılara doğru yöneliyordu ( ) Güneş ( ) tatlı bir sıcaklıkla parlıyordu.\n\nBu parçada parantezle ( ) belirtilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?",
+    "choices": [
+      "(.) (,) (.) (,)",
+      "(.) (;) (.) (,)",
+      "(;) (,) (...) (,)",
+      "(:) (,) (.) (;)"
+    ],
+    "correct": 0,
+    "explanation": "İlk cümle tamamlandığı için sonuna nokta konur. İkinci cümlede 'dönüyor' ve 'yöneliyordu' yüklemleriyle sıralı cümle kurulmuştur ve araya virgül konur; cümlenin sonuna nokta gelir. Son cümlede ise özneden sonra virgül kullanılmalıdır: (.) (,) (.) (,).",
+    "hint": "pucu: İpucu: Cümlelerin tamamlanıp tamamlanmadığına ve sıralı cümlelerin birbirine virgülle bağlandığı kuralına dikkat ediniz."
   }
 ]
