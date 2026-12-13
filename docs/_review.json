@@ -207,5 +207,6 @@
     true,
     true,
     true
-  ]
+  ],
+  "quota_model": "gemini-3.8-flash"
 }
