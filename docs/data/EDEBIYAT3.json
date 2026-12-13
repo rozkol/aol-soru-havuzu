@@ -3768,5 +3768,135 @@
     "correct": 3,
     "explanation": "Kafiye şeması \"aabc\" şeklindedir (oldu, nem oldu, kaldı). Çapraz kafiye (abab) kullanılmamıştır.",
     "hint": "İpucu: Dize sonlarındaki ses benzerliklerinin eşleşme düzenine (abab mı aabc mi) bakmalısın."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S01",
+    "prompt": "Güneş yavaş yavaş tepelerin ardında kaybolurken köy meydanındaki çınar ağacı koyu gölgesini kahvehanenin camlarına uzattı. Yaşlı değirmenci, titreyen parmaklarıyla ceketinin düğmelerini ilikledi. Yıllardır sırtında taşıdığı yalnızlığın ağırlığı, omuzlarını her zamankinden daha fazla çökertmişti. Soğuyan rüzgâr, kurumuş yaprakları oradan oraya savurarak yaklaşan kışın ayak seslerini haber veriyordu.\n\nBu parçanın anlatımıyla ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Kahramanın ruhsal durumuna değinilmiştir.",
+      "Kişileştirmeden yararlanılmıştır.",
+      "Görsel ayrıntılara yer verilmiştir.",
+      "Olaylar birinci kişi ağzıyla anlatılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "Metin \"uzattı\", \"ilikledi\", \"çökertmişti\" gibi yüklemlerden de anlaşıldığı üzere üçüncü kişi (o) ağzıyla anlatılmıştır, birinci kişi (ben) kullanılmamıştır.",
+    "hint": "İpucu: Yüklemlerdeki şahıs eklerine dikkat ederek anlatıcının kim olduğuna bakmalısın."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S02",
+    "prompt": "Masal türünün bölümleriyle ilgili aşağıdaki eşleştirmelerin hangisinde bir bilgi YANLIŞLIĞI vardır?",
+    "choices": [
+      "Döşeme: 'Evvel zaman içinde' gibi tekerlemelerle dinleyicinin dikkatinin çekildiği giriş bölümüdür.",
+      "Serim: Olay örgüsünün başladığı; kahramanların, zamanın ve çevrenin kısaca tanıtıldığı bölümdür.",
+      "Çözüm: Çatışmaların doruğa ulaştığı ve merak duygusunun en üst seviyeye taşındığı bölümdür.",
+      "Dilek: 'Onlar ermiş muradına' benzeri kalıplaşmış iyi temennilerle anlatımın bittiği bölümdür."
+    ],
+    "correct": 2,
+    "explanation": "Olayların ve çatışmaların doruk noktasına ulaştığı, merak unsurunun yoğunlaştığı bölüm 'düğüm' bölümüdür. Çözüm bölümünde ise çatışmalar sonuçlanır ve olaylar aydınlığa kavuşur.",
+    "hint": "İpucu: Merak ve çatışmanın en karmaşık hâle geldiği bölüm ile olayların tatlıya bağlandığı bölümü karşılaştırınız."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S03",
+    "prompt": "Türkçede 'baş' sözcüğüyle kurulmuş pek çok deyim vardır. Bir kimseden habersizce onun aleyhine gizli işler çevirip hile hazırlamak anlamında - - - - deyimini; güç bir durum karşısında kimseden yardım beklemeden kendi imkânlarıyla kurtulmaya çalışmak anlamında - - - - deyimini; kendisine yük olan veya tedirgin eden birini türlü bahanelerle uzaklaştırmak anlamında da - - - - deyimini kullanırız.\n\nAşağıdaki deyimlerden hangisi bu parçadaki boşluklardan herhangi birine GETİRİLEMEZ?",
+    "choices": [
+      "başına çorap örmek",
+      "başının çaresine bakmak",
+      "başından savmak",
+      "baş tacı etmek"
+    ],
+    "correct": 3,
+    "explanation": "'Baş tacı etmek' deyimi bir kimseye çok büyük saygı ve sevgi göstermek, el üstünde tutmak anlamına gelir; parçada tanımlanan durumlarla ilişkisi yoktur.",
+    "hint": "İpucu: Saygı, değer verme ve yüceltme anlamı taşıyan seçeneği arayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S04",
+    "prompt": "Yeşil başlı gövel ördek\nUçar gider göle doğru\nAğzında bir deste çiçek\nBiter gider ele doğru\n\nBu dörtlükle ilgili aşağıdaki yargılardan hangisi YANLIŞTIR?",
+    "choices": [
+      "Nazım birimi dörtlüktür.",
+      "Çapraz uyak düzeni (abab) kullanılmıştır.",
+      "11'li hece ölçüsüyle kaleme alınmıştır.",
+      "Dizelerde redif ve kafiyeye yer verilmiştir."
+    ],
+    "correct": 2,
+    "explanation": "Dörtlüğün dizeleri hecelendiğinde (Ye-şil baş-lı gö-vel ör-dek) her dizenin 8 heceden oluştuğu görülür. Şiir 11'li değil, 8'li hece ölçüsüyle yazılmıştır.",
+    "hint": "İpucu: Dizelerdeki hece sayılarını tek tek sayarak ölçüyü kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S05",
+    "prompt": "Her sabah aynı telaşla işe veya okula koşarken başımızı kaldırıp gökyüzüne bakmayı hiç deniyor muyuz? Sanmıyorum. Çoğumuz bulutların arasından süzülen sabah güneşini ya da ağaçların taze yapraklarını fark etmeden geçip gidiyoruz. Oysa hayat, yalnızca yetişmek zorunda olduğumuz sorumluluklardan ibaret değildir. Biraz yavaşlayıp çevremize baksak ne kaybederiz sanki? Bana öyle geliyor ki hayatın küçük inceliklerini kaçıran insan, gerçek mutluluğu yakalayamaz.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Sohbet",
+      "Makale",
+      "Biyografi",
+      "Tiyatro"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi sorular sorarak içten ve samimi bir dille duygu ve düşüncelerini aktardığı bu tür yazılara 'sohbet' (söyleşi) denir.",
+    "hint": "İpucu: Yazarın okuyucuyla sıcak bir diyalog kurduğu, soru-cevap havasında ilerleyen anlatım tarzını değerlendiriniz."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S06",
+    "prompt": "\"Düşüncelerini duru ve gösterişsiz bir dille aktaramayan yazar, en derin fikirleri bile okuyucunun zihninde birer karmaşaya dönüştürür.\"\n\nAşağıdakilerden hangisi bu cümleye anlamca en yakındır?",
+    "choices": [
+      "Yalın bir anlatıma dayanmayan düşünceler, ne kadar değerli olursa olsun okura sağlıklı bir şekilde ulaşamaz.",
+      "Sanatlı ve süslü bir üslup kullanan yazarlar, okuyucunun estetik zevkini geliştirmeyi hedefler.",
+      "Eserin içeriği ne kadar güçlüyse anlatımın da o ölçüde ağır ve karmaşık olması beklenir.",
+      "Okuyucunun merakını canlı tutabilmek için alışılmışın dışında söz sanatlarına başvurulmalıdır."
+    ],
+    "correct": 0,
+    "explanation": "Cümlede yazarın duru ve gösterişsiz (yalın) olmaması durumunda en derin düşüncelerin bile karmaşıklaşacağı belirtilmiştir. Bu da düşüncelerin değerinden bağımsız olarak yalın anlatım olmadan okura aktarılamayacağını ifade eder.",
+    "hint": "İpucu: Anlatımın yalınlığı ve sadeliği ile düşüncenin okuyucuya net ulaşması arasındaki ilişkiyi arayınız."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S07",
+    "prompt": "Divan edebiyatında gazelin ilk beytine “matla”, son beytine ise “makta” denir. Şairler genellikle makta beytinde mahlaslarına yer verirler.\n\nBuna göre aşağıdaki beyitlerden hangisi bir gazelin makta bölümünden alınmıştır?",
+    "choices": [
+      "Beni cândan usandırdı cefâdan yâr usanmaz mı\nFelekler yandı âhımdan murâdım şem'i yanmaz mı",
+      "Bâkî çemende hayli perîşân imiş varak\nBenzer ki bir şikâyeti var rûzgârdan",
+      "Değildim ben sana mâil sen ettin aklımı zâil\nBana ta'n eyleyen gâfil seni görgeç utanmaz mı",
+      "Şeb-i hicrân yanar cânım döker kan çeşm-i giryânım\nUyarır halkı efgānum kara bahtım uyanmaz mı"
+    ],
+    "correct": 1,
+    "explanation": "Gazelin son beyti olan makta beytinde şairin mahlası (takma adı) yer alır. İkinci seçenekte şair Bâkî kendi mahlasını andığı için bu beyit gazelin makta beytidir. İlk beyit ise gazelin matla (ilk) beytidir.",
+    "hint": "İpucu: Gazelin son beytinde genellikle şairin edebî mahlası (takma adı) bulunur."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S08",
+    "prompt": "(I) Akşamüzeri köy meydanına doğru ağır adımlarla yürümeye başladık.\n(II) Güneşin son ışıkları kurumuş yaprakların üzerinde yavaşça parıldıyordu.\n(III) Çocuklar neşeyle gülüşerek derenin kenarında koşuyordu.\n(IV) Rüzgâr estikçe etrafa taze çam kokusu yayılıyordu.\n\nBu parçadaki numaralanmış cümlelerin hangisinde sıfat-fiil (ortaç) kullanılmıştır?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 1,
+    "explanation": "II numaralı cümlede yer alan 'kurumuş yapraklar' tamlamasındaki 'kurumuş' sözcüğü, fiile gelen '-muş' ekiyle sıfat görevinde kullanılmış bir sıfat-fiildir (ortaçtır). I. cümlede isim-fiil ('yürümeye'), III. ve IV. cümlelerde ise zarf-fiiller ('gülüşerek', 'estikçe') yer almaktadır.",
+    "hint": "İpucu: Fiil kök veya gövdesine gelerek ismi niteleyen ya da belirten '-en, -esi, -mez, -ar, -dik, -ecek, -miş' eklerinden birini aramalısın."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S09",
+    "prompt": "Aşağıdaki destanlardan hangisi İslamiyet öncesi Türk destanları arasında yer almaz?",
+    "choices": [
+      "Alp Er Tunga Destanı",
+      "Bozkurt Destanı",
+      "Manas Destanı",
+      "Göç Destanı"
+    ],
+    "correct": 2,
+    "explanation": "Alp Er Tunga (Saka), Bozkurt (Göktürk) ve Göç (Uygur) destanları İslamiyet öncesi döneme aittir. Manas Destanı ise Kırgız Türklerine ait olup İslamiyet'in kabulünden sonraki döneme ait Türk destanlarındandır.",
+    "hint": "İpucu: Kırgız Türklerine ait olan ve dünyanın en uzun destanı kabul edilen eser, İslamiyet'in kabulünden sonra teşekkül etmiştir."
+  },
+  {
+    "id": "EDEBIYAT3-T30-S10",
+    "prompt": "(I) Dede Korkut Hikâyeleri, Türk edebiyatında destan döneminden halk hikâyeciliğine geçişin en önemli ürünü kabul edilir.\n(II) Eser, bir ön söz ile bağımsız anlatılabilen hikâyelerden meydana gelmektedir.\n(III) Hikâyelerde hem İslamiyet öncesi Türk kültürünün izlerine hem de İslami unsurlara bir arada rastlanır.\n(IV) Tanzimat Dönemi'nde Batı'dan tercüme edilen tiyatro eserleri halkın sanata olan ilgisini belirgin biçimde artırmıştır.\n(V) Nazım ile nesrin iç içe kullanıldığı bu hikâyeler, zengin ve ahenkli bir halk Türkçesiyle anlatılmıştır.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+    "choices": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct": 2,
+    "explanation": "Parçanın genelinde Dede Korkut Hikâyeleri'nin nitelikleri ve edebiyatımızdaki yeri anlatılmaktadır. IV numaralı cümlede ise konuyla ilgisiz bir şekilde Tanzimat Dönemi'ndeki tiyatro çevirilerinden söz edilmiş ve anlatımın akışı bozulmuştur.",
+    "hint": "İpucu: Parçanın ana konusunun Dede Korkut Hikâyeleri olduğunu göz önünde bulundurarak farklı bir edebî tür ve dönemden bahseden cümleyi tespit ediniz."
   }
 ]
