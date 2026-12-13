@@ -177,8 +177,13 @@ def call_with_retry(api: ApiManager, fn):
             return fn(api.client, api.current_model)
         except Exception as e:
             err = str(e).lower()
-            if str(getattr(e, "code", "")) == "402":
-                raise RuntimeError("Gemini HTTP 402: Projenin AI Studio faturalandırmasını ve Prepay bakiyesini kontrol edin.") from None
+            if str(getattr(e, "code", "")) in ("401", "402") or "api key not valid" in err or "api_key_invalid" in err:
+                api.ready_at[api.key_idx] = float("inf")
+                reason = "Ön ödeme gerekli" if str(getattr(e, "code", "")) == "402" else "Geçersiz anahtar"
+                print(f"{reason}: {api.key_idx + 1}/{len(api.keys)} bu tur atlandı.")
+                if all(t == float("inf") for t in api.ready_at):
+                    raise RuntimeError("Kullanılabilir Gemini anahtarı kalmadı. Anahtar ve ödeme durumlarını kontrol edin.") from None
+                continue
             if "404" in err or "not_found" in err:
                 if not api.next_model():
                     raise RuntimeError(f"Uygun Gemini modeli bulunamadı: {e}")
