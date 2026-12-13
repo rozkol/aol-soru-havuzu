@@ -47,11 +47,11 @@ BROWSER_HEADERS = {
 
 
 class SoruAdayi(BaseModel):
-    prompt: str = Field(description="Soru metni. Olumsuz kökler BÜYÜK HARFLE yazılır.")
+    prompt: str = Field(description="Numarasız soru metni. Kitapçıktaki satır düzenini ve doğal yazımı koru.")
     choices: List[str] = Field(description="Tam 4 adet şık metni (başında A, B, C, D harfi olmadan).")
     correct: int = Field(description="Doğru şıkkın 0 tabanlı indeksi (0, 1, 2 veya 3).")
     explanation: str = Field(description="Doğru cevabın kısa ve net açıklaması.")
-    hint: str = Field(description="'pucu: ' ile başlayan, cevabı doğrudan vermeden yol gösteren kısa ipucu.")
+    hint: str = Field(description="'İpucu: ' ile başlayan, cevabı doğrudan vermeden yol gösteren kısa ipucu.")
 
 
 class SoruPaketi(BaseModel):
@@ -61,6 +61,7 @@ class SoruPaketi(BaseModel):
 class DenetimSonucu(BaseModel):
     soru_no: int
     bulunan_indeks: int = Field(description="Sorunun doğru cevabının 0 tabanlı indeksi (0, 1, 2 veya 3).")
+    format_uygun: bool = Field(description='Kaynak dersin soru biçimiyle uyumlu, özgün ve eksiksiz mi?')
     gecerli_mi: bool = Field(description="Soru bilimsel/müfredat açısından tek ve net doğru cevaba sahip mi?")
 
 
@@ -301,7 +302,11 @@ def yapisal_ve_uzunluk_uygun_mu(s: SoruAdayi) -> bool:
     if len(s.choices) != 4 or s.correct not in (0, 1, 2, 3):
         return False
     uzunluklar = [len(c.strip()) for c in s.choices]
-    if any(u < 2 for u in uzunluklar):
+    if not s.prompt.strip() or not all(uzunluklar):
+        return False
+    if len({" ".join(c.split()) for c in s.choices}) != 4:
+        return False
+    if re.search(r"(?im)^\s*(?:[A-D]\)|cevap\s*:|çözüm\s*:|ipucu\s*:)", s.prompt):
         return False
     dogru_uz = uzunluklar[s.correct]
     diger_ort = (sum(uzunluklar) - dogru_uz) / 3
@@ -317,7 +322,7 @@ def kopya_mi(yeni_prompt: str, mevcut_sorular: List[dict], esik: float = 0.80) -
     return False
 
 
-def onayli_adaylar(api, adaylar):
+def onayli_adaylar(api, adaylar, kaynak_metin):
     for bas in range(0, len(adaylar), 12):
         grup = adaylar[bas:bas + 12]
         sorular = [
@@ -327,6 +332,10 @@ def onayli_adaylar(api, adaylar):
         prompt = (
             "Her Açık Lise sorusunu bağımsız çöz ve kalite denetimi yap. Doğrudan bilgi ölçmesi veya kolay olması tek başına eleme gerekçesi değildir. "
             "Her soru_no için tek sonuç ver. Şık indeksleri 0 tabanlıdır.\n"
+            "Her adayın kök yapısı, seçenek biçimi, metin uzunluğu ve işlem düzeyini aşağıdaki MEB örnekleriyle karşılaştır. "
+            "Kaynak soruyu kopyalayan, eksik görsele veya başka soruya bağlı, yanıtı açıklayan ya da biçime uymayan adaya format_uygun=false ver. "
+            "Yalnızca ADAYLAR bölümünü çöz.\n"
+            f"MEB ÖRNEKLERİ:\n{kaynak_metin}\nADAYLAR:\n"
             + json.dumps(sorular, ensure_ascii=False)
         )
         for aday in grubu_denetle(api, grup, prompt):
@@ -369,7 +378,7 @@ def grubu_denetle(api, grup, prompt):
             sonuclar[no] = None
     for no, aday in enumerate(grup, start=1):
         sonuc = sonuclar.get(no)
-        if sonuc and sonuc.gecerli_mi and sonuc.bulunan_indeks == aday.correct:
+        if sonuc and sonuc.gecerli_mi and sonuc.format_uygun and sonuc.bulunan_indeks == aday.correct:
             yield aday
 
 
@@ -390,11 +399,11 @@ def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: Li
         "Kurallar:\n"
         "1. Tam 4 şık üret; şıkların başına A), B) gibi harf koyma.\n"
         "2. Şık uzunluklarını dengeli tut; doğru cevabı bariz uzun yazma.\n"
-        "3. Olumsuz soru köklerini (DEĞİLDİR, ULAŞILAMAZ, YANLIŞTIR vb.) BÜYÜK HARFLE yaz.\n"
+        "3. Soru numarası ve şık etiketlerini uygulama ekler. Kökü kitapçıktaki yazımla ver. Parça, şiir, öncüller ve soru cümlesi arasındaki satır sonlarını koru. İpucu ve çözüm yalnızca kendi alanlarında olsun. Eksik görsele atıf yapma.\n"
         "4. Verilen MEB sorularındaki soru türlerinin sıklığını, kök uzunluklarını ve çözüm için gereken düşünme adımlarını örnek al. "
         "Yeni pakette bu dağılımı soru sayısı elverdiğince koru. Kaynakta doğrudan bilgi soruları varsa benzer oranda üret. "
         "Kaynakta görülmeyen soru türlerini zorla ekleme. Çeldiricileri kaynak örneklerindeki düzeyde ve aynı kavram alanından seç.\n"
-        "5. 'hint' alanı mutlaka 'pucu: ' ile başlamalı ve cevabı ele vermeden düşünme yönü göstermeli."
+        "5. 'hint' alanı mutlaka 'İpucu: ' ile başlamalı ve cevabı ele vermeden düşünme yönü göstermeli."
     )
 
     user_prompt = (
@@ -557,24 +566,23 @@ def main():
     kaynak_baslangici = son_test
 
     eklenen = 0
-    deneme_turu = 0
     bos_paket = 0
     hedef_kalan = aktif_ders["target_count"] - len(mevcut_sorular)
 
     while eklenen < hedef_kalan and bos_paket < MAX_EMPTY_BATCHES and not api.rate_limited:
         onceki_sayi = eklenen
-        deneme_turu += 1
         son_promptlar = [x["prompt"] for x in mevcut_sorular]
-        kaynak_metin = kaynak_sec(kaynak_bolumleri, kaynak_baslangici + deneme_turu - 1)
-        adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=12)
+        tamamlanan, dolu = divmod(len(mevcut_sorular) - yayinlanan, TEST_SIZE)
+        kaynak_metin = kaynak_sec(kaynak_bolumleri, kaynak_baslangici + tamamlanan)
+        adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=TEST_SIZE - dolu)
         time.sleep(2)
 
         uygun_adaylar = []
         for aday in adaylar:
 
             aday.choices = [sik_temizle(c) for c in aday.choices]
-            if not aday.hint.startswith("pucu:"):
-                aday.hint = f"pucu: {aday.hint.strip()}"
+            if not aday.hint.startswith("İpucu:"):
+                aday.hint = f"İpucu: {aday.hint.strip()}"
 
             if not yapisal_ve_uzunluk_uygun_mu(aday):
                 print("ELEND (Uzunluk/Format):", aday.prompt[:45])
@@ -586,7 +594,7 @@ def main():
 
             uygun_adaylar.append(aday)
 
-        for aday in onayli_adaylar(api, uygun_adaylar):
+        for aday in onayli_adaylar(api, uygun_adaylar, kaynak_metin):
             if kopya_mi(aday.prompt, mevcut_sorular):
                 continue
             yeni_indeks = len(mevcut_sorular) - yayinlanan
@@ -605,7 +613,7 @@ def main():
             eklenen += 1
             print(f"ONAYLANDI [{soru_id}]: {aday.prompt[:45]}")
 
-            if eklenen >= hedef_kalan:
+            if eklenen >= hedef_kalan or soru_no == TEST_SIZE:
                 break
 
         bos_paket = bos_paket + 1 if eklenen == onceki_sayi else 0
