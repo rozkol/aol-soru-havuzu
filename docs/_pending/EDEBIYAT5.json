@@ -1,0 +1,119 @@
+[
+  {
+    "id": "EDEBIYAT5-T05-S01",
+    "prompt": "Geleneksel Türk el sanatlarından biri olan ebru, kitreyle yoğunlaştırılmış suyun yüzeyine toprak boyaların serpilmesi ve bu desenlerin kâğıda aktarılmasıyla yapılır. Bu sanatta kullanılan boyalar tamamen doğaldır ve suda çözünmeyen madenî ya da bitkisel kökenli maddelerden elde edilir. Ebru sanatçısının kullandığı fırçalar ise at kılından ve gül dalından özenle hazırlanır. Suyun üzerindeki boyaların hareketi sanatçının hem ruh hâlini yansıtır hem de tesadüflerin büyüsünü taşır. Bu nedenle bir ebrunun birebir aynısını tekrar yapmak neredeyse imkânsızdır.\n\nBu parçada \"ebru sanatı\" ile ilgili aşağıdakilerden hangisine değinilmemiştir?",
+    "choices": [
+      "Uygulanmasında hangi malzemelerin kullanıldığına",
+      "Yapılan bir eserin eşsiz ve benzersiz olduğuna",
+      "Eserin ortaya çıkışında tesadüflerin de rol oynadığına",
+      "En parlak dönemini hangi yüzyılda yaşadığına"
+    ],
+    "correct": 3,
+    "explanation": "Metinde ebrunun malzemelerine, her eserin tek olduğuna ve tesadüflerin etkisine yer verilmiş; ancak hangi yüzyılda en parlak dönemini yaşadığından söz edilmemiştir.",
+    "hint": "İpucu: Parçada geçen malzeme, özgünlük ve tesadüf ifadelerini seçeneklerle karşılaştırınız."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S02",
+    "prompt": "Şiirde realizm ve natüralizmin bir yansıması olarak 19. yüzyılın ikinci yarısında Fransa'da ortaya çıkmıştır. Duyguların ve aşırı coşkunun yerine dış dünyanın nesnel gözlemlerle betimlenmesini esas alır. Şiirde biçim kusursuzluğuna, ritme, ölçü ve kafiyeye büyük önem verilir. Şairler adeta bir heykeltıraş titizliğiyle mısraları işler. Türk edebiyatında Cenap Şahabettin ve özellikle Tevfik Fikret bu akımdan önemli ölçüde etkilenmiştir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Parnasizm",
+      "Romantizm",
+      "Sürrealizm",
+      "Klasisizm"
+    ],
+    "correct": 0,
+    "explanation": "Şiirde gerçekçilik, biçim mükemmeliyeti ve kuyumcu/heykeltıraş titizliğini öne çıkaran; Tevfik Fikret'in etkilendiği akım parnasizmdir.",
+    "hint": "İpucu: Realizmin şiire yansıması olan ve Tevfik Fikret'in benimsediği akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S03",
+    "prompt": "Aşağıdaki cümlelerin hangisi \"özne - dolaylı tümleç - belirtili nesne - yüklem\" dizilişine uygundur?",
+    "choices": [
+      "Yolcular, akşamüstü otobüsten yorgun argın indiler.",
+      "Genç araştırmacı, kütüphanedeki eski belgeleri tek tek inceledi.",
+      "İhtiyar bahçıvan, ağaçtan düşen elmaları kasalara yerleştirdi.",
+      "Usta yazar, yeni romanında köy hayatının zorluklarını anlatıyor."
+    ],
+    "correct": 3,
+    "explanation": "\"Usta yazar (özne) / yeni romanında (dolaylı tümleç) / köy hayatının zorluklarını (belirtili nesne) / anlatıyor (yüklem)\" şeklindedir.",
+    "hint": "İpucu: Yükleme sırasıyla 'kim/ne', 'nerede/kime', 'neyi/kimi' sorularını sorarak ögeleri bulunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S04",
+    "prompt": "Bu anlatım tekniğinde kahramanın zihninden geçenler; mantıksal bir sıra, dil bilgisi kuralları ya da neden-sonuç ilişkisi gözetilmeden, çağrışımların serbest akışıyla, art arda ve karmaşık bir şekilde okuyucuya aktarılır. Kahramanın iç dünyası aracısız olarak sergilenir.\n\nBu parçada sözü edilen anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilinç akışı",
+      "İç monolog",
+      "Geriye dönüş",
+      "Pastiş"
+    ],
+    "correct": 0,
+    "explanation": "Düşüncelerin mantıksal bir sıra ve dil bilgisi bağı olmaksızın, serbest çağrışımlarla karmaşık biçimde aktarıldığı teknik bilinç akışıdır.",
+    "hint": "İpucu: Düşüncelerin kesintili ve mantık bağından kopuk bir akışla aktarıldığı modern anlatım tekniğidir."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S05",
+    "prompt": "Uçun kuşlar uçun doğduğum yere;\nŞimdi dağlarında mor sümbül vardır.\nOrmanlar koynunda bir serin dere,\nDikenler içinde sarı gül vardır.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "11'li hece ölçüsüyle yazılmıştır.",
+      "Çapraz uyak düzenine sahiptir.",
+      "Redife yer verilmemiştir.",
+      "Dörtlükte tam kafiye kullanılmıştır."
+    ],
+    "correct": 2,
+    "explanation": "1 ve 3. dizelerde \"-e\" sesleri yönelme eki olarak rediftir; 2 ve 4. dizelerde \"vardır\" sözcükleri rediftir. Bu nedenle 'redife yer verilmemiştir' yargısı yanlıştır.",
+    "hint": "İpucu: Dize sonlarındaki aynı görevli ekleri ve sözcük tekrarlarını kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S06",
+    "prompt": "Bir yazarın güncel, siyasal veya toplumsal bir olayı, kanıtlama ihtiyacı duymadan, rahat ve serbest bir üslupla, gazete ya da dergilerdeki köşesinde günübirlik yorumladığı kısa yazı türüdür. Bu türde yazılan yazılar derinlemesine bilimsel araştırmalara dayanmaz, okuyucuyu düşündürmeyi ve kamuoyu oluşturmayı hedefler.\n\nBu parçada sözü edilen yazı türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Makale",
+      "Fıkra (Köşe yazısı)",
+      "Biyografi",
+      "Gezi yazısı"
+    ],
+    "correct": 1,
+    "explanation": "Gazetelerde güncel konuları kanıtlama amacı gütmeden günübirlik işleyen köşe yazılarına fıkra denir.",
+    "hint": "İpucu: Gazete köşelerinde güncel konuların rahat bir dille yorumlandığı türdür."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S07",
+    "prompt": "Aşağıdaki eser-yazar eşleştirmelerinden hangisi yanlıştır?",
+    "choices": [
+      "Piyale - Ahmet Haşim",
+      "Rübab-ı Şikeste - Tevfik Fikret",
+      "Han Duvarları - Yahya Kemal Beyatlı",
+      "Şehir Mektupları - Ahmet Rasim"
+    ],
+    "correct": 2,
+    "explanation": "\"Han Duvarları\" adlı ünlü şiir ve eser Yahya Kemal Beyatlı'ya değil, Faruk Nafiz Çamlıbel'e aittir.",
+    "hint": "İpucu: 'Han Duvarları' Beş Hececiler topluluğunun en önemli şairine aittir."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S08",
+    "prompt": "Aşağıdakilerin hangisinde cümlede yansıtılan kavram yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "İki satır yazı yazdı diye kendini usta bir edebiyatçı sanıyor. (Küçümseme)",
+      "Bu kadar uyarıya rağmen aynı hataları yapmaya devam ediyor. (Yakınma)",
+      "Diyelim ki bu projeyi onaylamadılar, o zaman ne yapacaksın? (Varsayım)",
+      "Havalar soğursa bu yıl kış aylarını hasta geçirebiliriz. (Ön yargı)"
+    ],
+    "correct": 3,
+    "explanation": "\"Havalar soğursa bu yıl kış aylarını hasta geçirebiliriz.\" cümlesi ön yargı değil, bir 'ihtimal/olasılık' veya 'koşula bağlı tahmin' bildirmektedir.",
+    "hint": "İpucu: Bir olay ya da durumun gerçekleşmesiyle ilgili olasılık bildiren yargıları göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T05-S09",
+    "prompt": "19. yüzyılın sonlarında Fransa’da parnasizme tepki olarak ortaya çıkan bu akımda duygular, hayaller ve iç dünya ön plana çıkarılmıştır. Sanatçılar dış dünyayı olduğu gibi değil, kendi ruhlarında uyandırdığı izlenimlerle ve simgelerle yansıtmışlardır. Şiirde musikiye ve ahenge büyük önem verilmiş, anlam kapalılığı savunulmuştur. Türk edebiyatında özellikle Cenap Şahabettin ve Ahmet Hâşim bu akımın ilkelerinden etkilenmiştir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Sembolizm",
+      "Natüralizm",
+      "Romantizm"
+    ],
+    "correct": 1,
+    "explanation": "Dış gerçeği doğrudan aktarmak yerine simgeler ve müzikalite aracılığıyla kapalı bir dille yansıtmayı amaçlayan, Ahmet Hâşim ve Cenap Şahabettin tarafından temsil edilen edebî akım sembolizmdir.",
+    "hint": "İpucu: Musikiye, ahenge, anlam kapalılığına ve simgelere dayanan 'simgecilik' akımını hatırlayınız."
+  }
+]
