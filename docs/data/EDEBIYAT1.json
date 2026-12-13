@@ -3508,5 +3508,395 @@
     "correct": 2,
     "explanation": "\"Kurul\" sözcüğü biçimce tekil olmasına rağmen (-ler/-lar çoğul eki almamıştır) birden fazla kişiden oluşan bir grubu karşıladığı için topluluk ismidir.",
     "hint": "İpucu: Çoğul eki almadığı hâlde birden çok varlığın oluşturduğu bir bütünü karşılayan isimleri hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S01",
+    "prompt": "Güzel sanatlar; kullandıkları malzemelere ve kendilerini ifade ediş biçimlerine göre işitsel (fonetik), görsel (plastik) ve dramatik (ritmik) sanatlar olmak üzere üçe ayrılır.\n\nBuna göre, aşağıdakilerden hangisi edebiyat ile aynı sanat dalı grubunda yer alır?",
+    "choices": [
+      "Heykel",
+      "Müzik",
+      "Mimari",
+      "Tiyatro"
+    ],
+    "correct": 1,
+    "explanation": "Edebiyat ve müzik, ses ve sözü temel malzeme olarak kullandıkları için fonetik (işitsel) sanatlar grubunda yer alır.",
+    "hint": "İpucu: Malzemesi ses ve söz olan, kulak yoluyla algılanan sanat dalını düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S02",
+    "prompt": "Tarih öğretmeni, derste öğrencilerine \"Malazgirt Meydan Muharebesi hangi yılda gerçekleşmiştir?\" diye sormuş; öğrencilerden biri parmak kaldırarak \"1071 yılında gerçekleşmiştir öğretmenim.\" cevabını vermiştir.\n\nBu iletişim sürecinde öğrencinin verdiği cevap, iletişimin hangi temel ögesini oluşturur?",
+    "choices": [
+      "Kanal",
+      "Bağlam",
+      "Dönüt (Geri bildirim)",
+      "Kod (Şifre)"
+    ],
+    "correct": 2,
+    "explanation": "İletişim sürecinde alıcının göndericinin iletisine verdiği her türlü yanıt veya tepki 'dönüt (geri bildirim)' olarak adlandırılır.",
+    "hint": "İpucu: İletiye karşılık alıcının verdiği tepki veya yanıt üzerinde durunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S03",
+    "prompt": "\"Türkçede fiillere getirilen '-di, -miş, -yor, -ecek, -r' ekleri zaman anlamı taşıyan haber kipleridir.\"\n\nBu cümlede dil, hangi işlevinde kullanılmıştır?",
+    "choices": [
+      "Heyecana bağlı işlev",
+      "Dil ötesi işlev",
+      "Alıcıyı harekete geçirme işlevi",
+      "Kanalı kontrol işlevi"
+    ],
+    "correct": 1,
+    "explanation": "Dille ilgili kuralların aktarıldığı, dili açıklamak ve öğretmek amacıyla kurulan cümlelerde dil, dil ötesi işlevde kullanılır.",
+    "hint": "İpucu: İletinin doğrudan dil kurallarını ve dil bilgisini açıklayıp açıklamadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S04",
+    "prompt": "Bir yazar, romanında geçen olayların geçtiği bozkır coğrafyasını, bölgenin iklim koşullarını, dağların ve nehirlerin yerleşim yerlerine etkisini ayrıntılarıyla tasvir etmiştir.\n\nBu durum edebiyatın doğrudan hangi bilim dalıyla ilişkisini göstermektedir?",
+    "choices": [
+      "Coğrafya",
+      "Psikoloji",
+      "Sosyoloji",
+      "Tarih"
+    ],
+    "correct": 0,
+    "explanation": "Edebî eserlerde mekânın fiziksel özelliklerinin, yeryüzü şekillerinin ve iklim unsurlarının tasviri edebiyatın coğrafya bilimiyle olan ilişkisini gösterir.",
+    "hint": "İpucu: Mekânın yeryüzü şekilleri ve fiziki özellikleriyle ilgilenen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S05",
+    "prompt": "Türkçenin dünya dilleri arasındaki yeri ve yapısal özellikleri ile ilgili aşağıda verilen bilgilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Köken bakımından Ural-Altay dil ailesinin Altay koluna mensuptur.",
+      "Yapı bakımından eklemeli (bitişken) diller grubunda yer alır.",
+      "Sözcük kökleri ek aldığında kökte genellikle ses değişimi meydana gelmez.",
+      "Yapı bakımından tek heceli diller ailesi içinde değerlendirilir."
+    ],
+    "correct": 3,
+    "explanation": "Türkçe yapı bakımından tek heceli değil, eklemeli (sondan eklemeli/bitişken) bir dildir. Tek heceli diller grubunda Çince ve Tibetçe gibi diller yer alır.",
+    "hint": "İpucu: Türkçede yeni kelimelerin köklere ekler getirilerek türetildiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S06",
+    "prompt": "I. Olay örgüsü merak ve heyecan unsurlarına dayandırılır.\nII. Serim, düğüm ve çözüm planına sıkı sıkıya bağlı kalınır.\nIII. Günlük hayatın sıradan bir kesiti durağan biçimde yansıtılır.\n\nNumaralanmış özelliklerden hangileri \"olay hikâyesi\" (Maupassant tarzı) için GEÇERLİDİR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Olay hikâyesinde merak unsuru ön plandadır (I) ve serim-düğüm-çözüm planı esas alınır (II). Günlük hayatın bir kesitini durağan biçimde vermek ise durum (Çehov tarzı) hikâyesinin özelliğidir (III).",
+    "hint": "İpucu: Olay hikâyelerinde klasik olay akışı ve merak unsurunun temel oluşturduğunu hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S07",
+    "prompt": "Kibirle yürüme yolun üstünde,\nDüşkünü hor görüp kırma kalbini.\nÖmür bir nefestir dünya mülkünde,\nDoğruluktan ayırma hiç dilini.\n\nBu şiir konusuna göre aşağıdaki şiir türlerinden hangisine örnektir?",
+    "choices": [
+      "Pastoral",
+      "Didaktik",
+      "Lirik",
+      "Epik"
+    ],
+    "correct": 1,
+    "explanation": "Şiirde okuyucuya ahlaki öğütler verilmekte, alçak gönüllü ve doğru olmak gibi erdemler telkin edilmektedir. Belli bir düşünceyi aşılamak veya öğüt vermek amacıyla yazılan şiirler didaktik şiirdir.",
+    "hint": "İpucu: Şiirin okura ahlaki bir öğüt verme ve yol gösterme amacına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S08",
+    "prompt": "Edebiyat ne işe yarar ( ) diye soranlara tek bir yanıt verilebilir ( ) İnsanı insana anlatmaya ( ) onu anlamaya ve dünyayı daha yaşanabilir kılmaya ( )\n\nBu parçada yay ayraçla gösterilen yerlere gelmesi gereken noktalama işaretleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "choices": [
+      "(,) (:) (,) (…)",
+      "(;) (.) (,) (.)",
+      "(?) (:) (;) (.)",
+      "(,) (;) (,) (…)"
+    ],
+    "correct": 0,
+    "explanation": "Tırnak içine alınmamış aktarma cümlesinden sonra virgül (,), kendisinden sonra açıklama yapılacak cümleden sonra iki nokta (:), birbiri ardınca sıralanan eş görevli söz öbekleri arasına virgül (,) ve yüklemi söylenmeyip okuyucuya bırakılan eksiltili cümlenin sonuna üç nokta (…) getirilmelidir.",
+    "hint": "İpucu: Tırnak içine alınmayan aktarma cümlelerinden ve açıklama bildiren ifadelerden sonra hangi işaretlerin kullanıldığını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S09",
+    "prompt": "Yıllar önce üniversiteyi yeni bitirdiğim günlerdeydi. Usta hikâyecimiz Sait Faik’le Beyoğlu’ndaki bir kahvehanede tanışmıştık. Masasına çekinerek yaklaştığımda beni son derece sıcak karşılamış, çay ikram etmişti. Edebiyat üzerine, insanın iç dünyası üzerine saatlerce süren o tatlı sohbeti ve gözlerindeki samimi ışıltıyı bugün bile dün gibi hatırlarım.\n\nBu parça aşağıdaki metin türlerinden hangisine örnektir?",
+    "choices": [
+      "Deneme",
+      "Gezi yazısı",
+      "Anı",
+      "Mülakat"
+    ],
+    "correct": 2,
+    "explanation": "Yazar, geçmişte tanınmış bir sanatçıyla bizzat yaşadığı ve tanık olduğu bir olayı, aradan uzun yıllar geçtikten sonra kendi bakış açısıyla anlattığı için metin anı (hatıra) türündedir.",
+    "hint": "İpucu: Yazarın geçmişte bizzat yaşadığı veya şahit olduğu bir olayı üzerinden zaman geçtikten sonra dile getirmesine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S10",
+    "prompt": "Salondaki saatin tıkırtısı dışında odada hiçbir ses yoktu. Murat, pencerenin kenarına oturmuş, dışarıda eriyen karları izliyordu. Dışarıdan bakıldığında oldukça sakin görünüyordu; oysa dünden beri içinde kopan fırtınaları, geçmişte verdiği o kararın vicdanında açtığı derin yarayı kimse tahmin edemezdi. Yarın yapacağı konuşmanın her şeyi büsbütün değiştireceğini çok iyi biliyordu.\n\nBu parçada aşağıdaki bakış açılarından hangisi kullanılmıştır?",
+    "choices": [
+      "Hâkim (ilahi)",
+      "Kahraman",
+      "Gözlemci",
+      "Çoğulcu"
+    ],
+    "correct": 0,
+    "explanation": "Parçada üçüncü şahıs anlatıcı, kahramanın yalnızca dışarıdan gözlemlenebilen hareketlerini aktarmakla kalmamış; Murat'ın iç dünyasını, gizli pişmanlığını, vicdan azabını ve geleceğe yönelik düşüncelerini de bilmektedir. Kişilerin zihnini, hislerini ve geçmiş/gelecek durumlarını bilen anlatıcı 'hâkim (ilahi) bakış açısı'na sahiptir.",
+    "hint": "İpucu: Anlatıcının kahramanın yalnızca dış eylemlerini mi aktardığına, yoksa iç dünyasını ve gizli duygularını da bilip bilmediğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S01",
+    "prompt": "Sınav öncesinde yaşanan küçük bir aksaklığı bile öylesine büyüttü ki sonunda pireyi deve yaptı doğrusu.\n\nAltı çizili deyimin bu metne kattığı anlam aşağıdakilerin hangisinde vardır?",
+    "choices": [
+      "Önemsiz durumları aşırı derecede büyüterek sorun hâline getirmek",
+      "Yaşanan zorluklar karşısında ne yapacağını bilemeyip kararsız kalmak",
+      "Karşılaştığı tehlikeleri görmezden gelerek yoluna devam etmek",
+      "Çevresindekilerin fikirlerine önem vermeden kendi bildiğini okumak"
+    ],
+    "correct": 0,
+    "explanation": "\"Pireyi deve yapmak\" deyimi, küçük ve önemsiz bir meseleyi abartarak çok büyük ve önemli bir sorun gibi göstermek anlamına gelir.",
+    "hint": "İpucu: Bir konuyu olduğundan çok daha büyük ve abartılı gösterme durumunu düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S02",
+    "prompt": "Peyami Safa’nın bir romanında Birinci Dünya Savaşı yıllarının İstanbul’u, dönemin aydınlarının yaşadığı kimlik bunalımları ve toplumsal çözülme, devrin gerçekliklerine sadık kalınarak aktarılır. Yazar, dönemin siyasi olaylarını kurmaca dünyanın içine ustalıkla yerleştirir.\n\nBu parçada edebiyatın aşağıdaki bilim dallarından hangisiyle olan ilişkisi vurgulanmaktadır?",
+    "choices": [
+      "Psikoloji",
+      "Tarih",
+      "Felsefe",
+      "Coğrafya"
+    ],
+    "correct": 1,
+    "explanation": "Metinde romanın Birinci Dünya Savaşı yıllarını ve dönemin siyasi olaylarını ele almasından söz edildiği için edebiyatın tarih bilimiyle ilişkisi vurgulanmıştır.",
+    "hint": "İpucu: Geçmişteki savaşları, toplumsal ve siyasi olayları inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S03",
+    "prompt": "Sanatçı bize neyi fısıldar ( ) hiç düşündünüz mü ( ) İnsanın iç dünyasındaki karmaşayı ( ) hayatın görünmeyen yüzünü ve zamanın akıp giden güzelliklerini ( )\n\nBu parçada yay ayraçla gösterilen yerlere gelmesi gereken noktalama işaretleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "choices": [
+      "(,) (?) (,) (…)",
+      "(?) (?) (;) (.)",
+      "(,) (:) (;) (.)",
+      "(?) (:) (,) (…)"
+    ],
+    "correct": 0,
+    "explanation": "İlk ayraç sıralı soru yapısında küçük harfle devam ettiği için virgüle, ikinci ayraç soru bittiği için soru işaretine, üçüncü ayraç eş görevli söz öbeklerini ayırmak için virgüle, dördüncü ayraç ise yüklemi olmayan ve benzerlerinin devam edebileceğini belirten eksiltili cümle olduğu için üç noktaya ihtiyaç duyar.",
+    "hint": "İpucu: Cümledeki soru vurgusunun nereye kadar sürdüğüne ve son cümlenin yükleminin olup olmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S04",
+    "prompt": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
+    "choices": [
+      "Romanını yazarken dönemin belgelerine sadık kalmak için kütüphanede aylarca çalıştı.",
+      "Şair, kendi iç dünyasını okura samimiyetle açtığından dizeleri herkesin yüreğine dokunuyor.",
+      "Eğer tiyatro metnindeki diyaloglar doğal yazılırsa seyirci sahnedeki oyuna daha kolay bağlanır.",
+      "Sanatçı, son sergisinde resim sanatının sınırlarını zorlayan özgün teknikler denemiş."
+    ],
+    "correct": 1,
+    "explanation": "\"Şair, kendi iç dünyasını okura samimiyetle açtığından dizeleri herkesin yüreğine dokunuyor\" cümlesinde yüreğe dokunmanın nedeni yazarın iç dünyasını samimiyetle açmasıdır (\"-dığından\" eki neden-sonuç bildirir).",
+    "hint": "İpucu: Eylemin hangi gerekçeyle gerçekleştiğini belirten \"-dığı için / -dığından\" ifadesini arayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S05",
+    "prompt": "(I) Yazarların çoğu, ilk eserlerini ortaya koyarken büyük bir heyecan ve sabırsızlık yaşar. (II) Zihinlerinde kurguladıkları dünyanın bir an önce somut bir kitaba dönüşmesini isterler. (III) Bu acelecilik yüzünden metindeki dil ve kurgu kusurları çoğu zaman gözden kaçar. (IV) Oysa iyi bir edebi eser, yazarın sabırla metin üzerinde çalışmasını ve onu defalarca gözden geçirmesini gerektirir.\n\nBu parçadaki numaralanmış cümlelerin hangisinden sonra \"Fakat bu telaş, eserin edebi kalitesini çoğu zaman olumsuz etkiler.\" cümlesi getirilirse metnin anlam bütünlüğü sağlanmış olur?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 1,
+    "explanation": "II. cümlede yazarların kitabın bir an önce basılmasını istemelerinden söz edilmiştir. Eklenen cümledeki \"bu telaş\" ifadesi bu isteğe gönderme yapar ve devamındaki \"Bu acelecilik yüzünden...\" diyen III. cümleyle mantıksal bir köprü kurar.",
+    "hint": "İpucu: Eklenen cümledeki \"bu telaş\" ifadesinin hangi cümlenin anlamını karşıladığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S06",
+    "prompt": "1960’lı yılların ortalarında ilk hikâyem yayımlandığında Ankara’da öğrenciydim. Dergiyi elime aldığım an duyduğum sevinci bugün bile aynı tazelikle hatırlarım. Hemen Kızılay’daki Zafer Çarşısı’na koşmuş, dergiden beş tane alıp memleketteki edebiyat öğretmenime postalamıştım. O günün akşamında edebiyatçı dostlarla bir araya gelip bu ilk adımı kutlamıştık.\n\nBu parça aşağıdaki metin türlerinden hangisine örnektir?",
+    "choices": [
+      "Gezi yazısı",
+      "Anı",
+      "Biyografi",
+      "Deneme"
+    ],
+    "correct": 1,
+    "explanation": "Yazar, geçmişte bizzat yaşadığı ve tanık olduğu önemli bir anısını aradan zaman geçtikten sonra anlattığı için metin anı (hatıra) türündedir.",
+    "hint": "İpucu: Yazarın geçmişte yaşadığı veya şahit olduğu olayları üzerinden zaman geçtikten sonra kaleme aldığı türü düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S07",
+    "prompt": "Aşağıdaki dizelerin hangisinde yay ayraç içinde verilen söz sanatı yoktur?",
+    "choices": [
+      "Rüzgâr usulca fısıldadı karanlık çamlara,\nGecenin hüznünü taşıyarak uzaklara. (Teşhis)",
+      "Ağlarım hatıra geldikçe gülüştüklerimiz,\nKim bilir şimdi nerelerdesiniz? (Tezat)",
+      "Bir ah çeksem dağı taşı eritir,\nGözümün yaşı koca bir göl bitirir. (Mübalağa)",
+      "Güneş dağların ardından doğarken\nKuşlar erkenden havalandı yuvadan. (Teşbih)"
+    ],
+    "correct": 3,
+    "explanation": "Son seçenekteki dizelerde iki kavram arasında benzerlik ilişkisi kurularak yapılan \"teşbih\" (benzetme) sanatı yer almamaktadır.",
+    "hint": "İpucu: Dört seçenek arasında bir varlığın başka bir varlığa benzetilmediği dizeyi bulunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S08",
+    "prompt": "Duygu, düşünce veya bilgilerin ses, yazı ya da işaret gibi çeşitli yollarla başkalarına aktarılması ve paylaşılması sürecine - - - - adı verilir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "iletişim",
+      "kanal",
+      "geri bildirim",
+      "bağlam"
+    ],
+    "correct": 0,
+    "explanation": "Duygu, düşünce ve bilgilerin akla gelebilecek her türlü yolla bir kişiden başka bir kişiye aktarılması sürecine iletişim denir.",
+    "hint": "İpucu: İnsanlar arasında duygu, düşünce ve bilgi alışverişini sağlayan temel süreci hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S09",
+    "prompt": "Bir öğretmen, sınıfta öğrencilerine \"Haftaya okuyacağımız hikâyeyi belirlediniz mi?\" diye sorar. Öğrenciler de hep bir ağızdan \"Evet öğretmenim, belirledik.\" cevabını verir.\n\nBu iletişim sürecinde öğrencilerin verdiği cevap, iletişimin aşağıdaki ögelerinden hangisine örnektir?",
+    "choices": [
+      "Bağlam",
+      "Dönüt",
+      "Kanal",
+      "Gönderici"
+    ],
+    "correct": 1,
+    "explanation": "İletişim sürecinde alıcının göndericiye ilettiği tepkiye, verdiği cevaba \"dönüt\" (geri bildirim) adı verilir. Öğrencilerin öğretmenin sorusuna yanıt vermesi dönüttür.",
+    "hint": "İpucu: Alıcının göndericiden gelen iletiye verdiği karşılığı ya da gösterdiği tepkiyi karşılayan terimi düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T29-S10",
+    "prompt": "Milli Mücadele yıllarında cepheden dönen Binbaşı Salih, yaşadığı acı olayların etkisinden uzun süre kurtulamaz. Günlerce odasına kapanıp geçmişin ruhunda bıraktığı derin yaralarla boğuşur; içsel kargaşası onu insanlardan giderek uzaklaştırır. Bu parça edebiyatın; I. psikoloji, II. tarih, III. biyoloji, IV. coğrafya bilim dallarından hangileriyle ilişkisine örnektir?",
+    "choices": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correct": 0,
+    "explanation": "Metinde Millî Mücadele dönemi işlendiği için tarih, kahramanın ruhsal dünyası ve içsel kargaşası anlatıldığı için psikoloji biliminden yararlanılmıştır.",
+    "hint": "İpucu: Metinde anlatılan tarihsel süreç ile kahramanın iç dünyasındaki ruhsal duruma odaklanmalısınız."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S01",
+    "prompt": "Önemli bir sunum yapacağı sırada birdenbire elektirikler kesilince heyecandan eli ayağı birbirine dolandı.\n\nBu cümledeki altı çizili deyimin kattığı anlam aşağıdakilerin hangisinde vardır?",
+    "choices": [
+      "Sınav kâğıdını teslim ederken yaşadığı panik yüzünden ne yapacağını şaşırdı.",
+      "Projedeki aksaklıkları gidermek için var gücüyle çalışmaya devam etti.",
+      "Gördüğü haksızlık karşısında susmayıp hakkını sonuna kadar savundu.",
+      "Toplantıda alınan kararları sessizce dinleyip not almayı tercih etti."
+    ],
+    "correct": 0,
+    "explanation": "'Eli ayağı birbirine dolanmak' deyimi, heyecan veya telâş yüzünden ne yapacağını şaşırmak, karıştırmak anlamına gelir.",
+    "hint": "İpucu: Aniden gelişen durumlar karşısında yaşanan telâş ve şaşkınlık durumunu düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S02",
+    "prompt": "Bir toplumun geleceğini sağlam esaslar üzerine kurabilmesi, geçmişinden aldığı dersleri unutmamasına bağlıdır.\n\nAşağıdakilerden hangisi anlamca bu cümleye en yakındır?",
+    "choices": [
+      "Tarihsel tecrübelerinden faydalanan milletler, yarınlarını daha güçlü inşa eder.",
+      "Toplumsal değişimler ancak radikal yeniliklerin benimsenmesiyle gerçekleşir.",
+      "Geçmiş başarılarıyla övünmek, toplumların gelişim göstermesini yavaşlatır.",
+      "Geleceği planlarken geçmişteki olumsuzlukları tamamen unutmak gerekir."
+    ],
+    "correct": 0,
+    "explanation": "Her iki cümlede de geçmişten ders çıkarmanın, geleceği güçlü ve sağlam bir şekilde inşa etmedeki önemi vurgulanmaktadır.",
+    "hint": "İpucu: 'Geçmişten ders almak' ile 'yarınları/geleceği inşa etmek' arasındaki ilişkiyi arayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S03",
+    "prompt": "Ney, Türk tasavvuf müziğinin en önemli çalgılarından biridir. Kargı adı verilen özel bir kamış türünden yapılan neyin üstünde altı önde, biri arkada olmak üzere toplam sekiz delik bulunur. Üflemeli bir çalgı olan neyden ses çıkarabilmek için uzun süreli bir çalışma ve nefes kontrolü gerekir. Sesinin insana huzur veren, dinlendirici bir yapısı vardır. Ney icra eden sanatçılara ise 'neyzen' adı verilir.\n\nBu parçada \"ney\" ile ilgili aşağıdakilerden hangisine değinilmemiştir?",
+    "choices": [
+      "Hangi hammaddeden üretildiğine",
+      "Sesiyle insan ruhunda bıraktığı etkiye",
+      "İcracılarına ne ad verildiğine",
+      "Tarihte ilk kez ne zaman kullanıldığına"
+    ],
+    "correct": 3,
+    "explanation": "Metinde neyin kamıştan yapıldığına, sesinin huzur verdiğine ve icracılarına neyzen dendiğine değinilmiş ancak tarihte ilk kez ne zaman ortaya çıktığına değinilmemiştir.",
+    "hint": "İpucu: Seçeneklerde verilen bilgileri metinde geçen kronolojik/tarihsel ifadelerle karşılaştırınız."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S04",
+    "prompt": "Sanatçı, ilk kitabını yayımladığında henüz yirmi yaşındaydı ( ) Heyecanlı ( ) coşkulu ve umut doluydu ( ) Zihninde şu soru hep vardı ( ) Başarılı olabilecek miydim?\n\nBu parçada yay ayraçla gösterilen yerlere gelmesi gereken noktalama işaretleri aşağıdakilerin hangi sırayla verilmiştir?",
+    "choices": [
+      "(.) (,) (.) (:)",
+      "(;) (,) (...) (?)",
+      "(,) (;) (.) (:)",
+      "(.) (;) (...) (?)"
+    ],
+    "correct": 0,
+    "explanation": "Tamamlanmış cümlenin sonuna nokta (.), eş görevli kelimeler arasına virgül (,), tamamlanmış cümlenin sonuna nokta (.) ve açıklama/aktarma öncesine iki nokta (:) konmalıdır.",
+    "hint": "İpucu: Eş görevli kelimeleri ayıran işaret ile alıntı/açıklama öncesinde kullanılan işarete dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S05",
+    "prompt": "Ağaç dik ki yarınlara yeşil bir dünya kalsın,\nToprağı sevgiyle besle, verimi tam olsun.\nDoğayı korumak her insanın birinci ödevidir,\nAncak çevre bilinciyle insanlık huzur bulsun.\n\nBu dizeler konusuna göre aşağıdaki şiir türlerinden hangisine örnektir?",
+    "choices": [
+      "Lirik",
+      "Didaktik",
+      "Pastoral",
+      "Epik"
+    ],
+    "correct": 1,
+    "explanation": "Şiirde okuyucuya öğüt verme, bir şeyler öğretme ve doğru davranışı aşılama amacı güdüldüğü için didaktik (öğretici) şiir türüne örnektir.",
+    "hint": "İpucu: Öğüt veren ve bilgi aktaran şiir türlerini göz önüne getiriniz."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S06",
+    "prompt": "Gözlerin gökyüzü gibi derin ve masmavi,\nYüreğin bir nehir gibi coşkun akar her gece.\n\nBu dizelerde aşağıdaki söz sanatlarından hangisi kullanılmıştır?",
+    "choices": [
+      "Teşbih (Benzetme)",
+      "Tezat (Karşıtlık)",
+      "Telmih (Hatırlatma)",
+      "Tecahülümârif (Bilmezlikten gelme)"
+    ],
+    "correct": 0,
+    "explanation": "Gözler \"gökyüzüne\", yürek ise \"nehre\" benzetilerek \"gibi\" edatıyla teşbih (benzetme) sanatı yapılmıştır.",
+    "hint": "İpucu: 'Gibi' edatının kurulduğu zayıf ve güçlü unsur ilişkisine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S07",
+    "prompt": "Geçen yaz ailemle birlikte Karadeniz turuna çıktık. Trabzon'daki Sümela Manastırı'nı ziyaret ettiğimizde mimarisine ve sisli dağların arasındaki muazzam duruşuna hayran kaldık. Yol boyunca Karadeniz'in yemyeşil doğasını, yaylalarını ve kendine has kültürünü yerinde gözlemleme imkânı bulduk.\n\nBu parça aşağıdaki metin türlerinden hangisine örnektir?",
+    "choices": [
+      "Gezi yazısı",
+      "Anı (Hatıra)",
+      "Mülakat",
+      "Biyografi"
+    ],
+    "correct": 0,
+    "explanation": "Gezilip görülen yerlerin, o yerlerle ilgili izlenimlerin anlatıldığı metin türü gezi yazısıdır (seyahatname).",
+    "hint": "İpucu: Yazarın gezip gördüğü mekânları ve gözlemlerini aktardığı türe odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S08",
+    "prompt": "Osmanlı Devleti'nin Lale Devri'ndeki sosyal yaşamını, Sadrazam Nevşehirli Damat İbrahim Paşa'nın yenilikçi politikalarını ve Patrona Halil İsyanı'nın ortaya çıkış nedenlerini konu edinen bir romanda edebiyat aşağıdaki bilim dallarının hangisinden doğrudan yararlanır?",
+    "choices": [
+      "Coğrafya",
+      "Tarih",
+      "Felsefe",
+      "Sosyoloji"
+    ],
+    "correct": 1,
+    "explanation": "Geçmiş dönemlerin siyasi ve sosyal olaylarını, tarihî şahsiyetlerini konu edinen edebî eserler tarih biliminden faydalanır.",
+    "hint": "İpucu: Geçmişteki olay ve dönemleri inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S09",
+    "prompt": "İletişim sürecinde göndericinin duygu, düşünce veya bilgisini alıcıya aktarırken kullandığı mesaja ya da içeriğe ---- adı verilir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "İleti",
+      "Kanal",
+      "Bağlam",
+      "Dönüt"
+    ],
+    "correct": 0,
+    "explanation": "İletişim ögelerinden olan 'ileti' (mesaj), göndericinin alıcıya aktarmak istediği duygu, düşünce ve bilgilerin tümüdür.",
+    "hint": "İpucu: İletişimde aktarılan temel içerik ve bilgi anlamındaki kavrama odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT1-T30-S10",
+    "prompt": "Sana bir nasihat vereyim evlat, Büyüğe saygıyı elden bırakma. Çalışıp çabalat, eyleme rahat, Emeğin hakkını asla unutma. Bu dizeler konusuna göre aşağıdaki şiir türlerinden hangisine örnektir?",
+    "choices": [
+      "Lirik",
+      "Didaktik",
+      "Pastoral",
+      "Epik"
+    ],
+    "correct": 1,
+    "explanation": "Dizelerde okuyucuya yol gösterme, öğüt verme ve ders çıkarma amacı ağır bastığı için bu şiir didaktik şiir türüne örnektir.",
+    "hint": "İpucu: Şiirde yer alan öğüt ve nasihat verme amacını göz önünde bulundurunuz."
   }
 ]
