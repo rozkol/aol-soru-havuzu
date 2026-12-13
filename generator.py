@@ -2,7 +2,6 @@ import hashlib
 import io
 import json
 import os
-import random
 import re
 import time
 import unicodedata
@@ -221,7 +220,7 @@ def meb_pdf_linklerini_topla() -> List[str]:
             elif "aol.meb.gov.tr" in tam_url and "/icerik/" in tam_url and not tam_url.endswith("/icerik/15"):
                 alt_sayfalar.add(tam_url)
 
-        for sub_url in random.sample(list(alt_sayfalar), min(5, len(alt_sayfalar))):
+        for sub_url in sorted(alt_sayfalar):
             try:
                 sub_resp = requests.get(sub_url, headers=BROWSER_HEADERS, verify=False, timeout=15)
                 if sub_resp.status_code == 200:
@@ -236,7 +235,6 @@ def meb_pdf_linklerini_topla() -> List[str]:
         print(f"MEB arşiv taraması atlandı (fallback devrede): {e}")
 
     sonuc = list(pdf_linkleri)
-    random.shuffle(sonuc)
     print(f"MEB arşivinden {len(sonuc)} adet sınav PDF bağlantısı bulundu.")
     return sonuc
 
@@ -388,7 +386,7 @@ def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: Li
     kaynak_blogu = (
         f"HEDEF DERS: {ders['name']} (ders kodu: {ders['key']}). "
         "Bu dersin numarasini ve kapsamını koru. Baska ders veya ders numarasindan soru uretme. "
-        "Yalnizca asagidaki dogrulanmis MEB kitapcik bolumlerinde olculen kazanımları kullan.\n"
+        "2025 ve 2026 yıllarından verilen tüm kitapçık bölümlerindeki her soruyu incele. Yalnızca bu dersin bu örneklerde ölçülen kazanımlarını kullan. Bu örneklerin soru kalıplarına ve güçlüğüne benzer özgün sorular üret.\n"
         f"{kaynak_metin}\n"
     )
 
@@ -488,11 +486,9 @@ def kaynak_bolumlerini_hazirla(ders, headings):
         write_source_cache(links_path, links)
 
     dated = [(pdf_sinav_tarihi(url), url) for url in links.get("urls", [])]
-    ordered = [url for exam_date, url in sorted(dated, reverse=True) if exam_date != date.min]
+    ordered = [url for exam_date, url in sorted(dated, reverse=True) if exam_date.year in (2025, 2026)]
     selected = []
-    for index, url in enumerate(ordered[:10]):
-        if index == 5 and selected:
-            break
+    for url in ordered:
         doc_id = hashlib.sha256(url.encode("utf-8")).hexdigest()
         path = SOURCE_CACHE_DIR / f"pdf-{doc_id}.json"
         cached = read_source_cache(path)
@@ -513,17 +509,9 @@ def kaynak_bolumlerini_hazirla(ders, headings):
         else:
             print(f"MEB PDF onbellekten: {url.rsplit('/', 1)[-1]}")
         if ders["key"] in sections:
-            selected.append(sections[ders["key"]])
+            selected.append(sections[ders["key"]].strip())
     print(f"{ders['key']} icin {len(selected)} dogrulanmis kitapcik bolumu hazir.")
     return selected
-
-
-def kaynak_sec(bolumler, sira):
-    count = min(2, len(bolumler))
-    if not count:
-        return ""
-    budget = (22000 - 2 * (count - 1)) // count
-    return "\n\n".join(bolumler[(sira + i) % len(bolumler)][:budget] for i in range(count))
 
 
 def uretilmeye_hazir_ders(sources):
@@ -563,7 +551,7 @@ def main():
         son_test = int(son_id.rsplit("-T", 1)[1].split("-S")[0])
     if bekleyen.exists():
         mevcut_sorular.extend(json.loads(bekleyen.read_text(encoding="utf-8")))
-    kaynak_baslangici = son_test
+    kaynak_metin = "\n\n--- KİTAPÇIK BÖLÜMÜ ---\n\n".join(dict.fromkeys(kaynak_bolumleri))
 
     eklenen = 0
     bos_paket = 0
@@ -572,8 +560,7 @@ def main():
     while eklenen < hedef_kalan and bos_paket < MAX_EMPTY_BATCHES and not api.rate_limited:
         onceki_sayi = eklenen
         son_promptlar = [x["prompt"] for x in mevcut_sorular]
-        tamamlanan, dolu = divmod(len(mevcut_sorular) - yayinlanan, TEST_SIZE)
-        kaynak_metin = kaynak_sec(kaynak_bolumleri, kaynak_baslangici + tamamlanan)
+        dolu = (len(mevcut_sorular) - yayinlanan) % TEST_SIZE
         adaylar = uret_adaylar(api, aktif_ders, kaynak_metin, son_promptlar, adet=TEST_SIZE - dolu)
         time.sleep(2)
 
