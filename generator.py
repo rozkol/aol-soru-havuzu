@@ -177,6 +177,8 @@ def call_with_retry(api: ApiManager, fn):
             return fn(api.client, api.current_model)
         except Exception as e:
             err = str(e).lower()
+            if str(getattr(e, "code", "")) == "402":
+                raise RuntimeError("Gemini HTTP 402: Projenin AI Studio faturalandırmasını ve Prepay bakiyesini kontrol edin.") from None
             if "404" in err or "not_found" in err:
                 if not api.next_model():
                     raise RuntimeError(f"Uygun Gemini modeli bulunamadı: {e}")
