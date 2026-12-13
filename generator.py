@@ -61,7 +61,6 @@ class SoruPaketi(BaseModel):
 class DenetimSonucu(BaseModel):
     soru_no: int
     bulunan_indeks: int = Field(description="Sorunun doğru cevabının 0 tabanlı indeksi (0, 1, 2 veya 3).")
-    ezber_mi: bool = Field(description="Soru hiçbir akıl yürütme gerektirmeyen aşırı basit/yüzeysel bir ezber sorusu mu?")
     gecerli_mi: bool = Field(description="Soru bilimsel/müfredat açısından tek ve net doğru cevaba sahip mi?")
 
 
@@ -326,7 +325,7 @@ def onayli_adaylar(api, adaylar):
             for i, aday in enumerate(grup, start=1)
         ]
         prompt = (
-            "Her Açık Lise sorusunu bağımsız çöz ve kalite denetimi yap. "
+            "Her Açık Lise sorusunu bağımsız çöz ve kalite denetimi yap. Doğrudan bilgi ölçmesi veya kolay olması tek başına eleme gerekçesi değildir. "
             "Her soru_no için tek sonuç ver. Şık indeksleri 0 tabanlıdır.\n"
             + json.dumps(sorular, ensure_ascii=False)
         )
@@ -370,7 +369,7 @@ def grubu_denetle(api, grup, prompt):
             sonuclar[no] = None
     for no, aday in enumerate(grup, start=1):
         sonuc = sonuclar.get(no)
-        if sonuc and sonuc.gecerli_mi and not sonuc.ezber_mi and sonuc.bulunan_indeks == aday.correct:
+        if sonuc and sonuc.gecerli_mi and sonuc.bulunan_indeks == aday.correct:
             yield aday
 
 
@@ -391,15 +390,17 @@ def uret_adaylar(api: ApiManager, ders: dict, kaynak_metin: str, son_sorular: Li
         "Kurallar:\n"
         "1. Tam 4 şık üret; şıkların başına A), B) gibi harf koyma.\n"
         "2. Şık uzunluklarını dengeli tut; doğru cevabı bariz uzun yazma.\n"
-        "3. Olumsuz soru köklerini (DELDR, ULAŞILAMAZ, YANLIŞTIR vb.) BÜYÜK HARFLE yaz.\n"
-        "4. Her pakette soru tiplerini dağıt: kavram yorumlama, öncüllü (I-II-III), kısa paragraf/alıntı analizi ve olumsuz kök.\n"
+        "3. Olumsuz soru köklerini (DEĞİLDİR, ULAŞILAMAZ, YANLIŞTIR vb.) BÜYÜK HARFLE yaz.\n"
+        "4. Verilen MEB sorularındaki soru türlerinin sıklığını, kök uzunluklarını ve çözüm için gereken düşünme adımlarını örnek al. "
+        "Yeni pakette bu dağılımı soru sayısı elverdiğince koru. Kaynakta doğrudan bilgi soruları varsa benzer oranda üret. "
+        "Kaynakta görülmeyen soru türlerini zorla ekleme. Çeldiricileri kaynak örneklerindeki düzeyde ve aynı kavram alanından seç.\n"
         "5. 'hint' alanı mutlaka 'pucu: ' ile başlamalı ve cevabı ele vermeden düşünme yönü göstermeli."
     )
 
     user_prompt = (
         f"Ders: {ders['name']}\n"
         f"{kaynak_blogu}\n"
-        f"Daha önce üretilen şu sorularla aynı senaryo veya kalıbı TEKRAR ETME:\n{yasakli_ornekler}\n\n"
+        f"Daha önce üretilen şu sorularla aynı örneği veya aynı soruyu başka sözcüklerle tekrarlama. MEB soru kalıplarını yeniden kullanabilirsin:\n{yasakli_ornekler}\n\n"
         f"Bu kurallara göre {adet} adet özgün AÖL test sorusu üret."
     )
 
