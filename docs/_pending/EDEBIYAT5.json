@@ -102,5 +102,18 @@
     "correct": 1,
     "explanation": "Kendisinden sonra açıklama yapılacak veya örnek sıralanacak cümlenin sonuna noktalı virgül (;) değil, iki nokta (:) getirilmelidir.",
     "hint": "İpucu: Kendisinden sonra örnek verilecek veya açıklama yapılacak ifadelerin ardından hangi işaretin kullanıldığını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T06-S09",
+    "prompt": "Aşağıdaki parçaların hangisinde hâkim (ilahi) bakış açısı kullanılmıştır?",
+    "choices": [
+      "Genç kadın bavulunu bagaja yerleştirdikten sonra basamakları tırmandı; cam kenarındaki yerine oturup dışarıyı izlemeye başladı.",
+      "Hasan, kapıyı çalarken kalbinde derin bir suçluluk duyuyor, içeri girdiğinde babasının onu asla affetmeyeceğini çok iyi biliyordu.",
+      "Sabahın ilk ışıklarıyla sahile indik; martıların çığlıkları eşliğinde oltalarımızı denizin durgun sularına umutla bıraktık.",
+      "Güneş batarken vadinin üstünü ince bir sis tabakası kapladı; sokakta oynayan çocuklar tek tek evlerine doğru koşuştu."
+    ],
+    "correct": 1,
+    "explanation": "İkinci parçada anlatıcı; kahramanın kalbindeki 'derin suçluluk' hissini ve zihninden geçen 'babasının onu affetmeyeceği' bilgisini bilmektedir. Kahramanların iç dünyasını, duygularını ve gizli düşüncelerini bilen anlatıcı ilahi (hâkim) bakış açısına sahiptir.",
+    "hint": "İpucu: Anlatıcının sadece dışarıdan görüneni değil, kahramanın iç dünyasını, hissettiklerini ve zihninden geçenleri de bildiği seçeneği arayınız."
   }
 ]
