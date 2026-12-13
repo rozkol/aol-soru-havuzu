@@ -29,7 +29,7 @@ MODEL_CANDIDATES = [
 ]
 AOL_ARCHIVE_URL = "https://aol.meb.gov.tr/www/cikmis-sinav-sorulari/icerik/15"
 TEST_SIZE = 10
-MAX_APPROVED_PER_RUN = 40
+MAX_EMPTY_BATCHES = 8
 DATA_DIR = "docs/data"
 CATALOG_PATH = "docs/catalog.json"
 SOURCES_PATH = "kaynaklar.json"
@@ -557,9 +557,11 @@ def main():
 
     eklenen = 0
     deneme_turu = 0
-    hedef_kalan = min(MAX_APPROVED_PER_RUN, aktif_ders["target_count"] - len(mevcut_sorular))
+    bos_paket = 0
+    hedef_kalan = aktif_ders["target_count"] - len(mevcut_sorular)
 
-    while eklenen < hedef_kalan and deneme_turu < 8 and not api.rate_limited:
+    while eklenen < hedef_kalan and bos_paket < MAX_EMPTY_BATCHES and not api.rate_limited:
+        onceki_sayi = eklenen
         deneme_turu += 1
         son_promptlar = [x["prompt"] for x in mevcut_sorular]
         kaynak_metin = kaynak_sec(kaynak_bolumleri, kaynak_baslangici + deneme_turu - 1)
@@ -604,6 +606,8 @@ def main():
 
             if eklenen >= hedef_kalan:
                 break
+
+        bos_paket = bos_paket + 1 if eklenen == onceki_sayi else 0
 
     if eklenen == 0:
         if api.rate_limited:
