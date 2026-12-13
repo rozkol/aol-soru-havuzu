@@ -28,7 +28,8 @@ MODEL_CANDIDATES = [
     "gemini-2.5-flash",
 ]
 AOL_ARCHIVE_URL = "https://aol.meb.gov.tr/www/cikmis-sinav-sorulari/icerik/15"
-MAX_APPROVED_PER_RUN = 40  # Her cron turunda 2 tam test (40 onayli soru)
+TEST_SIZE = 10
+MAX_APPROVED_PER_RUN = 40
 DATA_DIR = "docs/data"
 CATALOG_PATH = "docs/catalog.json"
 SOURCES_PATH = "kaynaklar.json"
@@ -544,7 +545,15 @@ def main():
     aktif_ders, mevcut_sorular, kaynak_bolumleri = secim
     print(f"Aktif ders: {aktif_ders['name']} ({len(mevcut_sorular)}/{aktif_ders['target_count']})")
     api = ApiManager(get_api_keys())
-    kaynak_baslangici = len(mevcut_sorular) // 20
+    yayinlanan = len(mevcut_sorular)
+    bekleyen = Path(DATA_DIR).parent / "_pending" / f"{aktif_ders['key']}.json"
+    son_test = 0
+    if mevcut_sorular:
+        son_id = mevcut_sorular[-1]["id"]
+        son_test = int(son_id.rsplit("-T", 1)[1].split("-S")[0])
+    if bekleyen.exists():
+        mevcut_sorular.extend(json.loads(bekleyen.read_text(encoding="utf-8")))
+    kaynak_baslangici = son_test
 
     eklenen = 0
     deneme_turu = 0
@@ -577,9 +586,9 @@ def main():
         for aday in onayli_adaylar(api, uygun_adaylar):
             if kopya_mi(aday.prompt, mevcut_sorular):
                 continue
-            yeni_indeks = len(mevcut_sorular)
-            test_no = (yeni_indeks // 20) + 1
-            soru_no = (yeni_indeks % 20) + 1
+            yeni_indeks = len(mevcut_sorular) - yayinlanan
+            test_no = son_test + (yeni_indeks // TEST_SIZE) + 1
+            soru_no = (yeni_indeks % TEST_SIZE) + 1
             soru_id = f"{aktif_ders['key']}-T{test_no:02d}-S{soru_no:02d}"
 
             mevcut_sorular.append({
@@ -601,12 +610,20 @@ def main():
             raise RuntimeError('Gemini kota/hız sınırı nedeniyle bu turda soru kaydedilemedi.')
         raise RuntimeError('Denetimden geçen yeni soru yok. Katalog güncellenmedi.')
 
-    if eklenen > 0:
-        hedef_dosya = os.path.join(DATA_DIR, f"{aktif_ders['key']}.json")
-        with open(hedef_dosya, "w", encoding="utf-8") as f:
-            json.dump(mevcut_sorular, f, ensure_ascii=False, indent=2)
+    kalan = (len(mevcut_sorular) - yayinlanan) % TEST_SIZE
+    if kalan:
+        bekleyen.parent.mkdir(parents=True, exist_ok=True)
+        bekleyen.write_text(json.dumps(mevcut_sorular[-kalan:], ensure_ascii=False, indent=2), encoding="utf-8")
+        del mevcut_sorular[-kalan:]
+    else:
+        bekleyen.unlink(missing_ok=True)
+
+    yeni_sayi = len(mevcut_sorular) - yayinlanan
+    if yeni_sayi:
+        hedef_dosya = Path(DATA_DIR) / f"{aktif_ders['key']}.json"
+        hedef_dosya.write_text(json.dumps(mevcut_sorular, ensure_ascii=False, indent=2), encoding="utf-8")
         katalog_guncelle(sources)
-        print(f"Tamamlandı: {aktif_ders['key']} dosyasına {eklenen} yeni soru eklendi.")
+    print(f"{aktif_ders['key']}: {yeni_sayi} soru yayımlandı, {kalan} soru sonraki tura ayrıldı.")
 
 
 if __name__ == "__main__":
