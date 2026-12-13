@@ -22,6 +22,8 @@ def review():
     courses = read(Path(g.SOURCES_PATH), [])
     headings = g.ders_basliklari(courses)
     api = g.ApiManager(g.get_api_keys())
+    if status.get('quota_model') in api.models:
+        api.model_idx = (api.models.index(status['quota_model']) + 1) % len(api.models)
     for course in courses:
         key = course["key"]
         path = data / f"{key}.json"
@@ -49,6 +51,9 @@ def review():
                 passed = {id(q) for q in g.onayli_adaylar(api, valid, source, strict=True)}
             except RuntimeError as error:
                 print(f"{key} denetimi durakladı: {error}")
+                if api.rate_limited:
+                    status['quota_model'] = api.current_model
+                    save(progress, status)
                 if not progress.exists():
                     raise
                 return
@@ -81,3 +86,4 @@ def review():
 
 if __name__ == "__main__":
     review()
+
