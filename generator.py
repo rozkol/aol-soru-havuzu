@@ -113,7 +113,7 @@ def kitapcik_bolumleri(text, headings):
 
 def get_api_keys() -> List[str]:
     raw = os.getenv("GEMINI_API_KEYS") or os.getenv("GEMINI_API_KEY") or ""
-    keys = [k.strip() for k in raw.split(",") if k.strip()]
+    keys = [k.strip() for k in re.split(r"[,;\s]+", raw) if k.strip()]
     if not keys:
         raise RuntimeError("GEMINI_API_KEYS veya GEMINI_API_KEY ortam değişkeni tanımlı değil.")
     return list(dict.fromkeys(keys))
@@ -181,6 +181,9 @@ def call_with_retry(api: ApiManager, fn):
                 if not api.next_model():
                     raise RuntimeError(f"Uygun Gemini modeli bulunamadı: {e}")
             elif "429" in err or "quota" in err or "resource_exhausted" in err:
+                limits = re.findall(r"(?:quotaid|quotametric|quota_value|quotavalue|limit|retrydelay)[^a-z0-9]{1,8}([a-z0-9_./-]{1,110})", err)
+                reasons = [word for word in ("free_tier", "paid_tier", "billing", "prepay", "balance", "credits", "spending", "per_day", "per_minute", "resource_exhausted") if word in err]
+                print(f"Gemini HTTP {getattr(e, 'code', None)} model={api.current_model} keys={len(api.keys)} reasons={reasons} limits={limits[:10]}", flush=True)
                 quota_hits += 1
                 api.ready_at[api.key_idx] = time.monotonic() + 60
                 print(f"Gemini kota/hız sınırı (index: {api.key_idx}). Anahtar 60 saniye beklemede.")
