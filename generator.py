@@ -320,7 +320,7 @@ def kopya_mi(yeni_prompt: str, mevcut_sorular: List[dict], esik: float = 0.80) -
     return False
 
 
-def onayli_adaylar(api, adaylar, kaynak_metin):
+def onayli_adaylar(api, adaylar, kaynak_metin, strict=False):
     for bas in range(0, len(adaylar), 12):
         grup = adaylar[bas:bas + 12]
         sorular = [
@@ -336,11 +336,11 @@ def onayli_adaylar(api, adaylar, kaynak_metin):
             f"MEB ÖRNEKLERİ:\n{kaynak_metin}\nADAYLAR:\n"
             + json.dumps(sorular, ensure_ascii=False)
         )
-        for aday in grubu_denetle(api, grup, prompt):
+        for aday in grubu_denetle(api, grup, prompt, strict=strict):
             yield aday
 
 
-def grubu_denetle(api, grup, prompt):
+def grubu_denetle(api, grup, prompt, strict=False):
     def _run(client, model):
         return client.models.generate_content(
             model=model,
@@ -353,6 +353,14 @@ def grubu_denetle(api, grup, prompt):
         )
 
     res = call_with_retry(api, _run)
+    if strict:
+        try:
+            results = DenetimPaketi.model_validate_json(res.text if res and res.text else "{}", strict=True).sonuclar
+        except ValueError as exc:
+            raise RuntimeError("Eksik denetim yanıtı") from exc
+        if (sorted(item.soru_no for item in results) != list(range(1, len(grup) + 1))
+                or any(item.bulunan_indeks not in range(4) for item in results)):
+            raise RuntimeError("Eksik veya geçersiz denetim sonucu")
     if not res or not res.text:
         return
     try:
@@ -627,4 +635,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    state = Path(DATA_DIR).parent / "_review.json"
+    if state.exists() and json.loads(state.read_text(encoding="utf-8")).get("done"):
+        main()
+    else:
+        from review_bank import review
+        review()
