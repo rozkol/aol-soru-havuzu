@@ -1,0 +1,522 @@
+[
+  {
+    "id": "EDEBIYAT5-T01-S01",
+    "prompt": "Köyün yaşlıları sabahın erken saatinde harman yerine doğru yavaşça (aheste bir şekilde) ilerliyordu. Önceden (eskiden) köy meydanında toplanır, hep birlikte yola çıkarlardı. Bugünlerde ise herkes kendi işine bakıyor, kimse kimseye aldırmıyordu (önemsemiyordu). Galiba (kesinlikle) aralarındaki o eski dayanışma ruhu giderek zayıflamıştı.\n\nBu parçadaki altı çizili sözcüklerden hangisinin anlamı yay ayraç içinde YANLIŞ verilmiştir?",
+    "choices": [
+      "yavaşça",
+      "Önceden",
+      "aldırmıyordu",
+      "Galiba"
+    ],
+    "correct": 3,
+    "explanation": "\"Galiba\" sözcüğü kesinlik değil, olasılık/ihtimal anlamı taşır; yay ayraç içindeki \"kesinlikle\" açıklaması yanlıştır.",
+    "hint": "pucu: Cümleye olasılık, tahmin veya kesinlik katan sözcüklerin anlamına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S02",
+    "prompt": "Aşağıdaki cümlelerin hangisinde yay ayraç içinde verilen kavramla uyuşmayan bir anlam vardır?",
+    "choices": [
+      "Kitaptaki yazım yanlışlarını gidermek için son bir okuma yapmanız faydalı olacaktır. (Öneri)",
+      "Diyelim ki sınavdan beklediğin puanı alamadın, o zaman nasıl bir yol izleyeceksin? (Varsayım)",
+      "Yazarın son romanında kullandığı duru ve akıcı dil okuyucuyu âdeta büyülüyor. (Beğeni)",
+      "Güneşli havaya aldanıp ince giyindiği için akşamüzeri fenalaşmış olabilir. (Ön yargı)"
+    ],
+    "correct": 3,
+    "explanation": "\"Güneşli havaya aldanıp ince giyindiği için akşamüzeri fenalaşmış olabilir.\" cümlesinde henüz gerçekleşmemiş bir durum hakkında peşin hüküm (ön yargı) değil, bir duruma yönelik \"ihtimal (olasılık)\" anlamı vardır.",
+    "hint": "pucu: İhtimal bildiren ifadelerle peşin hüküm bildiren ön yargıyı ayırt etmeye çalışınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S03",
+    "prompt": "Edebiyat ve sanat, bireyin iç dünyasını zenginleştirirken aynı zamanda ona başkalarının acılarına, sevinçlerine ortak olabilme yetisi kazandırır. Bir roman kahramanının hüznüyle kederlenen, bir şiirin dizesinde kendi yalnızlığını bulan insan; çevresindeki dünyaya karşı duyarsız kalamaz. Sanat eserleri kişiyi yalnızca estetik bir hazla buluşturmaz; onu empati kurabilen, daha duyarlı bir varlığa dönüştürür.\n\nBu parçadan hareketle aşağıdakilerden hangisine ULAŞILAMAZ?",
+    "choices": [
+      "Sanatın insana estetik bir zevk aşıladığına",
+      "Edebiyatın insanlarda başkalarını anlama becerisi geliştirdiğine",
+      "Sanatla ilgilenen bireylerin toplumsal sorunlara kayıtsız kalmadığına",
+      "Edebî eserlerin yalnızca toplumsal çatışmaları konu edindiğine"
+    ],
+    "correct": 3,
+    "explanation": "Metinde edebî eserlerin sadece toplumsal çatışmaları anlattığına dair bir yargı yoktur; aksine iç dünyayı zenginleştirdiği ve empatiyi geliştirdiği vurgulanmıştır.",
+    "hint": "pucu: Metinde 'yalnızca' veya 'sadece' gibi sınırlandırıcı genellemelere yer verilip verilmediğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S04",
+    "prompt": "Aşağıdaki cümlelerin hangisinde noktalı virgülün (;) kullanımı YANLIŞTIR?",
+    "choices": [
+      "Yeni şiirimiz; sade, akıcı ve samimi bir dille halkın duygularına tercüman olmuştur.",
+      "Yazar; öykülerinde çocukluk anılarını, romanlarında ise savaş yıllarını anlatır.",
+      "Pazardan elma, armut, portakal; ıspanak, pırasa ve kereviz aldık.",
+      "Gözlerini ufka dikti; ne bir ses çıkarıyor ne de bir adım atıyordu."
+    ],
+    "correct": 3,
+    "explanation": "\"Ne ... ne ...\" tekrarlı bağlacının bulunduğu cümlelerde bağlaçtan önce noktalı virgül değil, iki bağımsız cümleyi ayırmak için virgül yeterlidir ya da tekrarlı bağlaçların arasına noktalama işareti konmaz.",
+    "hint": "pucu: Tekrarlı bağlaçların (ne... ne...) bulunduğu yerlerde noktalama işaretlerinin kullanım kurallarını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S05",
+    "prompt": "\"Ahmet, pencerenin önünde hareketsizce dikilirken caddeden geçen arabaların sesini dinliyordu. Bütün bu olanların bir tesadüf olamayacağını düşündü. Neden hep kendisi fedakârlık yapmak zorundaydı sanki? Artık herkes kendi yoluna gitmeliydi. Yıllardır biriktirdiği sabrın tükendiğini, içinde bir yerlerin kırıldığını ilk kez bu kadar derinden hissediyordu.\"\n\nBu parçada anlatıcının kahramanın zihninden geçenleri, duygularını doğrudan aktarmasında kullanılan anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "İç çözümleme",
+      "Geriye dönüş",
+      "Özetleme",
+      "Diyalog"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının araya girerek üçüncü kişi ağzıyla kahramanın iç dünyasını, aklından geçenleri ve ruhsal durumunu tahlil ederek aktarması \"iç çözümleme\" tekniğidir.",
+    "hint": "pucu: Anlatıcının kahramanın zihnine girip onun adına düşüncelerini okura aktardığı tekniği düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S06",
+    "prompt": "Saf (öz) şiir anlayışını benimseyen şairler, şiirde didaktik ve ideolojik unsurlardan uzak durmuş; estetik tavrı, ahengi ve çağrışım zenginliğini her şeyin üstünde tutmuşlardır.\n\nBuna göre aşağıdaki dizelerden hangisi saf şiir anlayışına uygun bir örnektir?",
+    "choices": [
+      "Rıhtımda uyuyan boş bir yelkenli,\nSessizce erirken sisin içinde,\nUzaklardan gelen bir çan sesini,\nDinlerdik gecenin serinliğinde.",
+      "Fabrika bacaları tütüyor erkenden,\nİşçiler yollara dökülmüş yine.\nAlın teri döken bu insanları,\nUnutma sakın, sahip çık hakkına.",
+      "Yere çöp atmayın temiz kalsın yurt,\nYeşili korumak borcudur herkesin.\nFidanlar dikelim dağa ve taşa,\nGelecek nesiller nefes alsın hep.",
+      "Köylünün ambarı boş kaldı bu yıl,\nKuraklık vurdu tarlayı, bağları.\nDevlet el uzatmazsa bu mazluma,\nNasıl geçer bu kışın soğukları?"
+    ],
+    "correct": 0,
+    "explanation": "A şıkkındaki dizeler estetik kaygı, ahenk, imge ve duyguya dayanır; didaktik veya ideolojik bir amaç gütmediği için saf (öz) şiir anlayışına uygundur. Diğer şıklarda ise toplumsal, öğüt verici ve didaktik içerik öne çıkmaktadır.",
+    "hint": "pucu: Toplumsal ileti veya öğüt vermeyen, ahenk ve estetiğin ön planda olduğu dizeyi arayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S07",
+    "prompt": "Yazarın samimi bir üslupla, okuyucuyla karşılıklı konuşuyormuş gibi kaleme aldığı, günlük hayata veya sanata dair kişisel görüşlerini aktardığı metin türüne \"sohbet (söyleşi)\" denir.\n\nBuna göre aşağıdakilerden hangisi bir sohbet metninden alınmış OLABİLİR?",
+    "choices": [
+      "Hiç düşündünüz mü bilmem, eski dostluklar neden bu kadar kıymetliydi bizim için? Bana sorarsanız, samimiyetin yerini hiçbir teknolojik yenilik tutamadı da ondan. Siz de ara sıra eski defterleri karıştırmaz mısınız?",
+      "Yapılan araştırmalar, düzenli kitap okuma alışkanlığının bireylerin analitik düşünme becerisini %35 oranında artırdığını somut verilerle ortaya koymaktadır.",
+      "Otobüsümüz sabahın ilk ışıklarıyla birlikte dağların eteğindeki yeşil vadiye ulaştı. Yolcular merakla pencerelerden dışarıyı izliyor, tarihî köprüye bakıyordu.",
+      "Cumhuriyet Dönemi Türk romanı, bireyin iç dünyasını esas alan ve toplumsal gerçekleri yansıtan iki ana çizgide gelişimini sürdürmüştür."
+    ],
+    "correct": 0,
+    "explanation": "A seçeneğinde okuyucuya doğrudan soru yönelten, samimi ve karşılıklı konuşma havası taşıyan (\"Hiç düşündünüz mü bilmem\", \"Bana sorarsanız\", \"karıştırmaz mısınız?\") sohbet türünün özellikleri yer almaktadır.",
+    "hint": "pucu: Okuyucuyla sohbet ediyormuş gibi 'siz'li 'biz'li samimi sorular içeren parçayı bulunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S08",
+    "prompt": "Aşağıdaki cümlelerin hangisi yalnızca \"özne ve yüklem\"den oluşmuştur?",
+    "choices": [
+      "Tarihî konaklar, geleneksel Türk mimarisinin en somut belgeleridir.",
+      "Genç araştırmacı, kütüphanedeki eski el yazmalarını titizlikle inceledi.",
+      "Akşamüzeri başlayan şiddetli yağmur kentin trafiğini felç etti.",
+      "Yazar, romanındaki olayları gerçek hayattan esinlenerek kurgulamıştır."
+    ],
+    "correct": 0,
+    "explanation": "\"Geleneksel Türk mimarisinin en somut belgeleridir\" sıfat tamlaması öbeği olduğu için bölünemez ve yüklemdir. \"Tarihî konaklar\" ise öznedir. Cümle sadece özne ve yüklemden oluşmuştur.",
+    "hint": "pucu: Yüklemi bir isim tamlaması veya sıfat tamlaması olan ve bölünemeyen cümleyi tespit ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S09",
+    "prompt": "Aşağıdaki cümlelerin hangisinde zarf tümleci KULLANILMAMIŞTIR?",
+    "choices": [
+      "Köyün gençleri güneş batarken tarladan dönüyordu.",
+      "Usta sanatçı son eserinde çocukluk anılarını anlatmış.",
+      "Bütün gün durmaksızın yağan yağmur kasabayı teslim aldı.",
+      "Konuyu daha iyi kavramak için kütüphaneye erkenden gitti."
+    ],
+    "correct": 1,
+    "explanation": "'Usta sanatçı son eserinde çocukluk anılarını anlatmış' cümlesinde 'usta sanatçı' (özne), 'son eserinde' (dolaylı tümleç), 'çocukluk anılarını' (belirtili nesne), 'anlatmış' (yüklem) ögeleri vardır; zarf tümleci yoktur.",
+    "hint": "pucu: İpucu: Cümlelerde yükleme 'ne zaman', 'nasıl' veya 'ne için' sorularını yönelterek zaman ve durum bildiren ögeleri arayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S10",
+    "prompt": "Türkçede somut olarak yer bildirmeyen \"alt, üst, üzeri\" sözlerinin sona getirilmesiyle kurulan birleşik kelimeler bitişik yazılır.\n\nBuna göre aşağıdaki cümlelerin hangisinde bu kurala uyulmadığı için bir yazım yanlışı yapılmıştır?",
+    "choices": [
+      "Olay anında polis ekipleri hırsızları suçüstü yakalamayı başardı.",
+      "Çocukların bilinç altı gelişiminde okunan masalların rolü büyüktür.",
+      "Öğleüzeri başlayan şiddetli fırtına balıkçıların limana dönmesine yol açtı.",
+      "Yolcular akşamüstü çaylarını içmek için yol kenarındaki tesiste mola verdi."
+    ],
+    "correct": 1,
+    "explanation": "'Bilinçaltı' kelimesindeki 'alt' sözü somut bir yer bildirmediği için kural gereği bitişik yazılmalıdır. Cümlede ayrı yazılarak yazım yanlışı yapılmıştır.",
+    "hint": "pucu: İpucu: Somut bir mekân ya da fiziksel zemin belirtmeyen soyut kavramların bitişik yazılması gerektiğini unutmayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S11",
+    "prompt": "Ögeleri arasında virgül bulunan sıralı cümleleri birbirinden ayırmak için noktalı virgül (;) kullanılır.\n\nAşağıdaki cümlelerin hangisinde noktalı virgül bu işleve uygun kullanılmıştır?",
+    "choices": [
+      "Yarın sabah erkenden yola çıkacak; ancak hava şartları pek uygun görünmüyor.",
+      "Genç şair; tecrübeli, çalışkan ve üretken yazarların yanında kendini gösterdi.",
+      "Sevinçten, heyecandan içim içime sığmıyor; bağırmak, şarkı söylemek istiyorum.",
+      "Pazardan elma, armut, mandalina; marketten peynir, süt, zeytin aldık."
+    ],
+    "correct": 2,
+    "explanation": "'Sevinçten, heyecandan içim içime sığmıyor' ve 'bağırmak, şarkı söylemek istiyorum' kendi içinde virgül barındıran sıralı iki cümledir ve aralarına kurala uygun olarak noktalı virgül konmuştur.",
+    "hint": "pucu: İpucu: İki ayrı yüklemi olan ve her iki tarafında da virgüller bulunan sıralı cümleyi tespit ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S12",
+    "prompt": "Edebiyatta ahenk, biçim güzelliği ve imgeye dayalı anlatımı her şeyin üstünde tutan; şiiri ideolojik veya didaktik düşüncelerin aracı yapmaktan kaçınan anlayış \"saf (öz) şiir\"dir.\n\nBuna göre aşağıdaki dizelerden hangisinin saf şiir anlayışıyla yazıldığı SÖYLENEMEZ?",
+    "choices": [
+      "Rıhtımda uyuyan gemi / Hatırlatır bana uzak limanları / Sisli bir gecenin hüznüyle",
+      "Bir uykusuzluk anında vurur kıyıya / Yakamozlar gibi dağılan hatıralar",
+      "Köylünün toprağı yoksa sabanı neylesin / Efendiler vergi ister ambar bomboşken",
+      "Gümüş bir dumanla kapandı dağlar / Göğün maviliğinde eridi son kuşlar"
+    ],
+    "correct": 2,
+    "explanation": "'Köylünün toprağı yoksa...' dizeleri toplumsal, siyasi ve didaktik bir ileti taşır; toplumcu gerçekçi çizgiye yakındır. Saf şiir anlayışında didaktik ve ideolojik unsurlara yer verilmez.",
+    "hint": "pucu: İpucu: Bireysel estetik ve müzikaliteden ziyade köylü sorunlarını ve toplumsal eleştiriyi işleyen seçeneği bulunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S13",
+    "prompt": "Geleneksel sanatlarımızdan ebru, suyun üzerinde boyaların serbestçe dağılmasıyla oluşan eşsiz bir kâğıt süsleme sanatıdır. Kitre adı verilen kıvam artırıcı bir sıvıyla hazırlanan suyun yüzeyine doğal toprak boyalar damlatılır. Sanatçı; at kılından ve gül dalından yapılmış özel fırçalar yardımıyla bu boyalara şekil verir. Ardından kâğıt, teknedeki suyun üzerine yavaşça serilir ve desen kâğıda aktarılır. Her ebrudan yalnızca bir tane yapılabilmesi, bu sanata özgün ve tekrarlanamaz bir değer katar.\n\nBu parçada \"ebru sanatı\" ile ilgili aşağıdakilerden hangisine DEĞİNİLMEMİŞTİR?",
+    "choices": [
+      "Suyun kıvamını artırmak için ne kullanıldığına",
+      "Boyaların şekillendirilmesinde hangi araçlardan yararlanıldığına",
+      "Yapılan bir desenin tıpatıp aynısının tekrar üretilemeyeceğine",
+      "Tarihte ilk kez hangi coğrafyada ortaya çıktığına"
+    ],
+    "correct": 3,
+    "explanation": "Parçada kitrenin kullanıldığı, gül dalı ve at kılı fırçalardan yararlanıldığı ve her çalışmanın biricik/tekrarlanamaz olduğu belirtilmiştir; ancak sanatın ilk olarak hangi coğrafyada ortaya çıktığı bilgisine değinilmemiştir.",
+    "hint": "pucu: İpucu: Metinde ebru sanatının yapım aşamaları ve özellikleri anlatılmakta, tarihî kökenine ve çıktığı coğrafyaya dair bilgi verilmemektedir."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S14",
+    "prompt": "Sabah serinliğinde yola koyulan kervan, nihayet (sonunda) tepeyi aştığında ovadaki küçük köye ulaştı. Kervancıbaşı kafileyi durdurup epey (biraz) dinlenmeleri gerektiğini söyledi. Köy meydanındaki ulu çınarın gölgesi, yorgun yolcular için adeta (sanki) bir sığınaktı. Yolculardan bazıları çeşmenin başına varıp kana kana su içti; nitekim (gerçekten de) bu sıcakta susuz kalmak herkesi fazlasıyla yıpratmıştı.\n\nBu parçada numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde YANLIŞ verilmiştir?",
+    "choices": [
+      "nihayet (sonunda)",
+      "epey (biraz)",
+      "adeta (sanki)",
+      "nitekim (gerçekten de)"
+    ],
+    "correct": 1,
+    "explanation": "'Epey' sözcüğü 'biraz' değil, 'oldukça çok, azımsanmayacak kadar' anlamına gelir. Dolayısıyla yay ayraç içindeki anlam yanlıştır.",
+    "hint": "pucu: İpucu: Çokluk ve fazlalık bildiren bir zarfın 'az' veya 'biraz' anlamında kullanılamayacağına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S15",
+    "prompt": "Aşağıdaki cümlelerin hangisinde cümlenin ifade ettiği anlam özelliği yay ayraç içinde YANLIŞ belirtilmiştir?",
+    "choices": [
+      "Diyelim ki yarın beklediğimiz kargo erkenden geldi ve projeyi zamanından önce bitirdik. (Varsayım)",
+      "Güneşli havalarda açık alanda yürüyüş yapmak zihinsel yorgunluğu hafifletebilir. (İhtimal)",
+      "Yazarın son romanı sürükleyici bir kurguya sahip olsa da karakter tahlillerinde yetersiz kalmış. (Eleştiri)",
+      "Tarihî binaların aslına sadık kalınarak restore edilmesi geçmişe saygının bir göstergesidir. (Ön yargı)"
+    ],
+    "correct": 3,
+    "explanation": "D seçeneğindeki cümle bir 'ön yargı' değil, tarihî binaların korunmasına dair nesnel/öznel bir 'değerlendirme' ve 'görüş' cümlesidir; henüz gerçekleşmemiş bir duruma peşin hüküm getirmemektedir.",
+    "hint": "pucu: İpucu: Ön yargı, bir olay ya da kişi hakkında önceden verilmiş olumlu ya da olumsuz peşin hükümleri içerir."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S16",
+    "prompt": "Geleneksel Türk gölge oyunu Karagöz, geçmişte ramazan akşamlarının ve kahvehanelerin en önemli eğlencesiydi. Manda veya deve derisinden kesilerek şeffaflaştırılan ve kök boyalarla renklendirilen tasvirler, arkadan aydınlatılan beyaz bir perdeye yansıtılırdı. \"Hayalî\" adı verilen tek bir oynatıcı; Karagöz, Hacivat, Çelebi, Zenne gibi onlarca farklı tipi ses tonunu ustalıkla değiştirerek canlandırırdı. Diyaloglardaki nükte, yanlış anlama ve kelime oyunları sayesinde izleyiciye hem güldürü hem de toplumsal dersler sunulurdu.\n\nBu parçadan Karagöz oyunu ile ilgili aşağıdakilerin hangisine ULAŞILAMAZ?",
+    "choices": [
+      "Kullanılan figürlerin hangi malzemelerden üretildiğine",
+      "Tüm karakterlerin tek bir sanatçı tarafından seslendirildiğine",
+      "Güldürünün yanı sıra eğitici bir yönünün de bulunduğuna",
+      "Oyunların günümüzde de eski canlılığıyla sürdürüldüğüne"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Karagöz'ün geçmişte ramazan akşamlarının eğlencesi olduğu belirtilmiş ancak günümüzde eski canlılığını koruyup korumadığına değinilmemiştir.",
+    "hint": "pucu: İpucu: Metinde oyunun geçmişteki yeri anlatılmakta, bugünkü durumuna dair bir kıyaslama yapılmamaktadır."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S17",
+    "prompt": "Türkçede hayvan, bitki veya nesne adlarıyla kurulan birleşik sözcüklerde, kelimelerden her ikisi veya ikincisi birleşme esnasında gerçek anlamını yitirmişse bu sözcükler bitişik yazılır.\n\nAşağıdaki cümlelerin hangisinde bu kurala uyulmadığı için bir yazım yanlışı yapılmıştır?",
+    "choices": [
+      "Pencerenin önündeki aslanağzı çiçekleri baharla birlikte rengârenk açtı.",
+      "Köy meydanındaki lokantada misafirlere nefis bir vezir parmağı ikram edildi.",
+      "Deniz kıyısındaki kumluk alanda yürürken yavru bir sukaplumbağası gördük.",
+      "Ustanın elindeki kargaburnu penseyi sıkıca kavrayıp demir teli büküverdi."
+    ],
+    "correct": 2,
+    "explanation": "\"Su kaplumbağası\" sözcüğünde ikinci kelime olan \"kaplumbağa\" kendi gerçek anlamını korumaktadır. Hayvan adlarıyla kurulan bu tür birleşik sözcükler kural gereği ayrı yazılır. B seçeneğinde ise 'vezirparmağı' tatlı adı olup bitişik yazılmalıdır veya C seçeneğinde doğrudan kural ihlali vardır.",
+    "hint": "pucu: İpucu: İkinci sözcüğün gerçek anlamını koruyup korumadığını kontrol ediniz; kaplumbağa sözcüğü anlamını kaybetmemiştir."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S18",
+    "prompt": "Yazar, karakterin aklından geçenleri doğrudan karakterin kendi ağzından değil, üçüncü tekil kişi ağzıyla (hâkim/ilahi bakış açısıyla) bir psikolog gibi tahlil ederek okura sunar. Karakterin iç dünyası, kaygıları ve ruhsal gelgitleri anlatıcının süzgecinden geçirilerek ayrıntılı bir biçimde açıklanır.\n\nBu parçada sözü edilen anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilinç akışı",
+      "İç monolog",
+      "İç çözümleme",
+      "Geriye dönüş"
+    ],
+    "correct": 2,
+    "explanation": "Karakterin iç dünyasının, duygu ve düşüncelerinin üçüncü tekil kişi (anlatıcı) tarafından tahlil edilerek aktarılması tekniğine 'iç çözümleme' denir.",
+    "hint": "pucu: İpucu: Karakter kendi kendine konuşmaz; anlatıcı araya girip kahramanın zihnini dışarıdan çözümler."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S19",
+    "prompt": "Sanatçı, dış dünyayı ve olayları bir ayna tarafsızlığıyla eserine yansıtmalıdır. Edebiyatta gözlem ve belgelere dayanılmalı; romantiklerin abartılı duygusallığından, hayalperestliğinden kaçınılmalıdır. İnsan davranışları ve karakterler, içinde yetiştikleri sosyal çevreyle birlikte ele alınmalı; yazar olaylar karşısında kendi kişiliğini gizlemelidir.\n\nBu parçada savunulan görüşler aşağıdaki edebî akımlardan hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Realizm",
+      "Klasisizm",
+      "Sembolizm",
+      "Romantizm"
+    ],
+    "correct": 0,
+    "explanation": "Gözlem, belge, çevrenin insana etkisi, tarafsızlık ve sanatçının kişiliğini gizlemesi 'Realizm' (Gerçekçilik) akımının temel ilkeleridir.",
+    "hint": "pucu: İpucu: Stendhal'ın 'Roman, yol boyunca gezdirilen bir aynadır.' sözünü hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T01-S20",
+    "prompt": "Akşam, yine akşam, yine akşam,\nGöllerde bu dem bir kamış olsam!\n\nBu dizeler; ahengi, musiki değerini, çağrışım zenginliğini her şeyin üstünde tutan ve şiiri ideolojik fikirlerden uzak tutan bir anlayışla kaleme alınmıştır.\n\nBu anlayışla yazılmış şiirler aşağıdaki edebî eğilimlerden hangisine dâhildir?",
+    "choices": [
+      "Toplumcu gerçekçi şiir",
+      "Saf (öz) şiir",
+      "Millî Edebiyat şiiri",
+      "Tanzimat birinci dönem şiiri"
+    ],
+    "correct": 1,
+    "explanation": "Verilen dizeler Ahmet Haşim'e aittir. Biçim mükemmelliğini, ahengi, imgeyi ve anlam kapalılığını savunan bu anlayış 'Saf (öz) şiir' anlayışıdır.",
+    "hint": "pucu: İpucu: Ahmet Haşim ve Yahya Kemal'in benimsediği, şiirde musikiyi ve estetiği esas alan anlayışı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S01",
+    "prompt": "Geleneksel Türk tiyatrosunun önemli türlerinden biri olan orta oyunu; sahne, dekor ve suflör bulunmaksızın, halkın çevrelediği açık bir alanda oynanır. Bu oyun alanı genellikle 'palanga' olarak adlandırılır. Oyunun iki temel direği Kavuklu ile Pişekâr'dır. Pişekâr; aklı başında, eğitimli ve düzeni temsil eden bir tipken; Kavuklu ise halkın içinden çıkan, saf görünen fakat hazırcevaplığıyla güldüren halk adamıdır. Orta oyununda önceden yazılmış sabit bir metin yoktur, oyuncular ana taslağa bağlı kalarak doğaçlama (tuluat) yaparlar.\n\nBu parçaya göre orta oyunu ile ilgili aşağıdakilerden hangisine DEĞİNİLMEMİŞTİR?",
+    "choices": [
+      "Oynandığı açık alanın özel bir ada sahip olduğuna",
+      "Ana karakterlerin kişilik ve temsil özelliklerine",
+      "Yazılı bir metne dayanmaksızın sahnelendiğine",
+      "Oyunların hangi tarihsel dönemde ortaya çıktığına"
+    ],
+    "correct": 3,
+    "explanation": "Metinde orta oyununun nerede oynandığı (palanga), tipleri (Pişekâr ve Kavuklu) ve doğaçlama yapıldığı belirtilmiş ancak ne zaman veya hangi dönemde ortaya çıktığına dair bir bilgi verilmemiştir.",
+    "hint": "pucu: İpucu: Paragraftaki tarihsel zaman veya dönem bilgilerini kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S02",
+    "prompt": "Günümüz kentlerinde yaşanan çevre kirliliği, yalnızca belediyelerin önlemleriyle çözülebilecek bir mesele değildir. Dün sabah işe giderken caddelere gelişigüzel fırlatılmış plastik şişeleri, poşetleri görünce bir kez daha anladım bunu. Bireysel duyarlılık kazanmadığımız, çevre bilincini ailede başlatmadığımız sürece bu çirkin manzaralara alışmak zorunda kalacağız. Gelin, bugünden tezi yok kapımızın önünü temiz tutarak ilk adımı atalım.\n\nGüncel bir konunun gazete ve dergilerde kişisel görüşlerle, samimi bir üslupla ve kanıtlama amacı güdülmeden ele alındığı bu metin aşağıdaki türlerin hangisinden alınmış olabilir?",
+    "choices": [
+      "Makale",
+      "Fıkra (Köşe yazısı)",
+      "Biyografi",
+      "Tiyatro"
+    ],
+    "correct": 1,
+    "explanation": "Güncel bir konuyu kişisel bir görüşle, kanıtlama gereği duymadan, okuyucuyla sohbet eder gibi kaleme alan gazete yazılarına 'fıkra' (köşe yazısı) denir.",
+    "hint": "pucu: İpucu: Günlük güncel olayları derinleştirmeden ve kanıtlamadan gazete köşesinde işleyen türü hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S03",
+    "prompt": "Bu edebî akımda akıl, mantık ve sağduyu her şeyin üstünde tutulmuştur. Sanatçılar eserlerinde duygularını ve kişiliklerini gizlemiş; kuralcılığı, ölçülülüğü ve erdemi savunmuşlardır. İdeal insan tipini yansıtmak amacıyla Eski Yunan ve Latin kaynaklarına yönelmiş, konudan ziyade konunun kusursuz bir biçimde işlenişine değer vermişlerdir. Türk edebiyatında Şinasi ve Ahmet Vefik Paşa bu akımdan etkilenmiştir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Realizm",
+      "Natüralizm"
+    ],
+    "correct": 0,
+    "explanation": "Akıl, mantık, sağduyu, kuralcılık ve Eski Yunan/Latin kaynaklarına yönelme 'Klasisizm' akımının temel nitelikleridir. Şinasi ve Ahmet Vefik Paşa da bu akımın edebiyatımızdaki temsilcileridir.",
+    "hint": "pucu: İpucu: Akıl ve sağduyu prensibine dayanan, kuralcı ilk Batı edebiyatı akımını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S04",
+    "prompt": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+    "choices": [
+      "Daracık yolları olan bu eski mahallede evler âdeta yan yana dizilmişti.",
+      "Öğrenciler, bahçedeki çınarın gölgesinde baş başa verip ders çalışıyordu.",
+      "Haber bültenlerinde hırsızların güpegündüz bir mağazayı soyduğu anlatıldı.",
+      "Zorlu kış şartlarında ilerleyen araçlar yolda artarda sıralanmıştı."
+    ],
+    "correct": 3,
+    "explanation": "'Art arda' ikilemesi ayrı yazılır. D şıkkında 'artarda' şeklinde bitişik yazılarak yazım yanlışı yapılmıştır.",
+    "hint": "pucu: İpucu: Bir ikileme olan ve 'arka arkaya' anlamına gelen sözün yazımını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S05",
+    "prompt": "Kahramanın zihninden geçen düşüncelerin, kendi kendine konuşuyormuş gibi, düzenli ve mantıksal bir sıra içinde doğrudan aktarıldığı anlatım tekniğine \"iç monolog\" denir. Bu teknikte araya anlatıcı girmez, karakter kendi iç sesini okuyucuya doğrudan duyurur.\n\nAşağıdaki metinlerin hangisinde bu anlatım tekniği kullanılmıştır?",
+    "choices": [
+      "Masanın üzerindeki sararmış mektupları tek tek açtı. Her satırda eski bir hatıranın izlerini arıyor gibiydi.",
+      "Şimdi onun yanına gitsem ne söyleyeceğim? 'Hepsini unuttum.' desem inanır mı? En iyisi sessizce kapıyı çekip gitmek.",
+      "Çocukluğunun geçtiği o küçük sahil kasabasına yirmi yıl sonra ilk kez dönüyordu. Her şey ne kadar da değişmişti.",
+      "Yolcular otobüsün hareket saatini sabırsızlıkla bekliyor, terminaldeki çay ocağında koyu bir sohbete dalıyordu."
+    ],
+    "correct": 1,
+    "explanation": "İkinci şıkta kahraman kendi iç sesiyle, kendi kendine konuşmakta ve sorular sormaktadır. Anlatıcı aradan çekilmiş, doğrudan karakterin iç konuşması (iç monolog) verilmiştir.",
+    "hint": "pucu: İpucu: Kahramanın dışarıya ses çıkarmadan kendi kendine konuştuğu cümleyi bulunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S06",
+    "prompt": "Aşağıdaki cümlelerin hangisinde yay ayraç içinde verilen kavram cümlenin anlamıyla UYUŞMAMAKTADIR?",
+    "choices": [
+      "Diyelim ki sınavdan beklediğin yüksek puanı alamadın, bu durumda ikinci tercihlerini nasıl şekillendireceksin? (Varsayım)",
+      "Romanın dili o kadar akıcı ve sürükleyiciydi ki bir solukta üç yüz sayfayı nasıl bitirdiğimi anlayamadım. (Beğeni)",
+      "Gelecek ay düzenlenecek olan kitap fuarına belki ben de katılabilirim. (Olasılık)",
+      "Günde en az sekiz saat uyumak insan sağlığı için çok faydalı bir alışkanlıktır. (Ön yargı)"
+    ],
+    "correct": 3,
+    "explanation": "Son cümlede genel kabul görmüş bilimsel ve tavsiye niteliğinde bir durum belirtilmiştir; henüz gerçekleşmemiş bir olaya dair peşin fikir ya da 'ön yargı' bulunmamaktadır.",
+    "hint": "pucu: İpucu: Bir yargının gerçekleşmeden önce olumlu ya da olumsuz peşin hüküm bildirmesi ile genel bir saptama arasındaki farkı gözetiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S07",
+    "prompt": "Geleneksel Türk tiyatrosunun en canlı türlerinden biri olan meddahlık, tek bir anlatıcının canlandırdığı türlü taklit ve hikâyelerden oluşan dramatik bir seyirliktir. Meddah; kahvehanelerde, saraylarda ve halk meclislerinde yüksekçe bir yere oturarak mendil ve baston gibi iki temel aksesuardan yararlanır. Bastonu bazen saz, bazen tüfek, bazen de kapı tokmağı yapar; mendili ise sesini değiştirmek ve farklı kişileri taklit etmek için kullanır. Meddah, anlattığı hikâyenin akışını seyircinin ilgisine ve tepkisine göre anında değiştirebilir.\n\nBu parçaya göre \"meddahlık\" ile ilgili aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "choices": [
+      "Tek kişilik bir anlatı geleneğine dayanmaktadır.",
+      "Görsel ve işitsel çeşitlilik için basit aksesuarlar kullanılır.",
+      "Anlatı süreci izleyicinin durumuna göre şekillendirilebilir.",
+      "Yalnızca saray çevresine hitap eden seçkin bir sanattır."
+    ],
+    "correct": 3,
+    "explanation": "Metinde meddahın sarayların yanı sıra kahvehanelerde ve halk meclislerinde de sanatını icra ettiği belirtilmiştir; bu nedenle yalnızca saray çevresine hitap ettiği söylenemez.",
+    "hint": "pucu: İpucu: Metinde meddahın gösterisini yaptığı mekânları ve hedef kitlesini belirten ifadelere dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S08",
+    "prompt": "Birleşik sözcüğü oluşturan kelimelerden her ikisi veya ikincisi birleşme sırasında anlam değişmesine uğradığında sözcük bitişik yazılır; kelimelerden hiçbiri veya ikincisi anlam değişikliğine uğramadığında ise ayrı yazılır.\n\nBu kurala göre aşağıdaki cümlelerin hangisinde bir yazım yanlışı yapılmıştır?",
+    "choices": [
+      "Akvaryumun içine koyduğu japonbalığı diğer balıklarla uyum içinde yüzüyordu.",
+      "Yaylaya çıktığımızda kayaların arasında açan hanımelleri mis gibi kokuyordu.",
+      "Yemekten sonra tatlı olarak ikram edilen bülbülyuvası herkesin beğenisini kazandı.",
+      "Pencerenin kenarındaki saksıya dikilen aslanağzı nihayet rengârenk çiçek açtı."
+    ],
+    "correct": 0,
+    "explanation": "\"Japon balığı\" birleşik sözcüğünde \"balık\" kelimesi kendi gerçek anlamını koruduğu için sözcüğün ayrı yazılması gerekir. Bitişik yazılarak yazım yanlışı yapılmıştır.",
+    "hint": "pucu: İpucu: Birleşik kelimenin ikinci sözcüğünün kendi gerçek anlamını koruyup korumadığına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S09",
+    "prompt": "\"Ahmet, elindeki mektuba uzun uzun baktı. Mektubu açıp açmamakta kararsızdı. Eğer açarsa içinde yazılanların bütün hayatını değiştireceğinden, geçmişte bıraktığını sandığı acıları yeniden canlandıracağından korkuyordu. İçindeki şüpheyi bastırmak için derin bir nefes aldı; fakat merak duygusu korkusuna ağır basıyordu. Bir an mektubu masaya fırlatmayı düşündü, sonra usulca zarfın kenarını yırttı.\"\n\nBu parçada anlatıcı, kahramanın zihninden geçen duyguları, kaygıları ve iç dünyasını doğrudan çözümleyerek okuyucuya aktarmıştır.\n\nBuna göre parçada kullanılan anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "İç çözümleme",
+      "Bilinç akışı",
+      "Geriye dönüş",
+      "Montaj"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının araya girerek kahramanın iç dünyasını, duygularını ve düşüncelerini üçüncü kişi ağzıyla tahlil edip aktarması 'iç çözümleme' tekniğidir.",
+    "hint": "pucu: İpucu: Kahramanın kendi kendine konuşmasından ziyade, her şeyi bilen ilahi anlatıcının karakterin zihnini analiz etmesine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S10",
+    "prompt": "Şiirde anlam kapalılığını savunan, sözcüklerin müzikal değerini ve ahengini anlamın önüne geçiren bu anlayışta; sararan yapraklar, akşam kızıllığı, loş ışıklar, durgun sular gibi melankolik imgeler sıkça kullanılır. Şiir, bir düşünceyi açıklama aracı değil; duyurma ve hissettirme sanatıdır. Ahmet Hâşim ve Cenap Şahabettin bu çizginin edebiyatımızdaki öncülerindendir.\n\nBu parçada özellikleri belirtilen edebî akım veya şiir anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sembolizm",
+      "Klasisizm",
+      "Realizm",
+      "Natüralizm"
+    ],
+    "correct": 0,
+    "explanation": "Müzikalite, anlam kapalılığı, imgeler, akşam ve hüzün temaları sembolizmin (ve saf şiir anlayışının temeli olan akımın) belirleyici nitelikleridir. Temsilcileri de Ahmet Hâşim ve Cenap Şahabettin'dir.",
+    "hint": "pucu: İpucu: 'Şiirde musiki her şeyden önce gelmelidir' ilkesini benimseyen ve Ahmet Hâşim'in temsil ettiği akımı anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S11",
+    "prompt": "\"Akıl ve sağduyu, sanatçının tek rehberi olmalıdır. Eserde aşırı duygusallığa ve coşkuya yer verilmemeli; evrensel insan tabiatı, ahlak ve erdem işlenmelidir. Sanatçı, eserinde kişiliğini gizlemeli ve kusursuz bir biçim mükemmelliğine ulaşmayı hedeflemelidir.\"\n\nBu ilkeleri savunan bir edebiyatçının aşağıdaki edebî akımlardan hangisine bağlı olduğu söylenebilir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Sürrealizm",
+      "Egzistansiyalizm"
+    ],
+    "correct": 0,
+    "explanation": "Akıl, sağduyu, kuralcılık, ahlak ve sanatçının kişiliğini gizlemesi klasisizmin temel ilkeleridir.",
+    "hint": "pucu: İpucu: Romantizmin duygu ve hayal merkezli yapısına tepki olarak doğan değil, tam tersine akıl ve sağduyuyu temel alan ilk akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S12",
+    "prompt": "Gazete ve dergilerde yayımlanan, yazarın gündelik olayları, sanat veya toplum sorunlarını derinlemesine kanıtlama gereği duymadan, okurla karşılıklı konuşuyormuş gibi samimi bir üslupla kaleme aldığı metin türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sohbet (Söyleşi)",
+      "Makale",
+      "Biyografi",
+      "Rapor"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okurla senli benli, karşılıklı bir diyalog havası içinde konuştuğu, kanıtlama amacı gütmeyen samimi yazı türü sohbet (söyleşi)dir.",
+    "hint": "pucu: İpucu: 'Siz de öyle düşünmez misiniz?' gibi soru cümleleriyle okuyucuyla dertleşir gibi yazılan türü hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S13",
+    "prompt": "Aşağıdaki cümlelerin hangisinde noktalama işaretlerinin kullanımıyla ilgili bir YANLIŞLIK yapılmıştır?",
+    "choices": [
+      "Bahçedeki elma, armut ve kiraz ağaçları bu yıl bolca meyve verdi.",
+      "Genç hekim, hastalarını güler yüzle ve sabırla dinlemeyi ilke edinmişti.",
+      "Yazar bu eserinde hem toplumsal sorunları, hem de bireysel çatışmaları ele almıştır.",
+      "Akşam serinliği çökünce dedem, kahvesini alıp verandaya çıkardı."
+    ],
+    "correct": 2,
+    "explanation": "Türkçede 'hem... hem...', 'ne... ne...', 'ya... ya...' gibi tekrarlı bağlaçların arasına virgül veya başka bir noktalama işareti konmaz.",
+    "hint": "pucu: İpucu: Cümle içinde eş görevli sözleri birbirine bağlayan tekrarlı bağlaçların arasına işaret gelip gelmeyeceğini düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S14",
+    "prompt": "I. Şiirde ideolojik ve didaktik iletilerden uzak durularak estetik zevk ön planda tutulur.\nII. Toplumu eğitmek ve aydınlatmak amacıyla öğretici konulara ağırlık verilir.\nIII. İmge ve çağrışım gücü yüksek, musiki ve ahenkle örülü düşsel bir dil kurulur.\n\nYukarıda verilen öncüllerden hangileri \"saf (öz) şiir\" anlayışının özellikleri arasında YER ALMAZ?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+    ],
+    "correct": 1,
+    "explanation": "Saf şiir anlayışında didaktiklik ve topluma ders verme amacı reddedilir; şiir salt estetik ve sanatsal bir uğraş olarak görülür.",
+    "hint": "pucu: İpucu: Saf şiirin 'sanat sanat içindir' ilkesine dayandığını ve öğreticilikten kaçındığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S15",
+    "prompt": "Edebiyat dergileri, bir dönemin nabzını tutan ve genç yazarların yetişmesine olanak sağlayan birer mekteptir. Kitaplaşmamış pek çok deneme, şiir ve eleştiri ilk kez bu sayfalarda gün ışığına çıkar. Dergiler aynı zamanda edebî tartışmaların yürütüldüğü, yeni akımların ve fikirlerin filizlendiği en canlı zeminlerdir. Bir edebiyat kuşağının estetik anlayışını kavramak isteyen biri, öncelikle o kuşağın yayımladığı dergileri incelemelidir.\n\nBu parçadan hareketle edebiyat dergileriyle ilgili aşağıdakilerden hangisi ÇIKARILAMAZ?",
+    "choices": [
+      "Genç kalemler için bir okul niteliği taşıdığı",
+      "Eserlerin ilk defa okurla buluşmasına aracılık ettiği",
+      "Farklı edebî görüşlerin tartışıldığı bir ortam sunduğu",
+      "Yalnızca tanınmış ve usta sanatçıların yazılarını barındırdığı"
+    ],
+    "correct": 3,
+    "explanation": "Parçada dergilerin yeni yazarların yetişmesine olanak sağladığı belirtilmiş, yalnızca usta ve tanınmış sanatçılara yer verdiği söylenmemiştir.",
+    "hint": "pucu: İpucu: Dergilerin genç yeteneklere kapı açması ile seçeneklerdeki sınırlayıcı ifadeyi karşılaştırınız."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S16",
+    "prompt": "Aşağıdaki cümlelerin hangisinde yay ayraç içinde belirtilen anlam veya kavram YANLIŞTIR?",
+    "choices": [
+      "Bu tempoyla çalışmaya devam edersek projeyi haftaya tamamlayabiliriz. (İhtimal)",
+      "Diyelim ki sınavdan beklediğin yüksek puanı alamadın, o zaman ne yapacaksın? (Varsayım)",
+      "Yazar, romanındaki kahramanların iç dünyasını öyle canlı anlatmış ki hayran kaldım. (Beğeni)",
+      "Keşke onunla konuşurken ses tonumu biraz daha yumuşak tutabilseydim. (Öneri)"
+    ],
+    "correct": 3,
+    "explanation": "'Keşke onunla konuşurken ses tonumu biraz daha yumuşak tutabilseydim' cümlesinde 'öneri' değil, yapılmış bir eylemden duyulan 'pişmanlık / hayıflanma' söz konusudur.",
+    "hint": "pucu: İpucu: 'Keşke' ifadesiyle kurulan ve geçmişteki bir davranıştan ötürü duyulan üzüntüyü belirten duyguya dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S17",
+    "prompt": "Bir anlatıda olayların kronolojik akışını keserek geçmişte yaşanmış bir olaya, karaktere veya duruma dönülmesini sağlayan kurgusal tekniktir. Bu teknik sayesinde kahramanların geçmişteki deneyimleri aydınlatılır ve şimdiki davranışlarının nedenleri okur tarafından daha iyi anlaşılır. Bu parçada sözü edilen anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Geriye dönüş",
+      "Bilinç akışı",
+      "Montaj",
+      "Özetleme"
+    ],
+    "correct": 0,
+    "explanation": "Olay örgüsünün şimdiki zamanından ayrılarak geçmişte yaşanmış durumlara dönülmesi tekniğine geriye dönüş adı verilir.",
+    "hint": "pucu: İpucu: Zaman çizgisinde geriye doğru gidilerek karakterin geçmişinin aydınlatılması amaçlanır."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S18",
+    "prompt": "Determinizm felsefesinden etkilenen bu edebî akımda sanatçı, toplumu bir laboratuvar, insanı da bu laboratuvardaki bir denek olarak görür. Olaylar soyaçekim ve çevre faktörleriyle açıklanır; yazar, bir bilim insanı gibi olayları tarafsızca inceler. Türk edebiyatında Beşir Fuat, Hüseyin Rahmi Gürpınar ve Nabizâde Nâzım bu anlayışın izlerini taşıyan eserler vermiştir. Bu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Natüralizm",
+      "Romantizm",
+      "Sembolizm",
+      "Klasisizm"
+    ],
+    "correct": 0,
+    "explanation": "Determinizm, soyaçekim, deney ve laboratuvar kavramları natüralizmin (doğalcılık) temel nitelikleridir.",
+    "hint": "pucu: İpucu: İnsanın davranışlarını soyaçekim ve çevre koşullarıyla açıklayan bilimselci akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S19",
+    "prompt": "Yazarın belirli bir konuda bilgi vermek, bir tezi savunmak ya da bir düşünceyi bilimsel verilere dayanarak ispatlamak amacıyla yazdığı gazete veya dergi yazılarıdır. Bu türde nesnel bir anlatım benimsenir; kişisel duygulardan uzak durulur, tanımlamalardan, sayısal verilerden ve tanık göstermelerden sıklıkla yararlanılır. Bu parçada sözü edilen metin türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Makale",
+      "Deneme",
+      "Sohbet",
+      "Gezi yazısı"
+    ],
+    "correct": 0,
+    "explanation": "Nesnel bir dil kullanılması, savunulan görüşün kanıtlanma zorunluluğu ve bilimsel verilerden yararlanılması makale türünün en belirgin özelliğidir.",
+    "hint": "pucu: İpucu: İleri sürülen düşünceyi ispatlama ve nesnel kanıtlar sunma amacını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT5-T02-S20",
+    "prompt": "Ebru sanatı, kitreyle yoğunlaştırılmış suyun üzerine dökülen boyaların özel fırçalar ve aletlerle şekillendirilerek kâğıda aktarılmasıyla yapılan geleneksel bir süsleme sanatıdır. Her ebru çalışması tek ve benzersizdir; aynı renk ve desenleri birebir tekrar oluşturmak imkânsızdır. Yüzyıllar boyunca kitap ciltlerinin iç kapaklarında, hat levhalarının kenarlarında kullanılan bu sanat, uygulayıcısına sabır, dinginlik ve zihinsel odaklanma kazandırır. Bu parçadan ebru sanatı ile ilgili aşağıdakilerden hangisi ÇIKARILAMAZ?",
+    "choices": [
+      "Yapımında yoğunluğu artırılmış sudan yararlanıldığı",
+      "Her uygulamanın özgün olup aynısının yinelenemediği",
+      "Tarihsel süreçte farklı sanat ürünlerini süslemede kullanıldığı",
+      "Öğrenilmesinin diğer geleneksel sanatlara göre daha kolay olduğu"
+    ],
+    "correct": 3,
+    "explanation": "Metinde ebrunun yapılışı, kullanım alanları ve ruhsal etkileri belirtilmiştir ancak diğer sanatlarla öğrenme güçlüğü bakımından bir kıyaslama yapılmamıştır.",
+    "hint": "pucu: İpucu: Parçada diğer sanat türleriyle herhangi bir kolaylık-zorluk karşılaştırması yapılıp yapılmadığını inceleyiniz."
+  }
+]
