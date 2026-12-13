@@ -1,0 +1,80 @@
+[
+  {
+    "id": "EDEBIYAT1-T28-S01",
+    "prompt": "Güzel sanatlar; kullandıkları malzemelere ve kendilerini ifade ediş biçimlerine göre işitsel (fonetik), görsel (plastik) ve dramatik (ritmik) sanatlar olmak üzere üçe ayrılır.\n\nBuna göre, aşağıdakilerden hangisi edebiyat ile aynı sanat dalı grubunda yer alır?",
+    "choices": [
+      "Heykel",
+      "Müzik",
+      "Mimari",
+      "Tiyatro"
+    ],
+    "correct": 1,
+    "explanation": "Edebiyat ve müzik, ses ve sözü temel malzeme olarak kullandıkları için fonetik (işitsel) sanatlar grubunda yer alır.",
+    "hint": "İpucu: Malzemesi ses ve söz olan, kulak yoluyla algılanan sanat dalını düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S02",
+    "prompt": "Tarih öğretmeni, derste öğrencilerine \"Malazgirt Meydan Muharebesi hangi yılda gerçekleşmiştir?\" diye sormuş; öğrencilerden biri parmak kaldırarak \"1071 yılında gerçekleşmiştir öğretmenim.\" cevabını vermiştir.\n\nBu iletişim sürecinde öğrencinin verdiği cevap, iletişimin hangi temel ögesini oluşturur?",
+    "choices": [
+      "Kanal",
+      "Bağlam",
+      "Dönüt (Geri bildirim)",
+      "Kod (Şifre)"
+    ],
+    "correct": 2,
+    "explanation": "İletişim sürecinde alıcının göndericinin iletisine verdiği her türlü yanıt veya tepki 'dönüt (geri bildirim)' olarak adlandırılır.",
+    "hint": "İpucu: İletiye karşılık alıcının verdiği tepki veya yanıt üzerinde durunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S03",
+    "prompt": "\"Türkçede fiillere getirilen '-di, -miş, -yor, -ecek, -r' ekleri zaman anlamı taşıyan haber kipleridir.\"\n\nBu cümlede dil, hangi işlevinde kullanılmıştır?",
+    "choices": [
+      "Heyecana bağlı işlev",
+      "Dil ötesi işlev",
+      "Alıcıyı harekete geçirme işlevi",
+      "Kanalı kontrol işlevi"
+    ],
+    "correct": 1,
+    "explanation": "Dille ilgili kuralların aktarıldığı, dili açıklamak ve öğretmek amacıyla kurulan cümlelerde dil, dil ötesi işlevde kullanılır.",
+    "hint": "İpucu: İletinin doğrudan dil kurallarını ve dil bilgisini açıklayıp açıklamadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S04",
+    "prompt": "Bir yazar, romanında geçen olayların geçtiği bozkır coğrafyasını, bölgenin iklim koşullarını, dağların ve nehirlerin yerleşim yerlerine etkisini ayrıntılarıyla tasvir etmiştir.\n\nBu durum edebiyatın doğrudan hangi bilim dalıyla ilişkisini göstermektedir?",
+    "choices": [
+      "Coğrafya",
+      "Psikoloji",
+      "Sosyoloji",
+      "Tarih"
+    ],
+    "correct": 0,
+    "explanation": "Edebî eserlerde mekânın fiziksel özelliklerinin, yeryüzü şekillerinin ve iklim unsurlarının tasviri edebiyatın coğrafya bilimiyle olan ilişkisini gösterir.",
+    "hint": "İpucu: Mekânın yeryüzü şekilleri ve fiziki özellikleriyle ilgilenen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S05",
+    "prompt": "Türkçenin dünya dilleri arasındaki yeri ve yapısal özellikleri ile ilgili aşağıda verilen bilgilerden hangisi YANLIŞTIR?",
+    "choices": [
+      "Köken bakımından Ural-Altay dil ailesinin Altay koluna mensuptur.",
+      "Yapı bakımından eklemeli (bitişken) diller grubunda yer alır.",
+      "Sözcük kökleri ek aldığında kökte genellikle ses değişimi meydana gelmez.",
+      "Yapı bakımından tek heceli diller ailesi içinde değerlendirilir."
+    ],
+    "correct": 3,
+    "explanation": "Türkçe yapı bakımından tek heceli değil, eklemeli (sondan eklemeli/bitişken) bir dildir. Tek heceli diller grubunda Çince ve Tibetçe gibi diller yer alır.",
+    "hint": "İpucu: Türkçede yeni kelimelerin köklere ekler getirilerek türetildiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT1-T28-S06",
+    "prompt": "I. Olay örgüsü merak ve heyecan unsurlarına dayandırılır.\nII. Serim, düğüm ve çözüm planına sıkı sıkıya bağlı kalınır.\nIII. Günlük hayatın sıradan bir kesiti durağan biçimde yansıtılır.\n\nNumaralanmış özelliklerden hangileri \"olay hikâyesi\" (Maupassant tarzı) için GEÇERLİDİR?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Olay hikâyesinde merak unsuru ön plandadır (I) ve serim-düğüm-çözüm planı esas alınır (II). Günlük hayatın bir kesitini durağan biçimde vermek ise durum (Çehov tarzı) hikâyesinin özelliğidir (III).",
+    "hint": "İpucu: Olay hikâyelerinde klasik olay akışı ve merak unsurunun temel oluşturduğunu hatırlayınız."
+  }
+]
