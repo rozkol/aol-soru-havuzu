@@ -2728,5 +2728,135 @@
     "correct": 1,
     "explanation": "Gazetelerin belirli sütunlarında güncel konuları kanıtlama gereği duymadan, kişisel bir görüş ve akıcı bir dille ele alan yazı türü fıkradır (köşe yazısı). Türk edebiyatında Ahmet Rasim ve Falih Rıfkı Atay bu türün önde gelen temsilcilerindendir.",
     "hint": "İpucu: Günlük gazetelerin belirli köşelerinde yayımlanan ve güncel olayları derinlemesine kanıtlama amacı gütmeden işleyen metin türünü düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S01",
+    "prompt": "Tarihî çarşının dar sokaklarında adımlarken (yavaş yavaş dolaşmak)\n                                       I\neski zamanların dinginliğini derinden duyumsarsınız (hissetmek).\n                                            II\nGeleneksel motiflerle bezenmiş ahşap konaklar, âdeta (kesinlikle)\n                                                 III\nbirer sanat harikası olarak geçmişi bugüne taşır. Bu sokaklar,\nşehrin telaşından uzaklaşmak isteyenler için saklı (gizlenmiş olan)\n                                             IV\nbir sığınak gibidir.\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 2,
+    "explanation": "\"Âdeta\" sözcüğü \"sanki, hemen hemen, benzer biçimde\" anlamlarında kullanılır; \"kesinlikle, şüphesiz\" anlamı taşımaz. Bu nedenle III numaralı sözcüğün anlamı yay ayraç içinde yanlış açıklanmıştır.",
+    "hint": "İpucu: 'Gibi, sanki' anlamı veren sözcüğün ayraç içinde kesinlik bildirecek biçimde açıklanıp açıklanmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S02",
+    "prompt": "Geleneksel Türk süsleme sanatlarından biri olan ebru; kitreyle yoğunlaştırılmış suyun üzerine, toprak boyaların serpilip kâğıda aktarılmasıyla yapılır. Kökeni Orta Asya’ya kadar uzanan bu sanat, Osmanlı döneminde saray ve çevresinde büyük bir gelişim göstermiştir. Ebru ustaları, boyaların suda dağılmasını kontrol etmek için sığır ödü gibi doğal maddeler kullanırlar. Her ebrunun tek ve benzersiz olması, onu diğer görsel sanatlardan ayıran en önemli özelliktir; çünkü aynı deseni birebir tekrar etmek imkânsızdır. Günümüzde ebru sanatı hem geleneksel formunu korumakta hem de modern tasarımlarla zenginleşmektedir.\nBu parçada \"ebru sanatı\" ile ilgili aşağıdakilerden hangisine değinilmemiştir?",
+    "choices": [
+      "Yapımında hangi doğal maddelerden faydalanıldığına",
+      "Kendine özgü ve tekrarlanamaz bir nitelik taşıdığına",
+      "İlk olarak hangi usta tarafından icat edildiğine",
+      "Tarihsel kökenine ve gelişim gösterdiği döneme"
+    ],
+    "correct": 2,
+    "explanation": "Parçada ebrunun yapılış şekline, doğal malzemelerine, tarihsel kökenine ve tekrarlanamaz oluşuna değinilmiş; fakat sanatı ilk icat eden ustanın adına veya kimliğine yer verilmemiştir.",
+    "hint": "İpucu: Metinde ebrunun yapısına ve tarihine dair bilgiler sunulurken belirli bir kişi adının geçip geçmediğini araştırınız."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S03",
+    "prompt": "- - - - tekniğinde, romanda veya hikâyede karakterin duygu ve düşünceleri, mantıksal bir sıra izlenerek ve dil bilgisi kurallarına uyularak doğrudan doğruya karakterin kendi ağzından okuyucuya aktarılır. Bu teknikte anlatıcı aradan çekilir; karakter kendi kendine konuşuyormuş gibi bir izlenim oluşturulur.\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "İç monolog",
+      "Geriye dönüş",
+      "Özetleme",
+      "Montaj"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının devreden çıkarak karakterin iç dünyasını mantıklı ve kurallı cümlelerle kendi kendine seslendirmesine \"iç monolog\" denir.",
+    "hint": "İpucu: Kahramanın zihnindeki duygu ve düşünceleri düzenli cümlelerle kendi kendine konuşur gibi aktardığı yöntemi düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S04",
+    "prompt": "Determinizm felsefesinden etkilenen bu akımda sanatçı, toplumun bir laboratuvar, insanın ise çevre ve soyaçekim şartlarının bir ürünü olduğunu savunur. Olaylar bir bilim insanı tarafsızlığıyla ele alınır, çirkin ve kaba gerçekler dahi gizlenmeden sergilenir. Türk edebiyatında Nabizade Nazım’ın \"Zehra\" adlı romanı ile Hüseyin Rahmi Gürpınar’ın pek çok eseri bu akımın izlerini taşır.\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Romantizm",
+      "Natüralizm",
+      "Klasisizm",
+      "Sembolizm"
+    ],
+    "correct": 1,
+    "explanation": "Determinizm, soyaçekim, deney ve laboratuvar kavramlarını edebiyata taşıyan; Nabizade Nazım ve Hüseyin Rahmi Gürpınar tarafından benimsenen akım natüralizmdir.",
+    "hint": "İpucu: Bilimsel deneyleri, soyaçekimi ve determinizmi edebiyata uygulayan akımı anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S05",
+    "prompt": "Yüce dağ başında bir garip kuşum,\nBorana tutuldum, dumanla kışım.\nGurbet ellerinde tükendi yaşım,\nDertliyim, hâlimden bilen kalmadı.\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "11'li hece ölçüsüyle kaleme alınmıştır.",
+      "Kafiye düzeni 'aaab' şeklindedir.",
+      "Dizelerde tam kafiye kullanılmıştır.",
+      "Ek hâlinde redife yer verilmiştir."
+    ],
+    "correct": 2,
+    "explanation": "Dörtlüğün 1, 2 ve 3. dizelerinde geçen 'kuş-um', 'kış-ım', 'yaş-ım' sözcüklerinde '-um/-ım' ekleri iyelik eki olarak rediftir. Köklerde kalan 'ş' sesleri tek ses benzerliği taşıdığı için yarım kafiyedir, tam kafiye yoktur.",
+    "hint": "İpucu: Kafiye oluşturan dizelerin köklerinde tek ses mi yoksa iki ses mi benzeştiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S06",
+    "prompt": "19. yüzyılın ikinci yarısında Fransa'da romantizme tepki olarak ortaya çıkan bu akımda sanatçılar, gerçeği ve olayları tarafsız bir gözlemle ele almayı ilke edinmişlerdir. Kişilerin psikolojilerini ve davranışlarını çevreleriyle birlikte değerlendirmiş, eserlerinde kendi duygu ve düşüncelerini gizlemişlerdir. Süslü ve yapmacık anlatımdan kaçınarak açık, duru ve sağlam bir üslup kullanmışlardır.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Realizm",
+      "Klasisizm",
+      "Romantizm",
+      "Sembolizm"
+    ],
+    "correct": 0,
+    "explanation": "Gözleme dayalı gerçekçilik, yazarın kişiliğini gizlemesi, çevre tasvirlerine ve tarafsızlığa önem verilmesi 'Realizm' (gerçekçilik) akımının temel nitelikleridir.",
+    "hint": "İpucu: Romantizmin aşırı duygusallığına tepki olarak doğan ve hayatı olduğu gibi yansıtmayı amaçlayan akımı hatırlayın."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S07",
+    "prompt": "Dostluk üzerine ne kadar konuşsak azdır, değil mi? Gerçek bir dosta sahip olmak, insanın hayatta elde edebileceği en büyük zenginliktir bana kalırsa. Siz de öyle düşünmez misiniz? İnsan bazen en yakınlarına bile anlatamadığı bir derdini gerçek bir dosta hiç çekinmeden açıverir. İşte bu yüzden dostluk, biriktirilen hatıraların en kıymetlisidir.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Sohbet (Söyleşi)",
+      "Makale",
+      "Biyografi",
+      "Gezi yazısı"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın kişisel görüşlerini, okuyucuyla karşılıklı konuşuyormuş gibi senli benli bir dille, soru-cevap havası içinde paylaştığı bu metin sohbet (söyleşi) türüne örnektir.",
+    "hint": "İpucu: Yazarın 'değil mi?', 'siz de öyle düşünmez misiniz?' gibi sorularla okurla doğrudan bir diyalog kurduğu metin türünü göz önüne getirin."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S08",
+    "prompt": "Gurbet o kadar acı\nKi ne varsa içimde,\nHepsi bana yabancı,\nHepsi başka biçimde.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Nazım birimi beyittir.",
+      "7'li hece ölçüsüyle kaleme alınmıştır.",
+      "Çapraz uyak düzeninde yazılmıştır.",
+      "Dize sonlarında redife yer verilmiştir."
+    ],
+    "correct": 0,
+    "explanation": "Şiir dört dizeden oluştuğu için nazım birimi dörtlük'tür; iki dizelik birim anlamına gelen 'beyit' değildir.",
+    "hint": "İpucu: Şiirin bent yapısına ve dizelerin kaçarlı gruplandığına dikkat edin."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S09",
+    "prompt": "Şiirde anlam açıklığı yerine kapalılığı yeğleyen bu akımda musiki ve ahenk ön plandadır. Sanatçılar dış dünyayı olduğu gibi değil, onun kendi iç dünyalarında bıraktığı izlenimleri mecazlar ve simgeler aracılığıyla dile getirmişlerdir. \"Şiir anlaşılmak için değil, hissedilmek içindir.\" anlayışı benimsenmiştir. Türk edebiyatında özellikle Cenap Şahabettin ve Ahmet Hâşim bu akımın ilkelerinden yararlanmıştır.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Sembolizm",
+      "Realizm"
+    ],
+    "correct": 2,
+    "explanation": "Parçada şiirde kapalılık, musiki, simgecilik ve Ahmet Hâşim gibi ayırt edici özellikleriyle tanıtılan edebî akım sembolizmdir.",
+    "hint": "İpucu: Dış dünyayı doğrudan anlatmak yerine simgeler ve müzikalite yoluyla sezdirmeyi amaçlayan, Ahmet Hâşim'in benimsediği akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T22-S10",
+    "prompt": "- - - - tekniğinde kahramanın zihninden geçen düşünceler; aralarında mantıksal bir bağ kurulmaksızın, serbest çağrışımlarla, dil bilgisi ve imla kuralları hiçe sayılarak art arda verilir. Anlatıcı tamamen devreden çıkar ve okur, kahramanın karmaşık ve düzensiz iç dünyasıyla baş başa bırakılır. Bu tekniğe şu metin örnek verilebilir:\n\n“Saate baktım, beş. Vapur kaçta kalkıyordu? Martılar ne çok bağırıyor bugün. Dün akşamki mektubu nereye koydum acaba? Annem yine ilaçlarını unutmuştur kesin. Hava da ne kadar soğuk, ceplerim delik miydi ne…”\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Bilinç akışı",
+      "İç çözümleme",
+      "Geriye dönüş",
+      "Özetleme"
+    ],
+    "correct": 0,
+    "explanation": "Parçada özellikleri anlatılan ve örneği verilen teknik 'bilinç akışı' tekniğidir. Bu teknikte kahramanın zihninden geçenler mantıksal bir bağ ve dil bilgisi kuralları gözetilmeden, serbest çağrışımlarla doğrudan aktarılır.",
+    "hint": "İpucu: Kahramanın zihnindekilerin mantıksal bir sıra olmadan, çağrışımlarla ve kesintili biçimde doğrudan aktarıldığı modern anlatım tekniğini hatırlayınız."
   }
 ]
