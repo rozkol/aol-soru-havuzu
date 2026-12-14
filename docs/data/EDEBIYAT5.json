@@ -3638,5 +3638,265 @@
     "correct": 1,
     "explanation": "Parçada özellikleri anlatılan akım 'parnasizm'dir. Parnasizm, realizmin şiirdeki yansımasıdır; romantizme tepki olarak doğmuş, nesnel tasviri ve biçim mükemmelliğini savunmuştur. Türk edebiyatında Tevfik Fikret ve Cenap Şahabettin bu akımdan etkilenmiştir.",
     "hint": "İpucu: Realizmin şiire yansıması sayılan ve sözcüklerle adeta bir tablo çizmeyi hedefleyen 'şiirde gerçekçilik' akımını düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S01",
+    "prompt": "Çini sanatı, geleneksel Türk el sanatları arasında zarafeti ve sabrı en iyi yansıtan dallardan biridir. Toprağın pişirilip şekillendirilmesiyle başlayan bu serüven; boyama, sırlama ve yeniden fırınlama gibi aşamalardan geçer. Osmanlı döneminde özellikle İznik ve Kütahya gibi merkezlerde altın çağını yaşamış olan çinicilik, camilerin ve sarayların duvarlarını birer tablo gibi süslemiştir. Kullanılan lale, karanfil ve servi motifleri hem doğaya duyulan saygıyı hem de tasavvufi derinliği simgeler.\n\nBu parçada \"çini sanatı\" ile ilgili aşağıdakilerden hangisine değinilmemiştir?",
+    "choices": [
+      "Üretiminde sabır ve özen gerektiren aşamalar bulunduğuna",
+      "Geçmişte hangi yerleşim yerlerinde öne çıktığına",
+      "Günümüzde üretim tekniklerinin tamamen değiştiğine",
+      "Kullanılan desenlerin manevi bir anlam taşıdığına"
+    ],
+    "correct": 2,
+    "explanation": "Metinde çini sanatının günümüzdeki üretim tekniklerinin değiştiğine dair hiçbir bilgi yer almamaktadır.",
+    "hint": "İpucu: Seçenekleri metindeki aşamalar, merkezler ve motiflerin anlamı ile karşılaştırınız."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S02",
+    "prompt": "Genç sanatçılarımız (I) gelenekten kopmadan yeniyi yakalamayı başardıkça (II) sadece ulusal ölçekte değil (III) evrensel alanda da kalıcı izler bırakırlar (IV) sanatın asıl gücü de işte bu süreklilikte gizlidir.\n\nBu parçadaki numaralanmış yerlerden hangisine noktalı virgül (;) getirilmelidir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "IV numaralı yer, içinde virgül bulunan iki bağımsız cümleyi birbirine bağlayan sıralı cümle ayrımı olduğu için noktalı virgül (;) getirilmelidir.",
+    "hint": "İpucu: Ögeleri arasında virgül bulunan sıralı cümleleri birbirinden ayırmak için hangi işaretin kullanıldığını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S03",
+    "prompt": "Bana kalırsa insanı en çok dinlendiren şey, sevdiği bir dostuyla yapılan sıcacık bir hasbihâldir. Katılmaz mısınız siz de bu sözüme? Gözlerimizin içine samimiyetle bakan, sizi yargılamadan dinleyen bir insanın varlığı, bütün yorgunlukları alıp götürmez mi? Şahsen ben, ne zaman hayatın karmaşasından bunalsam hemen bir eski dosta sığınırım.\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Makale",
+      "Sohbet (Söyleşi)",
+      "Biyografi",
+      "Gezi yazısı"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın okuyucuyla konuşuyormuş gibi sorular sorarak senli benli bir dille, kanıtlama amacı gütmeden kişisel görüşlerini aktardığı bu yazı türü \"sohbet\"tir.",
+    "hint": "İpucu: Okuyucuya yöneltilen samimi sorulara ve karşılıklı konuşma havasına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S04",
+    "prompt": "Pencerenin kenarına geçti. Dışarıda telaşla koşturan kalabalığa baktı. Bu insanların her birinin kendi dünyasında ne büyük fırtınalar koptuğunu düşündü. Bir an için kendisinin de o fırtınanın bir parçası olduğunu sandı ama hemen ardından derin bir yalnızlık hissiyle irkildi. İçindeki bu buruk sızının adını koyamıyordu; yıllardır kaçtığı o geçmiş, kapısına dayanmıştı işte.\n\nBu parçada anlatıcının kahramanın zihnindeki düşünce ve duyguları okura çözümleyerek aktardığı anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "İç çözümleme",
+      "Bilinç akışı",
+      "Pastiş",
+      "Diyalog"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının üçüncü tekil şahıs ağzından araya girerek karakterin iç dünyasını, duygularını ve hislerini tahlil edip okuyucuya aktarmasına \"iç çözümleme\" denir.",
+    "hint": "İpucu: Kahramanın zihninden geçenlerin doğrudan kendi ağzından değil, ilahi bakış açılı anlatıcı tarafından aktarılmasına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S05",
+    "prompt": "• Bilinçaltının karmaşık dünyası ve rüyalar sanatın çıkış noktası kabul edilir.\n• Mantık ve aklın denetimi reddedilerek çağrışımlara ve tesadüflere önem verilir.\n• Freud'un psikanaliz yöntemlerinden geniş ölçüde etkilenilmiştir.\n\nBu özellikler aşağıdaki edebî akımlardan hangisine aittir?",
+    "choices": [
+      "Klasisizm",
+      "Natüralizm",
+      "Sürrealizm",
+      "Parnasizm"
+    ],
+    "correct": 2,
+    "explanation": "Rüya, bilinçaltı, aklın denetiminden kurtulmuş serbest çağrışım ve Freud'un psikanaliz yöntemi sürrealizmin (gerçeküstücülük) temel özellikleridir.",
+    "hint": "İpucu: Akıl ve mantığın sınırlarını aşarak bilinçaltını ve rüyaları esas alan akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S06",
+    "prompt": "Kasabanın sırtını dayadığı dağlarda hayat erken başlar (I) (hareketlilik kazanmak). Güneş henüz tepeyi aşmadan köylüler bağlara, bahçelere doğru yola koyulurlar. Çobanlar sürülerini taze (II) (körpe, yeni bitmiş) otların bulunduğu yaylalara sürer. Gün boyu süren bu telaş akşamın serinliğiyle yerini derin bir sessizliğe bırakır. Zira (III) (bundan dolayı) tabiatın yorgun düşen kolları ancak geceyle dinlenir. Birkaç cırcır böceğinin sesi olmasa bu sessizlik adeta (IV) (hemen hemen, sanki) insanı büyüleyecek bir masala dönüşür.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 2,
+    "explanation": "\"Zira\" sözcüğü sebep bildirir ve \"çünkü\" anlamına gelir. Yay ayraç içinde verilen \"bundan dolayı\" ifadesi ise sonuç bildiren \"bu yüzden, dolayısıyla\" anlamındadır.",
+    "hint": "İpucu: Cümledeki sözcüğün 'çünkü' mü yoksa 'bu sebeple' mi anlamına geldiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S07",
+    "prompt": "• Akıl, sağduyu ve ahlaki değerler temel alınır.\n• Sanatçılar eserlerinde kişiliklerini gizler, duygularını geri planda tutarlar.\n• Kaba ve çirkin sözlerden kaçınılır, kusursuz bir dil ve üslup hedeflenir.\n• Konular çoğunlukla tarihten ve Antik Yunan-Latin mitolojisinden seçilir.\n\nBu özellikler aşağıdaki edebî akımlardan hangisine aittir?",
+    "choices": [
+      "Romantizm",
+      "Natüralizm",
+      "Klasisizm",
+      "Sürrealizm"
+    ],
+    "correct": 2,
+    "explanation": "Akıl, sağduyu, kuralcılık, kusursuz dil arayışı ve yazarın kişiliğini gizlemesi klasisizm (kuralcılık) akımının belirleyici özellikleridir.",
+    "hint": "İpucu: 17. yüzyıl Fransa'sında ortaya çıkan ve temelini akıl ile sağduyudan alan akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S08",
+    "prompt": "Kervan yürür dağlar aşar engine,\nGönül ermez feleğin bu cengine.\nHerkes düşmüş bir vefasız dengine,\nAğlar gözüm, gülemez miyim gayrı?\n\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Nazım birimi dörtlüktür.",
+      "Düz uyak (aaab) düzeniyle yazılmıştır.",
+      "Redife yer verilmemiştir.",
+      "11'li hece ölçüsüyle kaleme alınmıştır."
+    ],
+    "correct": 2,
+    "explanation": "\"eng-in-e\", \"ceng-in-e\", \"deng-in-e\" sözcüklerinde yer alan \"-in-e\" ekleri aynı görevde kullanıldığı için rediftir. Bu nedenle dörtlükte redif kullanılmadığı söylenemez.",
+    "hint": "İpucu: Dize sonlarındaki aynı görev ve anlamdaki eklerin redif oluşturup oluşturmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S09",
+    "prompt": "• Şiirde anlam kapalılığı savunulmuş; şiirin anlaşılmak için değil, hissedilmek için yazıldığı vurgulanmıştır.\n• Şiir ile musiki arasında yakın bir bağ kurularak ritim ve ahenge büyük önem verilmiştir.\n• Dış dünya doğrudan değil; şairin ruhunda uyandırdığı izlenimler ve simgeler yoluyla aktarılmıştır.\n• Türk edebiyatında Cenap Şahabettin ve Ahmet Haşim bu akımın en önemli temsilcileri arasında yer alır.\n\nBu parçada özellikleri verilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Romantizm",
+      "Natüralizm",
+      "Sembolizm",
+      "Parnasizm"
+    ],
+    "correct": 2,
+    "explanation": "Şiirde musikiye, anlam kapalılığına ve simgelere dayalı anlatıma önem veren; Türk edebiyatında Cenap Şahabettin ve Ahmet Haşim'in öncülük ettiği akım sembolizmdir.",
+    "hint": "İpucu: 'Şiirde musiki her şeyden önce musiki' ilkesini ve Ahmet Haşim'in bağlı olduğu akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T29-S10",
+    "prompt": "I. Akşam serinliği yavaş yavaş ovaya iniyordu.\nII. Usta yazar son romanında gençlik yıllarını anlatıyor.\nIII. Yaşlı adam güneş batarken bahçesine çekilirdi.\nIV. Küçük çocuk meraklı bakışlarla etrafı inceliyordu.\n\nNumaralanmış cümlelerden hangilerinin öge dizilişi birbiriyle aynıdır?",
+    "choices": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correct": 1,
+    "explanation": "I. cümlenin ögeleri: Akşam serinliği (özne) / yavaş yavaş (zarf tümleci) / ovaya (yer tamlayıcısı) / iniyordu (yüklem). III. cümlenin ögeleri: Yaşlı adam (özne) / güneş batarken (zarf tümleci) / bahçesine (yer tamlayıcısı) / çekilirdi (yüklem). Her iki cümle de \"özne - zarf tümleci - yer tamlayıcısı - yüklem\" dizilişine sahiptir.",
+    "hint": "İpucu: Cümlelerdeki eylemlere sırasıyla \"ne/kim\", \"nasıl/ne zaman\", \"nereye\" ve \"neyi\" sorularını sorarak ögelerin türünü ve sıralamasını karşılaştırın."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S01",
+    "prompt": "Güneşli bir sonbahar sabahı, bozkırın ortasında yer alan bu sakin (I) (gürültüsüz, dingin) kasabaya ulaştık. Kasabanın girişindeki yaşlı çınar ağaçları sararmış yapraklarını dökmüş (II) (yere düşürmek), kışa hazırlanıyordu adeta. Meydandaki kahvehanenin önünde oturan ihtiyarlar bizi tebessümle karşıladı; belli ki (III) (anlaşılan) buralara yabancı pek uğramazdı. Yanımıza yaklaşan çaycı, taze çayları bize ikram ederken yabancı olduğumuzu sezmiş (IV) (bilmezlikten gelmiş) gibi bir tavırla hâlimizi hatırımızı sordu.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "IV numaralı 'sezmiş' sözcüğü 'hissetmiş, farkına varmış, anlamış' anlamındadır; 'bilmezlikten gelmiş' anlamı taşımaz.",
+    "hint": "İpucu: Bir durumu açıkça söylenmeden hissetmek veya fark etmek anlamına gelen sözcüğün ayraç içindeki anlamına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S02",
+    "prompt": "Geleneksel Türk süsleme sanatlarından biri olan ebru, kitreyle yoğunlaştırılmış suyun üstüne boyaların damlatılması ve bu desenlerin kâğıda aktarılmasıyla yapılır. Bu sanatta kullanılan boyalar doğadaki renkli kayaçlardan ve topraktan elde edilir; suda erimeyen bu boyaların içine sığır ödü katılarak boyanın su yüzeyinde yayılması sağlanır. Ebru ustası, boyayı serpmek için at kılı ve gül dalından imal edilen özel fırçaları kullanır. Her ebrunun biricik olması, sudaki desenin ikinci kez birebir kâğıda aktarılamayışı bu sanatın en büyüleyici özelliğidir.\n\nBu parçada \"ebru sanatı\" ile ilgili aşağıdakilerin hangisine değinilmemiştir?",
+    "choices": [
+      "Boyaların hazırlanmasında hangi doğal maddelerden faydalanıldığına",
+      "Eserlerin neden birbirinin aynısı olarak tekrar üretilemeyeceğine",
+      "Ebru sanatının tarihsel olarak ilk nerede ortaya çıktığına",
+      "Suyun kıvamını artırmak için ne tür bir malzeme kullanıldığına"
+    ],
+    "correct": 2,
+    "explanation": "Parçada ebruda kullanılan malzemeler (toprak, kayaç, sığır ödü, kitre, gül dalı, at kılı) ve desenlerin biricik olma sebebi açıklanmış fakat ebru sanatının ilk olarak nerede ve hangi tarihte ortaya çıktığına değinilmemiştir.",
+    "hint": "İpucu: Parçada sanatın yapım aşamaları ve malzemeleri anlatılmış, tarihsel kökenine dair bir coğrafya veya dönem verilmiş midir kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S03",
+    "prompt": "Kendi kendine konuşuyordu trende giderken: \"Neden ona her şeyi açıkça söylemedim sanki? Çekinmenin, susmanın bana ne faydası oldu bugüne kadar? Şimdi oturmuş pişmanlık içinde kıvranıyorum. İstasyona vardığımda hemen bir mektup yazmalıyım, evet mutlaka yazmalıyım. Her şeyi olduğu gibi anlatırsam belki beni anlar.\" Başını cama dayadı, geçen telgraf direklerini seyretmeye başladı.\n\nBu parçada kullanılan anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "İç monolog",
+      "Geriye dönüş",
+      "Bilinç akışı",
+      "Özetleme"
+    ],
+    "correct": 0,
+    "explanation": "Kahramanın kendi kendine, mantıksal bir sıra içinde ve düzenli cümlelerle sessizce konuşması 'iç monolog (iç konuşma)' tekniğidir.",
+    "hint": "İpucu: Karakterin kendi iç dünyasında mantık silsilesiyle yürüttüğü düzenli iç ses ve konuşma tekniğini düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S04",
+    "prompt": "Bilimsel deney yöntemlerinin edebiyata uygulanması gerektiğini savunan bu akımda, determinizm (nedensellik) ilkesi temel alınmıştır. İnsanın duygu, düşünce ve davranışlarının; soya çekim (kalıtım) ve içinde yetiştiği sosyal çevrenin etkisiyle şekillendiği ileri sürülmüştür. Yazar, bir bilim insanı gibi olayları tarafsız bir gözlemle adeta bir laboratuvar titizliğinde ele almalıdır. Emile Zola bu akımın dünya edebiyatındaki öncüsüdür.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Romantizm",
+      "Natüralizm",
+      "Sembolizm",
+      "Klasisizm"
+    ],
+    "correct": 1,
+    "explanation": "Determinizm, soya çekim (genetik aktarım), deneysel roman ve laboratuvar anlayışı 'natüralizm' akımının temel ilkeleridir.",
+    "hint": "İpucu: Edebiyata deneyi ve soya çekimi dâhil eden, kurucusu Emile Zola olan edebî akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S05",
+    "prompt": "Bahar gelir burcu burcu kokarsın,\nÇağlar sular gibi coşup akarsın,\nGözlerimin ta içine bakarsın,\nGönlümde açılan gonca gülsün sen.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "11'li hece ölçüsüyle yazılmıştır.",
+      "Düz uyak (aaab) düzeniyle oluşturulmuştur.",
+      "Dizelerde redife yer verilmiştir.",
+      "Zengin kafiye kullanılmıştır."
+    ],
+    "correct": 3,
+    "explanation": "Dizelerdeki 'kok-', 'ak-' ve 'bak-' fiillerinde ortak olan tek ses 'k' yarım kafiyedir; '-arsın' ekleri ise görevdeş olduğu için rediftir. Dörtlükte zengin kafiye bulunmamaktadır.",
+    "hint": "İpucu: Uyak oluşturan sözcüklerin köklerindeki ses benzerliği sayısını kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S06",
+    "prompt": "Fıkra (köşe yazısı) türü ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "choices": [
+      "Gazete ve dergilerde belirli köşelerde günübirlik yayımlanan yazılardır.",
+      "Yazar, savunduğu düşünceleri bilimsel veriler ve kanıtlarla ispatlamak zorundadır.",
+      "Güncel, siyasi, kültürel veya toplumsal konular kişisel bir bakışla ele alınır.",
+      "Okuyucuyla sohbet ediyormuş gibi rahat, sade ve anlaşılır bir dil kullanılır."
+    ],
+    "correct": 1,
+    "explanation": "Fıkrada (köşe yazısında) düşünceleri bilimsel kanıtlarla ve belgelerle ispatlama zorunluluğu yoktur; ispat zorunluluğu makale türünün belirleyici özelliğidir.",
+    "hint": "İpucu: Fıkra yazarı ile makale yazarının düşüncelerini ispatlama zorunluluğu arasındaki farkı göz önüne getiriniz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S07",
+    "prompt": "• 19. yüzyılın ikinci yarısında Fransa’da romantizme tepki olarak ortaya çıkmıştır.\n• Şiirde gerçekçilik olarak tanımlanır ve duygusallık yerine nesnel gözleme dayanır.\n• Şiirin biçim kusursuzluğuna, kafiye ve ölçü düzenine büyük önem verilmiştir.\n• Türk edebiyatında Cenap Şahabettin ve Tevfik Fikret bu akımın ilkelerinden etkilenmiştir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Parnasizm",
+      "Romantizm",
+      "Natüralizm",
+      "Sürrealizm"
+    ],
+    "correct": 0,
+    "explanation": "Parçada özellikleri verilen; romantizme tepki olarak doğan, şiirde gerçekçiliği, nesnel tasviri ve biçim kusursuzluğunu savunan edebî akım parnasizmdir.",
+    "hint": "İpucu: 'Şiirde gerçekçilik' olarak bilinen ve Servetifünun şairlerini derinden etkileyen akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S08",
+    "prompt": "Roman ve hikâyede kahramanın zihninden geçenlerin, kendi kendine konuşması biçiminde aktarıldığı anlatım tekniğidir. Bu teknikte anlatıcı aradan çekilir; kahramanın duygu, düşünce ve iç hesaplaşmaları birinci tekil kişi ağzından verilir. Düşünceler genellikle belirli bir mantık sırasına ve dil bilgisi kurallarına bağlı kalınarak aktarılır.\n\nBu parçada sözü edilen anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "İç monolog",
+      "Geriye dönüş",
+      "Özetleme",
+      "Pastiş"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcının devreden çıktığı, kahramanın iç sesinin mantıksal bir sıra ve dil bilgisi kurallarına uygun biçimde kendi kendine konuşması şeklinde aktarıldığı teknik 'iç monolog'dur.",
+    "hint": "İpucu: Kahramanın dış dünyaya ses çıkarmadan kendi kendine konuştuğu iç konuşma tekniğini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S09",
+    "prompt": "Yazarın; günlük yaşam, sanat veya kültür gibi konular hakkındaki görüşlerini karşısında biri varmış gibi samimi ve sıcak bir üslupla, kanıtlama kaygısı gütmeden anlattığı metin türüdür. Yazar, okuyucuyla konuşuyormuşçasına sorular sorar ve içten bir dille düşüncelerini paylaşır. Edebiyatımızda Ahmet Rasim’in Ramazan Sohbetleri ve Şevket Rado’nun Eşref Saat adlı eserleri bu türün başarılı örnekleri arasında yer alır.\n\nBu parçada sözü edilen metin türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sohbet",
+      "Makale",
+      "Fıkra",
+      "Gezi yazısı"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi içten bir havada, kanıtlama amacı gütmeden yazdığı türe sohbet (söyleşi) denir. Ahmet Rasim ve Şevket Rado bu türün önde gelen temsilcilerindendir.",
+    "hint": "İpucu: Yazarın okuyucuyla sanki karşılıklı konuşuyormuş gibi soru-cevaplarla samimi bir bağ kurduğu yazı türünü düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T30-S10",
+    "prompt": "Servetifünun Dönemi şiiri ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "choices": [
+      "\"Sanat için sanat\" anlayışı doğrultusunda eserler verilmiştir.",
+      "Aruz ölçüsü bırakılmış, yalnızca hece ölçüsü tercih edilmiştir.",
+      "Anlamın sonraki dizelere sarkması kuralı (anjambman) uygulanmıştır.",
+      "Ağır, süslü ve alışılmamış bağdaştırmalarla yüklü bir dil kullanılmıştır."
+    ],
+    "correct": 1,
+    "explanation": "Servetifünun şairleri hece ölçüsünü değil, aruz ölçüsünü esas almışlar ve onu Türkçeye ustalıkla uygulamışlardır. Hece ölçüsü bu dönemde Tevfik Fikret'in çocuklar için yazdığı 'Şermin' adlı eseri dışında kullanılmamıştır.",
+    "hint": "İpucu: Servetifünun şairlerinin geleneksel vezin tercihlerini ve Tevfik Fikret'in 'Şermin' adlı çocuk şiirleri kitabı dışındaki genel ölçü anlayışını hatırlayınız."
   }
 ]
