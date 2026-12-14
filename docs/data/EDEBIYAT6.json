@@ -1,0 +1,132 @@
+[
+  {
+    "id": "EDEBIYAT6-T01-S01",
+    "prompt": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
+    "choices": [
+      "Hava aniden soğuyunca bahçedeki çiçeklerin bir kısmı dondu.",
+      "Kasabanın tarihî dokusunu korumak maksadıyla yeni imar planı hazırlandı.",
+      "Kitaplarını düzenli okuduğu takdirde kelime dağarcığı hızla gelişir.",
+      "Yazar, romanında çocukluk hatıralarını anlattığından eser büyük ilgi gördü."
+    ],
+    "correct": 1,
+    "explanation": "B seçeneğindeki 'korumak maksadıyla' ifadesi eylemin hangi amaca yönelik yapıldığını bildirmektedir; bu da amaç-sonuç ilgisi kurar.",
+    "hint": "İpucu: Cümlede eylemin hangi hedefi gerçekleştirmek üzere yapıldığını bildiren ifadeyi arayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S02",
+    "prompt": "Edebiyat ( ) duygu ve düşüncelerin söz ya da yazı ile estetik biçimde aktarılmasıdır ( ) Peki, her yazılan metin bu estetik düzeye ulaşabilir mi ( ) Elbette hayır ( ) bunun için yetenek ve disiplinli bir çalışma gerekir.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (?) (;)",
+      "(;) (.) (!) (,)",
+      "(,) (...) (?) (:)",
+      "(;) (...) (!) (;)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), bitmiş cümlenin sonuna nokta (.), soru bildiren cümleye soru işareti (?), sıralı cümleleri bağlamak için noktalı virgül (;) getirilmelidir.",
+    "hint": "İpucu: İlk boşlukta özneden sonraki ayırmaya, ardından gelen cümlelerin yargı ve soru niteliklerine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S03",
+    "prompt": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan bir anlatım bozukluğu vardır?",
+    "choices": [
+      "Geleceğe yönelik planlarımızı gerçekleştirmek için gece gündüz çalıştık.",
+      "Hiç şüphesiz bu başarılı sonuca ulaşacağımızı zannediyorum.",
+      "Geçmişteki yaşanmış acı olayları sürekli hatırlatmak kimseye fayda sağlamaz.",
+      "Salondaki dinleyicilerin fikirlerine her zaman saygı gösterirdi."
+    ],
+    "correct": 2,
+    "explanation": "'Geçmişteki' sözcüğü zaten yaşanmışlığı içerdiği için 'yaşanmış' sözcüğüyle birlikte kullanılması gereksiz sözcük kullanımından kaynaklanan anlatım bozukluğuna yol açar.",
+    "hint": "İpucu: Birbirinin anlamını kapsayan ya da aynı kavramı ifade eden iki sözcüğün bir arada kullanılıp kullanılmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S04",
+    "prompt": "Cahit Sıtkı Tarancı, şiirlerinde biçim mükemmelliğine büyük önem vermiştir. Hece ölçüsünü ustalıkla kullanmış, Fransız sembolistlerinden öğrendiği ahenk ve ritim ögelerini Türkçenin doğal yapısıyla başarılı bir şekilde kaynaştırmıştır. Şiir dilindeki bu duruluk ve titizlik, onun edebiyatımızda özgün bir ses olarak yer almasını sağlamıştır.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Okura dönük eleştiri",
+      "Topluma yönelik eleştiri",
+      "Sanatçıya yönelik eleştiri",
+      "Tarihsel eleştiri"
+    ],
+    "correct": 2,
+    "explanation": "Metinde şairin şiir dili, heceyi kullanışı ve edebî kişiliği doğrudan şairin kendisi odak noktası yapılarak değerlendirildiğinden 'sanatçıya yönelik eleştiri'dir.",
+    "hint": "İpucu: Metnin tek bir esere mi yoksa yazarın/şairin genel sanat anlayışına ve tarzına mı odaklandığına bakınız."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S05",
+    "prompt": "I. Dönemin oyunlarında köy ve kasaba gerçekleri, gecekondu yaşamı ve toplumsal çatışmalar sıkça işlenmiştir.\nII. Haldun Taner, Keşanlı Ali Destanı ile Türk tiyatrosunda ilk epik tiyatro örneğini vermiştir.\nIII. Bu dönemde özel tiyatrolar tamamen kapatılmış, yalnızca Devlet Tiyatroları faaliyet göstermiştir.\n\nBu bilgiler “1950-1980 Dönemi Türk Tiyatrosu” ile ilgili doğru (D)-yanlış (Y) olarak değerlendirildiğinde sıralama aşağıdakilerden hangisi olur?",
+    "choices": [
+      "D - D - Y",
+      "D - Y - D",
+      "Y - D - Y",
+      "Y - Y - D"
+    ],
+    "correct": 0,
+    "explanation": "I ve II. yargılar doğrudur. III. yargı yanlıştır çünkü bu dönemde Kent Oyuncuları, Dormen Tiyatrosu gibi birçok özel tiyatro kurulmuş ve çok hareketli bir dönem yaşanmıştır.",
+    "hint": "İpucu: 1950 sonrasında kurulan Kent Oyuncuları ve Dormen Tiyatrosu gibi özel tiyatro topluluklarının varlığını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S06",
+    "prompt": "Aşağıdakilerden hangisi “mülakat” türünün özelliklerinden biri değildir?",
+    "choices": [
+      "Alanında tanınmış, uzman kişilerle yapılması",
+      "Görüşme sırasında sorulan sorular ve verilen yanıtların olduğu gibi aktarılması",
+      "Yazarın kendi duygu, düşünce ve hayal gücünü yoğun bir şekilde metne katması",
+      "Önceden belirlenmiş bir amaç ve plan doğrultusunda gerçekleştirilmesi"
+    ],
+    "correct": 2,
+    "explanation": "Mülakatta yazar tarafsız ve nesnel kalmalıdır; soruları ve yanıtları değiştirmeden aktarır. Yazarın kişisel yorum ve izlenimlerini katması röportajın özelliğidir.",
+    "hint": "İpucu: Mülakatın nesnelliği ile röportajın öznelliği arasındaki farkı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S07",
+    "prompt": "Edebiyatımızda tiyatro alanındaki çalışmalarıyla tanınan yazar, özellikle \"Paydos\" adlı oyunuyla büyük bir başarı kazanmıştır. Bu eser, yurt dışında profesyonel tiyatrolarda sahnelenen ilk Türk tiyatro piyesi olma özelliğine de sahiptir. Yazar, oyunlarında genellikle orta hâlli insanların ahlak, aile ve toplum düzeni içindeki çatışmalarını mizahi bir dille ele almıştır. Küçük Şehir, Harput'ta Bir Amerikalı ve Buzlar Çözülmeden sanatçının diğer önemli oyunları arasındadır.\n\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Recep Bilginer",
+      "Cevat Fehmi Başkut",
+      "Turgut Özakman",
+      "Güngör Dilmen"
+    ],
+    "correct": 1,
+    "explanation": "'Paydos', 'Buzlar Çözülmeden' ve 'Harput'ta Bir Amerikalı' oyunlarının yazarı Cevat Fehmi Başkut'tur.",
+    "hint": "İpucu: Yurt dışında sahnelenen ilk oyunumuz olan 'Paydos'un yazarını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S08",
+    "prompt": "(I) Eleştiri, edebî eserlerin değerini ortaya koyma ve okuyucuya rehberlik etme amacını taşır. (II) İyi bir eleştirmen, eseri sadece kusurlarını sıralamak için değil, taşıdığı güzellikleri göstermek için de inceler. (III) Eleştiri yazarken eserin biçim ve içerik dengesini nesnel ölçütlerle değerlendirmek gerekir. (IV) Eleştirmenin kullandığı dilin anlaşılır ve açık olması da bu sürecin en önemli gerekliliklerinden biridir. (V) Günümüzde roman türünün diğer edebî türlere göre daha çok okunması yayınevlerini sevindirmektedir.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+    "choices": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct": 3,
+    "explanation": "Parçada eleştiri türünün özellikleri ve eleştirmenin yapması gerekenler anlatılırken V. cümlede romanın çok okunması ve yayınevlerinden bahsedilerek akış bozulmuştur.",
+    "hint": "İpucu: Metnin ana konusu olan 'eleştiri ve eleştirmenlik' çizgisinden sapan cümleyi belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S09",
+    "prompt": "Cumhuriyet Dönemi Türk tiyatrosunda konusunu tarihten ve mitolojiden alan pek çok oyun kaleme almıştır. Eserlerinde genellikle başkaldırı, iktidar tutkusu ve otorite çatışmalarını güçlü bir dramatik dille işlemiştir. Tarihsel olay ve kişileri psikolojik boyutlarıyla ele alan yazar; Tohum ve Toprak, Hürrem Sultan, Atçalı Kel Mehmet ve Simavnalı Şeyh Bedreddin gibi önemli oyunlara imza atmıştır.\n\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Güngör Dilmen",
+      "Orhan Asena",
+      "Turan Oflazoğlu",
+      "Refik Erduran"
+    ],
+    "correct": 1,
+    "explanation": "Parçada özellikleri tanıtılan ve 'Tohum ve Toprak', 'Hürrem Sultan', 'Atçalı Kel Mehmet', 'Simavnalı Şeyh Bedreddin' gibi önemli tiyatro eserlerinin sahibi olan yazar Orhan Asena'dır.",
+    "hint": "İpucu: Tarihî şahsiyetleri ve iktidar çatışmalarını sahneye aktaran, 'Hürrem Sultan' ve 'Atçalı Kel Mehmet' oyunlarıyla tanınan tiyatro yazarımızı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T01-S10",
+    "prompt": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+    "choices": [
+      "Kitap fuarındaki söyleşiye beklediğimizden çok daha yoğun bir katılım oldu.",
+      "Salondaki dinleyicilerin hepsi sahneye dikkatle bakıyor, çıt çıkarmıyordu.",
+      "Bahçedeki sararmış yaprakları toplayıp büyük bez çuvallara özenle doldurduk.",
+      "Yıllar sonra çocukluğunun geçtiği kasabaya dönmenin heyecanını yaşıyordu."
+    ],
+    "correct": 1,
+    "explanation": "'Salondaki dinleyicilerin hepsi sahneye dikkatle bakıyor, çıt çıkarmıyordu.' cümlesinde ilk yüklem olumlu, ikinci yüklem olumsuzdur. 'Hepsi' öznesi olumsuz eyleme bağlanamaz; ikinci cümlenin başına 'hiçbiri / hiç kimse' öznesi getirilmelidir. Özne eksikliğinden (özne-yüklem uyumsuzluğu) kaynaklanan bir anlatım bozukluğu vardır.",
+    "hint": "İpucu: Sıralı cümlelerde ortak kullanılan öznenin hem olumlu hem de olumsuz yükleme uyup uymadığını inceleyiniz."
+  }
+]
