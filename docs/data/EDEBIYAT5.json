@@ -2858,5 +2858,395 @@
     "correct": 0,
     "explanation": "Parçada özellikleri anlatılan ve örneği verilen teknik 'bilinç akışı' tekniğidir. Bu teknikte kahramanın zihninden geçenler mantıksal bir bağ ve dil bilgisi kuralları gözetilmeden, serbest çağrışımlarla doğrudan aktarılır.",
     "hint": "İpucu: Kahramanın zihnindekilerin mantıksal bir sıra olmadan, çağrışımlarla ve kesintili biçimde doğrudan aktarıldığı modern anlatım tekniğini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S01",
+    "prompt": "Yıllardır yaşadığı bu şehirden ayrılmak ona güç (zor) geliyordu.\n                                                                I\nEşyalarını toplarken zihninde bir anda (birdenbire) eski günlerin\n                                                         II\nanıları canlandı. Gerçi (çünkü) yeni taşınacağı kasabayı da çok\n                               III\nseviyordu ama buradaki dostluklarını unutması imkânsızdı.\nAkşamüzeri son koliyi de arabaya yerleştirince nihayet (sonunda)\n                                                                            IV\nyola çıkmaya hazır hâle geldi.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 2,
+    "explanation": "\"Gerçi\" sözcüğü \"çünkü\" anlamına gelmez; bir durumu onaylamakla birlikte karşıt bir durumu da belirtmek için (\"her ne kadar\", \"olsa da\") kullanılır. Dolayısıyla III numaralı sözcüğün ayraç içindeki anlamı yanlıştır.",
+    "hint": "İpucu: Cümlede sebep-sonuç ilişkisi kuran bağlaçlar ile karşıtlık veya onaylama bildiren sözcüklerin anlam farkına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S02",
+    "prompt": "- - - - tekniğinde olaylar, kişiler ve mekânlar anlatıcı araya girmeden, doğrudan doğruya okuyucuya aktarılır. Anlatıcı sahneden çekilir; kahramanların konuşmaları, davranışları ve hareketleri sanki bir tiyatro sahnesindeymiş gibi yansıtılır. Bu teknikte diyalog, monolog ve iç konuşmalardan sıklıkla yararlanılır.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Özetleme",
+      "Gösterme",
+      "Geriye dönüş",
+      "Pastiş"
+    ],
+    "correct": 1,
+    "explanation": "Metinde anlatıcının aradan çekilerek olayı ve kişileri tiyatro sahnesindeymiş gibi doğrudan okuyucuya sunduğu anlatım tekniği \"gösterme (sahneleme)\" tekniğidir.",
+    "hint": "İpucu: Anlatıcının devre dışı kalarak olayları bir tiyatro oyunu gibi gözler önüne serdiği tekniği düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S03",
+    "prompt": "20. yüzyılın ilk çeyreğinde Fransa'da André Breton öncülüğünde ortaya çıkan bu akım, Sigmund Freud'un psikanaliz kuramına dayanır. Sanatçılar, aklın ve mantığın denetimini reddederek bilinçaltının gizli dünyasını, rüyaları ve serbest çağrışımları edebiyata yansıtmayı amaçlamışlardır. Dil bilgisi kurallarını ve alışılmış estetik kalıpları dışlayan bir anlayış benimsemişlerdir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Realizm",
+      "Klasisizm",
+      "Sürrealizm",
+      "Parnasizm"
+    ],
+    "correct": 2,
+    "explanation": "Freud'un psikanaliz yöntemini edebiyata uygulayan, bilinçaltını, rüyaları ve serbest çağrışımı merkeze alan edebî akım sürrealizmdir (gerçeküstücülük).",
+    "hint": "İpucu: Akıl ve mantığın baskısını reddedip rüyaları ve bilinçaltını sanata taşıyan akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S04",
+    "prompt": "Yollar uzar gider gurbet eline,\nDüşürdün sen beni elin diline.\nGötür selamımı seher yeline,\nGözümün yaşını silen olmadı.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "11'li hece ölçüsüyle yazılmıştır.",
+      "Uyak düzeni \"aaab\" (düz uyak) şeklindedir.",
+      "Zengin uyak kullanılmıştır.",
+      "Redife yer verilmiştir."
+    ],
+    "correct": 2,
+    "explanation": "İlk üç dizede \"-ine\" ekleri rediftir. Geriye kalan \"el / dil / yel\" sözcüklerinde tek ses benzerliği olan \"-l\" yarım uyaktır. Dolayısıyla dörtlükte zengin uyak yoktur.",
+    "hint": "İpucu: Uyak oluşturan dizelerin sonundaki köklerde kaç sesin benzediğini ve eklerin görevini kontrol ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S05",
+    "prompt": "Kitap okuma alışkanlığı üzerine ne çok söz söylenmiştir, değil mi? Çoğumuz yoğun işleri öne sürerek \"Vaktim yok.\" bahanesine sığınırız. Oysa günde sadece yirmi dakika ayırmak bile yılda onlarca kitap okumak demektir. İnanmıyor musunuz? Gelin küçük bir hesap yapalım sizinle. Günde yirmi sayfa okusanız bir ayda altı yüz sayfa eder; bu da iki güzel kitap demektir. Sizce de hayatımızdaki gereksiz meşguliyetleri azaltıp kitaba yer açmaya değmez mi?\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
+    "choices": [
+      "Sohbet (Söyleşi)",
+      "Makale",
+      "Biyografi",
+      "Gezi yazısı"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi samimi bir üslupla sorular sorması (\"değil mi?\", \"İnanmıyor musunuz?\", \"sizinle\") metnin sohbet (söyleşi) türünde yazıldığını gösterir.",
+    "hint": "İpucu: Yazarın okuyucuyla senli benli bir dille, karşılıklı konuşma havası içinde yazıp yazmadığına bakınız."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S06",
+    "prompt": "Cumhuriyet Dönemi Türk edebiyatında hikâye, toplumun geçirdiği siyasi ve sosyal değişimlerin bir aynası olmuştur. 1923-1940 yılları arasında yazarlar; Millî Mücadele'nin izlerini, Anadolu insanının yaşam mücadelesini ve yeni kurulan cumhuriyetin değerlerini ele almışlardır. Bu dönemde realizm akımının etkisiyle gözleme dayalı, sade ve anlaşılır bir dil tercih edilmiştir. Sanatçılar, halkın konuştuğu günlük Türkçeyi edebiyat dili hâline getirmeye özen göstermişlerdir. Olay hikâyesi (Maupassant tarzı) geleneği başarıyla sürdürülürken durum hikâyesinin (Çehov tarzı) ilk yetkin örnekleri de yine bu yıllarda edebiyatımıza kazandırılmıştır.\n\nBu parçaya göre 1923-1940 dönemi Türk hikâyesi ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Dönemin toplumsal ve siyasal olaylarını yansıtmıştır.",
+      "Açık, yalın ve halkın anlayabileceği bir dil kullanılmıştır.",
+      "Yalnızca durum (kesit) hikâyesi tarzında eserler kaleme alınmıştır.",
+      "Eserlerin oluşturulmasında gerçekçi gözlemlerden yararlanılmıştır."
+    ],
+    "correct": 2,
+    "explanation": "Metinde olay hikâyesi geleneğinin başarıyla sürdürüldüğü, bunun yanında durum hikâyesinin de ilk yetkin örneklerinin verildiği belirtilmiştir. Dolayısıyla \"yalnızca durum hikâyesi kaleme alınmıştır\" yargısı söylenemez.",
+    "hint": "İpucu: Parçada olay ve durum hikâyesi türlerinin bu dönemde nasıl bir arada varlık gösterdiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S07",
+    "prompt": "17. yüzyılda Fransa'da ortaya çıkan bu akımda akıl, sağduyu ve erdem temel ölçüt kabul edilmiştir. Sanatçılar eserlerinde duygularını ve kişiliklerini gizlemiş, insan doğasının değişmeyen evrensel yönlerini ele almışlardır. Eserlerde kaba ve bayağı sözlere yer verilmemiş, soylu ve kusursuz bir dil kullanılmıştır. Türk edebiyatında Şinasi ve Ahmet Vefik Paşa bu akımın ilkelerinden etkilenen başlıca yazarlardır.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Realizm",
+      "Natüralizm"
+    ],
+    "correct": 0,
+    "explanation": "Parçada akıl, sağduyu, kuralcılık, seçkin dil kullanımı ve yazarın kişiliğini gizlemesi gibi özellikleri anlatılan edebî akım klasisizmdir. Şinasi ve Ahmet Vefik Paşa Türk edebiyatında klasisizmin temsilcileridir.",
+    "hint": "İpucu: Akıl ve sağduyuya dayanan, kuralcılığı ve soylu üslubu esas alan en eski akımı düşünmelisin."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S08",
+    "prompt": "Son günlerde toplu taşıma araçlarında tanık olduğumuz nezaket eksikliği, ne yazık ki giderek büyüyen bir kent sorununa dönüşüyor. Oysa daha birkaç yıl öncesine kadar büyüklere yer vermek, kapılarda birbirine öncelik tanımak yazısız bir kural gibiydi. Şehrin koşuşturmacası içinde bu incelikleri unutmamız, sadece bireysel ilişkilerimizi değil toplumsal huzurumuzu da zedeliyor. Yetkililerin duraklara uyarı afişleri asması elbette güzel bir adım ancak asıl değişim, birbirimize duyduğumuz saygıyı yeniden hatırlamamızla başlayacaktır.\n\nBu parça aşağıdaki metin türlerinin hangisine örnektir?",
+    "choices": [
+      "Makale",
+      "Fıkra (Köşe yazısı)",
+      "Gezi yazısı",
+      "Otobiyografi"
+    ],
+    "correct": 1,
+    "explanation": "Metinde güncel bir toplumsal sorun ele alınmış, yazar kanıtlama kaygısı gütmeden kendi kişisel görüş ve düşüncelerini gazete/köşe yazısı havasında samimi bir dille aktarmıştır. Bu nitelikler fıkra (köşe yazısı) türüne aittir.",
+    "hint": "İpucu: Güncel bir konunun kanıtlama amacı olmadan, kişisel görüşlerle gazete köşesinde işlendiği metin türünü hatırla."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S09",
+    "prompt": "Anlatıcının, kahramanın zihninden geçen duygu ve düşünceleri onun ağzından değil, kendi ifadeleriyle ve mantıksal bir sıra içinde okuyucuya aktardığı anlatım tekniğidir. Bu teknikte kahramanın iç dünyası anlatıcı tarafından detaylıca çözümlenerek okura sunulur.\n\nBu parçada sözü edilen anlatım tekniği aşağıdakilerden hangisidir?",
+    "choices": [
+      "İç çözümleme",
+      "İç monolog",
+      "Bilinç akışı",
+      "Geriye dönüş"
+    ],
+    "correct": 0,
+    "explanation": "Parçada özellikleri verilen, anlatıcının kahramanın iç dünyasını ve duygularını kendi ifadeleriyle aktardığı anlatım tekniği 'iç çözümleme'dir.",
+    "hint": "İpucu: Karakterin duygularının ve zihinsel süreçlerinin anlatıcı tarafından tahlil edilerek dışarıdan aktarıldığı tekniği hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S10",
+    "prompt": "18. yüzyılın sonlarında klasisizme tepki olarak ortaya çıkan bu akımda akıl ve sağduyu yerine duygu, hayal ve coşku ön plana çıkarılmıştır. Eserlerde 'sanat toplum içindir' ilkesi benimsenmiş, yazarlar kendi kişiliklerini gizleme gereği duymamışlardır. Namık Kemal ve Ahmet Mithat Efendi Türk edebiyatındaki önemli temsilcilerindendir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Realizm",
+      "Parnasizm"
+    ],
+    "correct": 1,
+    "explanation": "Klasisizme tepki olarak doğan, akıl yerine duygu ve hayali öne çıkaran, Namık Kemal ve Ahmet Mithat Efendi tarafından temsil edilen edebî akım romantizmdir.",
+    "hint": "İpucu: Duygu, coşku ve hayal gücünü merkeze alan, klasisizmin katı kurallarına karşı çıkan edebî akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S01",
+    "prompt": "Şehrin gürültüsünden uzakta, bu küçük kasabada yaşam hayli (oldukça) sakin ilerliyordu. Sabahları  \n                                                                           I  \nkuş sesleriyle uyanmak, doğayla baş başa kalmak mutlak (kesinlikle) insana huzur veriyordu.  \n                                                                             II  \nBuralara gelip de dinlenmemek imkânsızdı nitekim (gerçekten de) her sokak ayrı bir güzellik  \n                                                                 III  \nsunuyordu bize. Akşamları ise sanki (oysaki) zaman tamamen duruyor, sessizlik mekâna hâkim oluyordu.  \n                                                IV  \nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içerisinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "IV numaralı 'sanki' sözcüğü 'güya, zannedildiği gibi' anlamı taşır; 'oysaki' (halbuki) anlamına gelmez.",
+    "hint": "İpucu: Dördüncü sözcük ile parantez içindeki bağlaç aynı anlamı karşılamamaktadır."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S02",
+    "prompt": "Ebru sanatı, yoğunlaştırılmış suyun üzerine özel fırçalar yardımıyla damlatılan boyaların şekillendirilerek kâğıda aktarılmasıyla icra edilen geleneksel bir Türk sanatıdır. Kökeni Orta Asya'ya kadar uzanan bu sanat, Osmanlı Dönemi'nde kitap ciltleme ve hat sanatında sıkça kullanılmıştır. Sabır ve konsantrasyon gerektiren ebru yapımında kullanılan boyalar tamamen doğal maddelerden elde edilir. Sudan kâğıda geçen her desen benzersizdir; bu yüzden ebruda aynı eseri birebir tekrar üretmek mümkün değildir.\n\nBu parçada \"ebru sanatı\" ile ilgili aşağıdakilerin hangisine değinilmemiştir?",
+    "choices": [
+      "Hangi dönem ve alanlarda değerlendirildiğine",
+      "Tarihî geçmişinin nerelere dayandığına",
+      "Kullanılan malzemelerin yapısına ve kaynağına",
+      "Usta-çırak ilişkisinin nasıl sağlandığına"
+    ],
+    "correct": 3,
+    "explanation": "Metinde ebru sanatında usta-çırak ilişkisine veya öğretim sürecine dair hiçbir bilgi verilmemiştir.",
+    "hint": "İpucu: Parçada sanatın öğrenilme veya aktarılma yönteminden bahsedilip bahsedilmediğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S03",
+    "prompt": "- - - - - tekniğinde kahramanın zihninden geçen düşünceler, duygular ve hayaller anlatıcı araya girmeden, doğrudan doğruya kahramanın kendi ağzından okura aktarılır. Bu aktarımda düşünceler mantıksal bir sıra takip eder. Şu metin bu tekniğe örnek gösterilebilir: 'Şimdi ne diyeceğim ona? Geciktiğimi söylesem inanır mı acaba? En iyisi otobüsü kaçırdığımı söylemek. Ama ya durağa hiç gitmediğimi biliyorsa? Yalan söylemek istemiyorum aslında fakat başka çarem de yok.'\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilemelidir?",
+    "choices": [
+      "İç monolog",
+      "İç çözümleme",
+      "Özetleme",
+      "Geriye dönüş"
+    ],
+    "correct": 0,
+    "explanation": "Kahramanın zihninden geçenlerin kendi ağzından ve mantıklı bir sırayla okura aktarıldığı anlatım tekniği 'İç monolog'dur.",
+    "hint": "İpucu: Karakterin kendi kendisiyle mantıklı bir akış içinde konuşması tekniğin ana belirleyicisidir."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S04",
+    "prompt": "19. yüzyılın sonlarında Fransa'da parnasizm akımına tepki olarak ortaya çıkmıştır. Şiirde anlam açıklığı yerine kapalılık tercih edilmiş, imge ve çağrışımlara geniş yer verilmiştir. Musikiyi şiirin en önemli ögesi sayan bu akımda dış dünya olduğu gibi değil, şair üzerinde bıraktığı izlenimlerle yansıtılır. Türk edebiyatında Ahmet Haşim ve Cenap Şahabettin bu akımın en önemli temsilcileridir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sembolizm",
+      "Romantizm",
+      "Klasisizm",
+      "Natüralizm"
+    ],
+    "correct": 0,
+    "explanation": "Şiirde musikiyi, kapalı anlatımı, imgeyi ve izlenimciliği öne çıkaran akım Sembolizm'dir.",
+    "hint": "İpucu: Ahmet Haşim'in temsil ettiği, kapalı anlatım ve musikiyi temel alan akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S05",
+    "prompt": "Bensiz çıkan güneş batmasın bugün,\nBenimle başlasın bu tatlı düğün.\nDoğanın bağrında bir küçük çiçek,\nBana yaşamanın sırrını verecek.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Düz uyak düzeniyle yazılmıştır.",
+      "Hece ölçüsü kullanılmıştır.",
+      "Redif ve kafiyeden yararlanılmıştır.",
+      "Toplumsal bir tema işlenmiştir."
+    ],
+    "correct": 3,
+    "explanation": "Dörtlükte kişisel duygu, yaşama sevinci ve doğa sevgisi gibi bireysel temalar işlenmiştir; toplumsal bir tema işlenmemiştir.",
+    "hint": "İpucu: Şiirin konusuna dikkat ediniz; bireysel bir duygu mu yoksa toplumsal bir sorun mu ele alınmaktadır?"
+  },
+  {
+    "id": "EDEBIYAT5-T24-S06",
+    "prompt": "Bazen kendi kendime sorarım: Bir insan hiç kitap okumadan bir ömür geçirebilir mi? Elbette geçirir fakat o ömrün ne kadar renkli ve zengin olacağı tartışılır. Bana göre kitap okumak, başka insanların zihinlerinde yolculuğa çıkmaktır. Siz de böyle düşünmez misiniz? Bir akşam vakti kahvenizi yudumlarken iyi bir romanın sayfaları arasında kaybolmanın tadı başka neyle kıyaslanabilir ki?\n\nBu parça aşağıdaki metin türlerinden hangisine örnektir?",
+    "choices": [
+      "Sohbet",
+      "Makale",
+      "Röportaj",
+      "Gezi yazısı"
+    ],
+    "correct": 0,
+    "explanation": "Yazarın okuyucuyla konuşuyormuş gibi bir üslup kullanması ('Siz de böyle düşünmez misiniz?'), samimi bir dille kişisel görüşlerini aktarması metnin 'Sohbet' (Söyleşi) türünde olduğunu gösterir.",
+    "hint": "İpucu: Okuyucuya sorular sorarak samimi bir havada yazılan metin türünü hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S07",
+    "prompt": "Şiirde gerçeği değil, gerçeğin insan üzerindeki izlenimlerini anlatmayı amaçlayan bu akımda kapalı ve örtük bir anlatım tercih edilmiştir. Musiki ve ahenk şiirin en önemli unsurları kabul edilmiş; imgelere, duygusallığa ağırlık verilmiştir. Türk edebiyatında Ahmet Haşim ve Cenap Şahabettin bu akımın en önemli temsilcileri arasında yer alır.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Realizm",
+      "Sembolizm",
+      "Natüralizm"
+    ],
+    "correct": 2,
+    "explanation": "Parçada anlam kapalılığı, musiki, imge kullanımı ve izlenimcilik vurgulanmaktadır. Ahmet Haşim ve Cenap Şahabettin Türk edebiyatında Sembolizm akımının öncüleridir.",
+    "hint": "İpucu: Şiirde mûsikiyi ve kapalı, imgeli anlatımı ön plana çıkaran, Ahmet Haşim'in temsil ettiği akımı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S08",
+    "prompt": "Trenden inip küçük istasyon binasına doğru yürüdü. Havanın soğuğu yüzünü yalıyordu. Bir an duraksadı. Zihni birden beş yıl öncesine, o sıcak yaz gününe gitti. Yine bu peronda abisiyle kucaklaşıp vedalaşmışlardı. Abisi elini omzuna koyup \"Buraları unutma sakın.\" demişti. O anı dün gibi yeniden yaşadı.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisinden yararlanılmıştır?",
+    "choices": [
+      "Özetleme",
+      "İç monolog",
+      "Geriye dönüş",
+      "Bilinç akışı"
+    ],
+    "correct": 2,
+    "explanation": "Anlatıcının olay akışı sırasında geçmişteki bir ana (beş yıl öncesine) giderek o anı aktarması 'geriye dönüş' tekniğidir.",
+    "hint": "İpucu: Anlatıcının şimdiki zamandan ayrılıp karakterin geçmişte yaşadığı bir olaya gitmesini sağlayan tekniği hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S09",
+    "prompt": "19. yüzyılın ikinci yarısında Fransa'da romantik şiire tepki olarak ortaya çıkan bu akım, \"şiirde gerçekçilik\" olarak kabul edilir. Duygusallığı reddeden şairler, dış dünyayı nesnel bir tutumla betimlemişlerdir. Şiirin biçim kusursuzluğuna, ritme ve kelime seçimine büyük önem verilmiştir. Türk edebiyatında Tevfik Fikret ve Cenap Şahabettin bu akımın temsilcileri arasında yer alır. Bu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Parnasizm",
+      "Romantizm",
+      "Sürrealizm",
+      "Sembolizm"
+    ],
+    "correct": 0,
+    "explanation": "Parçada biçim mükemmelliğini ön plana çıkaran, duygusallığa karşı çıkıp şiirde gerçekçiliği ve nesnel betimlemeyi savunan Parnasizm akımı tanıtılmıştır.",
+    "hint": "İpucu: 'Şiirde realizm' olarak bilinen ve dış dünyayı nesnel bir gözle aktarıp biçim mükemmelliğini savunan edebî akımı düşünmelisiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T24-S10",
+    "prompt": "19. yüzyılın ikinci yarısında romantizme tepki olarak ortaya çıkan bu akımda duyguların yerini somut gerçekler almıştır. Eserlerde tarafsız bir gözlem anlayışı benimsenmiş; insan ve toplum, olduğu gibi yansıtılmaya çalışılmıştır. Yazarlar kişiliklerini eserlerine yansıtmayıp gizlemiş, çevre betimlemelerine geniş yer vermişlerdir. Türk edebiyatında Recaizade Mahmut Ekrem, Samipaşazade Sezai ve Halit Ziya Uşaklıgil bu anlayışın önemli temsilcilerindendir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Realizm",
+      "Romantizm",
+      "Sürrealizm"
+    ],
+    "correct": 1,
+    "explanation": "Parçada özellikleri verilen, hayal ve duygu yerine gerçekliği ve tarafsız gözlemi esas alan edebî akım realizmdir.",
+    "hint": "İpucu: Gerçekçilik ilkesine dayanan bu akımda yazar, bir gözlemci gibi davranır ve eserinde kendi kişisel duygularını gizler."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S01",
+    "prompt": "Güneş dağların arkasında kaybolurken köye doğru (yaklaşık olarak) yol almaya başladık. Tepelerin \n       I\nardından süzülen kızıllık epey (büyük ölçüde) etkileyiciydi. Nitekim (özellikle) \n                     II                  III\nbu eşsiz manzara karşısında durup dinlenmek, doğanın sesini dinlemek gibisi yoktu. Zaten (nasıl olsa) \n                                                                          IV\nbizi bekleyen kimse de yoktu.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içerisinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 2,
+    "explanation": "\"Nitekim\" sözcüğü \"gerçekten de, sonuç olarak, doğrulayıcı biçimde\" anlamlarına gelir; \"özellikle\" anlamına gelmez.",
+    "hint": "İpucu: III numaralı sözcük cümleye bağlama ve onaylama anlamı katar, bir durumu özelleştirmek için kullanılmaz."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S02",
+    "prompt": "Bakırcılık, Anadolu’da yüzyıllardır sürdürülen ve usta-çırak ilişkisiyle günümüze kadar ulaşan köklü bir zanaattır. Bakır levhaların örs üzerinde çekiç yardımıyla biçimlendirilmesiyle üretilen kap kacaklar, hem günlük kullanımda hem de süs eşyası olarak tercih edilmiştir. Günümüzde makineleşmenin artması ve plastik, çelik gibi alternatif malzemelerin yaygınlaşmasıyla bakırcılık zanaatı eski canlılığını kaybetmiştir. Ancak ustalar, turistik hediyelik eşya üreterek bu sanatı yaşatmaya çalışmaktadır.\n\nBu parçaya göre “bakırcılık” ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Tarihsel süreçte kuşaktan kuşağa aktarıldığı",
+      "Üretiminde geleneksel el aletlerinin kullanıldığı",
+      "Makineleşmeyle birlikte iş kolu olarak tamamen yok olduğu",
+      "Günümüzde farklı alanlara yönelerek sürdürülmeye çalışıldığı"
+    ],
+    "correct": 2,
+    "explanation": "Metinde bakırcılığın eski canlılığını kaybettiği belirtilmiş ancak \"tamamen yok olduğu\" söylenmemiştir; ustaların turistik eşyalarla zanaatı yaşatmaya çalıştığı ifade edilmiştir.",
+    "hint": "İpucu: Parçada zanaatın gerilediği vurgulanmış olsa da tamamen ortadan kalkıp kalkmadığına dikkat edin."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S03",
+    "prompt": "Bahçedeki meyve ağaçlarını budamak (I) kurumuş dalları temizlemek gerekiyordu (II) Ne bahçeyle ilgilenecek vakti vardı (III) ne de yardım alacak bir tanıdığı (IV)\n\nBu parçadaki numaralanmış yerlerden hangisine herhangi bir noktalama işareti getirilemez?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 2,
+    "explanation": "Tekrarlı bağlaçlar (ne... ne..., hem... hem... vb.) arasına veya bağlaçlardan önce ve sonra herhangi bir noktalama işareti konmaz. Bu yüzden III numaralı yere noktalama işareti getirilemez.",
+    "hint": "İpucu: Cümlede yer alan 'ne ... ne ...' bağlacının kullanım kuralını göz önünde bulundurun."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S04",
+    "prompt": "Gazete ve dergilerde yayımlanan; yazarın günlük olaylar, edebiyat ya da sanat konularındaki görüşlerini okuyucuyla konuşuyormuş gibi, samimi bir üslupla ve kanıtlama amacı gütmeden dile getirdiği metin türüdür. Şevket Rado ve Suut Kemal Yetkin gibi yazarlar bu türün edebiyatımızdaki önemli temsilcilerindendir.\n\nBu parçada sözü edilen metin türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Makale",
+      "Sohbet (Söyleşi)",
+      "Röportaj",
+      "Biyografi"
+    ],
+    "correct": 1,
+    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi içten bir dille, kanıtlama amacı gütmeden yazdığı senli benli yazılara sohbet (söyleşi) denir.",
+    "hint": "İpucu: Metinde geçen 'okuyucuyla konuşuyormuş gibi samimi bir üslup' ifadesi bu türün belirleyici özelliğidir."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S05",
+    "prompt": "19. yüzyılın ikinci yarısında Fransa’da romantizme tepki olarak doğmuştur. Sanatçılar, eserlerinde nesnel gözleme önem vermiş; insanı ve toplumu içinde bulunduğu çevreyle birlikte ele almışlardır. Eserlerde kişiliklerini gizleyen yazarlar, süslü ve sanatlı bir dil yerine sade ve açık bir anlatımı tercih etmişlerdir. Gustave Flaubert'in Madame Bovary adlı romanı bu akımın ilk önemli örneği kabul edilir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Realizm",
+      "Romantizm",
+      "Sembolizm"
+    ],
+    "correct": 1,
+    "explanation": "Gözleme önem veren, tarafsızlığı ilke edinen, insanı çevresiyle ele alan ve romantizme tepki olarak gelişen akım Realizm (Gerçekçilik) akımıdır.",
+    "hint": "İpucu: Gözlem, nesnellik ve Madame Bovary örneği bu edebî akımı işaret etmektedir."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S06",
+    "prompt": "Anlatıcının aradan çekilerek karakterin zihninden geçen duygu, düşünce ve hayalleri okuyucuya doğrudan aktardığı tekniktir. Bu teknikte cümleler arasında mantıksal bir sırasallık bulunmayabilir; düşünceler karmaşık ve düzensiz biçimde akar. Karakter kendi kendine konuşuyormuş gibi bir izlenim uyanır.\n\nBu parçada boş bırakılan yere aşağıdaki anlatım tekniklerinden hangisi getirilmelidir?",
+    "choices": [
+      "İç monolog",
+      "İç çözümleme",
+      "Özetleme",
+      "Geriye dönüş"
+    ],
+    "correct": 0,
+    "explanation": "Anlatıcı araya girmeden kahramanın kendi zihninden geçenleri mantıksal bir bağ olmadan kendi kendine konuşur gibi aktardığı teknik \"İç monolog\"dur.",
+    "hint": "İpucu: Anlatıcının devre dışı kalıp karakterin kendi zihniyle baş başa konuşması tekniğidir."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S07",
+    "prompt": "Ne zaman seni düşünsem\nBir ceylan su içmeye iner\nÇayırları büyürken görürüm\nHer akşam seninle başlar günüm.\n\nBu dizelerle ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "İmgeli ve çağrışıma dayalı bir dil kullanılmıştır.",
+      "Serbest ölçüyle yazılmıştır.",
+      "Nazım birimi dörtlüktür.",
+      "Tam ve zengin uyaklara yer verilmiştir."
+    ],
+    "correct": 3,
+    "explanation": "Şiirde düzenli bir uyak şeması veya tam/zengin uyak dizilimi bulunmamaktadır, serbest tarzda imgesel ifadelerle yazılmıştır.",
+    "hint": "İpucu: Dize sonlarındaki ses benzerliklerini ve kafiye yapısını inceleyin."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S08",
+    "prompt": "“Sanatçı, eserinde duygularını kısıtlamadan özgürce dışa vurmalıdır. Akıl ve mantığın katı kuralları, insanın coşkun ruhunu sınırlamaktan başka bir işe yaramaz. Bu yüzden eserlerimizde hayallere, kişisel duygulara ve doğanın büyüleyici güzelliklerine geniş yer vermeliyiz. Hatta yeri geldiğinde yazar olarak araya girip kendi düşüncelerimizi okurla paylaşmaktan çekinmemeliyiz.”\n\nBu parçada savunulan görüşler aşağıdaki edebî akımlardan hangisiyle bağdaşır?",
+    "choices": [
+      "Klasisizm",
+      "Realizm",
+      "Romantizm",
+      "Natüralizm"
+    ],
+    "correct": 2,
+    "explanation": "Duygu ve hayallere önem verme, aklın kurallarına karşı çıkma, doğa sevgisini öne çıkarma ve yazarın eserinde kişiliğini gizlememesi Romantizm akımının temel özelliklerindendir.",
+    "hint": "İpucu: Aklın ve mantığın yerine coşkuyu, kişisel duyguları ve düş gücünü merkeze alan edebî akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S09",
+    "prompt": "Bu akımda akıl, sağduyu ve ahlak ilkeleri ön planda tutulmuştur. Eski Yunan ve Latin edebiyatları örnek alınmış; duygulardan ziyade mantık esas kabul edilmiştir. Eserlerde üslup kusursuzluğuna ve biçim mükemmelliğine büyük önem verilir. Sanatçılar eserlerinde kişiliklerini gizlemişlerdir. Şinasi ve Ahmet Vefik Paşa Türk edebiyatında bu akımın etkisinde kalmış isimlerdendir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Natüralizm",
+      "Sürrealizm"
+    ],
+    "correct": 0,
+    "explanation": "Akıl, sağduyu, kuralcılık ve Antik Yunan-Latin edebiyatını örnek alma ilkeleri Klasisizm akımının temel özellikleridir. Türk edebiyatında Şinasi ve Ahmet Vefik Paşa bu akımın temsilcilerindendir.",
+    "hint": "İpucu: Sanatta duygu ve hayal yerine aklı, mantığı ve eski Yunan-Latin kaynaklarını esas alan akımı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T25-S10",
+    "prompt": "\"Pencerelerden sızan ışık iyice azaldı. Yarınki toplantıda ne diyeceğim onlara? 'Ben bu işi yapamam.' mı desem? Yok, böyle söylersem bütün emeklerim boşa gider. En iyisi sakin kalıp projeyi baştan sona anlatmak. Ama ya dinlemezlerse? Dinleyecekler, başka çareleri yok...\" Bu parçada aşağıdaki anlatım tekniklerinden hangisi kullanılmıştır?",
+    "choices": [
+      "İç monolog",
+      "Özetleme",
+      "Geriye dönüş",
+      "İç çözümleme"
+    ],
+    "correct": 0,
+    "explanation": "Metinde karakterin duygu ve düşünceleri, araya anlatıcı girmeden, karakterin kendi zihninden geçen iç konuşmaları şeklinde doğrudan okura sunulduğu için \"iç monolog\" tekniği kullanılmıştır.",
+    "hint": "İpucu: Anlatıcının devre dışı kaldığı, kahramanın kendi zihninden geçenlerle doğrudan baş başa kalıp kendisiyle konuştuğu anlatım yöntemini düşününüz."
   }
 ]

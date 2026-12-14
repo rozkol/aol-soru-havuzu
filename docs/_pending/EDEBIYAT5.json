@@ -1,106 +1,119 @@
 [
   {
-    "id": "EDEBIYAT5-T23-S01",
-    "prompt": "Yıllardır yaşadığı bu şehirden ayrılmak ona güç (zor) geliyordu.\n                                                                I\nEşyalarını toplarken zihninde bir anda (birdenbire) eski günlerin\n                                                         II\nanıları canlandı. Gerçi (çünkü) yeni taşınacağı kasabayı da çok\n                               III\nseviyordu ama buradaki dostluklarını unutması imkânsızdı.\nAkşamüzeri son koliyi de arabaya yerleştirince nihayet (sonunda)\n                                                                            IV\nyola çıkmaya hazır hâle geldi.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "id": "EDEBIYAT5-T26-S01",
+    "prompt": "Gezginler vadinin derinliklerine doğru (yaklaşık olarak)\n                                 I\nilerlerken kuş sesleri ortalığı kaplamıştı. Burası zengin (bol, çeşitli)\n                                                    II\nbitki örtüsüyle dikkat çekiyordu. Yanlarındaki rehber ise neredeyse\n(hemen hemen) yolu kaybetmek üzereydi. Neyse ki (şükür ki) bir patika\n     III                                      IV\nbulabildiler.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
     "choices": [
       "I",
       "II",
       "III",
       "IV"
     ],
-    "correct": 2,
-    "explanation": "\"Gerçi\" sözcüğü \"çünkü\" anlamına gelmez; bir durumu onaylamakla birlikte karşıt bir durumu da belirtmek için (\"her ne kadar\", \"olsa da\") kullanılır. Dolayısıyla III numaralı sözcüğün ayraç içindeki anlamı yanlıştır.",
-    "hint": "İpucu: Cümlede sebep-sonuç ilişkisi kuran bağlaçlar ile karşıtlık veya onaylama bildiren sözcüklerin anlam farkına dikkat ediniz."
+    "correct": 0,
+    "explanation": "Cümledeki 'doğru' sözcüğü yön ve hedef bildirmektedir. Yay ayraç içindeki 'yaklaşık olarak' anlamı ise zaman veya miktar bildiren durumlarda geçerlidir (örn. 'Saat üçe doğru geldi.'). Bu nedenle I numaralı sözcüğün parantez içi anlamı yanlıştır.",
+    "hint": "İpucu: Numaralanmış sözcüğün cümlede bir yöne mi yoksa tahminî bir miktara mı işaret ettiğine dikkat ediniz."
   },
   {
-    "id": "EDEBIYAT5-T23-S02",
-    "prompt": "- - - - tekniğinde olaylar, kişiler ve mekânlar anlatıcı araya girmeden, doğrudan doğruya okuyucuya aktarılır. Anlatıcı sahneden çekilir; kahramanların konuşmaları, davranışları ve hareketleri sanki bir tiyatro sahnesindeymiş gibi yansıtılır. Bu teknikte diyalog, monolog ve iç konuşmalardan sıklıkla yararlanılır.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "id": "EDEBIYAT5-T26-S02",
+    "prompt": "Geleneksel Türk tiyatrosunun önemli türlerinden biri olan Karagöz, perdeye yansıtılan kuklalarla oynatılan bir gölge oyunudur. Bu oyunda Karagöz halkın; Hacivat ise okumuş, kentli kesimin temsilcisidir. Oyun tamamen doğaçlamaya dayanır ve belirli bir yazılı metne bağlı kalınmadan icra edilir. Karagöz oyununda müzik, taklitler ve şive canlandırmaları önemli bir yer tutar. Yüzyıllardır bayramlarda, kahvehanelerde ve şenliklerde sergilenen bu sanat, toplumun aksayan yönlerini mizahi bir dille eleştirir.\n\nBu parçada \"Karagöz oyunu\" ile ilgili aşağıdakilerden hangisine değinilmemiştir?",
     "choices": [
+      "Karakterlerin farklı toplumsal kesimleri simgelediğine",
+      "Yazılı bir metne bağlı kalınmadan oynandığına",
+      "Tasvirlerin hangi malzemelerden yapıldığına",
+      "Mizahi bir dille eleştirel nitelik taşıdığına"
+    ],
+    "correct": 2,
+    "explanation": "Metinde karakterlerin simgelediği kesimler, doğaçlama oynandığı ve mizahi/eleştirel yönü anlatılmıştır fakat kuklaların/tasvirlerin yapımında kullanılan araç gereç ve malzemelerden bahsedilmemiştir.",
+    "hint": "İpucu: Seçeneklerdeki bilgileri metinde geçen somut ayrıntılarla eşleştirerek arayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T26-S03",
+    "prompt": "I. Bu nedenle masallar, çocukların hayal dünyasını geliştiren ve onlara ahlaki değerler kazandıran önemli eserlerdir.\nII. Masallar, kuşaktan kuşağa aktarılan ve genellikle olağanüstü olayları konu edinen halk anlatılarıdır.\nIII. Dinleyiciler veya okurlar, bu kahramanların maceraları aracılığıyla iyilik ile kötülüğün mücadelesine tanıklık ederler.\nIV. Anlatılarda yer alan kahramanlar; devler, periler veya olağanüstü özelliklere sahip insanlardan oluşur.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulduğunda baştan ikinci hangisi olur?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "Paragraf geneli tanımlayan II. cümle ile başlar. Ardından anlatıdaki kahramanları detaylandıran IV. cümle gelir. Daha sonra bu kahramanların maceralarının etkisini belirten III. cümle ve sonuç bildiren I. cümle sıralanır (II - IV - III - I). Dolayısıyla baştan ikinci cümle IV olur.",
+    "hint": "İpucu: Genel tanımdan özel detaylara ve sonrasında sonuç bildiren cümleye doğru anlam akışını takip ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T26-S04",
+    "prompt": "- - - - tekniğinde roman veya hikâye kahramanının zihninden geçenler, düzenli ve mantıklı bir sıra izlemeksizin okuyucuya doğrudan doğruya aktarılır. Kahraman, kendi kendine konuşur gibidir ancak düşünceler arasında atlamalar ve serbest çağrışımlar görülür. Anlatıcı aradan çekilmiştir, karakterin iç dünyası kendi diliyle dışa vurulur.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "İç monolog",
       "Özetleme",
-      "Gösterme",
       "Geriye dönüş",
-      "Pastiş"
-    ],
-    "correct": 1,
-    "explanation": "Metinde anlatıcının aradan çekilerek olayı ve kişileri tiyatro sahnesindeymiş gibi doğrudan okuyucuya sunduğu anlatım tekniği \"gösterme (sahneleme)\" tekniğidir.",
-    "hint": "İpucu: Anlatıcının devre dışı kalarak olayları bir tiyatro oyunu gibi gözler önüne serdiği tekniği düşününüz."
-  },
-  {
-    "id": "EDEBIYAT5-T23-S03",
-    "prompt": "20. yüzyılın ilk çeyreğinde Fransa'da André Breton öncülüğünde ortaya çıkan bu akım, Sigmund Freud'un psikanaliz kuramına dayanır. Sanatçılar, aklın ve mantığın denetimini reddederek bilinçaltının gizli dünyasını, rüyaları ve serbest çağrışımları edebiyata yansıtmayı amaçlamışlardır. Dil bilgisi kurallarını ve alışılmış estetik kalıpları dışlayan bir anlayış benimsemişlerdir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
-    "choices": [
-      "Realizm",
-      "Klasisizm",
-      "Sürrealizm",
-      "Parnasizm"
-    ],
-    "correct": 2,
-    "explanation": "Freud'un psikanaliz yöntemini edebiyata uygulayan, bilinçaltını, rüyaları ve serbest çağrışımı merkeze alan edebî akım sürrealizmdir (gerçeküstücülük).",
-    "hint": "İpucu: Akıl ve mantığın baskısını reddedip rüyaları ve bilinçaltını sanata taşıyan akımı hatırlayınız."
-  },
-  {
-    "id": "EDEBIYAT5-T23-S04",
-    "prompt": "Yollar uzar gider gurbet eline,\nDüşürdün sen beni elin diline.\nGötür selamımı seher yeline,\nGözümün yaşını silen olmadı.\n\nBu dörtlükle ilgili aşağıdakilerden hangisi yanlıştır?",
-    "choices": [
-      "11'li hece ölçüsüyle yazılmıştır.",
-      "Uyak düzeni \"aaab\" (düz uyak) şeklindedir.",
-      "Zengin uyak kullanılmıştır.",
-      "Redife yer verilmiştir."
-    ],
-    "correct": 2,
-    "explanation": "İlk üç dizede \"-ine\" ekleri rediftir. Geriye kalan \"el / dil / yel\" sözcüklerinde tek ses benzerliği olan \"-l\" yarım uyaktır. Dolayısıyla dörtlükte zengin uyak yoktur.",
-    "hint": "İpucu: Uyak oluşturan dizelerin sonundaki köklerde kaç sesin benzediğini ve eklerin görevini kontrol ediniz."
-  },
-  {
-    "id": "EDEBIYAT5-T23-S05",
-    "prompt": "Kitap okuma alışkanlığı üzerine ne çok söz söylenmiştir, değil mi? Çoğumuz yoğun işleri öne sürerek \"Vaktim yok.\" bahanesine sığınırız. Oysa günde sadece yirmi dakika ayırmak bile yılda onlarca kitap okumak demektir. İnanmıyor musunuz? Gelin küçük bir hesap yapalım sizinle. Günde yirmi sayfa okusanız bir ayda altı yüz sayfa eder; bu da iki güzel kitap demektir. Sizce de hayatımızdaki gereksiz meşguliyetleri azaltıp kitaba yer açmaya değmez mi?\n\nBu parça aşağıdaki metin türlerinin hangisinden alınmış olabilir?",
-    "choices": [
-      "Sohbet (Söyleşi)",
-      "Makale",
-      "Biyografi",
-      "Gezi yazısı"
+      "İç çözümleme"
     ],
     "correct": 0,
-    "explanation": "Yazarın okuyucuyla karşılıklı konuşuyormuş gibi samimi bir üslupla sorular sorması (\"değil mi?\", \"İnanmıyor musunuz?\", \"sizinle\") metnin sohbet (söyleşi) türünde yazıldığını gösterir.",
-    "hint": "İpucu: Yazarın okuyucuyla senli benli bir dille, karşılıklı konuşma havası içinde yazıp yazmadığına bakınız."
+    "explanation": "Anlatıcının aradan çekilerek karakterin kendi kendine konuşuyormuş gibi zihninden geçenleri mantıksal bir sıra gözetmeden aktardığı edebî anlatım tekniği 'iç monolog'dur.",
+    "hint": "İpucu: Anlatıcının devre dışı kalıp karakterin doğrudan kendi zihniyle baş başa kalması durumunu düşününüz."
   },
   {
-    "id": "EDEBIYAT5-T23-S06",
-    "prompt": "Cumhuriyet Dönemi Türk edebiyatında hikâye, toplumun geçirdiği siyasi ve sosyal değişimlerin bir aynası olmuştur. 1923-1940 yılları arasında yazarlar; Millî Mücadele'nin izlerini, Anadolu insanının yaşam mücadelesini ve yeni kurulan cumhuriyetin değerlerini ele almışlardır. Bu dönemde realizm akımının etkisiyle gözleme dayalı, sade ve anlaşılır bir dil tercih edilmiştir. Sanatçılar, halkın konuştuğu günlük Türkçeyi edebiyat dili hâline getirmeye özen göstermişlerdir. Olay hikâyesi (Maupassant tarzı) geleneği başarıyla sürdürülürken durum hikâyesinin (Çehov tarzı) ilk yetkin örnekleri de yine bu yıllarda edebiyatımıza kazandırılmıştır.\n\nBu parçaya göre 1923-1940 dönemi Türk hikâyesi ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "id": "EDEBIYAT5-T26-S05",
+    "prompt": "19. yüzyılın ikinci yarısında Fransa'da şiirde ortaya çıkan bu akım, realizmin şiire uygulanmış şekli kabul edilir. Duygusallığa tepki gösterilmiş, nesnel gözlem ve betimlemeye önem verilmiştir. Biçim kusursuzluğu ön planda tutulmuş; eski Yunan ve Latin mitolojisinden yararlanılmıştır. Cenap Şahabettin ve Tevfik Fikret bu akımın Türk edebiyatındaki önemli temsilcilerindendir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
     "choices": [
-      "Dönemin toplumsal ve siyasal olaylarını yansıtmıştır.",
-      "Açık, yalın ve halkın anlayabileceği bir dil kullanılmıştır.",
-      "Yalnızca durum (kesit) hikâyesi tarzında eserler kaleme alınmıştır.",
-      "Eserlerin oluşturulmasında gerçekçi gözlemlerden yararlanılmıştır."
+      "Sembolizm",
+      "Parnasizm",
+      "Romantizm",
+      "Sürrealizm"
     ],
-    "correct": 2,
-    "explanation": "Metinde olay hikâyesi geleneğinin başarıyla sürdürüldüğü, bunun yanında durum hikâyesinin de ilk yetkin örneklerinin verildiği belirtilmiştir. Dolayısıyla \"yalnızca durum hikâyesi kaleme alınmıştır\" yargısı söylenemez.",
-    "hint": "İpucu: Parçada olay ve durum hikâyesi türlerinin bu dönemde nasıl bir arada varlık gösterdiğine dikkat ediniz."
+    "correct": 1,
+    "explanation": "Parçada şiirde gerçekçilik olarak tanınan, nesnel gözleme ve biçim mükemmelliğine dayanan Parnasizm akımı tanıtılmıştır.",
+    "hint": "İpucu: Şiirde gerçekçilik (realizm) ilkesini benimseyen edebî akımı anımsayınız."
   },
   {
-    "id": "EDEBIYAT5-T23-S07",
-    "prompt": "17. yüzyılda Fransa'da ortaya çıkan bu akımda akıl, sağduyu ve erdem temel ölçüt kabul edilmiştir. Sanatçılar eserlerinde duygularını ve kişiliklerini gizlemiş, insan doğasının değişmeyen evrensel yönlerini ele almışlardır. Eserlerde kaba ve bayağı sözlere yer verilmemiş, soylu ve kusursuz bir dil kullanılmıştır. Türk edebiyatında Şinasi ve Ahmet Vefik Paşa bu akımın ilkelerinden etkilenen başlıca yazarlardır.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "id": "EDEBIYAT5-T26-S06",
+    "prompt": "Aşağıdaki cümlelerden hangisi sadece \"Özne - Belirtili Nesne - Yüklem\" ögelerinden oluşmaktadır?",
+    "choices": [
+      "Öğretmenimiz, dünkü derste yeni konuyu uzun uzun anlattı.",
+      "Küçük çocuk elindeki koca balonu patlattı.",
+      "Konuklar salondaki kanepelere sessizce oturdular.",
+      "Yağmur akşama doğru aniden bastırdı."
+    ],
+    "correct": 1,
+    "explanation": "B seçeneğinde: 'Küçük çocuk' (Özne), 'elindeki koca balonu' (Belirtili Nesne), 'patlattı' (Yüklem). Cümle sadece Özne - Belirtili Nesne - Yüklem ögelerinden oluşmuştur.",
+    "hint": "İpucu: Yükleme 'Kim/Ne?' ve 'Neyi/Kimi?' sorularını sorarak tüm ögeleri sırasıyla inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT5-T26-S07",
+    "prompt": "Sanatçı, olayları ve kişileri bir bilim insanı tarafsızlığıyla ele almalı; gözlem ve araştırmaya dayanmalıdır. İnsanın duygu ve davranışlarını soyaçekim (kalıtım) ve içinde bulunduğu çevre belirler. Bu nedenle yazar, eserinde kendi duygularını gizlemeli, olayların akışına müdahale etmemelidir. Émile Zola bu anlayışın edebiyattaki en önemli temsilcilerindendir.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
     "choices": [
       "Klasisizm",
       "Romantizm",
-      "Realizm",
-      "Natüralizm"
+      "Natüralizm",
+      "Sembolizm"
     ],
-    "correct": 0,
-    "explanation": "Parçada akıl, sağduyu, kuralcılık, seçkin dil kullanımı ve yazarın kişiliğini gizlemesi gibi özellikleri anlatılan edebî akım klasisizmdir. Şinasi ve Ahmet Vefik Paşa Türk edebiyatında klasisizmin temsilcileridir.",
-    "hint": "İpucu: Akıl ve sağduyuya dayanan, kuralcılığı ve soylu üslubu esas alan en eski akımı düşünmelisin."
+    "correct": 2,
+    "explanation": "Parçada soyaçekim, bilimsel tarafsızlık ve Émile Zola vurgulanmıştır. Bu özellikler natüralizm akımına aittir.",
+    "hint": "İpucu: Soyaçekim (kalıtım) ve deneyci yaklaşımı benimseyen, Émile Zola ile özdeşleşen edebî akımı düşününüz."
   },
   {
-    "id": "EDEBIYAT5-T23-S08",
-    "prompt": "Son günlerde toplu taşıma araçlarında tanık olduğumuz nezaket eksikliği, ne yazık ki giderek büyüyen bir kent sorununa dönüşüyor. Oysa daha birkaç yıl öncesine kadar büyüklere yer vermek, kapılarda birbirine öncelik tanımak yazısız bir kural gibiydi. Şehrin koşuşturmacası içinde bu incelikleri unutmamız, sadece bireysel ilişkilerimizi değil toplumsal huzurumuzu da zedeliyor. Yetkililerin duraklara uyarı afişleri asması elbette güzel bir adım ancak asıl değişim, birbirimize duyduğumuz saygıyı yeniden hatırlamamızla başlayacaktır.\n\nBu parça aşağıdaki metin türlerinin hangisine örnektir?",
+    "id": "EDEBIYAT5-T26-S08",
+    "prompt": "Yazar, karakterin geçmişinde yaşadığı bir olayı veya hatırayı aktarmak için zaman akışını keser ve okuyucuyu kronolojik sıranın dışına çıkararak önceki yıllara götürür. Böylece kahramanın bugünkü davranışlarının ve ruh hâlinin temelindeki sebepleri okura açıklama imkânı bulur.\n\nBu parçada söz edilen roman ve hikâye anlatım tekniği aşağıdakilerden hangisidir?",
     "choices": [
-      "Makale",
-      "Fıkra (Köşe yazısı)",
-      "Gezi yazısı",
-      "Otobiyografi"
+      "İç monolog",
+      "Geriye dönüş",
+      "İç çözümleme",
+      "Özetleme"
     ],
     "correct": 1,
-    "explanation": "Metinde güncel bir toplumsal sorun ele alınmış, yazar kanıtlama kaygısı gütmeden kendi kişisel görüş ve düşüncelerini gazete/köşe yazısı havasında samimi bir dille aktarmıştır. Bu nitelikler fıkra (köşe yazısı) türüne aittir.",
-    "hint": "İpucu: Güncel bir konunun kanıtlama amacı olmadan, kişisel görüşlerle gazete köşesinde işlendiği metin türünü hatırla."
+    "explanation": "Anlatıda şimdiki zamandan ayrılarak geçmişe, önceki olay veya anılara gidilmesini sağlayan anlatım tekniği 'geriye dönüş' tekniğidir.",
+    "hint": "İpucu: Kronolojik zaman akışının kesilip geçmişte yaşanan olayların aktarılması tekniğini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT5-T26-S09",
+    "prompt": "Günün ilk ışıklarıyla limandan ayrılan tekne, engin (ucu bucağı görünmeyen) denizde ilerliyordu.\n                                                         I\nKaptanın tecrübesi dalgalar karşısında soğukkanlılığını (sakinliğini) korumasını sağlıyordu.\n                                                                            II\nTayfalar ağları canla başla (büyük bir gayretle) çekiyor, denizin bereketini (kısıtlılığını) heyecanla\n                                   III                                                                IV\nbekliyordu.\n\nBu parçadaki numaralanmış sözcüklerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "'Bereket' sözcüğü bolluk, verimlilik anlamına gelir; yay ayraç içinde verilen 'kısıtlılık' kelimesiyle çelişmektedir.",
+    "hint": "İpucu: Yay ayraç içindeki kelimelerin cümlede yer alan altı çizili/numaralandırılmış sözcüklerle anlamca örtüşüp örtüşmediğine bakınız."
   }
 ]
