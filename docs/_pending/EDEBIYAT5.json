@@ -76,5 +76,31 @@
     "correct": 2,
     "explanation": "Metinde olay hikâyesi geleneğinin başarıyla sürdürüldüğü, bunun yanında durum hikâyesinin de ilk yetkin örneklerinin verildiği belirtilmiştir. Dolayısıyla \"yalnızca durum hikâyesi kaleme alınmıştır\" yargısı söylenemez.",
     "hint": "İpucu: Parçada olay ve durum hikâyesi türlerinin bu dönemde nasıl bir arada varlık gösterdiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S07",
+    "prompt": "17. yüzyılda Fransa'da ortaya çıkan bu akımda akıl, sağduyu ve erdem temel ölçüt kabul edilmiştir. Sanatçılar eserlerinde duygularını ve kişiliklerini gizlemiş, insan doğasının değişmeyen evrensel yönlerini ele almışlardır. Eserlerde kaba ve bayağı sözlere yer verilmemiş, soylu ve kusursuz bir dil kullanılmıştır. Türk edebiyatında Şinasi ve Ahmet Vefik Paşa bu akımın ilkelerinden etkilenen başlıca yazarlardır.\n\nBu parçada sözü edilen edebî akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Klasisizm",
+      "Romantizm",
+      "Realizm",
+      "Natüralizm"
+    ],
+    "correct": 0,
+    "explanation": "Parçada akıl, sağduyu, kuralcılık, seçkin dil kullanımı ve yazarın kişiliğini gizlemesi gibi özellikleri anlatılan edebî akım klasisizmdir. Şinasi ve Ahmet Vefik Paşa Türk edebiyatında klasisizmin temsilcileridir.",
+    "hint": "İpucu: Akıl ve sağduyuya dayanan, kuralcılığı ve soylu üslubu esas alan en eski akımı düşünmelisin."
+  },
+  {
+    "id": "EDEBIYAT5-T23-S08",
+    "prompt": "Son günlerde toplu taşıma araçlarında tanık olduğumuz nezaket eksikliği, ne yazık ki giderek büyüyen bir kent sorununa dönüşüyor. Oysa daha birkaç yıl öncesine kadar büyüklere yer vermek, kapılarda birbirine öncelik tanımak yazısız bir kural gibiydi. Şehrin koşuşturmacası içinde bu incelikleri unutmamız, sadece bireysel ilişkilerimizi değil toplumsal huzurumuzu da zedeliyor. Yetkililerin duraklara uyarı afişleri asması elbette güzel bir adım ancak asıl değişim, birbirimize duyduğumuz saygıyı yeniden hatırlamamızla başlayacaktır.\n\nBu parça aşağıdaki metin türlerinin hangisine örnektir?",
+    "choices": [
+      "Makale",
+      "Fıkra (Köşe yazısı)",
+      "Gezi yazısı",
+      "Otobiyografi"
+    ],
+    "correct": 1,
+    "explanation": "Metinde güncel bir toplumsal sorun ele alınmış, yazar kanıtlama kaygısı gütmeden kendi kişisel görüş ve düşüncelerini gazete/köşe yazısı havasında samimi bir dille aktarmıştır. Bu nitelikler fıkra (köşe yazısı) türüne aittir.",
+    "hint": "İpucu: Güncel bir konunun kanıtlama amacı olmadan, kişisel görüşlerle gazete köşesinde işlendiği metin türünü hatırla."
   }
 ]
