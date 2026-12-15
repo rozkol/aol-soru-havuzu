@@ -63,5 +63,57 @@
     "correct": 2,
     "explanation": "Kişinin sahnede kendi kendine konuşması, iç dünyasını tek taraflı olarak dile getirmesi tekniğine \"monolog\" adı verilir.",
     "hint": "İpucu: Karşılıklı konuşma olan \"diyalog\"un aksine, tek bir kişinin iç sesini yansıtan konuşma biçimini düşünmelisin."
+  },
+  {
+    "id": "EDEBIYAT6-T11-S06",
+    "prompt": "Romanda kullanılan dil son derece duru ve akıcıdır. Yazar, betimlemeleri olay örgüsünün akışını kesmeyecek bir ustalıkla yerleştirmiştir. Özellikle ana karakterin iç çatışmalarının diyaloglar yerine bilinç akışı tekniğiyle aktarılması, kurgunun derinliğini artırmış; yapıta estetik bir olgunluk kazandırmıştır.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Eseri konu alan",
+      "Sanatçıya yönelik",
+      "Topluma dönük",
+      "Okura yönelik"
+    ],
+    "correct": 0,
+    "explanation": "Parçada doğrudan doğruya eserin dili, anlatım tekniği ve kurgusu üzerinde durulup eserin estetik nitelikleri değerlendirildiği için bu metin eseri konu alan (esere yönelik) eleştiriye örnektir.",
+    "hint": "İpucu: Eleştirmenin sanatçının yaşamı veya toplum üzerindeki etkisinden çok, metnin kurgusu ve dili gibi doğrudan yapıta ait ögeleri değerlendirdiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T11-S07",
+    "prompt": "Tiyatro eserlerinde genellikle Osmanlı tarihindeki önemli şahsiyetleri ve olayları konu edinmiştir. Karakterlerin iç dünyalarındaki güç tutkusunu, hırslarını ve zaaflarını lirik ve trajik bir dille ele almıştır. Deli İbrahim, IV. Murat ve Kösem Sultan yazarın tanınmış tiyatro oyunları arasındadır.\n\nBu parçada sözü edilen Cumhuriyet Dönemi tiyatro yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Turan Oflazoğlu",
+      "Turgut Özakman",
+      "Refik Erduran",
+      "Cevat Fehmi Başkut"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı tarihini ve tarihi şahsiyetleri trajedi türünün özellikleriyle sahneye taşıyan; Deli İbrahim, IV. Murat ve Kösem Sultan gibi önemli eserlerin sahibi olan yazar Turan Oflazoğlu'dur.",
+    "hint": "İpucu: Tarihsel trajedileriyle tanınan ve özellikle Osmanlı padişahlarının ruhsal çalkantılarını sahneye aktaran yazarı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T11-S08",
+    "prompt": "Yazar, bu romanında olay örgüsünü sağlam bir neden-sonuç zinciriyle kuramamış. Kahramanların ruhsal tahlilleri yüzeysel kalmış ve aralarındaki diyaloglar yapaylıktan kurtulamamıştır. Ayrıca betimlemelerin aşırı ve gereksiz kullanımı anlatımın akıcılığını büyük ölçüde engellemiştir.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Eseri konu alan",
+      "Sanatçıya yönelik",
+      "Okura dönük",
+      "Topluma yönelik"
+    ],
+    "correct": 0,
+    "explanation": "Parçada yazarın kişiliği, biyografisi, okuyucu üzerindeki etkisi ya da toplumsal koşullar değil; doğrudan romanın kurgusu, karakterleri, dili ve anlatımı incelendiği için eseri konu alan (esere yönelik) eleştiri yapılmıştır.",
+    "hint": "İpucu: Eleştirmenin yazarın hayatına veya okurun duygularına değil, doğrudan yapıtın kurgusuna, diline ve kahramanlarına odaklandığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T11-S09",
+    "prompt": "Tiyatro alanında mitolojiden ve tarihten yararlanarak evrensel temaları işlemiştir. \"Midas'ın Kulakları\" adlı oyunuyla geniş bir yankı uyandırmış; \"Midas'ın Altınları\", \"Midas'ın Kördüğümü\", \"Canlı Maymun Lokantası\" gibi önemli yapıtlar kaleme almıştır. Absürt (uyumsuz) tiyatro türünün edebiyatımızdaki önemli temsilcilerindendir.\n\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Güngör Dilmen",
+      "Haldun Taner",
+      "Orhan Asena",
+      "Refik Erduran"
+    ],
+    "correct": 0,
+    "explanation": "Türk tiyatrosunda 'Midas Üçlemesi' (Midas'ın Kulakları, Midas'ın Altınları, Midas'ın Kördüğümü) ve absürt tiyatronun ilk yetkin örneklerinden olan 'Canlı Maymun Lokantası' Güngör Dilmen'e aittir.",
+    "hint": "İpucu: Özellikle Frigya Kralı Midas efsanesine dayanan üçlemesiyle ve absürt tiyatro denemeleriyle tanınan Cumhuriyet Dönemi tiyatro yazarını hatırlayınız."
   }
 ]
