@@ -1,0 +1,119 @@
+[
+  {
+    "id": "EDEBIYAT6-T10-S01",
+    "prompt": "Genç araştırmacının sempozyumda sunduğu öneriler ilk bakışta sıra dışı görünse de hiçbirini yabana atmamak gerekir.\n\nBu cümledeki altı çizili sözün cümleye kattığı anlam aşağıdakilerden hangisidir?",
+    "choices": [
+      "Önemsiz görmemek, dikkate almak",
+      "Kendi hâline bırakıp uzak durmak",
+      "Başkalarının fikrine göre hareket etmek",
+      "Büyük bir merakla ayrıntılarına inmek"
+    ],
+    "correct": 0,
+    "explanation": "\"Yabana atmamak\" deyimi; bir şeyi önemsiz, değersiz saymamak, hesaba katmak, dikkate almak anlamında kullanılır.",
+    "hint": "İpucu: Bir düşünceyi ciddiye almak ve değersiz saymamak anlamına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S02",
+    "prompt": "Kimi yazarlar vardır ( ) eserlerinde yalnızca kendi iç dünyalarını yansıtırlar ( ) kimi yazarlar da toplumsal sorunları ( ) insanların günlük dertlerini dile getirmeyi görev bilir ( )\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(,) (;) (,) (.)",
+      "(;) (,) (,) (.)",
+      "(:) (,) (;) (!)",
+      "(,) (:) (,) (…)"
+    ],
+    "correct": 0,
+    "explanation": "Özneden sonra virgül (,), ögeleri arasında virgül bulunan sıralı cümleleri ayırmak için noktalı virgül (;), eş görevli sözcükler arasına virgül (,) ve cümlenin sonuna nokta (.) gelmelidir.",
+    "hint": "İpucu: Sıralı cümlelerin kendi içinde virgülle ayrılmış ögeleri olduğunda iki cümleyi hangi işaretin bağladığını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S03",
+    "prompt": "Bahçedeki çocukların hiçbiri gürültü yapmıyor, dikkatle anlatılan masalı dinliyordu.\n\nBu cümledeki anlatım bozukluğunun nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gereksiz sözcük kullanılması",
+      "İkinci cümlede özne eksikliği olması",
+      "Sözcüğün yanlış anlamda kullanılması",
+      "Yüklemler arasında zaman uyumsuzluğu bulunması"
+    ],
+    "correct": 1,
+    "explanation": "İlk cümlenin öznesi olumsuz anlam taşıyan \"hiçbiri\"dir; ikinci cümlenin yüklemi olumlu olduğu için \"hepsi dinliyordu\" şeklinde özne getirilmelidir.",
+    "hint": "İpucu: Sıralı ve bağlı cümlelerde olumsuz öznenin olumlu yükleme bağlanıp bağlanamayacağını gözden geçiriniz."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S04",
+    "prompt": "Namık Kemal, Ziya Paşa’nın Harâbât antolojisinin ön sözünde Divan edebiyatını övüp halk edebiyatını küçümsemesi üzerine kaleme aldığı - - - - adlı eserinde eski edebiyatı sert bir dille eleştirmiştir. Bu eser, edebiyatımızda Batılı anlamdaki ilk eleştiri kitabı kabul edilir.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Tahrib-i Harâbât",
+      "Zemzeme",
+      "Takdir-i Elhan",
+      "Demdeme"
+    ],
+    "correct": 0,
+    "explanation": "Namık Kemal, Ziya Paşa'nın Harâbât antolojisini eleştirmek amacıyla edebiyatımızdaki ilk edebî eleştiri kabul edilen \"Tahrib-i Harâbât\"ı yazmıştır.",
+    "hint": "İpucu: Eserin adı, eleştirdiği antolojinin tahrip edilmesi/yıkılması anlamına gelmektedir."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S05",
+    "prompt": "Ahmet Mithat Efendi, romanlarını kurgularken estetik kaygılardan çok toplumu eğitme, okuyucuya faydalı bilgiler aktarma gayesini gütmüştür. Yazarlık yaşamı boyunca benimsediği bu \"halk için sanat\" tutumu, eserlerinde teknik açıdan bazı kusurların doğmasına yol açsa da onun geniş kitleleri aydınlatma amacına daima sadık kaldığını gösterir.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Okura dönük eleştiri",
+      "Eseri konu alan eleştiri",
+      "Sanatçıya yönelik eleştiri",
+      "Tarihsel eleştiri"
+    ],
+    "correct": 2,
+    "explanation": "Metinde doğrudan Ahmet Mithat Efendi'nin yazarlık tutumu, dünya görüşü, kişiliği ve sanatsal amacı değerlendirildiği için sanatçıya yönelik bir eleştiridir.",
+    "hint": "İpucu: Eleştirmenin değerlendirmesini tek bir yapıtın teknik unsurlarına mı yoksa yazarın genel anlayış ve kişiliğine mi yönelttiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S06",
+    "prompt": "Türk edebiyatında mülakat türünün ilk yetkin örneği sayılan bu eserde yazar; dönemin tanınmış şair ve yazarlarıyla bir araya gelmiş; onların edebiyat, dil ve sanat hakkındaki görüşlerini soru-cevap yöntemiyle okura aktarmıştır.\n\nBu parçada sözü edilen eser ve yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diyorlar ki - Ruşen Eşref Ünaydın",
+      "Çankaya - Falih Rıfkı Atay",
+      "Edebiyatçılarımız Konuşuyor - Yaşar Nabi Nayır",
+      "Bugün de Diyorlar ki - Hikmet Feridun Es"
+    ],
+    "correct": 0,
+    "explanation": "Ruşen Eşref Ünaydın'ın dönemin önde gelen edipleriyle yaptığı görüşmeleri içeren \"Diyorlar ki\" adlı eseri, Türk edebiyatında mülakat türünün ilk yetkin örneğidir.",
+    "hint": "İpucu: Yazarın, aralarında Tevfik Fikret ve Halit Ziya gibi önemli isimlerin de bulunduğu şahsiyetlerle yaptığı röportaj/mülakat kitabını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S07",
+    "prompt": "Cumhuriyet Dönemi tiyatrosunun önde gelen yazarlarındandır. Toplumdaki hızlı değişimin yarattığı yozlaşmayı, batılılaşmanın yanlış anlaşılmasını ve aile ilişkilerindeki aksaklıkları mizahi ve eleştirel bir yaklaşımla sahneye taşımıştır. \"Cengiz Han'ın Bisikleti\", \"Karayar Köprüsü\" ve \"Kelebekler Serbesttir\" tanınmış oyunlarındandır.\n\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahmet Kutsi Tecer",
+      "Refik Erduran",
+      "Cevat Fehmi Başkut",
+      "Recep Bilginer"
+    ],
+    "correct": 1,
+    "explanation": "\"Cengiz Han'ın Bisikleti\" ve \"Karayar Köprüsü\" gibi tanınmış oyunların yazarı Refik Erduran'dır.",
+    "hint": "İpucu: Çok evlilik geleneğiyle modern yaşam çatışmasını konu edinen \"Cengiz Han'ın Bisikleti\" adlı oyunun yazarını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S08",
+    "prompt": "Pencereden dışarı bakarken kendi kendine söylenmeye başladı: \"Acaba toplantıya gitmeli miyim? Gitsem ne değişecek ki sanki? Herkes yine bildiğini okuyacak. Ama gitmezsem de hakkımda konuşacaklar. En iyisi gidip köşede sessizce oturmak.\"\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi kullanılmıştır?",
+    "choices": [
+      "Geriye dönüş",
+      "Özetleme",
+      "İç konuşma",
+      "Bilinç akışı"
+    ],
+    "correct": 2,
+    "explanation": "Karakterin iç dünyasını, aklından geçenleri dil bilgisi kurallarına uygun, düzenli ve mantıksal bir sıra içinde kendi kendine konuşur gibi aktarması iç konuşma (iç monolog) tekniğidir.",
+    "hint": "İpucu: Kahramanın mantıksal bağları koparmadan, dil kurallarına uygun biçimde kendi iç sesiyle konuşmasına odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT6-T10-S09",
+    "prompt": "Eleştiri yalnızca bir yapıtın eksiklerini, yanlışlarını ortaya dökmek değildir. Aksine o yapıtın başarılı taraflarını, edebiyata kattığı zenginlikleri ve getirdiği yenilikleri de göstermelidir. Yani eleştirmen, eline büyüteci alıp sadece lekeleri arayan biri olmamalıdır. Bir başka deyişle - - - -.\n\nBu parça düşüncenin akışına göre aşağıdakilerden hangisiyle tamamlanmalıdır?",
+    "choices": [
+      "eleştirinin temel amacı sadece yazarın eksiklerini düzeltmek olmalıdır",
+      "eleştirmen, eserin zayıf ve güçlü yönlerini tarafsızca ortaya koymalıdır",
+      "her sanat eseri ancak zamanın süzgecinden geçtikten sonra eleştirilebilir",
+      "okurlar eleştirmenlerin değerlendirmelerine her zaman bağlı kalmalıdır"
+    ],
+    "correct": 1,
+    "explanation": "Parçada eleştirinin sadece eksikleri değil, güzellikleri de ortaya koyması gerektiği vurgulanmış; bu nedenle \"eleştirmen, eserin zayıf ve güçlü yönlerini tarafsızca ortaya koymalıdır\" cümlesiyle tamamlanmalıdır.",
+    "hint": "İpucu: Metinde sadece olumsuzlukları değil, olumlu yanları da birlikte ele almanın gerekliliği üzerinde durulmuştur."
+  }
+]
