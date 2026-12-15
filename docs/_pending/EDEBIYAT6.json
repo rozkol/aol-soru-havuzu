@@ -1,0 +1,93 @@
+[
+  {
+    "id": "EDEBIYAT6-T30-S01",
+    "prompt": "Günün ilk ışıklarıyla birlikte pazar yerinde telaşlı (aceleci, telaş içinde olan)\n                                                      I\nbir kalabalık toplanmaya başladı. Köylüler binbir güçlükle yetiştirdikleri taze\nsebzeleri tezgâhlara diziyor, kendi aralarında koyu (derin, hararetli) bir \n                                                 II\nsohbete tutuşuyorlardı. Arada sırada yanlarına sokulan (yaklaşan) alıcılarla \n                                           III\nsıkı bir pazarlığa girişiyorlardı. Akşama doğru ellerindeki mallar tükenince \nyüzleri gülüyor, derin bir soluk (nefes borusu) alarak evlerinin yolunu tutuyorlardı.\n                             IV\nBu parçadaki numaralanmış sözlerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "IV numaralı 'soluk' sözcüğü parçada 'akciğerlere çekilen hava, nefes' anlamında mecazen rahatlama belirtecek şekilde kullanılmıştır; 'nefes borusu' organ anlamında kullanılmamıştır.",
+    "hint": "İpucu: 'Derin bir soluk almak' ifadesindeki sözcüğün bir organı mı yoksa ciğerlere çekilip bırakılan havayı mı karşıladığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S02",
+    "prompt": "(I) 1950 sonrası Türk tiyatrosunda oyun yazarlığı büyük bir sıçrama göstermiş, farklı temalar sahnede işlenmeye başlanmıştır. (II) Bu dönemde özel tiyatroların kurulması, tiyatro sanatının Anadolu'ya ve geniş kitlelere yayılmasında önemli rol oynamıştır. (III) Tiyatronun kökleri Antik Yunan'da bereket ve şarap tanrısı Dionysos adına düzenlenen dinsel törenlere kadar uzanır. (IV) Ayrıca devlet tiyatrolarının yurt genelinde yeni sahneler açması, oyunların daha çok seyirciyle buluşmasını sağlamıştır. (V) Böylece hem seyirci profili zenginleşmiş hem de yerli metin yazımında belirgin bir verimlilik yakalanmıştır.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+    "choices": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct": 1,
+    "explanation": "Parçada 1950 sonrası Cumhuriyet Dönemi Türk tiyatrosundaki kurumsallaşma ve gelişmeler anlatılırken III. cümlede tiyatronun evrensel tarihi/Antik Yunan kökenine değinilerek konunun akışı bozulmuştur.",
+    "hint": "İpucu: 1950 sonrası Türk tiyatrosunun gelişim çizgisinden saparak genel tiyatro tarihine değinen cümleyi belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S03",
+    "prompt": "Büyük yazarlar ( ) eserlerinde yalnızca kendi dönemlerini anlatmakla yetinmezler ( ) Gelecek kuşaklara seslenmeyi ( ) onların duygu ve düşünce dünyalarını zenginleştirmeyi de amaçlarlar. Böyle yazarların eserleri zamana meydan okur ( ) hep taze kalır.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?",
+    "choices": [
+      "(,) (.) (,) (,)",
+      "(;) (.) (,) (;)",
+      "(,) (;) (,) (.)",
+      "(;) (:) (,) (,)"
+    ],
+    "correct": 0,
+    "explanation": "İlk boşluğa özneyi belirtmek için virgül (,), tamamlanan ilk cümlenin sonuna nokta (.), eş görevli ögeleri ayırmak için virgül (,), son cümlede sıralı cümleyi bağlamak için virgül (,) gelmelidir.",
+    "hint": "İpucu: Özneden sonra, tamamlanmış cümlenin bitiminde ve eş görevli söz gruplarının arasında hangi işaretlerin kullanıldığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S04",
+    "prompt": "Orhan Şaik Gökyay, Fuat Köprülü'nün hazırladığı 'Türk Saz Şairleri' adlı eser hakkındaki inceleme ve tenkitlerini 'Destursuz Bağa Girenler' adlı kitabında bir araya getirmiştir. Yazar, bu eserinde edebiyat araştırmalarındaki bilgi yanlışlarını, yöntemsizliği ve dikkatsizlikleri sağlam belgelere dayanarak ortaya koymuştur.\n\nBu parçada sözü edilen eser aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Okura dönük eleştiri",
+      "Eseri konu alan eleştiri",
+      "Topluma dönük eleştiri",
+      "Tarihsel eleştiri"
+    ],
+    "correct": 1,
+    "explanation": "Eleştirmenin bir sanat veya araştırma eserini doğrudan inceleyip onun içeriğini, kurgusunu, eksik veya hatalı yönlerini belgelerle değerlendirmesi 'eseri konu alan eleştiri'ye örnektir.",
+    "hint": "İpucu: Eleştirmenin odağında sanatçının kişiliği veya okurun psikolojisi değil, doğrudan incelenen yapıtın kendisi ve muhtevası bulunmaktadır."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S05",
+    "prompt": "Gazetecilikten gelen yazar, tiyatro oyunlarında genellikle toplumsal aksaklıkları, bürokrasiyi, ahlaki yozlaşmayı ve değişen değer yargılarını güldürü ögeleriyle harmanlayarak işlemiştir. Yalın ve canlı bir diyalog örgüsü kurduğu 'Paydos' adlı oyunu, yurt dışında da sahnelenen ilk Türk tiyatro eseri olma unvanını taşır. 'Harput'ta Bir Amerikalı' ve 'Buzlar Çözülmeden' gibi oyunlarıyla da tanınmıştır.\n\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cevat Fehmi Başkut",
+      "Haldun Taner",
+      "Güngör Dilmen",
+      "Necip Fazıl Kısakürek"
+    ],
+    "correct": 0,
+    "explanation": "Paydos, Harput'ta Bir Amerikalı ve Buzlar Çözülmeden gibi önemli tiyatro eserleri Cevat Fehmi Başkut'a aittir.",
+    "hint": "İpucu: 'Buzlar Çözülmeden' ve yurt dışında sahnelenen ilk Türk piyesi olan 'Paydos'un yazarını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S06",
+    "prompt": "Kapıyı açtı. İçerideki loşluk gözlerini bir an kamaştırdı. Odaya adım atar atmaz masanın üstündeki sararmış mektupları gördü. Yirmi yıl öncesine, o karlı kış gecesine gitti birden. Babası yine aynı koltukta oturuyor, titreyen elleriyle gazetesini okuyordu. Kendisi ise pencere kenarında dışarıyı izliyor, gelecek günlerin hayalini kuruyordu. Saatin tik tak sesiyle kendine geldi, odaya yayılan toz kokusunu içine çekti.\n\nBu parçada aşağıdaki anlatım tekniklerinden hangisi kullanılmıştır?",
+    "choices": [
+      "Bilinç akışı",
+      "Geriye dönüş",
+      "İç konuşma",
+      "Pastiş"
+    ],
+    "correct": 1,
+    "explanation": "Karakterin mektupları görünce yirmi yıl öncesine, geçmişteki bir kış gecesine gidip o anı hatırlaması ve sonra tekrar şimdiki zamana dönmesi 'geriye dönüş (flashback)' tekniğidir.",
+    "hint": "İpucu: Anlatıcının şimdiki zamandan kopup karakterin geçmişte yaşadığı bir ana veya olaya dönmesini sağlayan tekniği bulunuz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S07",
+    "prompt": "Gereksiz sözcük kullanımı, bir cümlede anlamı zaten başka bir sözcükle sağlanan ya da cümlenin iletisinde hiçbir işleve sahip olmayan kelimelerin yer almasıyla oluşan bir anlatım bozukluğudur.\n\nAşağıdaki cümlelerin hangisinde bu açıklamadan kaynaklanan bir anlatım bozukluğu vardır?",
+    "choices": [
+      "Uzun süredir beklediğimiz proje nihayetinde sonuçlandı.",
+      "Onunla ilk tanıştığımız günü aradan yıllar geçse de unutamam.",
+      "Bu zorlu süreçte onun fikirlerine herkes saygı duyup destekledi.",
+      "Havanın kararmasıyla birlikte sokaktaki herkes evlerine çekildi."
+    ],
+    "correct": 1,
+    "explanation": "'Tanışmak' eylemi zaten ilk kez bir araya gelindiğinde gerçekleşir; bu nedenle 'ilk tanıştığımız' ifadesindeki 'ilk' sözcüğü gereksizdir ve anlatım bozukluğuna yol açar.",
+    "hint": "İpucu: Anlamı yüklemin kendi kökünde ya da yapısında zaten bulunan ve çıkarıldığında anlam eksikliği yaratmayan sözcüğü arayınız."
+  }
+]
