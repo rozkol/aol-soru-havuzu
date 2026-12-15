@@ -388,5 +388,135 @@
     "correct": 2,
     "explanation": "Parçada sözü edilen tiyatro yazarı Cevat Fehmi Başkut'tur. Sanatçının 'Paydos' adlı oyunu yurt dışında sahnelenen ilk Türk tiyatro eseridir; 'Buzlar Çözülmeden', 'Büyük Şehir' ve 'Harput'ta Bir Amerikalı' da onun tanınmış diğer önemli oyunlarıdır.",
     "hint": "İpucu: Yurt dışında sahnelenen ilk Türk oyunu 'Paydos'un ve sinemaya da uyarlanan 'Buzlar Çözülmeden'in yazarı olan Cumhuriyet Dönemi tiyatrocumuzu hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S01",
+    "prompt": "Yazar bu yapıtında, kahramanın iç çatışmalarını ve toplumla olan uyumsuzluğunu son derece etkileyici bir dille çözümlemiştir. Eserdeki olay örgüsü, merak ögesini diri tutan bir kurguyla birbirine bağlanmış; mekan betimlemeleri ise karakterlerin ruh hâlini yansıtacak biçimde işlevsel kılınmıştır. Dilin pürüzsüzlüğü ve diyalogların sahiciliği, metni bir solukta okunur hâle getirmektedir.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Sanatçıya yönelik eleştiri",
+      "Eseri konu alan eleştiri",
+      "Okura dönük eleştiri",
+      "Topluma yönelik eleştiri"
+    ],
+    "correct": 1,
+    "explanation": "Parçada doğrudan sanatçının kişiliği veya toplumun durumu değil; yapıtın olay örgüsü, mekan betimlemeleri, dili ve kurgusal özellikleri gibi doğrudan esere ait ögeler değerlendirildiği için bu, eseri konu alan eleştiridir.",
+    "hint": "İpucu: Metinde yazarın yaşamından ziyade yapıtın dili, kurgusu ve anlatım özelliklerinin değerlendirildiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S02",
+    "prompt": "Edebiyatımızda mülakat türünün Batılı anlamdaki ilk yetkin örneklerini veren yazar, dönemin önde gelen şair ve yazarlarıyla görüşmeler yapmıştır. Tevfik Fikret'ten Cenap Şahabettin'e, Halide Edip'ten Ziya Gökalp'e kadar devrin edebiyat ustalarının sanat anlayışlarını ve edebî tartışmalarını sorularıyla aydınlatmış, bu konuşmalarını da \"Diyorlar ki\" adlı eserinde bir araya getirmiştir.\n\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ruşen Eşref Ünaydın",
+      "Falih Rıfkı Atay",
+      "İsmail Habip Sevük",
+      "Yusuf Ziya Ortaç"
+    ],
+    "correct": 0,
+    "explanation": "Edebiyatımızda mülakat türünün kurucusu ve en önemli temsilcilerinden biri olan Ruşen Eşref Ünaydın, edebiyatçılarla yaptığı röportaj ve mülakatları \"Diyorlar ki\" adlı eserinde toplamıştır.",
+    "hint": "İpucu: Edebiyatımızda mülakat türünün ilk önemli örneği sayılan 'Diyorlar ki' adlı eserin yazarını hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S03",
+    "prompt": "Tiyatro tarihimizde \"Türk tiyatrosunun Shakespeare'i\" olarak anılan yazar; konusunu tarihten, mitolojiden ve toplumsal sorunlardan alan manzum ve mensur tiyatro oyunları yazmıştır. Eserlerinde hırs, iktidar tutkusu, başkaldırı gibi evrensel temaları ustalıkla işlemiştir. \"Hürrem Sultan\", \"Tanrılar ve İnsanlar\", \"Simavnalı Şeyh Bedreddin\", \"Atçalı Kel Mehmet\" oyunlarından bazılarıdır.\n\nBu parçada tanıtılan tiyatro yazarımız aşağıdakilerden hangisidir?",
+    "choices": [
+      "Turgut Özakman",
+      "Orhan Asena",
+      "Refik Erduran",
+      "Ahmet Kutsi Tecer"
+    ],
+    "correct": 1,
+    "explanation": "\"Hürrem Sultan\", \"Tanrılar ve İnsanlar\", \"Simavnalı Şeyh Bedreddin\" gibi tarihî ve trajik oyunların yazarı, 'Türk tiyatrosunun Shakespeare'i' olarak anılan Orhan Asena'dır.",
+    "hint": "İpucu: Tarihsel trajedileri ve 'Tanrılar ve İnsanlar' ile 'Hürrem Sultan' adlı yapıtlarıyla bilinen usta yazarı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S04",
+    "prompt": "Modern tiyatroda seyircinin oyuna kendini kaptırmasını önleyen ( ) sahnedekilerin sadece bir oyun olduğunu izleyiciye sürekli hatırlatan ( ) onu eleştirel düşünmeye yönelten bu anlayışa epik tiyatro denir ( ) Bu türün dünya edebiyatındaki kurucusu Bertolt Brecht ( ) Türk edebiyatındaki öncüsü ise Haldun Taner'dir.\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+    "choices": [
+      "(,) (,) (.) (,)",
+      "(;) (,) (.) (;)",
+      "(,) (;) (...) (,)",
+      "(;) (;) (.) (.)"
+    ],
+    "correct": 0,
+    "explanation": "İlk iki boşlukta eş görevli sıfat-fiil öbeklerini ayırmak için virgül (,) kullanılır. Üçüncü boşlukta tamamlanmış cümlenin sonuna nokta (.) konur. Dördüncü boşlukta ise cümlenin öznesinden sonra virgül (,) getirilmelidir. Sıralama: (,) (,) (.) (,) şeklindedir.",
+    "hint": "İpucu: Birbirini izleyen yan cümlecikleri ve cümlenin öznelerini ayırmak için kullanılan işareti dikkate alınız."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S05",
+    "prompt": "(I) Eleştiri, bir edebiyat veya sanat eserinin özünü, olumlu ve olumsuz yönlerini ortaya koyan bir yazı türüdür. (II) Eleştirmen, eseri nesnel ölçütlerle değerlendirirken tarafsızlığını korumak zorundadır. (III) Edebiyatımızda Tanzimat Dönemi'nden itibaren Batılı anlamda eleştiri örnekleri verilmeye başlanmıştır. (IV) Eleştirmenin asıl görevi, okura kılavuzluk etmek ve yazarın eksiklerini görmesini sağlamaktır. (V) Nitelikli bir eleştiri sayesinde hem yazar kendini geliştirir hem de okur eseri daha derinlikli kavrar.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+    "choices": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct": 1,
+    "explanation": "Parçanın I, II, IV ve V. cümlelerinde eleştiri türünün tanımı, eleştirmenin niteliği ve eleştirinin işlevi üzerinde durulmuştur. III. cümlede ise aniden Türk edebiyatındaki tarihsel gelişimine geçilmiş ve metnin konu bütünlüğü bozulmuştur.",
+    "hint": "İpucu: Parçanın genelinde eleştirinin tanımı ve işlevinden bahsedilirken hangi cümlede tarihsel sürece değinildiğini bulunuz."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S06",
+    "prompt": "Geleneksel tiyatromuzun ögelerini modern tiyatronun imkânlarıyla birleştirmiştir. Oyunlarında toplumun aksayan yönlerini, değer yargılarındaki çelişkileri ince bir alayla ele almıştır. Türk edebiyatında epik tiyatronun ilk örneği kabul edilen \"Keşanlı Ali Destanı\" adlı müzikal oyunuyla yurt içinde ve yurt dışında büyük yankı uyandırmıştır. \"Gözlerimi Kaparım Vazifemi Yaparım\", \"Sersem Kocanın Kurnaz Karısı\" diğer önemli tiyatro eserlerindendir.\n\nBu parçada sözü edilen sanatçı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haldun Taner",
+      "Cevat Fehmi Başkut",
+      "Recep Bilginer",
+      "Turan Oflazoğlu"
+    ],
+    "correct": 0,
+    "explanation": "\"Keşanlı Ali Destanı\", \"Gözlerimi Kaparım Vazifemi Yaparım\" ve \"Sersem Kocanın Kurnaz Karısı\" gibi oyunların yazarı, epik tiyatronun edebiyatımızdaki kurucusu Haldun Taner'dir.",
+    "hint": "İpucu: Edebiyatımızda ilk epik tiyatro örneği olan 'Keşanlı Ali Destanı'nın yazarını anımsayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S07",
+    "prompt": "Aşağıdaki cümlelerin hangisinde \"koşul (şart)\" anlamı vardır?",
+    "choices": [
+      "Sahnelenen oyunda dekor ve kostüm tasarımı oldukça başarılıydı.",
+      "Bir eleştirmen, ön yargılarından sıyrılabildiği ölçüde başarılı bir değerlendirme yapabilir.",
+      "Yazar, romanındaki kahramanları gerçek hayattan seçtiği için eser büyük ilgi gördü.",
+      "Tiyatro salonunu dolduran izleyiciler, ikinci perdede oyuncuları hayranlıkla izlediler."
+    ],
+    "correct": 1,
+    "explanation": "B seçeneğinde başarılı bir değerlendirme yapabilmenin koşulu 'ön yargılarından sıyrılabilmesi'ne bağlanmıştır (-dığı ölçüde / şartıyla).",
+    "hint": "İpucu: Bir yargının gerçekleşmesinin başka bir eylemin yerine gelmesine bağlı olup olmadığını araştırınız."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S08",
+    "prompt": "Aşağıdaki eleştiri türündeki yapıtlardan hangisi Servetifünun Dönemi'ne aittir?",
+    "choices": [
+      "Tahrib-i Harabat",
+      "Kavgalarım",
+      "Destursuz Bağa Girenler",
+      "Takip"
+    ],
+    "correct": 1,
+    "explanation": "\"Kavgalarım\", Servetifünun Dönemi yazarlarından Hüseyin Cahit Yalçın'a ait eleştiri kitabıdır. \"Tahrib-i Harabat\" ve \"Takip\" Tanzimat Dönemi'ne (Namık Kemal), \"Destursuz Bağa Girenler\" ise Cumhuriyet Dönemi'ne (Orhan Şaik Gökyay) aittir.",
+    "hint": "İpucu: Hüseyin Cahit Yalçın'ın edebî tartışmalarını ve eleştirilerini topladığı eseri hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S09",
+    "prompt": "Yazar, nehir romanının bu son cildinde olay örgüsünü sağlam bir kurgu üzerine oturtmuş. Karakterlerin ruhsal değişimleri ve iç çatışmaları önceki kitaplara kıyasla çok daha derinlikli yansıtılmış. Mekân betimlemeleri, olayların geçtiği dönemin tarihsel dokusunu başarıyla hissettiriyor. Ancak eserin son bölümlerine doğru anlatımda gereksiz ayrıntılara girilmesi, romanın akıcılığını yer yer olumsuz etkilemiş.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Eseri konu alan",
+      "Sanatçıya yönelik",
+      "Okura dönük",
+      "Topluma yönelik"
+    ],
+    "correct": 0,
+    "explanation": "Eleştirmen, yazarın kişiliğini veya toplumdaki yansımalarını değil; doğrudan doğruya romanın kurgusunu, karakterlerini, mekân tasvirlerini ve dil özelliklerini değerlendirdiği için bu parça 'eseri konu alan eleştiri'ye örnektir.",
+    "hint": "İpucu: Eleştirmenin sanatçının yaşamı ya da toplum yerine doğrudan romanın kurgusuna, anlatımına ve dil özelliklerine odaklandığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T04-S10",
+    "prompt": "Oyunlarında halk motiflerinden, efsanelerden ve geleneksel Türk tiyatrosunun ögelerinden yararlanmıştır. Köşebaşı adlı oyununda Batılılaşmanın getirdiği yozlaşmayı bir İstanbul mahallesinde üç günlük zaman dilimi içinde ele almış; Koçyiğit Köroğlu’nda ise bilinen bir halk kahramanını sahneye taşımıştır. Âşık Veysel’i kültür ve edebiyat dünyamıza kazandıran yazar, tiyatro alanındaki eserleriyle Cumhuriyet Dönemi Türk tiyatrosuna önemli katkılar sunmuştur.\n\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Refik Erduran",
+      "Ahmet Kutsi Tecer",
+      "Necati Cumalı",
+      "Turan Oflazoğlu"
+    ],
+    "correct": 1,
+    "explanation": "Parçada sözü edilen ve 'Köşebaşı', 'Koçyiğit Köroğlu', 'Bir Pazar Günü' gibi tiyatro eserleriyle tanınan, ayrıca Âşık Veysel'i edebiyat dünyasına tanıtan yazar Ahmet Kutsi Tecer'dir.",
+    "hint": "İpucu: 'Köşebaşı' ve 'Koçyiğit Köroğlu' oyunlarının yazarını ve aynı zamanda 'Orada Bir Köy Var Uzakta' şiirini edebiyatımıza kazandıran sanatçıyı düşünün."
   }
 ]
