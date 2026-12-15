@@ -1,119 +1,93 @@
 [
   {
-    "id": "EDEBIYAT6-T11-S01",
-    "prompt": "Yazar ( ) eserinde toplumun çalkantılı dönemlerini ele almış ( ) kahramanlarını gerçek hayattan seçmişti ( ) Peki, bunu yaparken tarafsız kalabilmiş miydi ( )\n\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "id": "EDEBIYAT6-T12-S01",
+    "prompt": "Edebiyatımızın usta kalemi, bu son yapıtında toplumun kıyıda köşede (unutulmuş, dikkat çekmeyen) kalmış insanlarını anlatırken süslü\n                        I\nsöyleyişlerden kaçınmış (kendini uzak tutmuş), duru ve açık bir dil\n              II\nkullanmıştır. Okuru ilk sayfadan itibaren saran (etkisi altına alan)\n                                         III\nbu samimi üslup, anlatının etkisini daha da perçinlemiştir (zayıflatmıştır).\n                                                             IV\nBu parçadaki numaralanmış sözlerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
     "choices": [
-      "(,) (;) (.) (?)",
-      "(;) (,) (.) (!)",
-      "(,) (,) (...) (?)",
-      "(;) (;) (.) (.)"
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "\"Perçinlemek\" sözcüğü bir düşünceyi, duyguyu veya durumu sağlamlaştırmak, güçlendirmek anlamına gelir; yay ayraç içindeki \"zayıflatmıştır\" ifadesi yanlıştır.",
+    "hint": "İpucu: Bir şeyi daha güçlü, sağlam ve sarsılmaz kılmak anlamındaki sözcüğün zıt anlamlısına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T12-S02",
+    "prompt": "(I) Eleştiri, edebî metinlerin çözümlenmesinde ve edebiyat tarihinin aydınlatılmasında vazgeçilmez bir türdür. (II) İyi bir eleştirmen, eseri sadece kusurlarıyla değil, estetik ve biçimsel başarılarıyla da ele alır. (III) Eleştirmenin nesnellikten bütünüyle uzaklaşıp kendi duygularıyla hareket etmesi, yazının inandırıcılığını zedeler. (IV) Türkçe sözlüklerde eleştiri sözcüğü, Fransızcadan dilimize geçen tenkit kelimesinin karşılığı olarak verilmiştir. (V) Nitelikli bir değerlendirme yazısı, hem yazara kılavuzluk eder hem de okurun metni derinlemesine anlamasını sağlar.\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+    "choices": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct": 2,
+    "explanation": "Parçada eleştirinin işlevi, iyi bir eleştirmenin özellikleri ve nesnelliği anlatılırken IV. cümlede eleştiri sözcüğünün sözlük anlamı ve kökenine değinilerek konunun dışına çıkılmış, düşüncenin akışı bozulmuştur.",
+    "hint": "İpucu: Metnin genelinde eleştirinin işlevi ve niteliği tartışılırken hangi cümlenin ansiklopedik/sözlük tanımı düzeyinde kalarak akıştan koptuğunu inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT6-T12-S03",
+    "prompt": "Tiyatro sahnesi ( ) bir yazarın düşlerinin ete kemiğe büründüğü büyülü bir alandır ( ) Işıklar söner ( ) oyuncular yerini alır ve hikâye başlar. O andan itibaren izleyici kendini başka bir dünyada bulur ( )\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (;) (.)",
+      "(;) (…) (,) (.)",
+      "(,) (:) (,) (!)",
+      "(;) (.) (,) (…)"
     ],
     "correct": 0,
-    "explanation": "Özneden sonra virgül (,), virgülle ayrılmış sıralı cümleleri ayırmak için noktalı virgül (;), tamamlanmış cümlenin sonuna nokta (.) ve soru bildiren cümlenin sonuna soru işareti (?) getirilmelidir.",
-    "hint": "İpucu: Sıralı cümlelerin kendi içinde virgül barındırıp barındırmadığına ve son cümlenin soru anlamı taşıyıp taşımadığına dikkat etmelisin."
+    "explanation": "İlk boşluğa özneyi belirtmek için virgül (,), ikinci boşluğa tamamlanmış cümlenin sonu olduğu için nokta (.), üçüncü boşluğa sıralı cümleyi ayırmak için noktalı virgül (çünkü sonraki kısımda virgül veya sıralı cümle yapısı mevcuttur), dördüncü boşluğa tamamlanmış cümlenin sonuna nokta (.) getirilir.",
+    "hint": "İpucu: İlk boşlukta özneyi ayırma, tamamlanmış cümle sonlarında ise nokta kullanımına odaklanınız."
   },
   {
-    "id": "EDEBIYAT6-T11-S02",
-    "prompt": "Eserlerinde genellikle toplumdaki ahlaki yozlaşmayı, çıkarcılığı, bürokrasiyi ve kuşaklar arası çatışmaları mizahi bir üslupla ele almıştır. Yurt dışında oyunu sahnelenen ilk Türk oyun yazarıdır. \"Buzlar Çözülmeden\", \"Paydos\", \"Büyük Şehir\" ve \"Harput'ta Bir Amerikalı\" yazarın en tanınmış tiyatro eserlerindendir.\n\nBu parçada tanıtılan Cumhuriyet Dönemi tiyatro yazarı aşağıdakilerden hangisidir?",
+    "id": "EDEBIYAT6-T12-S04",
+    "prompt": "Yazarın son yayımlanan romanında olay örgüsü sağlam bir neden-sonuç bağıyla örülmüş. Kişilerin ruhsal portreleri çevreleriyle uyumlu bir biçimde, derinlemesine işlenmiş. Yazar, mekân betimlemelerini yalnızca bir süs olarak bırakmamış; karakterlerin iç çatışmalarını yansıtan canlı bir atmosfere dönüştürmüştür. Kullanılan dilin sadeliği ve akıcılığı da metnin ritmini başarıyla korumaktadır.\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
     "choices": [
-      "Haldun Taner",
-      "Cevat Fehmi Başkut",
-      "Orhan Asena",
-      "Refik Erduran"
-    ],
-    "correct": 1,
-    "explanation": "Yurt dışında oyunu (Paydos) sahnelenen ilk Türk yazar Cevat Fehmi Başkut'tur; Buzlar Çözülmeden ve Harput'ta Bir Amerikalı da onun önemli eserlerindendir.",
-    "hint": "İpucu: \"Paydos\" ve \"Buzlar Çözülmeden\" oyunlarının yazarı olan usta tiyatrocuyu hatırlamalısın."
-  },
-  {
-    "id": "EDEBIYAT6-T11-S03",
-    "prompt": "Geleneksel tiyatronun seyircide oluşturduğu yanılsamayı kırmayı amaçlayan \"epik tiyatro\" türünün kurucusudur. Oyunlarında izleyicinin sahnedeki olaylara duygusal olarak kapılmasını engellemek; olaylara akılcı, eleştirel bir mesafeyle yaklaşmasını sağlamak istemiştir. \"Üç Kuruşluk Opera\", \"Cesaret Ana ve Çocukları\" gibi yapıtları dünya tiyatrosunun klasikleri arasında yer alır.\n\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
-    "choices": [
-      "Bertolt Brecht",
-      "Henrik Ibsen",
-      "Samuel Beckett",
-      "Anton Çehov"
-    ],
-    "correct": 0,
-    "explanation": "Epik tiyatronun kurucusu olan ve \"Üç Kuruşluk Opera\", \"Cesaret Ana ve Çocukları\" gibi oyunları kaleme alan Alman yazar Bertolt Brecht'tir.",
-    "hint": "İpucu: Epik tiyatro anlayışının öncüsü olan Alman oyun yazarı ve kuramcıyı düşünmelisin."
-  },
-  {
-    "id": "EDEBIYAT6-T11-S04",
-    "prompt": "Yazar, son romanında Kurtuluş Savaşı yıllarındaki bir Anadolu kasabasını mekân olarak seçmiş. Olay örgüsü neden-sonuç bağı içinde başarıyla kurgulanırken karakterlerin ruhsal tahlilleri yüzeysel kalmış. Özellikle başkahramanın aldığı ani kararların içsel nedenleri romanda yeterince temellendirilmemiş; bu durum anlatının inandırıcılığını belirgin biçimde zedelemiş.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
-    "choices": [
-      "Okura dönük eleştiri",
-      "Eseri konu alan eleştiri",
       "Sanatçıya yönelik eleştiri",
+      "Eseri konu alan eleştiri",
+      "Okura dönük eleştiri",
       "Topluma dönük eleştiri"
     ],
     "correct": 1,
-    "explanation": "Metinde doğrudan incelenen romanın kurgusu, olay örgüsü, karakter tahlilleri ve inandırıcılığı değerlendirildiği için bu eseri konu alan (esere yönelik) bir eleştiridir.",
-    "hint": "İpucu: Değerlendirmenin yazarın kişiliğine, toplumun yapısına ya da okurun duygularına mı yoksa doğrudan yapıta mı odaklandığına dikkat etmelisin."
+    "explanation": "Parçada doğrudan incelenen romanın olay örgüsü, karakterleri, dili, mekân betimlemeleri ve anlatım özellikleri gibi doğrudan yapıta ait nitelikler üzerinde durulduğu için bu metin eseri konu alan (yapıta dönük) bir eleştiridir.",
+    "hint": "İpucu: Eleştirmenin yazarın hayatı veya okurun hisleri yerine bizzat eserin teknik ve yapısal unsurlarını değerlendirdiğine dikkat ediniz."
   },
   {
-    "id": "EDEBIYAT6-T11-S05",
-    "prompt": "Tiyatro oyunlarında oyuncunun sahnede tek başına kaldığı anlarda, iç dünyasını, gizli niyetlerini veya duygularını kendi kendine konuşarak seyirciye aktarmasına ne ad verilir?",
+    "id": "EDEBIYAT6-T12-S05",
+    "prompt": "Cumhuriyet Dönemi Türk tiyatrosunun önemli yazarlarındandır. Toplumsal sorunları, bürokrasinin aksayan yönlerini, köylü-kentli çatışmasını ve değişen ahlaki değerleri mizahi ve eleştirel bir yaklaşımla sahneye taşımıştır. \"Paydos\" adlı oyunu, yurt dışında profesyonel bir tiyatroda sahnelenen ilk Türk tiyatro eseri unvanına sahiptir. Yazarın ayrıca \"Buzlar Çözülmeden\" ve \"Harput'ta Bir Amerikalı\" gibi tanınmış oyunları da bulunmaktadır.\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
     "choices": [
-      "Diyalog",
-      "Pandomim",
-      "Monolog",
-      "Suflör"
-    ],
-    "correct": 2,
-    "explanation": "Kişinin sahnede kendi kendine konuşması, iç dünyasını tek taraflı olarak dile getirmesi tekniğine \"monolog\" adı verilir.",
-    "hint": "İpucu: Karşılıklı konuşma olan \"diyalog\"un aksine, tek bir kişinin iç sesini yansıtan konuşma biçimini düşünmelisin."
-  },
-  {
-    "id": "EDEBIYAT6-T11-S06",
-    "prompt": "Romanda kullanılan dil son derece duru ve akıcıdır. Yazar, betimlemeleri olay örgüsünün akışını kesmeyecek bir ustalıkla yerleştirmiştir. Özellikle ana karakterin iç çatışmalarının diyaloglar yerine bilinç akışı tekniğiyle aktarılması, kurgunun derinliğini artırmış; yapıta estetik bir olgunluk kazandırmıştır.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
-    "choices": [
-      "Eseri konu alan",
-      "Sanatçıya yönelik",
-      "Topluma dönük",
-      "Okura yönelik"
-    ],
-    "correct": 0,
-    "explanation": "Parçada doğrudan doğruya eserin dili, anlatım tekniği ve kurgusu üzerinde durulup eserin estetik nitelikleri değerlendirildiği için bu metin eseri konu alan (esere yönelik) eleştiriye örnektir.",
-    "hint": "İpucu: Eleştirmenin sanatçının yaşamı veya toplum üzerindeki etkisinden çok, metnin kurgusu ve dili gibi doğrudan yapıta ait ögeleri değerlendirdiğine dikkat ediniz."
-  },
-  {
-    "id": "EDEBIYAT6-T11-S07",
-    "prompt": "Tiyatro eserlerinde genellikle Osmanlı tarihindeki önemli şahsiyetleri ve olayları konu edinmiştir. Karakterlerin iç dünyalarındaki güç tutkusunu, hırslarını ve zaaflarını lirik ve trajik bir dille ele almıştır. Deli İbrahim, IV. Murat ve Kösem Sultan yazarın tanınmış tiyatro oyunları arasındadır.\n\nBu parçada sözü edilen Cumhuriyet Dönemi tiyatro yazarı aşağıdakilerden hangisidir?",
-    "choices": [
-      "Turan Oflazoğlu",
-      "Turgut Özakman",
-      "Refik Erduran",
-      "Cevat Fehmi Başkut"
-    ],
-    "correct": 0,
-    "explanation": "Osmanlı tarihini ve tarihi şahsiyetleri trajedi türünün özellikleriyle sahneye taşıyan; Deli İbrahim, IV. Murat ve Kösem Sultan gibi önemli eserlerin sahibi olan yazar Turan Oflazoğlu'dur.",
-    "hint": "İpucu: Tarihsel trajedileriyle tanınan ve özellikle Osmanlı padişahlarının ruhsal çalkantılarını sahneye aktaran yazarı düşününüz."
-  },
-  {
-    "id": "EDEBIYAT6-T11-S08",
-    "prompt": "Yazar, bu romanında olay örgüsünü sağlam bir neden-sonuç zinciriyle kuramamış. Kahramanların ruhsal tahlilleri yüzeysel kalmış ve aralarındaki diyaloglar yapaylıktan kurtulamamıştır. Ayrıca betimlemelerin aşırı ve gereksiz kullanımı anlatımın akıcılığını büyük ölçüde engellemiştir.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
-    "choices": [
-      "Eseri konu alan",
-      "Sanatçıya yönelik",
-      "Okura dönük",
-      "Topluma yönelik"
-    ],
-    "correct": 0,
-    "explanation": "Parçada yazarın kişiliği, biyografisi, okuyucu üzerindeki etkisi ya da toplumsal koşullar değil; doğrudan romanın kurgusu, karakterleri, dili ve anlatımı incelendiği için eseri konu alan (esere yönelik) eleştiri yapılmıştır.",
-    "hint": "İpucu: Eleştirmenin yazarın hayatına veya okurun duygularına değil, doğrudan yapıtın kurgusuna, diline ve kahramanlarına odaklandığına dikkat ediniz."
-  },
-  {
-    "id": "EDEBIYAT6-T11-S09",
-    "prompt": "Tiyatro alanında mitolojiden ve tarihten yararlanarak evrensel temaları işlemiştir. \"Midas'ın Kulakları\" adlı oyunuyla geniş bir yankı uyandırmış; \"Midas'ın Altınları\", \"Midas'ın Kördüğümü\", \"Canlı Maymun Lokantası\" gibi önemli yapıtlar kaleme almıştır. Absürt (uyumsuz) tiyatro türünün edebiyatımızdaki önemli temsilcilerindendir.\n\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
-    "choices": [
-      "Güngör Dilmen",
-      "Haldun Taner",
+      "Cevat Fehmi Başkut",
       "Orhan Asena",
+      "Recep Bilginer",
       "Refik Erduran"
     ],
     "correct": 0,
-    "explanation": "Türk tiyatrosunda 'Midas Üçlemesi' (Midas'ın Kulakları, Midas'ın Altınları, Midas'ın Kördüğümü) ve absürt tiyatronun ilk yetkin örneklerinden olan 'Canlı Maymun Lokantası' Güngör Dilmen'e aittir.",
-    "hint": "İpucu: Özellikle Frigya Kralı Midas efsanesine dayanan üçlemesiyle ve absürt tiyatro denemeleriyle tanınan Cumhuriyet Dönemi tiyatro yazarını hatırlayınız."
+    "explanation": "Yurt dışında oyunu sahnelenen ilk Türk yazar olan, \"Paydos\", \"Buzlar Çözülmeden\" ve \"Harput'ta Bir Amerikalı\" gibi oyunların yazarı Cevat Fehmi Başkut'tur.",
+    "hint": "İpucu: \"Buzlar Çözülmeden\" ve yurt dışında sahnelenen ilk tiyatro oyunu olan \"Paydos\"un yazarı kimdir?"
+  },
+  {
+    "id": "EDEBIYAT6-T12-S06",
+    "prompt": "• Bilgi, belge ve fotoğraflarla desteklenerek görsellik ön planda tutulur.\n• Yazar, anlattıklarına kendi izlenimlerini, yorumlarını ve edebî üslubunu katabilir.\n• Yalnızca bireylerle değil; bir mekânla, bir kurumla veya toplumsal bir olguyla ilgili olarak da düzenlenebilir.\nBu özellikler aşağıdaki öğretici metin türlerinden hangisine aittir?",
+    "choices": [
+      "Mülakat",
+      "Biyografi",
+      "Röportaj",
+      "Bibliyografya"
+    ],
+    "correct": 2,
+    "explanation": "Verilen özellikler röportaja aittir. Mülakat yalnızca alanında uzman bir kişiyle yapılan soru-cevap sürecine ve nesnel aktarıma dayanırken, röportaj bir olay, mekân veya kurumu belgeler, fotoğraflar ve yazarın kişisel izlenimleriyle ele alan geniş kapsamlı bir türdür.",
+    "hint": "İpucu: Kişisel izlenimlerin, fotoğrafların ve geniş bir çevrenin/olayın araştırılmasının öne çıktığı türü hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T12-S07",
+    "prompt": "Fransız ve dünya edebiyatının klasik komedya türündeki en büyük temsilcisidir. Eserlerinde dönemin toplumunu, kibarlık budalalarını, cimrileri, din sömürücülerini ve bilgisiz hekimleri acımasız bir alayla hicvetmiştir. Karakter komedyalarında insan zaaflarını ölümsüz tipler yaratarak yansıtmıştır. \"Cimri\", \"Kibarlık Budalası\", \"Tartuffe\" ve \"Hastalık Hastası\" en bilinen eserleri arasındadır.\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Molière",
+      "Sofokles",
+      "Shakespeare",
+      "Bertolt Brecht"
+    ],
+    "correct": 0,
+    "explanation": "Fransız edebiyatının büyük komedya yazarı olan ve Cimri, Kibarlık Budalası, Tartuffe gibi eserlerin sahibi Molière'dir.",
+    "hint": "İpucu: \"Cimri\" (Harpagon) ve \"Tartuffe\" gibi klasik komedyaların Fransız yazarı kimdir?"
   }
 ]
