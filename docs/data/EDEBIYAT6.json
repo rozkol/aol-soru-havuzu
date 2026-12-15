@@ -3768,5 +3768,135 @@
     "correct": 2,
     "explanation": "Dönemin önemli yazar ve aydınlarıyla yaptığı mülakatları 'Diyorlar ki' adıyla kitaplaştıran ve bu türün edebiyatımızdaki öncüsü sayılan yazar Ruşen Eşref Ünaydın'dır.",
     "hint": "İpucu: Edebiyatımızda mülakat ve röportaj türlerinin ilk yetkin örneklerini veren, Atatürk ile de ilk kapsamlı mülakatı gerçekleştiren yazarı düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S01",
+    "prompt": "Deyimler, bir durumu veya tutumu az sözle ve etkileyici bir biçimde anlatmamızı sağlar. Örneğin yeni başladığı işte çevresindekileri etkisi altına alıp kendine bağlayan biri için (I) ipleri eline almak, başkalarının uyarılarına kulak asmayıp bildiğini okuyan biri için (II) kendi burnunun dikine gitmek, ne zaman ne yapacağı belli olmayan tutarsız biri için (III) saman altından su yürütmek, yaşadığı bir güçlük veya hayal kırıklığı karşısında cesaretini kaybedip pes eden biri için ise (IV) havlu atmak deyimi kullanılır.\nBu parçadaki numaralanmış deyimlerden hangisinin açıklaması yay ayraç içinde yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 2,
+    "explanation": "\"Saman altından su yürütmek\" deyimi \"kimseye sezdirmeden gizlice iş çevirmek\" anlamına gelir; ne zaman ne yapacağı belli olmayan tutarsız kişiler için kullanılmaz. Bu nedenle III numaralı deyimin açıklaması yanlıştır.",
+    "hint": "İpucu: Gizlice iş çevirmek ile tutarsız davranmak arasındaki anlam farkını göz önüne alınız."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S02",
+    "prompt": "Öğretmenimiz, sınıfa yeni gelen öğrenciye kendi yaşadığı deneyim tecrübelerini aktarırken hepimizin dikkatle dinlemesini istedi.\nBu cümledeki anlatım bozukluğunun nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gereksiz sözcük kullanımı",
+      "Sözcüğün yanlış anlamda kullanılması",
+      "Özne-yüklem uyumsuzluğu",
+      "Yüklem eksikliği"
+    ],
+    "correct": 0,
+    "explanation": "\"Deneyim\" ve \"tecrübe\" sözcükleri aynı anlama gelmektedir. İkisinin aynı cümlede birlikte kullanılması gereksiz sözcük kullanımından kaynaklanan anlatım bozukluğuna yol açmıştır.",
+    "hint": "İpucu: Cümlede aynı anlama gelen iki farklı sözcüğün art arda kullanılıp kullanılmadığını inceleyiniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S03",
+    "prompt": "Sahnede tek bir sandalye ( ) bir masa ve kırık bir lamba vardı ( ) Tiyatro eleştirmeni yavaşça ayağa kalkarak fısıldadı ( ) ( ) Bu sade dekor, oyunun kasvetli havasını öyle güzel yansıtıyor ki ( ) ( )\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "choices": [
+      "(,) (.) (:) (“) (!) (”)",
+      "(;) (…) (,) („) (.) (”)",
+      "(,) (…) (:) (“) (.) (”)",
+      "(;) (.) (,) (“) (!) (”)"
+    ],
+    "correct": 0,
+    "explanation": "Eş görevli sözcükler arasına virgül (,), tamamlanmış cümlenin sonuna nokta (.), aktarma cümlesinden önce iki nokta (:), alıntı sözün başına ve sonuna tırnak işareti (“ ”), coşku ve beğeni bildiren ifadenin sonuna ise ünlem (!) işareti getirilmelidir.",
+    "hint": "İpucu: Cümlenin tamamlanmış olup olmadığına ve doğrudan aktarılan bir konuşmanın tırnak içine alınma kuralına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S04",
+    "prompt": "Yazar, kaleme aldığı son romanında bireyin yalnızlığını ve toplumsal yabancılaşmayı son derece akıcı bir üslupla işlemiş. Romanın olay örgüsü karmaşık görünmekle birlikte iç içe geçmiş zaman katmanları kusursuz bir mimariyle kurgulanmış. Şahıs kadrosunun ruh hâlleri derinlemesine analiz edilirken betimlemelerin canlılığı okurun zihninde adeta bir tablo oluşturuyor. Dildeki titizlik ve diyalogların doğallığı eseri türünün en başarılı örneklerinden biri kılmaktadır.\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Eseri konu alan eleştiri",
+      "Sanatçıya yönelik eleştiri",
+      "Okura dönük eleştiri",
+      "Topluma yönelik eleştiri"
+    ],
+    "correct": 0,
+    "explanation": "Metinde doğrudan yazarın ortaya koyduğu romanın kurgusu, olay örgüsü, dili ve şahıs kadrosu değerlendirildiği için bu parça \"eseri konu alan eleştiri\" türüne örnektir.",
+    "hint": "İpucu: Eleştirmenin değerlendirmesini sanatçının kişiliği yerine ortaya konan kitabın/metnin nitelikleri üzerine odaklayıp odaklamadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S05",
+    "prompt": "Mülakat ve röportaj türünün karşılaştırıldığı aşağıdaki yargılardan hangisi yanlıştır?",
+    "choices": [
+      "Mülakat tek bir kişiyle yapılan soru-cevap söyleşisidir; röportajda ise bir olay, yer veya insan çok yönlü araştırılır.",
+      "Mülakatta görüşme yapılan kişinin duygu ve düşünceleri aynen aktarılırken röportajda yazar kendi izlenimlerini ve yorumlarını katabilir.",
+      "Röportajda fotoğraf, ses kaydı ve belgelerden yararlanılabilirken mülakatta belgelendirme imkânı bulunmamaktadır.",
+      "Mülakatın odağında konuşulan kişi ve onun uzmanlık alanı varken röportajda toplumsal bir sorun veya ilgi çekici bir mekân da konu edilebilir."
+    ],
+    "correct": 2,
+    "explanation": "Mülakat türünde de konuşulan kişinin ifadelerini kanıtlamak için fotoğraf, ses kaydı veya yazılı dokümanlar belgelendirme amacıyla kullanılabilir. Mülakatta belgelendirme imkânı bulunmadığını söylemek yanlıştır.",
+    "hint": "İpucu: Görsel ve ses kayıtları gibi belgeleme tekniklerinin yalnızca röportaja özgü olmadığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S06",
+    "prompt": "O gün sokağın başında durduğunda yağmur henüz başlamıştı. Cebinden eski bir kartvizit çıkardı, üzerindeki adresi tekrar okudu. \"Acaba beni tanıyacak mı, yoksa bunca yıldan sonra yabancı bir adam gibi yüzüme mi bakacak?\" diye düşündü. Adımlarını hızlandırıp ahşap binanın kapısına doğru yürüdü. Zili çalmaya eli gitmedi bir an. Çocukluğunun geçtiği o bahçeli evi, bahçedeki ıhlamur ağacını ve akşamları annesinin onu çağıran sesini hatırladı.\nBu parçada aşağıdaki anlatım tekniklerinden hangileri birlikte kullanılmıştır?",
+    "choices": [
+      "İç konuşma - Geriye dönüş",
+      "Bilinç akışı - İroni",
+      "Özetleme - Diyalog",
+      "Pastiş - Parodi"
+    ],
+    "correct": 0,
+    "explanation": "Parçada kahramanın kendi zihninden geçen soruları sorması ve kendi kendine düşünmesi \"iç konuşma\"; geçmişteki çocukluğuna, bahçeli eve ve annesinin sesine dönmesi ise \"geriye dönüş\" tekniğidir.",
+    "hint": "İpucu: Kahramanın zihninden kendi kendine soru sormasını ve zihnen geçmiş yıllara gitmesini yansıtan teknikleri belirleyiniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S07",
+    "prompt": "Yazar, roman boyunca kahramanın ruh hâlindeki çalkantıları son derece tutarlı bir olay örgüsü etrafında sunmayı başarmıştır. Eserdeki mekân tasvirleri sadece bir arka plan olarak kalmamış, kahramanın iç dünyasındaki karamsarlığı ve yalnızlığı tamamlayan güçlü bir simgeye dönüşmüştür. Cümlelerin ritmik yapısı ve dilin akıcılığı, okuru ilk sayfadan itibaren öykünün atmosferine çekmektedir.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Sanatçıya yönelik",
+      "Eseri konu alan",
+      "Topluma yönelik",
+      "Okura dönük"
+    ],
+    "correct": 1,
+    "explanation": "Parçada yazarın kişiliğinden ya da toplumdan ziyade, ele alınan romanın olay örgüsü, mekân tasvirleri ve dil yapısı gibi doğrudan eserin kendisine ait nitelikler değerlendirildiği için bu eleştiri eseri konu almaktadır.",
+    "hint": "İpucu: Metinde değerlendirilen unsurların romandaki mekân, dil ve olay örgüsü gibi doğrudan kitabın bünyesine ait özellikler olup olmadığına dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S08",
+    "prompt": "Türk tiyatrosunda oyun yazarlığı ve sahneleme anlayışıyla önemli bir yer edinmiştir. Eserlerinde tarihsel şahsiyetleri ve olayları psikolojik derinlikleriyle ele almıştır. \"İsyancılar\", \"Hürrem Sultan\", \"Tohum ve Toprak\" gibi tiyatro oyunlarında iktidar, güç tutkusu ve birey-toplum çatışması temalarını işlemiştir.\n\nBu parçada tanıtılan tiyatro yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haldun Taner",
+      "Orhan Asena",
+      "Refik Erduran",
+      "Güngör Dilmen"
+    ],
+    "correct": 1,
+    "explanation": "\"Hürrem Sultan\", \"İsyancılar\" ve \"Tohum ve Toprak\" adlı tiyatro eserleri Cumhuriyet Dönemi Türk tiyatrosunun önemli yazarlarından Orhan Asena'ya aittir.",
+    "hint": "İpucu: \"Hürrem Sultan\" ve \"Tohum ve Toprak\" oyunlarıyla tanınan, tarihî tiyatro türünde eserler vermiş tiyatro yazarımızı hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S09",
+    "prompt": "(I) Geleneksel Türk el sanatlarından biri olan ebru, su yüzeyinde özel boyalarla desen oluşturma sanatıdır. (II) Ebru yapımında kullanılan fırçalar genellikle at kılı ve gül dalından elde edilir. (III) Bu sanatın kökeninin Orta Asya'ya kadar dayandığı ve İpek Yolu vasıtasıyla Anadolu'ya taşındığı kabul edilmektedir. (IV) Boyaların su yüzeyinde dağılmadan durabilmesi için ise kitre adı verilen doğal bir yapıştırıcı kullanılır. (V) Suyun kıvamı ve boyaların dengesi sağlandıktan sonra kâğıda aktarılan desenler benzersiz bir görünüm kazanır.\n\nBu parçadaki numaralanmış cümlelerden hangisi metnin anlam bütünlüğünü bozmaktadır?",
+    "choices": [
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct": 1,
+    "explanation": "I, II, IV ve V. cümlelerde ebru sanatının yapılış aşamaları, malzeme ve teknik özellikleri anlatılırken III. cümlede ebru sanatının tarihsel kökeninden bahsedilmiş ve metnin anlam akışı bozulmuştur.",
+    "hint": "İpucu: Ebru sanatının yapım tekniği ve malzemelerinden bahsedilirken tarihsel geçmişe geçiş yapılan cümleyi tespit ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T30-S10",
+    "prompt": "Bir edebî eseri incelerken yazarın yaşamını, kişiliğini ve ruh hâlini merkeze alan, eseri çözümlerken sanatçının biyografisinden yararlanan eleştiri türüne \"sanatçıya yönelik eleştiri\" denir.\n\nBuna göre aşağıdaki parçalardan hangisi \"sanatçıya yönelik eleştiri\"ye örnektir?",
+    "choices": [
+      "Romandaki mekân tasvirleri ile olay akışı arasındaki uyum oldukça başarılıdır. Yazarın kullandığı dil, okurun zihninde canlı görüntüler uyandırmaktadır.",
+      "Şair, çocukluğunun geçtiği Ege kasabasını ve o yıllarda yaşadığı yalnızlığı bu şiir kitabına bütünüyle yansıtmış; kendi iç dünyasındaki karmaşayı dizelerine taşımıştır.",
+      "Eser, yayımlandığı dönemin toplumsal yapısını, sınıf çatışmalarını ve köylünün ekonomik sıkıntılarını tarafsız bir gözle sahneye taşımayı amaçlar.",
+      "Bu oyunu okurken kurgunun içine çekildiğimi, karakterlerle birlikte heyecanlanıp üzüldüğümü hissettim; eser bende derin izler bıraktı."
+    ],
+    "correct": 1,
+    "explanation": "İkinci seçenekteki parçada şairin çocukluğu, yaşadığı yalnızlık ve kendi iç dünyası değerlendirilmiş; yani eleştiri doğrudan sanatçının yaşamına ve kişiliğine yöneltilmiştir. Bu nedenle sanatçıya yönelik eleştiriye örnektir.",
+    "hint": "İpucu: Eleştirmenin eserden ziyade eseri kaleme alan kişinin yaşamına, psikolojisine ve kişisel deneyimlerine odaklandığı seçeneği aramalısınız."
   }
 ]
