@@ -1,93 +1,119 @@
 [
   {
-    "id": "EDEBIYAT6-T12-S01",
-    "prompt": "Edebiyatımızın usta kalemi, bu son yapıtında toplumun kıyıda köşede (unutulmuş, dikkat çekmeyen) kalmış insanlarını anlatırken süslü\n                        I\nsöyleyişlerden kaçınmış (kendini uzak tutmuş), duru ve açık bir dil\n              II\nkullanmıştır. Okuru ilk sayfadan itibaren saran (etkisi altına alan)\n                                         III\nbu samimi üslup, anlatının etkisini daha da perçinlemiştir (zayıflatmıştır).\n                                                             IV\nBu parçadaki numaralanmış sözlerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
+    "id": "EDEBIYAT6-T28-S01",
+    "prompt": "Tiyatro, insanı insana insanla anlatma sanatı olarak tanımlanır. Sahne üzerinde sergilenen oyunlar, seyirciye hem keyifli anlar yaşatır hem de onları düşündürür. Oyuncuların canlandırdığı karakterler vasıtasıyla toplumun aynası olunur. Eski çağlardan günümüze kadar varlığını koruyan bu sanat dalı, bireylerin empati kurma yeteneğini de geliştirir.\n\nBu parçada \"tiyatro\" ile ilgili aşağıdakilerden hangisine değinilmemiştir?",
+    "choices": [
+      "Seyircide empati duygusunu geliştirdiğine",
+      "İnsan ilişkilerini ve toplum yapısını yansıttığına",
+      "Maddi kazanç sağlama amacıyla yapıldığına",
+      "Farklı çağlardan beri varlığını sürdürdüğüne"
+    ],
+    "correct": 2,
+    "explanation": "Metinde tiyatronun empati kazandırdığına, toplumu yansıttığına ve köklü bir geçmişe sahip olduğuna yer verilmiş ancak maddi kazanç sağlama amacına dair bir bilgi verilmemiştir.",
+    "hint": "İpucu: Şıklardaki yargıları metindeki cümlelerle eşleştirerek dışarıda kalan seçeneği tespit ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T28-S02",
+    "prompt": "Yakup Kadri Karaosmanoğlu, Kiralık Konak romanında Tanzimat Dönemi'nden I. Dünya Savaşı'nın sonuna kadar geçen süreçteki üç kuşak arasındaki çatışmayı ve toplumsal değişimi ele alır. Naim Efendi'nin gelenekçi tutumu ile torunu Seniha'nın Batı özentisi arasındaki gerilim, dönemin çöküş sürecindeki İstanbul sosyetesini gözler önüne serer.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Okura dönük",
+      "Eseri konu alan",
+      "Sanatçıya yönelik",
+      "Topluma yönelik"
+    ],
+    "correct": 1,
+    "explanation": "Parçada doğrudan bir romanın (Kiralık Konak) konusu, olay kurgusu ve karakter çatışmaları incelendiği için bu metin \"eseri konu alan eleştiri\" türüne örnektir.",
+    "hint": "İpucu: Eleştirmenin odak noktasına (sanatçının kişiliği mi, eserin kendisi mi, okurun tepkisi mi) dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T28-S03",
+    "prompt": "BEHÇET — (Masadaki evrakları düzenlerken) Bu raporların yarına yetişmesi imkânsız efendim.\nMÜDÜR — (Ayağa kalkıp pencereye doğru yürür) İmkânsız diye bir şey yoktur Behçet Bey, gerekirse sabahlayacaksınız!\nBEHÇET — Fakat çalışanların da bir insan olduğunu unutuyorsunuz.\n(Sessizlik olur. Dışarıdan saat kulesinin çanı duyulur.)\n\nBu parçayla ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Olaylar diyaloglar vasıtasıyla aktarılmıştır.",
+      "Parantez içinde oyuncuların hareketlerine yer verilmiştir.",
+      "Eser tamamen şiir (nazım) şeklinde kaleme alınmıştır.",
+      "Mekân ve ortama dair detaylar içerir."
+    ],
+    "correct": 2,
+    "explanation": "Metin şiir (nazım) şeklinde değil, düzyazı (nesir) şeklinde kaleme alınmış bir tiyatro metnidir.",
+    "hint": "İpucu: Metnin biçimsel yapısına (nazım mı nesir mi) ve tiyatro tekniklerine odaklanınız."
+  },
+  {
+    "id": "EDEBIYAT6-T28-S04",
+    "prompt": "Fransız edebiyatının ünlü tiyatro yazarıdır. Komedya türünde kaleme aldığı eserlerinde insan doğasının eksik ve gülünç yönlerini eleştirmiştir. Cimri, Tartuffe ve Kibarlık Budalası gibi oyunlarıyla tanınan ve klasisizm akımından etkilenen sanatçı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Molière",
+      "William Shakespeare",
+      "Victor Hugo",
+      "Bernard Shaw"
+    ],
+    "correct": 0,
+    "explanation": "Cimri, Tartuffe ve Kibarlık Budalası adlı ünlü komedyaların yazarı olan Fransız klasisizm temsilcisi Molière'dir.",
+    "hint": "İpucu: Dünya edebiyatında komedya türünün ve Fransız tiyatrosunun öncü ismini hatırlayınız."
+  },
+  {
+    "id": "EDEBIYAT6-T28-S05",
+    "prompt": "Güz gelince bu şirin kasabada bir telaş (koşturmaca, acele tutum) başlardı.\n                                      I\nKöylüler ürünlerini toplar, akşamları kahvede derin (uzun süren, etkili) sohbetler ederlerdi.\n                                                 II\nKasabanın ihtiyar anlatıcısı sandalyesine kurulur, ansızın (zamanla, aşamalı olarak) söze başlardı.\n                                                         III\nHerkes onu büyük bir saygıyla (değer vererek, hürmetle) dinlerdi.\n                              IV\nBu parçadaki numaralanmış sözlerden hangisinin anlamı yay ayraç içinde yanlış verilmiştir?",
     "choices": [
       "I",
       "II",
       "III",
       "IV"
     ],
-    "correct": 3,
-    "explanation": "\"Perçinlemek\" sözcüğü bir düşünceyi, duyguyu veya durumu sağlamlaştırmak, güçlendirmek anlamına gelir; yay ayraç içindeki \"zayıflatmıştır\" ifadesi yanlıştır.",
-    "hint": "İpucu: Bir şeyi daha güçlü, sağlam ve sarsılmaz kılmak anlamındaki sözcüğün zıt anlamlısına dikkat ediniz."
-  },
-  {
-    "id": "EDEBIYAT6-T12-S02",
-    "prompt": "(I) Eleştiri, edebî metinlerin çözümlenmesinde ve edebiyat tarihinin aydınlatılmasında vazgeçilmez bir türdür. (II) İyi bir eleştirmen, eseri sadece kusurlarıyla değil, estetik ve biçimsel başarılarıyla da ele alır. (III) Eleştirmenin nesnellikten bütünüyle uzaklaşıp kendi duygularıyla hareket etmesi, yazının inandırıcılığını zedeler. (IV) Türkçe sözlüklerde eleştiri sözcüğü, Fransızcadan dilimize geçen tenkit kelimesinin karşılığı olarak verilmiştir. (V) Nitelikli bir değerlendirme yazısı, hem yazara kılavuzluk eder hem de okurun metni derinlemesine anlamasını sağlar.\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
-    "choices": [
-      "II",
-      "III",
-      "IV",
-      "V"
-    ],
     "correct": 2,
-    "explanation": "Parçada eleştirinin işlevi, iyi bir eleştirmenin özellikleri ve nesnelliği anlatılırken IV. cümlede eleştiri sözcüğünün sözlük anlamı ve kökenine değinilerek konunun dışına çıkılmış, düşüncenin akışı bozulmuştur.",
-    "hint": "İpucu: Metnin genelinde eleştirinin işlevi ve niteliği tartışılırken hangi cümlenin ansiklopedik/sözlük tanımı düzeyinde kalarak akıştan koptuğunu inceleyiniz."
+    "explanation": "\"Ansızın\" sözcüğü \"birdenbire, aniden, beklenmedik bir sırada\" anlamına gelir. Yay ayraç içinde verilen \"zamanla, aşamalı olarak\" ifadesi bu sözcüğün anlamını karşılamaz.",
+    "hint": "İpucu: 'Ansızın' sözcüğü zaman içinde yavaş yavaş gerçekleşen değil, beklenmedik bir anda aniden olan durumları ifade eder."
   },
   {
-    "id": "EDEBIYAT6-T12-S03",
-    "prompt": "Tiyatro sahnesi ( ) bir yazarın düşlerinin ete kemiğe büründüğü büyülü bir alandır ( ) Işıklar söner ( ) oyuncular yerini alır ve hikâye başlar. O andan itibaren izleyici kendini başka bir dünyada bulur ( )\nBu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+    "id": "EDEBIYAT6-T28-S06",
+    "prompt": "Yazar, son romanında II. Meşrutiyet Dönemi'nin karmaşık sosyal atmosferini bireylerin iç dünyası üzerinden ele almış. Olay kurgusundaki mantık hataları, zaman ve mekân geçişlerindeki kopukluklar okurun metne odaklanmasını zorlaştırıyor. Ayrıca kahramanların ruh hâlleri işlenirken kullanılan dilin aşırı süslü olması, anlatımın doğallığını zedelemiş.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
     "choices": [
-      "(,) (.) (;) (.)",
-      "(;) (…) (,) (.)",
-      "(,) (:) (,) (!)",
-      "(;) (.) (,) (…)"
-    ],
-    "correct": 0,
-    "explanation": "İlk boşluğa özneyi belirtmek için virgül (,), ikinci boşluğa tamamlanmış cümlenin sonu olduğu için nokta (.), üçüncü boşluğa sıralı cümleyi ayırmak için noktalı virgül (çünkü sonraki kısımda virgül veya sıralı cümle yapısı mevcuttur), dördüncü boşluğa tamamlanmış cümlenin sonuna nokta (.) getirilir.",
-    "hint": "İpucu: İlk boşlukta özneyi ayırma, tamamlanmış cümle sonlarında ise nokta kullanımına odaklanınız."
-  },
-  {
-    "id": "EDEBIYAT6-T12-S04",
-    "prompt": "Yazarın son yayımlanan romanında olay örgüsü sağlam bir neden-sonuç bağıyla örülmüş. Kişilerin ruhsal portreleri çevreleriyle uyumlu bir biçimde, derinlemesine işlenmiş. Yazar, mekân betimlemelerini yalnızca bir süs olarak bırakmamış; karakterlerin iç çatışmalarını yansıtan canlı bir atmosfere dönüştürmüştür. Kullanılan dilin sadeliği ve akıcılığı da metnin ritmini başarıyla korumaktadır.\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
-    "choices": [
-      "Sanatçıya yönelik eleştiri",
-      "Eseri konu alan eleştiri",
-      "Okura dönük eleştiri",
-      "Topluma dönük eleştiri"
+      "Okura dönük",
+      "Eseri konu alan",
+      "Sanatçıya yönelik",
+      "Topluma yönelik"
     ],
     "correct": 1,
-    "explanation": "Parçada doğrudan incelenen romanın olay örgüsü, karakterleri, dili, mekân betimlemeleri ve anlatım özellikleri gibi doğrudan yapıta ait nitelikler üzerinde durulduğu için bu metin eseri konu alan (yapıta dönük) bir eleştiridir.",
-    "hint": "İpucu: Eleştirmenin yazarın hayatı veya okurun hisleri yerine bizzat eserin teknik ve yapısal unsurlarını değerlendirdiğine dikkat ediniz."
+    "explanation": "Parçada doğrudan incelenen romanın kurgusu, olay örgüsü, anlatım dili ve yapısı eleştirildiği için bu metin \"eseri konu alan eleştiri\" türüne örnektir.",
+    "hint": "İpucu: Metinde sanatçının yaşamı veya okurun hissettikleri değil, doğrudan doğruya yazılan yapıtın nitelikleri incelenmektedir."
   },
   {
-    "id": "EDEBIYAT6-T12-S05",
-    "prompt": "Cumhuriyet Dönemi Türk tiyatrosunun önemli yazarlarındandır. Toplumsal sorunları, bürokrasinin aksayan yönlerini, köylü-kentli çatışmasını ve değişen ahlaki değerleri mizahi ve eleştirel bir yaklaşımla sahneye taşımıştır. \"Paydos\" adlı oyunu, yurt dışında profesyonel bir tiyatroda sahnelenen ilk Türk tiyatro eseri unvanına sahiptir. Yazarın ayrıca \"Buzlar Çözülmeden\" ve \"Harput'ta Bir Amerikalı\" gibi tanınmış oyunları da bulunmaktadır.\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
-    "choices": [
-      "Cevat Fehmi Başkut",
-      "Orhan Asena",
-      "Recep Bilginer",
-      "Refik Erduran"
-    ],
-    "correct": 0,
-    "explanation": "Yurt dışında oyunu sahnelenen ilk Türk yazar olan, \"Paydos\", \"Buzlar Çözülmeden\" ve \"Harput'ta Bir Amerikalı\" gibi oyunların yazarı Cevat Fehmi Başkut'tur.",
-    "hint": "İpucu: \"Buzlar Çözülmeden\" ve yurt dışında sahnelenen ilk tiyatro oyunu olan \"Paydos\"un yazarı kimdir?"
-  },
-  {
-    "id": "EDEBIYAT6-T12-S06",
-    "prompt": "• Bilgi, belge ve fotoğraflarla desteklenerek görsellik ön planda tutulur.\n• Yazar, anlattıklarına kendi izlenimlerini, yorumlarını ve edebî üslubunu katabilir.\n• Yalnızca bireylerle değil; bir mekânla, bir kurumla veya toplumsal bir olguyla ilgili olarak da düzenlenebilir.\nBu özellikler aşağıdaki öğretici metin türlerinden hangisine aittir?",
-    "choices": [
-      "Mülakat",
-      "Biyografi",
-      "Röportaj",
-      "Bibliyografya"
-    ],
-    "correct": 2,
-    "explanation": "Verilen özellikler röportaja aittir. Mülakat yalnızca alanında uzman bir kişiyle yapılan soru-cevap sürecine ve nesnel aktarıma dayanırken, röportaj bir olay, mekân veya kurumu belgeler, fotoğraflar ve yazarın kişisel izlenimleriyle ele alan geniş kapsamlı bir türdür.",
-    "hint": "İpucu: Kişisel izlenimlerin, fotoğrafların ve geniş bir çevrenin/olayın araştırılmasının öne çıktığı türü hatırlayınız."
-  },
-  {
-    "id": "EDEBIYAT6-T12-S07",
-    "prompt": "Fransız ve dünya edebiyatının klasik komedya türündeki en büyük temsilcisidir. Eserlerinde dönemin toplumunu, kibarlık budalalarını, cimrileri, din sömürücülerini ve bilgisiz hekimleri acımasız bir alayla hicvetmiştir. Karakter komedyalarında insan zaaflarını ölümsüz tipler yaratarak yansıtmıştır. \"Cimri\", \"Kibarlık Budalası\", \"Tartuffe\" ve \"Hastalık Hastası\" en bilinen eserleri arasındadır.\nBu parçada sözü edilen yazar aşağıdakilerden hangisidir?",
+    "id": "EDEBIYAT6-T28-S07",
+    "prompt": "Fransız edebiyatının 17. yüzyıldaki en büyük komedya yazarıdır. Klasisizm akımının ilkeleri doğrultusunda eserler kaleme almıştır. Oyunlarında toplumun aksayan yönlerini, insan doğasının cimrilik, ikiyüzlülük, hastalık hastası olma gibi gülünç ve eksik taraflarını hicvetmiştir. Cimri, Hastalık Hastası ve Tartuffe en tanınmış tiyatro yapıtları arasında yer alır.\n\nBu parçada sözü edilen tiyatro yazarı aşağıdakilerden hangisidir?",
     "choices": [
       "Molière",
-      "Sofokles",
-      "Shakespeare",
-      "Bertolt Brecht"
+      "Corneille",
+      "Racine",
+      "Victor Hugo"
     ],
     "correct": 0,
-    "explanation": "Fransız edebiyatının büyük komedya yazarı olan ve Cimri, Kibarlık Budalası, Tartuffe gibi eserlerin sahibi Molière'dir.",
-    "hint": "İpucu: \"Cimri\" (Harpagon) ve \"Tartuffe\" gibi klasik komedyaların Fransız yazarı kimdir?"
+    "explanation": "Klasisizm akımından etkilenerek karakter ve töre komedyaları yazan, \"Cimri\" ve \"Tartuffe\" gibi dünyaca ünlü eserlerin sahibi Fransız tiyatro yazarı Molière'dir.",
+    "hint": "İpucu: 'Cimri' ve 'Hastalık Hastası' gibi klasik komedyalarıyla tanınan Fransız tiyatro yazarını düşününüz."
+  },
+  {
+    "id": "EDEBIYAT6-T28-S08",
+    "prompt": "Tiyatro ( ) insanlık tarihinin en eski sanat kollarından biridir ( ) Sahne üzerindeki oyuncular ( ) duyguları, düşünceleri ve çatışmaları canlı bir şekilde izleyiciye aktarır. Peki, tiyatronun sunduğu bu büyülü dünyadan etkilenmemek mümkün mü ( )\n\nBu parçada boş bırakılan yerlere gelmesi gereken noktalama işaretleri sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+    "choices": [
+      "(,) (.) (,) (?)",
+      "(;) (...) (,) (.)",
+      "(,) (...) (;) (?)",
+      "(;) (.) (;) (.)"
+    ],
+    "correct": 0,
+    "explanation": "İlk boşluğa özneyi vurgulamak için virgül (,), cümlenin sonuna nokta (.), eş görevli ögeleri ayırmak için virgül (,) ve son soru cümlesinin sonuna soru işareti (?) getirilmelidir.",
+    "hint": "İpucu: Cümlenin soru anlamı taşıyıp taşımadığına ve özneden sonra hangi işaretin kullanılması gerektiğine dikkat ediniz."
+  },
+  {
+    "id": "EDEBIYAT6-T28-S09",
+    "prompt": "Yazarın son yayımlanan romanı, kurgusal yapısındaki aksaklıklar ve dilindeki tekrarlar nedeniyle beklenen etkiyi yaratamıyor. Karakterlerin diyalogları yapay kalırken olay örgüsündeki aksamalar anlatımın sürükleyiciliğini zedeliyor. Sayfalar ilerledikçe belirginleşen bu teknik eksiklikler, metnin estetik değerini düşürüyor.\n\nBu parça aşağıdaki eleştiri türlerinden hangisine örnektir?",
+    "choices": [
+      "Sanatçıya yönelik",
+      "Esere yönelik",
+      "Okura dönük",
+      "Topluma yönelik"
+    ],
+    "correct": 1,
+    "explanation": "Parçada yazarın kişiliği veya yaşamı değil, doğrudan doğruya ele alınan romanın kurgusu, dili ve teknik nitelikleri değerlendirildiği için esere yönelik eleştiri yapılmıştır.",
+    "hint": "İpucu: Eleştirmenin odak noktasına; yazarın şahsını mı yoksa doğrudan incelenen yapıtın dil ve kurgu özelliklerini mi koyduğuna dikkat ediniz."
   }
 ]
