@@ -2078,5 +2078,135 @@
     "correct": 1,
     "explanation": "Osmanlı Devleti'nin fethettiği yerlerdeki halkı kendi idaresine alıştırmak, sevdirmek ve gönüllerini kazanmak için uyguladığı adalet ve hoşgörü siyasetine istimâlet politikası denir.",
     "hint": "İpucu: Kelime anlamı \"meylettirme, cezbetme, gönül alma\" olan bu kavram, Osmanlı Devleti'nin gayrimüslim tebaaya karşı uyguladığı hoşgörü siyasetini ifade eder."
+  },
+  {
+    "id": "TARIH3-T17-S01",
+    "prompt": "Türkiye Selçuklu Devleti’nde uluslararası ticareti geliştirmek amacıyla kervanların güvenliği sağlanmış ve soyulan ya da zarar gören tüccarların kayıpları devlet hazinesinden karşılanmıştır.\n\nBu uygulama aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "Müsadere usulü",
+      "Devlet sigortası",
+      "Gümrük muafiyeti",
+      "Kapan nizamı"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye Selçukluları ticareti canlandırmak amacıyla tüccarların haydut veya korsan saldırılarında uğradığı zararları tazmin eden ilk devlet sigortası sistemini uygulamışlardır.",
+    "hint": "İpucu: Zarara uğrayan tüccarların mağduriyetini devlet eliyle güvence altına alan modern bir ekonomik uygulamadır."
+  },
+  {
+    "id": "TARIH3-T17-S02",
+    "prompt": "Haçlı Seferleri sonucunda Avrupa’da feodalite (derebeylik) rejiminin zayıflamasına ve merkezi krallıkların güçlenmesine zemin hazırlayan temel gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Katolik Kilisesi’ne duyulan güvenin artması",
+      "Papanın krallar üzerindeki otoritesinin güçlenmesi",
+      "Çok sayıda soylu ve derebeyin seferlerde hayatını kaybetmesi",
+      "Skolastik felsefenin Avrupa genelinde yaygınlaşması"
+    ],
+    "correct": 2,
+    "explanation": "Seferlere katılan pek çok senyör ve şövalye Doğu'da hayatını kaybetmiş veya topraklarını kaybetmiştir. Bu durum feodalitenin zayıflamasına ve kralların güç kazanmasına yol açmıştır.",
+    "hint": "İpucu: Feodal düzenin temsilcisi olan soylu sınıfın seferler sırasında yaşadığı insan ve güç kaybını düşününüz."
+  },
+  {
+    "id": "TARIH3-T17-S03",
+    "prompt": "• 1071 Malazgirt Zaferi’nden sonra Sivas, Tokat ve Amasya çevresinde kurulmuştur.\n• Anadolu’nun ilk medreselerinden kabul edilen Tokat-Niksar’daki Yağıbasan Medresesi’ni inşa etmiştir.\n\nHakkında bilgi verilen I. Dönem Anadolu Türk beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Danişmentliler",
+      "Mengücekliler",
+      "Saltuklular",
+      "Artuklular"
+    ],
+    "correct": 0,
+    "explanation": "Yağıbasan Medresesi'ni inşa eden ve Orta Anadolu'da (Sivas, Tokat, Niksar) egemenlik kuran beylik Danişmentlilerdir.",
+    "hint": "İpucu: Kurucusunun unvanından adını alan ve Anadolu Selçuklu Devleti'ni en çok uğraştıran Orta Anadolu merkezli beyliktir."
+  },
+  {
+    "id": "TARIH3-T17-S04",
+    "prompt": "Anadolu’da Türk tasavvuf edebiyatının en önemli temsilcilerindendir. Şiirlerini halkın anlayabileceği sade bir Türkçe ile yazmış, sevgi ve hoşgörüyü esas almıştır. Öğretilerini \"Risaletü’n-Nushiyye\" adlı didaktik eserinde toplamıştır.\n\nBu bilgide bahsedilen mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mevlânâ Celâleddîn-i Rûmî",
+      "Yunus Emre",
+      "Hacı Bektâş-ı Velî",
+      "Ahmet Yesevî"
+    ],
+    "correct": 1,
+    "explanation": "Risaletü’n-Nushiyye (Öğüt Kitabı) ve Divan sahibi olan, duru bir Türkçe ile evrensel insan sevgisini dile getiren mutasavvıf şair Yunus Emre'dir.",
+    "hint": "İpucu: Şiirlerinde ilahi aşkı ve duru Türkçeyi ustalıkla kullanan, türbesi Eskişehir'de bulunan halk şairidir."
+  },
+  {
+    "id": "TARIH3-T17-S05",
+    "prompt": "Orhan Gazi Dönemi’nde Bizans İmparatorluğu ile yapılan ve Osmanlıların zaferiyle sonuçlanan; Bizans’ın Kocaeli Yarımadası’ndaki siyasi etkinliğini kırarak İznik ve İzmit’in fethini kolaylaştıran savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maltepe (Palekanon) Savaşı",
+      "Sırpsındığı Savaşı",
+      "Sazlıdere Savaşı",
+      "Varna Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1329 yılında Orhan Gazi ile Bizans İmparatoru III. Andronikos arasında gerçekleşen Maltepe (Palekanon) Savaşı, Osmanlı zaferiyle sonuçlanmış ve İznik'in fethi kolaylaşmıştır.",
+    "hint": "İpucu: 1329 yılında Osmanlı hükümdarı Orhan Gazi ile Bizans ordusu arasında Anadolu yakasında gerçekleşen muharebedir."
+  },
+  {
+    "id": "TARIH3-T17-S06",
+    "prompt": "Osmanlı Devleti’nin 1444 yılında Haçlı ordusuna karşı kazandığı, Avrupalıların Edirne-Segedin Antlaşması’nı bozmaları üzerine II. Murad’ın ordunun başına geçerek zafer elde ettiği savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varna Savaşı",
+      "Sırpsındığı Savaşı",
+      "Karanbük Savaşı",
+      "Ploşnik Muharebesi"
+    ],
+    "correct": 0,
+    "explanation": "Haçlıların antlaşmayı bozarak Türkleri Balkanlar'dan atmak istemesi üzerine tahta yeniden çağrılan II. Murad, 1444 yılında Haçlıları Varna'da büyük bir yenilgiye uğratmıştır.",
+    "hint": "İpucu: 1444 yılında Karadeniz kıyısındaki bir şehirde gerçekleşen ve II. Murad'ın komuta ettiği muharebedir."
+  },
+  {
+    "id": "TARIH3-T17-S07",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun’un üyeleri arasında yer alan, donanmanın başkomutanı olan ve denizcilikle ilgili idari işlerden sorumlu yönetici aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yeniçeri Ağası",
+      "Kaptan-ı Derya",
+      "Subaşı",
+      "Beylerbeyi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde deniz kuvvetlerinin başındaki en yetkili komutana ve donanma sorumlusuna Kaptan-ı Derya (Kaptanıderya) denirdi.",
+    "hint": "İpucu: Deniz kuvvetlerini idare eden ve unvanında 'deniz' anlamına gelen bir Farsça kelime barındıran devlet adamıdır."
+  },
+  {
+    "id": "TARIH3-T17-S08",
+    "prompt": "Türkiye Selçukluları ile Osmanlı Devleti’nin kuruluş sürecinde esnaf ve zanaatkârlar arasında dayanışmayı sağlayan, meslek ahlakını koruyan, aynı zamanda fetih ve iskân faaliyetlerine sosyoekonomik destek veren teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "İltizam teşkilatı",
+      "Ahilik teşkilatı",
+      "Düyûn-ı Umûmiye",
+      "Millet teşkilatı"
+    ],
+    "correct": 1,
+    "explanation": "Ahi Evran tarafından Anadolu'da temelleri atılan Ahilik teşkilatı; esnaf arasında dayanışma, mesleki ahlak, kaliteli üretim ve usta-çırak eğitimini sağlayan önemli bir sosyoekonomik yapıdır.",
+    "hint": "İpucu: Kurucusu Ahi Evran olan, esnaf ve zanaatkârları ahlaki ve mesleki kurallara göre teşkilatlandıran yapıdır."
+  },
+  {
+    "id": "TARIH3-T17-S09",
+    "prompt": "Türkiye Selçuklu Devleti’nde devletin gelir ve giderlerini denetleyen, bütçeyi hazırlayan ve mali işlerden sorumlu olan divan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı Tuğra",
+      "Divan-ı İstifa",
+      "Divan-ı Arz",
+      "Divan-ı İşraf"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye Selçuklu Devleti'nde mali işlerden, hazinenin gelir ve giderlerinin takip edilmesinden ve bütçenin düzenlenmesinden sorumlu olan kurul Divan-ı İstifa'dır. Bu divanın başkanına 'müstevfi' denirdi.",
+    "hint": "İpucu: Bu divanın başında 'müstevfi' unvanlı görevli yer alır ve doğrudan devletin bütçe ve maliye kayıtlarını yürütür."
+  },
+  {
+    "id": "TARIH3-T17-S10",
+    "prompt": "• Osmanlı Devleti’nin kuruluşunu ve hızlı genişlemesini esas olarak \"gaza ve cihat\" anlayışına dayandırmıştır.\n• 1938 yılında yayımladığı \"Osmanlı İmparatorluğu’nun Kuruluşu\" adlı çalışmasında \"Gaza Tezi\"ni savunmuştur.\n\nBu bilgiler aşağıdaki tarihçilerden hangisine aittir?",
+    "choices": [
+      "Halil İnalcık",
+      "Mehmet Fuat Köprülü",
+      "Paul Wittek",
+      "Herbert Adams Gibbons"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nin kuruluşunu ve büyüme dinamizmini gazilik ideolojisine ve gaza ruhuna dayandıran 'Gaza Tezi' Avusturyalı tarihçi Paul Wittek tarafından ortaya atılmıştır.",
+    "hint": "İpucu: Kuruluş dönemini gaza ideolojisi ekseninde açıklayan ve tezi uluslararası alanda uzun yıllar kabul gören Avusturyalı tarihçidir."
   }
 ]
