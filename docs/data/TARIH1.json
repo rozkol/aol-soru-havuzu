@@ -1428,5 +1428,2345 @@
     "correct": 2,
     "explanation": "İlk Türk devletlerinde devlet işlerinin danışıldığı ve karara bağlandığı meclise Kurultay (Toy veya Kengeş) adı verilirdi.",
     "hint": "İpucu: Şıklarda yer alan kavramlardan Eski Türk devlet geleneğine ait olan meclis adını arayınız."
+  },
+  {
+    "id": "TARIH1-T12-S01",
+    "prompt": "Tarihsel olay; başlangıç ve bitiş tarihi belli olan, belirli bir yerde gerçekleşen, kısa süreli somut gelişmelerdir. Tarihsel olgu ise olayların sonucunda uzun bir zaman diliminde meydana gelen soyut ve genel süreçlerdir.\n\nBuna göre, aşağıdakilerden hangisi bir tarihsel olaya örnek gösterilemez?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Kadeş Antlaşması'nın imzalanması",
+      "İstanbul'un Fethi",
+      "Anadolu'nun İslamlaşması"
+    ],
+    "correct": 3,
+    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve İstanbul'un Fethi yeri ve zamanı kesin olarak belli, kısa süreli somut tarihsel olaylardır. Anadolu'nun İslamlaşması ise uzun bir zaman diliminde aşamalı biçimde gerçekleşen genel bir süreç olduğundan tarihsel olgudur.",
+    "hint": "İpucu: Uzun bir zamana yayılan, belirli bir başlangıç ve bitiş anı olmayan süreçleri düşününüz."
+  },
+  {
+    "id": "TARIH1-T12-S02",
+    "prompt": "Geçmiş uygarlıklara ait devletler arası antlaşmaları, fermanları, beratları ve resmî yazışmaları biçim ve içerik bakımından inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diplomatik",
+      "Nümismatik",
+      "Etnografya",
+      "Heraldik"
+    ],
+    "correct": 0,
+    "explanation": "Diplomatik (belge bilimi); fermanlar, beratlar, antlaşmalar ve resmî yazışmalar gibi her türlü resmî belgeyi inceleyen bilim dalıdır.",
+    "hint": "İpucu: Resmî yazışmaları ve devletler arası antlaşma metinlerini inceleyen belge bilimini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T12-S03",
+    "prompt": "Tarih öncesi dönemlerin aydınlatılmasında arkeolojik buluntular ve araç gereçler temel bilgi kaynaklarıdır. Ancak tarihî çağların başlamasıyla birlikte toplumların siyasi, askerî ve hukuki hayatlarına dair çok daha ayrıntılı bilgiler elde edilebilmiştir.\n\nTarih öncesi dönemler ile tarihî çağlar arasındaki bu ayrımın temel ölçütü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hayvanların evcilleştirilmesi",
+      "Yazının icat edilmesi",
+      "Tarımsal üretime geçilmesi",
+      "Madenlerin işlenmeye başlanması"
+    ],
+    "correct": 1,
+    "explanation": "Tarihî çağlar Sümerler tarafından yazının icat edilmesiyle (yaklaşık MÖ 3200) başlamıştır; yazı öncesi dönem ise tarih öncesi çağlar olarak adlandırılır.",
+    "hint": "İpucu: İnsanlık tarihinin devirlere ayrılmasında yazılı belgelerin ortaya çıkışını göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T12-S04",
+    "prompt": "Sümerler; tapınaklara getirilen tarım ürünlerini kaydetmek amacıyla kil tabletler üzerine ucu sivri kamışlarla semboller kazımışlardır. Bu semboller zamanla sistemleşerek çivi yazısına dönüşmüştür.\n\nBu bilgiye göre, yazının ortaya çıkmasında aşağıdakilerden hangisinin doğrudan etkili olduğu söylenebilir?",
+    "choices": [
+      "Farklı toplumlarla yaşanan savaşların",
+      "Ekonomik ürünlerin kayıt altına alınması ihtiyacının",
+      "Şehir surlarının savunma amacıyla güçlendirilmesinin",
+      "Çok tanrılı inanç sisteminin yaygınlaştırılmasının"
+    ],
+    "correct": 1,
+    "explanation": "Tapınaklara teslim edilen fazla ürünlerin (artı ürün) miktarını ve kime ait olduğunu belirleme zorunluluğu yazının icat edilmesini doğrudan tetiklemiştir.",
+    "hint": "İpucu: Zigguratlara getirilen tarımsal fazlalıkların ve depolanan malların idaresine odaklanınız."
+  },
+  {
+    "id": "TARIH1-T12-S05",
+    "prompt": "Eski Çağ’da Batı Anadolu’da kurulan Lidyalılar, Mezopotamya’dan başlayıp başkentleri Sardes’e kadar uzanan Kral Yolu üzerinde ticaret yapmışlardır. Ticarette takas usulünün getirdiği zorlukları aşmak amacıyla tarihte ilk kez madenî parayı icat ederek kullanmışlardır.\n\nBuna göre, Lidyalılar ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Ticari faaliyetleri kolaylaştırmaya yönelik çözümler üretmişlerdir.",
+      "Doğu ile Batı arasında iktisadi ve kültürel bağ kurmuşlardır.",
+      "Madenleri işleme ve şekillendirme bilgisine sahiptirler.",
+      "Anadolu’da ilk yerleşik köyleri kuran medeniyettir."
+    ],
+    "correct": 3,
+    "explanation": "Anadolu'da ilk yerleşik köyler Lidyalılardan binlerce yıl önce Neolitik Dönem'de (Çayönü, Çatalhöyük vb.) kurulmuştur.",
+    "hint": "İpucu: Yerleşik yaşama geçişin Tarih Öncesi Çağlar'da (Neolitik) başladığını anımsayınız."
+  },
+  {
+    "id": "TARIH1-T12-S06",
+    "prompt": "Eski Mısır’da Nil Nehri’nin her yıl belirli dönemlerde taşması sonucu tarla sınırları bozulmuş, bu sınırların yeniden ölçülüp çizilmesi matematik ve geometrinin gelişmesini sağlamıştır. Ayrıca ölümden sonra yaşama inanılması sebebiyle yapılan mumyalama faaliyetleri tıp ve anatomi alanında önemli ilerlemelere yol açmıştır.\n\nBu parçadan hareketle Eski Mısır medeniyetiyle ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Coğrafi koşullar ve dinî inançlar bilimsel gelişmeleri etkilemiştir.",
+      "Komşu uygarlıkların etkisiyle tek tanrılı dine geçmişlerdir.",
+      "Askerî fetihler sonucunda ilk yazılı kanunları yapmışlardır.",
+      "Yazılı belgelerini yalnızca taş kabartmalar üzerine aktarmışlardır."
+    ],
+    "correct": 0,
+    "explanation": "Nil'in taşması (coğrafi etken) geometriyi, ahiret inancı ve mumyalama (dinî etken) ise tıp ve anatomiyi geliştirmiştir.",
+    "hint": "İpucu: Nehrin taşma periyodu ile mumyalama geleneğinin hangi etkenlere bağlı olduğunu değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T12-S07",
+    "prompt": "Roma Cumhuriyeti Dönemi’nde patrici adı verilen soylular ile plep adı verilen halk sınıfları arasında uzun süren çatışmalar yaşanmıştır. Bu çatışmaları sonlandırmak ve toplumsal barışı sağlamak amacıyla hazırlanan ve günümüz modern Avrupa hukukunun temelini oluşturan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "On İki Levha Kanunları",
+      "Urkagina Kanunları",
+      "Tösh Hukuku"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patrici-plep mücadelesi sonucunda hazırlanan ve tunç levhalara yazılarak Roma forumuna asılan kanunlar 'On İki Levha Kanunları'dır.",
+    "hint": "İpucu: Roma'da sınıf mücadeleleri neticesinde hazırlanan ünlü levha kanunlarını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T12-S08",
+    "prompt": "Eski Türklerin ana yurdu olan Orta Asya (Türkistan); kışların çok sert, yazların sıcak ve kurak geçtiği bozkırlardan oluşmaktaydı. Bu iklim ve coğrafi yapı nedeniyle Türkler konargöçer yaşam tarzını benimsemiş ve hayvancılıkla uğraşmışlardır.\n\nBu durumun Türk toplumu üzerinde aşağıdakilerden hangisine ortam hazırladığı söylenemez?",
+    "choices": [
+      "Kalıcı saray, tapınak ve anıtsal mimarinin gelişmesine",
+      "Taşınabilir eşya ve sanat anlayışının ortaya çıkmasına",
+      "Dayanıklı, mücadeleci ve disiplinli bir ordu yapısına",
+      "Hapis cezalarının kısa süreli tutulmasına"
+    ],
+    "correct": 0,
+    "explanation": "Konargöçer yaşam tarzında sürekli yer değiştirildiğinden dolayı kalıcı taş binalar, saraylar ve tapınaklar yaygınlaşmamış; çadır kültürü ve taşınabilir eşyalar gelişmiştir.",
+    "hint": "İpucu: Sürekli hareket hâlinde olan konargöçer bir toplumda hangi mimari yapıların kurulamayacağını düşününüz."
+  },
+  {
+    "id": "TARIH1-T12-S09",
+    "prompt": "İlk Türk devletlerinde hükümdar dâhil herkes töre kurallarına uymak zorundaydı. Töre; milletin huzurunu, eşitliğini ve adaletini sağlamayı amaçlardı. Kağan bile töreye aykırı karar veremez ve keyfî davranamazdı.\n\nBu bilgiye göre, ilk Türk devletleriyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Hukukun üstünlüğü anlayışının benimsendiğine",
+      "Tüm kuralların baştan beri yazılı hâle getirildiğine",
+      "Şehir devletleri federasyonu şeklinde yönetildiğine",
+      "Hükümdarın din adamları sınıfından seçildiğine"
+    ],
+    "correct": 0,
+    "explanation": "Devletin en yetkili kişisi olan kağanın dahi töre kurallarına bağlı olması, kanunun ve hukukun üstünlüğü ilkesinin kabul edildiğini kanıtlar.",
+    "hint": "İpucu: En yüksek yöneticinin bile kurallarla sınırlandırılmış olmasını ifade eden temel hukuk kavramına odaklanınız."
+  },
+  {
+    "id": "TARIH1-T12-S10",
+    "prompt": "Hitit kralları, tanrılarına hesap vermek amacıyla hazırlattıkları “anal” adı verilen yıllıklara sadece kazandıkları zaferleri değil, uğradıkları yenilgileri de olduğu gibi yazdırmışlardır.\n\nBu durumun aşağıdakilerden hangisine ortam hazırladığı savunulabilir?",
+    "choices": [
+      "Tarafsız tarih yazıcılığının ortaya çıkmasına",
+      "Toplumdaki sınıf ayrılıklarının sona ermesine",
+      "Merkezî krallık yerine feodal yapının kurulmasına",
+      "Çok tanrılı inançtan tek tanrılı inanca geçilmesine"
+    ],
+    "correct": 0,
+    "explanation": "Hitit krallarının tanrılarına hesap verme düşüncesiyle hem başarılarını hem de başarısızlıklarını dürüstçe kaydettirmesi, olayların çarpıtılmadan aktarılmasını sağlamış ve tarihte ilk kez objektif (tarafsız) tarih yazıcılığının temelini oluşturmuştur.",
+    "hint": "İpucu: Olayların hem olumlu hem de olumsuz yönleriyle gerçeğe sadık kalınarak kaydedilmesi, bilginin aktarılmasında nesnelliği ve objektifliği sağlar."
+  },
+  {
+    "id": "TARIH1-T13-S01",
+    "prompt": "Tarihî bir yapının, anıtın veya mezar taşının üzerindeki kitabeleri ve anıtsal yazıları inceleyerek tarih bilimine katkı sağlayan yardımcı bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Nümismatik",
+      "Etnografya",
+      "Heraldik"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi, anıtlar ve kitabeler üzerindeki yazıları inceleyen yazıt bilimidir. Nümismatik paraları, etnografya toplumların örf ve adetlerini, heraldik ise armaları inceler.",
+    "hint": "İpucu: Orhun Abideleri gibi taş anıtlar üzerine kazınmış yazıtları inceleyen uzmanlık alanını düşününüz."
+  },
+  {
+    "id": "TARIH1-T13-S02",
+    "prompt": "Tarih araştırmalarında toplanan belgelerin doğruluğunu, yazarının olaylara bakış açısını ve bilgilerin güvenilirliğini tespit etmek amacıyla yapılan eleştiri ve sorgulama aşamasına ne ad verilir?",
+    "choices": [
+      "Tasnif (Sınıflandırma)",
+      "Tahlil (Çözümleme)",
+      "Tenkit (Eleştiri)",
+      "Terkip (Sentez)"
+    ],
+    "correct": 2,
+    "explanation": "Tarihî araştırmalarda belgelerin gerçekliği, güvenirliği ve yazarın taraflılığı 'tenkit' (eleştiri) aşamasında incelenir.",
+    "hint": "İpucu: Bir metnin eksiklerini, hatalarını veya taraflı olup olmadığını belirlemek için yapılan eleştirel değerlendirmeyi hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T13-S03",
+    "prompt": "Tarihsel olay; belirli bir yer ve zamanda gerçekleşen, somut ve kısa süreli gelişmelerdir. Tarihsel olgu ise olayların sonucunda uzun bir süreçte ortaya çıkan genel ve soyut değişimlerdir.\n\nBuna göre, aşağıdakilerden hangisi doğrudan bir tarihsel olguya örnektir?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Cumhuriyet’in İlanı",
+      "Balkanların Türkleşmesi",
+      "Kadeş Antlaşması"
+    ],
+    "correct": 2,
+    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve Cumhuriyet'in İlanı belirli tarihlerde gerçekleşmiş kısa süreli somut 'olay'lardır. Balkanların Türkleşmesi ise uzun bir zaman dilimine yayılan 'olgu'dur.",
+    "hint": "İpucu: Belli bir günde başlayıp bitmeyen, yüzyıllara yayılan genel ve kesintisiz süreci seçiniz."
+  },
+  {
+    "id": "TARIH1-T13-S04",
+    "prompt": "Bir tarih araştırmacısı, ulaştığı dijital verileri konu, dönem ve mekâna göre sınıflandırmış; ardından bu veriler arasındaki sebep-sonuç ilişkilerini inceleyerek elde ettiği bulguları bir makale ve sunum hâline getirip bilim dünyasıyla paylaşmıştır.\n\nBu araştırmacı, dijital tarih çalışmalarında aşağıdaki basamaklardan hangisini gerçekleştirmiştir?",
+    "choices": [
+      "Verileri dijitalleştirme",
+      "Araştırma ve veri toplama",
+      "Sonuçları paylaşma ve sunma",
+      "Hatalı verileri ayıklama"
+    ],
+    "correct": 2,
+    "explanation": "Araştırmacının hazırladığı makale ve sunumu bilim dünyasına aktarması, dijital tarih çalışmalarındaki 'sonuçları paylaşma ve sunma' basamağına denk gelir.",
+    "hint": "İpucu: Araştırmanın tamamlanıp hazırlanan raporun veya makalenin başkalarına aktarılması aşamasına odaklanınız."
+  },
+  {
+    "id": "TARIH1-T13-S05",
+    "prompt": "Babil Hükümdarı Hammurabi, hazırladığı kanunlarda suç işleyen kişiye işlediği suçun aynısının ceza olarak verilmesi anlamına gelen \"göze göz, dişe diş\" ilkesini uygulamıştır.\n\nBuna göre, Hammurabi Kanunları’nın temelinde aşağıdaki esaslardan hangisinin yer aldığı söylenebilir?",
+    "choices": [
+      "Kısas",
+      "Mülkiyet",
+      "Veraset",
+      "Hoşgörü"
+    ],
+    "correct": 0,
+    "explanation": "Hammurabi Kanunları'nda suçlunun işlediği fiilin aynısıyla cezalandırılması ilkesine 'kısas' adı verilir.",
+    "hint": "İpucu: Kişinin başkasına verdiği zararın aynısına çarptırılmasını ifade eden adalet terimini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T13-S06",
+    "prompt": "Eski Mısır medeniyetinde insanların öldükten sonra yeniden dirileceğine inanılmış, bu nedenle cesetler bozulmadan saklanmaya çalışılmıştır.\n\nBu durumun Eski Mısır’da aşağıdaki alanlardan hangisinin gelişmesine doğrudan zemin hazırladığı söylenebilir?",
+    "choices": [
+      "Matematik ve geometri",
+      "Tıp ve anatomi",
+      "Hukuk ve diplomasi",
+      "Deniz ticareti"
+    ],
+    "correct": 1,
+    "explanation": "Ölümden sonraki yaşama inanılması cesetlerin mumyalanmasına yol açmış, mumyalama işlemleri insan vücudunun incelenmesini sağlayarak tıp ve anatominin gelişmesini sağlamıştır.",
+    "hint": "İpucu: Cesetleri ilaçlayıp çürümesini önleme (mumyalama) sürecinin insan vücudunu tanımaya etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T13-S07",
+    "prompt": "Roma İmparatorluğu’nda IV. yüzyılda yayımlanan Milano Fermanı ile serbest bırakılan ve daha sonra imparatorluğun resmî dini hâline getirilen inanç sistemi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musevilik",
+      "İslamiyet",
+      "Zerdüştlük",
+      "Hristiyanlık"
+    ],
+    "correct": 3,
+    "explanation": "Roma İmparatoru I. Constantinus döneminde yayımlanan Milano Fermanı ile Hristiyanlık serbest bırakılmış, ardından imparatorluğun resmî dini kabul edilmiştir.",
+    "hint": "İpucu: İlk Çağ'ın sonlarına doğru Roma topraklarında hızla yayılan ve havariler aracılığıyla tebliğ edilen tek tanrılı dini düşününüz."
+  },
+  {
+    "id": "TARIH1-T13-S08",
+    "prompt": "İlk Türk devletlerinde hükümdara yönetme yetkisinin Gök Tanrı tarafından verildiğine inanılmıştır. Bu inanışa göre hükümdarın kanını taşıyan bütün hanedan erkekleri tahta geçme hakkına sahip olmuştur.\n\nBu durumun Türk devletlerinde aşağıdakilerden hangisine yol açtığı söylenebilir?",
+    "choices": [
+      "Sık sık taht kavgalarının yaşanmasına",
+      "Halkın toplumsal sınıflara ayrılmasına",
+      "Merkezî otoritenin sürekli güçlenmesine",
+      "Düzenli bir vergi sisteminin kurulamamasına"
+    ],
+    "correct": 0,
+    "explanation": "Kut anlayışında ülke hanedan üyelerinin ortak malı sayıldığı için her hanedan erkeğinin tahta geçme hakkı bulunmaktaydı. Bu durum taht kavgalarına ve devletlerin çabuk parçalanmasına yol açmıştır.",
+    "hint": "İpucu: Bir devlette hükümdar öldüğünde aileden birden fazla kişinin taht üzerinde hak iddia etmesinin sonucunu düşününüz."
+  },
+  {
+    "id": "TARIH1-T13-S09",
+    "prompt": "I. Göktürk Devleti, İpek Yolu ticaretini denetim altına alabilmek için önce Sasaniler ile iş birliği yaparak Akhunları ortadan kaldırmış; daha sonra ise Sasanilere karşı Bizans İmparatorluğu ile ittifak kurmuştur.\n\nBu bilgiye göre, Göktürklerin dış politikasıyla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Daima aynı devletlerle müttefik kalındığına",
+      "Ekonomik çıkarlar doğrultusunda esnek ittifaklar kurulduğuna",
+      "Batı dünyasıyla siyasi ilişkilerin tamamen kesildiğine",
+      "Yerleşik hayata geçmeyi hedeflediklerine"
+    ],
+    "correct": 1,
+    "explanation": "Göktürkler, İpek Yolu üzerindeki ekonomik ve ticari hâkimiyetlerini korumak için değişen şartlara göre farklı devletlerle diplomatik ittifaklar kurmuşlardır.",
+    "hint": "İpucu: Ticaret yollarını ele geçirmek amacıyla dönemin güçlü devletleriyle değişen menfaat ilişkilerine dikkat ediniz."
+  },
+  {
+    "id": "TARIH1-T13-S10",
+    "prompt": "İlk Türk devletlerinde ölen kişilerin ardından düzenlenen cenaze törenlerine \"yuğ\" adı verilmiş, ölen kişinin mezarına ise hayattayken öldürdüğü düşman sayısı kadar taş dikilmiştir.\n\nÖlen kişinin mezarının başına dikilen bu insan biçimli anıt taşlara ne ad verilirdi?",
+    "choices": [
+      "Kurgan",
+      "Balbal",
+      "Tamga",
+      "Toygun"
+    ],
+    "correct": 1,
+    "explanation": "İlk Türklerde kahraman savaşçıların mezarları (kurgan) başına hayattayken öldürdükleri düşmanları temsil eden küçük heykellere veya taşlara 'balbal' denir.",
+    "hint": "İpucu: Mezar odasına 'kurgan' denirken, mezarın üstüne veya etrafına dikilen heykelsi taşlara verilen adı hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T14-S01",
+    "prompt": "Devletler arasındaki siyasi yazışmaları, fermanları, beratları ve antlaşma metinlerini şekil, içerik ve gerçeklik bakımından inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diplomatik",
+      "Heraldik",
+      "Nümismatik",
+      "Kronoloji"
+    ],
+    "correct": 0,
+    "explanation": "Diplomatik; resmî belgeleri, fermanları, beratları ve antlaşma metinlerini inceleyen tarihe yardımcı bilim dalıdır.",
+    "hint": "İpucu: Devletlerin dış ilişkilerini yürüten resmî yazışma ve diplomasi belgelerini inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "TARIH1-T14-S02",
+    "prompt": "Tarihsel olaylar belirli bir yer ve zamanda meydana gelen, başlangıcı ve bitişi belli somut gelişmelerdir.\n\nBuna göre, aşağıdakilerden hangisi bir \"tarihsel olay\"a örnektir?",
+    "choices": [
+      "Malazgirt Meydan Muharebesi",
+      "Anadolu'nun Türkleşmesi",
+      "Avrupa'da feodalitenin yayılması",
+      "Sanayileşme sürecinin gelişimi"
+    ],
+    "correct": 0,
+    "explanation": "Malazgirt Meydan Muharebesi (1071), yeri ve zamanı kesin olarak belli, kısa süreli somut bir gelişme olduğu için tarihsel olaydır; diğer seçenekler zamana yayılan tarihsel olgudur.",
+    "hint": "İpucu: Belirli bir günde veya kısa bir zaman diliminde başlayıp biten somut gelişmeyi arayınız."
+  },
+  {
+    "id": "TARIH1-T14-S03",
+    "prompt": "Dijital tarih çalışmalarında araştırmacı; topladığı verileri yapay zekâ, istatistiksel yazılımlar ve görselleştirme araçları yardımıyla detaylı bir şekilde inceler, hipotezlerini sınar ve yeni tarihsel çıkarımlara ulaşır.\n\nBu bilgide dijital tarih araştırmalarının hangi aşamasından bahsedilmektedir?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri analiz etme ve yorumlama",
+      "Verileri düzenleme ve kataloglama",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 1,
+    "explanation": "Elde edilen verilerin yazılımlar ve araçlarla incelenip hipotezlerin test edildiği ve çıkarımlara ulaşıldığı aşama 'Verileri analiz etme ve yorumlama' basamağıdır.",
+    "hint": "İpucu: Verilerin incelenerek anlamlandırıldığı ve çıkarımların yapıldığı basamağı göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T14-S04",
+    "prompt": "Olayın geçtiği döneme ait olan kitabe, para, ferman, antlaşma metni ve arkeolojik buluntular \"birinci elden kaynak\" olarak adlandırılır.\n\nBuna göre aşağıdakilerden hangisi birinci elden kaynaklara örnek gösterilemez?",
+    "choices": [
+      "Kadeş Antlaşması'nın kil tableti",
+      "Lidyalılardan kalma altın sikkeler",
+      "Göktürklere ait Orhun Kitabeleri",
+      "Günümüzde yazılan tarih ders kitapları"
+    ],
+    "correct": 3,
+    "explanation": "Günümüzde yazılan genel tarih kitapları, olayın geçtiği dönemden sonra o dönemin kaynaklarından faydalanılarak üretildiği için ikinci elden kaynaktır.",
+    "hint": "İpucu: Olayın yaşandığı dönemde değil, çok sonradan hazırlanmış olan eseri tespit ediniz."
+  },
+  {
+    "id": "TARIH1-T14-S05",
+    "prompt": "Doğu Akdeniz kıyılarında kurulan ve deniz ticaretinde ileri giden Fenikeliler, tuttukları ticari kayıtları kolaylaştırmak amacıyla ses esasına dayanan 22 harfli ilk alfabeyi geliştirmişlerdir.\n\nBu bilgiye göre, Fenikelilerle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "İhtiyaçların kültürel gelişmelere zemin hazırladığına",
+      "Tarımsal üretimi temel geçim kaynağı yaptıklarına",
+      "Anadolu'da siyasi birliği kurmayı başardıklarına",
+      "Kafkasya merkezli bir imparatorluk kurduklarına"
+    ],
+    "correct": 0,
+    "explanation": "Fenikelilerin deniz ticareti kayıtlarını kolay tutabilmek için alfabeyi icat etmesi, pratik ihtiyaçların kültürel gelişmeleri tetiklediğini kanıtlar.",
+    "hint": "İpucu: Ticari kayıt tutma gereksiniminin alfabe gibi önemli bir buluşa yol açtığını değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T14-S06",
+    "prompt": "Tarihte bilinen ilk yazılı kanunları yapan Sümer Kralı Urugakina; hazırladığı kanunlarla mülkiyet hakkını koruma altına almış, haksız vergileri kaldırmış ve halkın din adamları tarafından sömürülmesini engellemeye çalışmıştır.\n\nBuna göre, Urugakina Kanunları ile ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Sosyal adaleti sağlamaya yönelik düzenlemeler içerdiği",
+      "Kısasa kısas ilkesine dayalı çok sert cezalar öngördüğü",
+      "Sadece ordu mensuplarının haklarını güvenceye aldığı",
+      "Mısır medeniyetinin hukuk kurallarını örnek aldığı"
+    ],
+    "correct": 0,
+    "explanation": "Haksız vergilerin kaldırılması, mülkiyetin korunması ve sömürünün engellenmesi sosyal adalet anlayışını güçlendirmeye yöneliktir.",
+    "hint": "İpucu: Halkın haklarının korunması ve sömürünün önlenmesi çabasını hangi kavramla ilişkilendirebileceğinizi düşününüz."
+  },
+  {
+    "id": "TARIH1-T14-S07",
+    "prompt": "Doğu Anadolu'da Van (Tuşpa) merkezli kurulan Urartular; dağlık ve engebeli coğrafyalarının etkisiyle taş işçiliği ve madencilikte ilerlemiş, tarımı geliştirmek amacıyla da Şamran Kanalı adı verilen su kanalları ile barajlar ve bentler inşa etmişlerdir.\n\nBuna göre, Urartular ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Ekonomik ve bayındırlık faaliyetlerinde coğrafi şartların etkili olduğuna",
+      "Mezopotamya'nın tek hâkimi konumuna geldiklerine",
+      "Deniz ticaretine dayalı bir kolonicilik faaliyeti yürüttüklerine",
+      "İlk yazılı kanunları hazırlayarak monarşiyi sonlandırdıklarına"
+    ],
+    "correct": 0,
+    "explanation": "Urartuların taş işçiliğine yönelmesi ve dağlık arazide tarım yapabilmek için sulama kanalları (Şamran Kanalı) açması, coğrafi şartların ekonomik ve mimari etkinlikler üzerindeki belirleyiciliğini gösterir.",
+    "hint": "İpucu: Dağlık arazinin madenciliğe ve sulama kanalı yapımına etkisini göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T14-S08",
+    "prompt": "375 yılında başlayan Kavimler Göçü sonucunda Roma İmparatorluğu ikiye ayrılmış, ardından Batı Roma yıkılmış ve Avrupa'da toprağa dayalı zenginliği esas alan derebeylik (feodalite) sistemi ortaya çıkmıştır.\n\nBu bilgiye göre, Kavimler Göçü'nün Avrupa'da aşağıdakilerden hangisine neden olduğu söylenebilir?",
+    "choices": [
+      "Siyasi ve toplumsal yapının değişmesine",
+      "Merkezî krallıkların tek güç hâline gelmesine",
+      "Tüm kıtada yerleşik yaşamın sona ermesine",
+      "İslamiyet'in kıta genelinde tek din olmasına"
+    ],
+    "correct": 0,
+    "explanation": "Roma'nın parçalanıp yıkılması ve feodal derebeylik rejiminin doğması, Avrupa'da hem siyasi hem de toplumsal yapının köklü bir biçimde değiştiğini gösterir.",
+    "hint": "İpucu: İmparatorluğun yıkılması ve derebeylik rejiminin ortaya çıkmasının yönetim ve toplum üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T14-S09",
+    "prompt": "Asya Hun Hükümdarı Mete Han, Türk ordu teşkilatında birlikleri on, yüz, bin ve on bin kişilik gruplara ayırarak komutanlar görevlendirmiş; kurduğu bu sistem günümüzde modern ordularda da kullanılan bir modele dönüşmüştür.\n\nMete Han'ın kurduğu bu sistem aşağıdakilerden hangisiyle adlandırılmaktadır?",
+    "choices": [
+      "Onlu teşkilat",
+      "İkili teşkilat",
+      "Kut anlayışı",
+      "Töre sistemi"
+    ],
+    "correct": 0,
+    "explanation": "Mete Han'ın MÖ 209'da kurduğu birlikleri 10, 100, 1000 ve 10.000 kişilik gruplara ayıran askeri düzene 'Onlu teşkilat' adı verilir.",
+    "hint": "İpucu: Ordunun sayısal katlara göre hiyerarşik biçimde yapılandırıldığı sisteme verilen adı anımsayınız."
+  },
+  {
+    "id": "TARIH1-T14-S10",
+    "prompt": "Maniheizm dinini kabul ederek yerleşik hayata geçen ilk Türk devleti olan Uygurlar; çadır yaşamından çıkarak saraylar, tapınaklar ve kütüphaneler inşa etmiş, tarımsal faaliyetlere ağırlık vermişlerdir.\n\nBuna göre Uygurların, önceki Türk devletlerinden farklı olarak aşağıdaki alanlardan hangisinde eser vermesi beklenir?",
+    "choices": [
+      "Kalıcı mimari",
+      "At koşum takımları",
+      "Taşınabilir sanat eserleri",
+      "Savaş aletleri üretimi"
+    ],
+    "correct": 0,
+    "explanation": "Yerleşik hayata geçen Uygurlar tapınaklar, saraylar ve kentler inşa ederek önceki konargöçer Türk devletlerinden farklı olarak kalıcı mimari eserler bırakmışlardır.",
+    "hint": "İpucu: Yerleşik yaşama geçişle birlikte inşa edilen tapınak, saray ve evlerin dâhil olduğu sanat alanını düşününüz."
+  },
+  {
+    "id": "TARIH1-T15-S01",
+    "prompt": "Tarih araştırmalarında taş, mermer ve metal gibi sert yüzeyler üzerine kazınmış olan kitabeleri, yazıtları ve anıtları inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Etnografya",
+      "Antropoloji",
+      "Nümizmatik"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi, anıtlar ve taş gibi sert zeminler üzerindeki yazıtları (kitabeleri) inceleyen bilim dalıdır.",
+    "hint": "İpucu: Orhun Abideleri gibi dikili taşların üzerindeki metinleri inceleyen 'kitabeler bilimi'ni düşününüz."
+  },
+  {
+    "id": "TARIH1-T15-S02",
+    "prompt": "Dijital tarih çalışmalarında bir araştırmacının; ulaştığı bulguları, oluşturduğu dijital haritaları ve veri tablolarını web siteleri, çevrim içi sergiler veya açık erişimli makaleler yoluyla kamuoyunun ve diğer araştırmacıların kullanımına açması, bu sürecin hangi basamağını oluşturur?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri düzenleme ve kataloglama",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 3,
+    "explanation": "Elde edilen sonuçların dijital ortamlar, sergiler veya yayınlar yoluyla ilgililere aktarılması 'Sonuçları paylaşma ve sunma' basamağıdır.",
+    "hint": "İpucu: Çalışmanın tamamlanmasından sonra hazırlanan verilerin başkalarıyla bölüşülmesi aşamasına odaklanınız."
+  },
+  {
+    "id": "TARIH1-T15-S03",
+    "prompt": "Tarihsel bir olayın ortaya çıkmasında daha önce yaşanmış başka olayların etkisi bulunurken, bu olay da kendisinden sonra meydana gelecek gelişmelere zemin hazırlar.\n\nBu bilgi, tarih biliminin aşağıdaki özelliklerinden hangisini açıklamaktadır?",
+    "choices": [
+      "Olaylar arasında neden-sonuç ilişkisinin bulunmasını",
+      "Geçmişin günümüzün değer yargılarıyla ele alınmasını",
+      "Doğa bilimlerindeki gibi deney ve gözleme dayanmasını",
+      "Olayların yalnızca siyasi boyutlarıyla sınırlandırılmasını"
+    ],
+    "correct": 0,
+    "explanation": "Bir olayın kendinden öncekilerin sonucu ve sonrakilerin nedeni olması, tarihin neden-sonuç zinciri özelliğidir.",
+    "hint": "İpucu: Bir gelişmenin diğerini hazırlaması ve tetiklemesi arasındaki bağı göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T15-S04",
+    "prompt": "Tarih öncesi dönemde avcılık ve toplayıcılıktan tarımsal üretime geçen insanoğlu, su kenarlarına yerleşerek ilk köyleri kurmuştur. Üretilen ürünlerin fazlası depolanmış ve ihtiyaç sahipleriyle takas edilmiştir.\n\nBu durumun aşağıdakilerden hangisine zemin hazırladığı söylenemez?",
+    "choices": [
+      "Yerleşik hayata geçilmesine",
+      "Göçebe yaşam tarzının yaygınlaşmasına",
+      "Artı ürünün depolanma ihtiyacının doğmasına",
+      "Ticari ilişkilerin ve iş bölümünün ortaya çıkmasına"
+    ],
+    "correct": 1,
+    "explanation": "Tarımsal üretim ve köy yerleşimleri göçebe yaşamı yaygınlaştırmaz, aksine yerleşik yaşamı başlatır ve kalıcı kılar.",
+    "hint": "İpucu: Toprağı ekip biçen insanların sürekli hareket hâlinde mi yoksa sabit bir yerde mi kalacağını değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T15-S05",
+    "prompt": "Hitit kralları, kazandıkları zaferlerin yanı sıra uğradıkları yenilgileri de tanrılarına hesap verme amacıyla hazırlattıkları \"anal\" adı verilen yıllıklar üzerine yazdırmışlardır.\n\nHititlerdeki bu uygulama, aşağıdakilerden hangisinin gelişmesine doğrudan katkı sağlamıştır?",
+    "choices": [
+      "Teokratik devlet anlayışının son bulmasına",
+      "Tarafsız ve objektif tarih yazıcılığına",
+      "İlk kez madeni paranın kullanılmasına",
+      "Şehir devletleri düzeninin terk edilmesine"
+    ],
+    "correct": 1,
+    "explanation": "Zaferlerin yanında yenilgilerin de gizlenmeden yazılması, olayların olduğu gibi aktarılmasını sağlayarak objektif tarih yazıcılığının ilk örneğini oluşturmuştur.",
+    "hint": "İpucu: Başarılar kadar başarısızlıkların da dürüstçe kayda geçirilmesinin bilgiye kazandırdığı niteliği düşününüz."
+  },
+  {
+    "id": "TARIH1-T15-S06",
+    "prompt": "Babil Kralı Hammurabi, hazırladığı kanunlarda suç işleyen kişilere yönelik \"göze göz, dişe dişe\" ilkesine dayanan son derece sert cezalar öngörmüştür.\n\nBuna göre, Hammurabi Kanunları'nın aşağıdaki ilkelerden hangisine dayandığı söylenebilir?",
+    "choices": [
+      "Kısas esasına",
+      "Toplumsal eşitliğe",
+      "Din ve vicdan hürriyetine",
+      "Demokratik katılıma"
+    ],
+    "correct": 0,
+    "explanation": "Yapılan bir suçun aynısıyla ya da benzer bir zararla cezalandırılmasına 'kısas' esası denir.",
+    "hint": "İpucu: Suçluya, işlediği fiilin aynısının ceza olarak uygulanması anlayışını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T15-S07",
+    "prompt": "Batı Anadolu'da Gediz ve Küçük Menderes vadilerinde kurulan Lidyalılar, Sardes'ten başlayıp Mezopotamya'da Sus kentine kadar uzanan Kral Yolu'nu geliştirmiş ve ticarette değiş tokuş usulü yerine madeni parayı kullanmaya başlamışlardır.\n\nBu bilgilere göre, Lidyalılar hakkında aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Kara ticaretini geliştirmek için çalışmalar yapmışlardır.",
+      "Ekonomik alanda önemli bir yeniliğe imza atmışlardır.",
+      "Farklı medeniyet havzalarıyla etkileşim kurmuşlardır.",
+      "Anadolu'da kurulan ilk siyasi güç olmuşlardır."
+    ],
+    "correct": 3,
+    "explanation": "Metinde ve tarihsel bilgilerde Lidyalıların Anadolu'daki 'ilk' siyasi güç olduğuna dair bir bilgi yoktur; Anadolu'da onlardan önce Hititler gibi uygarlıklar yaşamıştır.",
+    "hint": "İpucu: Anadolu'da Lidyalılardan çok daha önce kurulan diğer uygarlıkları hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T15-S08",
+    "prompt": "Roma Cumhuriyeti Dönemi'nde soylular (patriciler) ile halk tabakası (plepler) arasında uzun süren sınıf çatışmaları yaşanmıştır. Bu çatışmaları sona erdirmek amacıyla hazırlanan ve modern Avrupa hukukunun da temelini oluşturan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "On İki Levha Kanunları",
+      "Urkagina Kanunları",
+      "Töre Kuralları"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patrici ve plep çatışmalarını önlemek amacıyla hazırlanan kanunlara 'On İki Levha Kanunları' denir.",
+    "hint": "İpucu: Roma'da bronz levhalara kazınarak forumda sergilenen ünlü yasa derlemesini anımsayınız."
+  },
+  {
+    "id": "TARIH1-T15-S09",
+    "prompt": "İlk Türk devletlerinde devlet işlerinin görüşülüp karara bağlandığı; hükümdarın yanı sıra hatunun, boy beylerinin ve devlet ileri gelenlerinin katıldığı yönetim meclisine ne ad verilirdi?",
+    "choices": [
+      "Kurultay",
+      "Senato",
+      "Pankuş",
+      "Nom"
+    ],
+    "correct": 0,
+    "explanation": "İlk Türk devletlerinde siyasi, askerî ve ekonomik konuların karara bağlandığı meclise Kurultay (Toy veya Kengeş) adı verilirdi.",
+    "hint": "İpucu: Hititlerde Pankuş, Roma'da Senato iken Türklerde bu meclis 'toy' adıyla da bilinir."
+  },
+  {
+    "id": "TARIH1-T15-S10",
+    "prompt": "İlk Türk devletlerinde ülke sınırlarının genişlemesi üzerine yönetim kolaylığı sağlamak amacıyla devlet Doğu ve Batı olmak üzere ikiye ayrılarak yönetilmiştir. Genellikle doğuyu asıl hükümdar olan kağan, batıyı ise kağana bağlı olarak hanedan üyesi yabgu yönetmiştir.\n\nİlk Türk devletlerindeki bu yönetim anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İkili teşkilat",
+      "Onlu teşkilat",
+      "Töre hukuku",
+      "Kut inancı"
+    ],
+    "correct": 0,
+    "explanation": "Devletin doğu ve batı olmak üzere iki idari kola ayrılarak yönetilmesine 'ikili teşkilat' adı verilir.",
+    "hint": "İpucu: Ülkenin iki kanat hâlinde paylaşılarak yönetilmesini ifade eden teşkilatlanma biçimidir."
+  },
+  {
+    "id": "TARIH1-T16-S01",
+    "prompt": "Tarihî olay; geçmişte belirli bir yer ve zamanda meydana gelen, başlangıcı ve bitişi belli olan biricik gelişmelerdir. Tarihî olgu ise olayların sonucunda ortaya çıkan, uzun sürede gerçekleşen soyut ve genel değişimleri kapsar.\n\nBuna göre, aşağıdakilerden hangisi bir \"tarihî olgu\"ya örnektir?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Lozan Antlaşması'nın imzalanması",
+      "Türkiye'nin modernleşmesi",
+      "TBMM'nin açılması"
+    ],
+    "correct": 2,
+    "explanation": "Malazgirt Savaşı, Lozan Antlaşması ve TBMM'nin açılması belirli bir tarihte başlayıp biten somut olaylardır. Türkiye'nin modernleşmesi ise zamana yayılan, genel ve süreç bildiren bir olgudur.",
+    "hint": "İpucu: Belirli bir günde başlayıp bitmeyen, uzun bir sürece yayılan genel gelişmeyi düşününüz."
+  },
+  {
+    "id": "TARIH1-T16-S02",
+    "prompt": "Tarih öncesi dönemlerin aydınlatılmasında yazılı belge bulunmadığı için en çok başvurulan, toprak ya da su altında kalmış olan tarihî kalıntı ve eserleri bilimsel yöntemlerle gün ışığına çıkaran bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Etnografya",
+      "Arkeoloji",
+      "Nümizmatik",
+      "Kronoloji"
+    ],
+    "correct": 1,
+    "explanation": "Toprak ve su altındaki kalıntıları kazı bilimi aracılığıyla inceleyerek tarihe yardımcı olan bilim dalı arkeolojidir.",
+    "hint": "İpucu: Eski kültür ve uygarlıklardan kalan maddi buluntuları kazı yoluyla ortaya çıkaran bilimi hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T16-S03",
+    "prompt": "Dijital tarih araştırmalarında toplanan ve kataloglanan verilerin çeşitli yazılımlar, haritalandırma ve istatistik araçları kullanılarak incelenmesi, tarihsel bağlam içine oturtularak anlamlandırılması sürecidir.\n\nBu bilgide, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağından bahsedilmektedir?",
+    "choices": [
+      "Sonuçları paylaşma ve sunma",
+      "Verileri analiz etme ve yorumlama",
+      "Araştırma ve veri toplama",
+      "Verileri dijitalleştirme"
+    ],
+    "correct": 1,
+    "explanation": "Toplanan ve tasnif edilen verilerin yazılımlar ve araçlar yardımıyla çözümlenip anlamlandırılması, 'verileri analiz etme ve yorumlama' aşamasıdır.",
+    "hint": "İpucu: Eldeki bilgileri çözümleme, anlama ve tarihî bağlama oturtma sürecini düşününüz."
+  },
+  {
+    "id": "TARIH1-T16-S04",
+    "prompt": "Olayın geçtiği döneme ait olan veya o döneme doğrudan tanıklık etmiş kişilerin bıraktığı kitabe, para, ferman, hatırat ve arkeolojik buluntular birinci elden kaynak olarak kabul edilir.\n\nBuna göre, aşağıdakilerden hangisi birinci elden kaynaklara örnek gösterilemez?",
+    "choices": [
+      "Kurtuluş Savaşı sırasında tutulmuş bir askerin günlüğü",
+      "Fatih Sultan Mehmet Dönemi'ne ait altın sikke",
+      "Günümüzde yazılmış bir Osmanlı tarihi araştırma kitabı",
+      "İstiklâl Harbi'ne katılan bir subayın madalyası ve beratı"
+    ],
+    "correct": 2,
+    "explanation": "Günümüzde kaleme alınan araştırma kitapları olayın geçtiği döneme ait olmayıp birinci elden kaynaklardan yararlanılarak hazırlandığı için ikinci elden kaynaktır.",
+    "hint": "İpucu: Olayın yaşandığı dönemde değil, çok sonradan başka kaynaklara dayanılarak yazılmış eseri arayınız."
+  },
+  {
+    "id": "TARIH1-T16-S05",
+    "prompt": "Eski Mısır’da Nil Nehri’nin düzenli taşması sonucu tarım alanlarının sınırlarının kaybolması, sınırların yeniden ölçülüp belirlenmesi zorunluluğunu doğurmuştur. Ayrıca taşkın zamanlarının önceden hesaplanabilmesi hayati önem taşımıştır.\n\nBu durumun Mısır uygarlığında aşağıdaki bilim dallarından hangilerinin gelişmesine doğrudan katkı sağladığı söylenebilir?",
+    "choices": [
+      "Astronomi ve geometri",
+      "Felsefe ve sosyoloji",
+      "Arkeoloji ve tıp",
+      "Edebiyat ve filoloji"
+    ],
+    "correct": 0,
+    "explanation": "Taşkın zamanlarını hesaplama ihtiyacı takvimin (astronomi), tarla sınırlarını yeniden çizme ihtiyacı ise arazi ölçümünün (geometri) gelişmesini sağlamıştır.",
+    "hint": "İpucu: Gökyüzü hareketlerini inceleme ile arazi ölçüm bilimi arasındaki ilişkiyi göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T16-S06",
+    "prompt": "Doğu Akdeniz kıyılarında kurulan Fenikeliler; tarıma elverişli toprakların azlığı ve dağlık coğrafi yapı nedeniyle deniz ticaretine yönelmiş, ticari faaliyetleri kolaylaştırmak amacıyla da tarihteki ilk alfabeyi geliştirmişlerdir.\n\nBuna göre, Fenikeliler ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Coğrafi şartların ekonomik faaliyetleri etkilediğine",
+      "Kültürel etkileşimi ve yazı tarihini geliştirdiklerine",
+      "Geniş tarım arazilerine dayalı feodal bir düzen kurduklarına",
+      "Deniz aşırı koloniler ve ticaret ağları oluşturduklarına"
+    ],
+    "correct": 2,
+    "explanation": "Parçada Fenikelilerin tarıma elverişli topraklarının az olduğu belirtilmiştir. Bu nedenle geniş tarım arazilerine dayalı bir düzen kurdukları söylenemez.",
+    "hint": "İpucu: Metinde Fenikelilerin tarım arazisi imkânlarının kısıtlı olduğunun belirtildiğine dikkat ediniz."
+  },
+  {
+    "id": "TARIH1-T16-S07",
+    "prompt": "Pers İmparatorluğu, sınırlarının çok genişlemesi üzerine ülkeyi \"satraplık\" adı verilen idari bölgelere ayırmış, bu bölgelerin başına merkezden valiler atamıştır. Ayrıca eyaletlerden haberdar olabilmek için tarihin ilk gelişmiş posta teşkilatını kurmuşlardır.\n\nPerslerin bu uygulamalarla doğrudan aşağıdakilerden hangisini amaçladığı söylenebilir?",
+    "choices": [
+      "Merkezî otoriteyi korumayı ve güçlendirmeyi",
+      "Çok tanrılı inanç sistemini tüm dünyaya yaymayı",
+      "Tarımsal üretimi tamamen devlet kontrolüne almayı",
+      "Toplumdaki sınıf ayrılıklarına son vermeyi"
+    ],
+    "correct": 0,
+    "explanation": "Merkezden vali atanması ve posta teşkilatıyla hızlı haberleşme sağlanması, merkezî yönetimin otoritesini uzak eyaletlerde de güçlü tutmayı amaçlar.",
+    "hint": "İpucu: Merkeze bağlı valiler ve hızlı haberleşme ağlarının devlet yönetimine olan etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T16-S08",
+    "prompt": "İlk Çağ uygarlıklarından olan İbraniler, tarihte tek tanrılı semavi bir dine inanan ilk topluluklardan biri olmuştur. Ancak bu inancı sadece kendi ırklarına gönderilmiş millî bir din olarak görmüşlerdir.\n\nBu anlayışın İbraniler üzerinde aşağıdaki sonuçlardan hangisine yol açtığı söylenebilir?",
+    "choices": [
+      "Güçlü bir deniz ticaret imparatorluğu kurmalarına",
+      "Çok tanrılı inanç sistemlerine geri dönmelerine",
+      "Dinlerinin diğer toplumlar arasında yayılmasının sınırlandığına",
+      "Tarımsal üretim faaliyetlerini tamamen terk etmelerine"
+    ],
+    "correct": 2,
+    "explanation": "İbranilerin dini millileştirmesi ve sadece kendi soylarına özgü görmesi, Museviliğin dünya çapında geniş kitlelerce kabul edilmesini engellemiş ve yayılmasını sınırlandırmıştır.",
+    "hint": "İpucu: Bir dinin sadece tek bir topluluğa ait görülmesinin o dinin yayılma hızına etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T16-S09",
+    "prompt": "İlk Türk devletlerinde hükümdara yönetme yetkisinin Gök Tanrı tarafından verildiğine inanılırdı. \"Kut\" adı verilen bu siyasi yetkinin kan yoluyla hükümdarın erkek çocuklarına da geçtiği kabul edilirdi.\n\nBu durumun ilk Türk devletlerinde aşağıdakilerden hangisine neden olduğu savunulabilir?",
+    "choices": [
+      "Din adamlarının devlet yönetiminde mutlak egemen olmasına",
+      "Taht kavgalarının ve siyasi istikrarsızlıkların yaşanmasına",
+      "Farklı dinlerin toplum içinde hızla benimsenmesine",
+      "Katı kuralları olan sınıflı bir toplum yapısının kurulmasına"
+    ],
+    "correct": 1,
+    "explanation": "Kut yetkisinin hanedanın tüm erkek üyelerine geçtiği inancı, hepsinin taht üzerinde hak iddia etmesine ve sık sık taht kavgaları yaşanmasına yol açmıştır.",
+    "hint": "İpucu: Hükümdar ailesindeki tüm erkeklerin tahtta hak sahibi olmasının yönetim üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T16-S10",
+    "prompt": "Eski Türklerde askerlik ayrı bir meslek olarak görülmezdi. Eli silah tutan her kadın ve erkek, savaş anında ordunun bir ferdi olarak savaşırdı. Barış zamanında da konargöçer yaşam tarzının getirdiği zorlu şartlar sayesinde Türkler daima savaşa hazır bulunurlardı.\n\nBu parçada eski Türklerin ordu yapısıyla ilgili aşağıdaki kavramlardan hangisi vurgulanmıştır?",
+    "choices": [
+      "Paralı askerlik sistemi",
+      "Düzenli ücretli ordu",
+      "Lejyoner teşkilatı",
+      "Ordu-millet anlayışı"
+    ],
+    "correct": 3,
+    "explanation": "Toplumun tamamının (kadın-erkek ayrımı olmaksızın) asker sayıldığı ve askerliğin özel bir meslek olmadığı teşkilatlanmaya 'ordu-millet anlayışı' denir.",
+    "hint": "İpucu: Halk ile ordunun bir bütün olarak görüldüğü Türk askerî sistemini anlatan kavramı hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T17-S01",
+    "prompt": "Tarih araştırmalarında taşlar, mermerler, dikilitaşlar ve anıtlar üzerindeki yazıları ve kitabeleri inceleyerek geçmiş dönemlerin siyasi ve sosyal yapısını aydınlatan tarihe yardımcı bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Heraldik",
+      "Etnografya",
+      "Nümismatik"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi; kitabeleri, anıtlar ve dikilitaşlar üzerindeki yazıları inceleyen bilim dalıdır. Paraları nümismatik, armaları heraldik, kültür ögelerini ise etnografya inceler.",
+    "hint": "İpucu: Anıt ve yazıt bilimi olarak da adlandırılan bu dal, Orhun Abideleri gibi taş kitabelerin çözümlenmesinde kullanılır."
+  },
+  {
+    "id": "TARIH1-T17-S02",
+    "prompt": "Tarih öğrenimi, bireylerin olayları tek bir bakış açısıyla değil, farklı kaynakları karşılaştırıp neden-sonuç bağı içinde değerlendirmesini sağlar. Böylece bireyler duydukları her bilgiyi doğrudan kabul etmek yerine sorgulama ve delillere göre karar verme alışkanlığı kazanır.\n\nBu parçada tarih biliminin bireye kazandırdığı aşağıdaki becerilerden hangisi vurgulanmıştır?",
+    "choices": [
+      "Geleceği kesin kurallarla tahmin etme",
+      "Eleştirel ve sorgulayıcı düşünme",
+      "Toplumdaki sınıfsal ayrımları koruma",
+      "Doğa olaylarını deneyle kanıtlama"
+    ],
+    "correct": 1,
+    "explanation": "Metinde bilgileri doğrudan kabul etmeyip kaynakları karşılaştırarak, sorgulayarak değerlendirme sürecinden bahsedildiği için eleştirel ve sorgulayıcı düşünme becerisi vurgulanmıştır.",
+    "hint": "İpucu: Bilgileri körü körüne kabul etmeyip kanıt arama ve sorgulama sürecine odaklanmalısınız."
+  },
+  {
+    "id": "TARIH1-T17-S03",
+    "prompt": "Bir tarihçi, araştırma konusuyla ilgili ulaştığı dijital verileri analiz edip yorumladıktan sonra elde ettiği bulguları raporlaştırarak etkileşimli bir web sitesi üzerinden kamuoyunun ve diğer araştırmacıların erişimine açmıştır.\n\nBuna göre araştırmacı, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağındadır?",
+    "choices": [
+      "Verileri kataloglama",
+      "Sonuçları paylaşma ve sunma",
+      "Araştırma ve veri toplama",
+      "Kaynak arama ve tasnif etme"
+    ],
+    "correct": 1,
+    "explanation": "Elde edilen sonuçların raporlaştırılıp web sitesi veya yayın yoluyla kamuoyuyla paylaşılması süreci 'sonuçları paylaşma ve sunma' basamağıdır.",
+    "hint": "İpucu: Araştırmacının ulaştığı bilgileri diğer insanların ve araştırmacıların erişimine sunma aşamasına dikkat ediniz."
+  },
+  {
+    "id": "TARIH1-T17-S04",
+    "prompt": "Hitit kralları, tanrılarına hesap vermek amacıyla bir yıl boyunca meydana gelen gelişmeleri \"anal\" adı verilen yıllıklar hâlinde kaydettirmişlerdir. Bu yıllıklara krallar kazandıkları zaferlerin yanında uğradıkları yenilgileri de yazdırmışlardır.\n\nHitit krallarının bu tutumu tarih yazıcılığında aşağıdakilerden hangisinin gelişmesine katkı sağlamıştır?",
+    "choices": [
+      "Efsanevi ve abartılı anlatımın",
+      "Olayların objektif aktarılmasının",
+      "Yalnızca askerî konuların yazılmasının",
+      "Sözlü kültür ürünlerinin yayılmasının"
+    ],
+    "correct": 1,
+    "explanation": "Kralların tanrılardan korktukları için zaferlerin yanı sıra yenilgileri de dürüstçe kaydettirmesi, tarih yazıcılığında tarafsızlığın (objektifliğin) gelişmesini sağlamıştır.",
+    "hint": "İpucu: Bir yöneticinin hem başarılarını hem de başarısızlıklarını olduğu gibi kaydettirmesi tarafsızlıkla ilgilidir."
+  },
+  {
+    "id": "TARIH1-T17-S05",
+    "prompt": "Van Gölü havzası çevresinde kurulan Urartular; dağlık ve engebeli bir coğrafyada yaşamalarına rağmen Şamran Kanalı gibi sulama kanalları açmış, yapay göletler ve bentler inşa ederek tarımsal üretimi artırmaya çalışmışlardır.\n\nBuna göre, Urartular ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Doğal koşulların olumsuzluklarını aşmaya çalışmışlardır.",
+      "Deniz ticaretinde bölgenin lideri konumuna gelmişlerdir.",
+      "Komşu devletlerle siyasi ilişkilerini tamamen kesmişlerdir.",
+      "Göçebe yaşam tarzını yerleşik yaşama tercih etmişlerdir."
+    ],
+    "correct": 0,
+    "explanation": "Urartuların engebeli ve dağlık arazide sulama kanalları ve bentler inşa ederek tarım yapması, coğrafi engelleri ve doğal olumsuzlukları aşmaya çalıştıklarını gösterir.",
+    "hint": "İpucu: Dağlık ve zor bir coğrafyada tarım yapabilmek için sulama kanalları inşa edilmesinin amacını düşününüz."
+  },
+  {
+    "id": "TARIH1-T17-S06",
+    "prompt": "Sümerler inşa ettikleri çok katlı tapınaklar olan \"ziggurat\"ların en üst katını rasathane (gözlemevi) olarak kullanmış; gezegenlerin ve yıldızların hareketlerini gözlemleyerek Ay yılı esasına dayalı ilk takvimi oluşturmuşlardır.\n\nBu bilgiye göre, zigguratlar aşağıdaki bilim dallarından hangisinin gelişmesine doğrudan katkı sağlamıştır?",
+    "choices": [
+      "Felsefe",
+      "Tıp",
+      "Astronomi",
+      "Sosyoloji"
+    ],
+    "correct": 2,
+    "explanation": "Gökyüzü, yıldızlar ve gezegenlerin incelenerek takvim yapılması doğrudan gök bilimi olan astronomi ile ilgilidir.",
+    "hint": "İpucu: Gözlemevi (rasathane) ve gök cisimlerinin incelenmesiyle ilgili olan bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T17-S07",
+    "prompt": "Eski Çağ'da Türkistan'da yaşayan Türk topluluklarında çadır sanatı, halı ve kilim dokumacılığı, madenî silah ve koşum takımı üretimi gelişmişken saray, tapınak ve kale gibi kalıcı mimari eserler Uygurlar Dönemi'ne kadar yaygınlık göstermemiştir.\n\nBu durumun ortaya çıkmasındaki temel etken aşağıdakilerden hangisidir?",
+    "choices": [
+      "Farklı alfabelerin kullanılması",
+      "Konargöçer yaşam tarzının sürdürülmesi",
+      "Çok tanrılı dinlerin benimsenmesi",
+      "Komşu devletlerle ticaret yapılmaması"
+    ],
+    "correct": 1,
+    "explanation": "Konargöçer (göçebe) yaşam tarzı nedeniyle Türkler taşınabilir sanat eserlerine yönelmiş, yerleşik hayata geçen Uygurlara kadar kalıcı mimari yapılar yapmamışlardır.",
+    "hint": "İpucu: Sürekli yer değiştiren ve yaylak-kışlak hayatı yaşayan bir toplumun yapabileceği sanat ve eşya türlerini düşününüz."
+  },
+  {
+    "id": "TARIH1-T17-S08",
+    "prompt": "VIII. yüzyılda dikilen ve Göktürklere ait olan Orhun Yazıtları, Türklerin siyasi teşkilatlanması, töresi, askeri başarıları ve sosyal yapısı hakkında doğrudan bilgiler verir.\n\nOrhun Yazıtları'nın Türk tarihi açısından en önemli özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Batı Roma İmparatorluğu ile yapılan anlaşmaları içermesi",
+      "Türkçenin ve Türk tarihinin bilinen ilk yazılı belgeleri olması",
+      "Tarihte ilk kez tek tanrılı dine geçişi belgelemesi",
+      "Anadolu'da kurulan ilk Türk devletini anlatması"
+    ],
+    "correct": 1,
+    "explanation": "Orhun Yazıtları, Türk tarihinin ve Türk yazı dilinin günümüze ulaşan en eski yazılı belgeleri olma özelliğini taşır.",
+    "hint": "İpucu: Bu yazıtlar, Türklerin kendi dilleriyle bıraktıkları en erken yazılı kanıtlar niteliğindedir."
+  },
+  {
+    "id": "TARIH1-T17-S09",
+    "prompt": "Eski Çağ'da Batı Anadolu kıyılarında kurulan İyonya'da; Milet, Efes, Foça gibi bağımsız şehir devletleri vardı. Bu şehirlerde yöneticilerin baskısının olmaması, zengin ticaret gelirleri ve özgür düşünce ortamı sayesinde Tales, Pisagor ve Hipokrat gibi bilim insanları yetişmiştir.\n\nBuna göre, İyonya'da bilimsel gelişmelerin hız kazanmasında aşağıdakilerden hangisi belirleyici olmuştur?",
+    "choices": [
+      "Merkezî bir krallık tarafından yönetilmeleri",
+      "Düşünce özgürlüğü ve elverişli ekonomik ortam",
+      "Tüm halkın tarımsal faaliyetlerle uğraşması",
+      "Hukuk kurallarının sert cezalara dayanması"
+    ],
+    "correct": 1,
+    "explanation": "İyonya'da bilim ve felsefenin gelişmesinde ticaret sayesinde elde edilen zenginlik ve bağımsız şehirlerdeki özgür düşünce ortamı belirleyici olmuştur.",
+    "hint": "İpucu: Bilimsel gelişmelerin yeşermesi için gerekli olan düşünce ortamını ve refah düzeyini göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T17-S10",
+    "prompt": "Babil Kralı Hammurabi; dağınık hâldeki eski Mezopotamya kanunlarını bir araya getirerek kendi adıyla anılan yeni bir kanun metni hazırlamıştır. Bu kanunlarda \"Bir kimse bir başkasının kemiğini kırarsa onun da kemiği kırılır.\" ve \"Bir kimse birinin dişini dökerse onun da dişi dökülür.\" gibi sert hükümlere yer verilmiştir.\n\nBuna göre Hammurabi Kanunları’nda aşağıdaki ceza hukuku ilkelerinden hangisinin uygulandığı söylenebilir?",
+    "choices": [
+      "Kısas",
+      "Fidye",
+      "Sürgün",
+      "Müsadere"
+    ],
+    "correct": 0,
+    "explanation": "Hammurabi Kanunları'nda yer alan 'göze göz, dişe diş' kuralı doğrultusunda, bir suçun aynısıyla karşılık bulması ve suçluya fiilinin birebir karşılığı ceza verilmesi 'kısas' ilkesi olarak adlandırılır.",
+    "hint": "İpucu: Suçlunun işlediği fiilin aynısıyla cezalandırılmasını öngören \"göze göz, dişe diş\" esasına dayanan hukuk kavramını düşününüz."
+  },
+  {
+    "id": "TARIH1-T18-S01",
+    "prompt": "Tarihsel olay, geçmişte belirli bir yer ve zamanda gerçekleşmiş somut ve tekil gelişmelerdir. Tarihsel olgu ise bu olayların sonucunda uzun bir süreçte ortaya çıkan genel ve soyut değişimlerdir.\n\nBuna göre, aşağıdakilerden hangisi tarihsel bir olaya örnek gösterilemez?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Kadeş Antlaşması",
+      "Lozan Barış Antlaşması",
+      "Anadolu’nun Türkleşmesi"
+    ],
+    "correct": 3,
+    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve Lozan Barış Antlaşması belirli bir zaman ve yerde gerçekleşen kısa süreli somut tarihî olaylardır. Anadolu'nun Türkleşmesi ise uzun bir zaman dilimine yayılan, genel ve soyut bir süreç olduğundan tarihsel olgudur.",
+    "hint": "İpucu: Belirli bir günü ya da yılı kapsayan tekil bir gelişmeyi değil, asırlar süren genel bir değişim sürecini aramalısınız."
+  },
+  {
+    "id": "TARIH1-T18-S02",
+    "prompt": "Tarih araştırmalarında fermanlar, beratlar, antlaşma metinleri ve devletler arasındaki resmî yazışmaların biçimsel özelliklerini, gerçekliğini ve hukuki niteliğini inceleyen bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nümismatik",
+      "Diplomatik",
+      "Etnografya",
+      "Epigrafi"
+    ],
+    "correct": 1,
+    "explanation": "Diplomatik bilimi; resmî yazışmaları, fermanları, antlaşma metinlerini ve beratları hukuki ve biçimsel açıdan inceleyerek tarihe yardımcı olur.",
+    "hint": "İpucu: Devletler arası resmî ilişkileri, antlaşmaları ve yazışma usullerini inceleyen disiplini düşününüz."
+  },
+  {
+    "id": "TARIH1-T18-S03",
+    "prompt": "Tarih öncesi bir yerleşim merkezinde yapılan arkeolojik kazılarda sırasıyla taştan ve kilden yapılmış kap kacaklara, tunçtan silahlara ve demirden yapılmış sabanlara rastlanmıştır. Ancak kazı alanındaki hiçbir katmanda yazılı bir belgeye ulaşılamamıştır.\n\nBuna göre, bu yerleşim yeriyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Tarihî çağlara henüz geçilmediğine",
+      "Çevre uygarlıkların istilasına uğradığına",
+      "Başka toplumlarla ticaret yapılmadığına",
+      "Maden kullanımının taştan önce başladığına"
+    ],
+    "correct": 0,
+    "explanation": "Tarihî çağlar yazının icadı ile başlar. Kazı alanında hiçbir yazılı belgeye rastlanmamış olması, bu yerleşim yerinin henüz Tarih Öncesi Dönem'de kaldığını ve tarihî çağlara geçmediğini gösterir.",
+    "hint": "İpucu: Tarih çağlarının başlamasında belirleyici olan en temel icadı ve varlığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T18-S04",
+    "prompt": "Dijital tarih araştırmalarında, fiziksel arşivlerdeki kâğıt belgelerin, eski el yazmalarının, fotoğraf ve haritaların yüksek çözünürlüklü tarayıcılar ve özel kameralarla bilgisayar ortamına aktarılması hedeflenir.\n\nBu bilgide dijital tarih araştırmalarında izlenen hangi süreç anlatılmaktadır?",
+    "choices": [
+      "Verileri sınıflandırma ve kataloglama",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları sunma ve yayımlama",
+      "Verileri dijitalleştirme"
+    ],
+    "correct": 3,
+    "explanation": "Fiziksel materyallerin (kâğıt, yazma, fotoğraf vb.) tarayıcı veya kameralar yardımıyla elektronik ve dijital ortama aktarılması süreci 'verileri dijitalleştirme' basamağıdır.",
+    "hint": "İpucu: Somut fiziksel materyallerin doğrudan bilgisayar ve elektronik ortama dönüştürülme işlemine odaklanınız."
+  },
+  {
+    "id": "TARIH1-T18-S05",
+    "prompt": "İlk Çağ’da Batı Anadolu’da kurulan Lidyalılar, ticarette kullanılan takas usulünün doğurduğu zorlukları ve anlaşmazlıkları gidermek amacıyla MÖ VII. yüzyılda madenî parayı icat etmişlerdir.\n\nBuna göre, Lidyalıların parayı kullanmaya başlamalarının temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Askerî seferleri kolaylaştırmak",
+      "Anadolu’da tek merkezli siyasi birlik kurmak",
+      "Ticari hayatı ve alışverişi pratikleştirmek",
+      "Tarımsal üretimi devlet denetimine almak"
+    ],
+    "correct": 2,
+    "explanation": "Takas (değiş tokuş) usulü ticarette ürünlerin değerini belirlemede ve taşınmasında güçlüklere yol açıyordu. Paranın icadı, alışverişi ve ticari faaliyetleri daha kolay ve pratik bir hâle getirmek amacıyla gerçekleştirilmiştir.",
+    "hint": "İpucu: Malın malla takas edilmesinin getirdiği pratik zorlukların nasıl çözülmek istendiğini düşününüz."
+  },
+  {
+    "id": "TARIH1-T18-S06",
+    "prompt": "Eski Mısır’da her yıl düzenli olarak taşan Nil Nehri, tarım arazilerinin sınırlarını sildiği için Mısırlılar sınırları yeniden belirlemek amacıyla ölçümler yapmış; ayrıca nehrin taşma zamanını tahmin edebilmek için gökyüzünü incelemişlerdir.\n\nBu durum Mısır medeniyetinde aşağıdaki bilim dallarından hangilerinin gelişmesinde doğrudan etkili olmuştur?",
+    "choices": [
+      "Geometri ve astronomi",
+      "Sosyoloji ve felsefe",
+      "Paleografi ve kimya",
+      "Epigrafi ve antropoloji"
+    ],
+    "correct": 0,
+    "explanation": "Tarım arazilerinin sınırlarının yeniden hesaplanıp ölçülmesi geometri biliminin, nehrin taşma zamanını hesaplamak için Güneş ve gökyüzü hareketlerinin incelenmesi ise astronomi biliminin gelişmesini sağlamıştır.",
+    "hint": "İpucu: Arazi sınırlarını ölçme faaliyeti ile gök cisimlerinin hareketlerini izleme eyleminin ilişkili olduğu bilim alanlarını düşününüz."
+  },
+  {
+    "id": "TARIH1-T18-S07",
+    "prompt": "Roma Cumhuriyeti Dönemi’nde soylu sınıfı temsil eden patriciler ile halkı oluşturan plepler arasındaki çatışmaları sona erdirmek ve hukuki eşitliği sağlamak amacıyla hazırlanan ilk yazılı kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Urkagina Kanunları",
+      "On İki Levha Kanunları",
+      "Justinianus Kanunları",
+      "Hammurabi Kanunları"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patriciler ile plepler arasındaki sınıf çatışmalarını sona erdirmek ve Roma hukukunun temelini oluşturmak amacıyla MÖ V. yüzyılda On İki Levha Kanunları hazırlanmıştır.",
+    "hint": "İpucu: Roma Cumhuriyeti'nde bronz levhalara kazınarak forumda sergilenen ünlü yasa metnini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T18-S08",
+    "prompt": "Asya Hun Devleti hükümdarı Mete Han, Türk ordu teşkilatında emir-komuta zincirini kurmak ve disiplini sağlamak amacıyla orduyu onluk, yüzlük, binlik ve on binlik birliklere ayırmıştır.\n\nMete Han’ın orduyu onlu sisteme göre teşkilatlandırmasındaki temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yerleşik hayata geçişi hızlandırmak",
+      "Dini inanışların devlet yönetimini etkilemesini önlemek",
+      "Ordunun sevk ve idaresini kolaylaştırmak",
+      "Ticaret yollarının denetimini yabancılara bırakmak"
+    ],
+    "correct": 2,
+    "explanation": "Mete Han'ın orduyu onlu, yüzlü, binli ve on binli (tümen) sistemlere ayırmasındaki temel amaç; kalabalık ordu birliklerini savaş alanında daha kolay yönetmek, disiplini sağlamak ve komuta zincirini etkin kılmaktır.",
+    "hint": "İpucu: Birliklerin belirli sayılara ve başlarına birer komutan verilerek bölünmesinin askeri yönetimdeki etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T18-S09",
+    "prompt": "İlk Türk devletlerinde devlet meselelerinin görüşülüp karara bağlandığı meclise kurultay (toy) denirdi. Kurultaya kağan, hatun, hanedan üyeleri ve boy beyleri katılırdı. Kağanın sefere çıktığı veya bulunmadığı zamanlarda kurultaya aygucı (başvezir) başkanlık ederdi.\n\nBuna göre, kurultay ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Kadınların yönetimde söz hakkının bulunduğuna",
+      "Devlet idaresinde istişareye yer verildiğine",
+      "Kağanın mutlak ve sınırsız yetkilere sahip tek kişi olduğuna",
+      "Boy beylerinin meclis çalışmalarına dâhil edildiğine"
+    ],
+    "correct": 2,
+    "explanation": "Kurultaya kağanın yanı sıra hatunun ve boy beylerinin katılması, kararların birlikte tartışılması, kağanın tek başına mutlak ve sınırsız yetkilere sahip olmadığını gösterir.",
+    "hint": "İpucu: Mecliste birden fazla yetkilinin yer alması ve kağan yokken başvezirin meclisi yönetebilmesi yönetim anlayışını nasıl etkiler, değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T18-S10",
+    "prompt": "Bögü Kağan Dönemi’nde Maniheizm inancını kabul eden Uygurlar; bu dinin canlı öldürmeyi ve et yemeyi yasaklaması sebebiyle savaşçı özelliklerini kaybetmeye başlamış, konargöçer yaşam tarzını terk ederek yerleşik hayata geçmişlerdir. Şehirler, tapınaklar ve saraylar inşa ederek tarımsal üretime yönelmişlerdir.\n\nBuna göre, Uygurların yerleşik yaşama geçmesinde aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Dinî inançlarındaki değişiklik",
+      "Komşu devletlerin askerî baskısı",
+      "Tarım arazilerinin verimsizleşmesi",
+      "Siyasi birliğin kurulamamış olması"
+    ],
+    "correct": 0,
+    "explanation": "Metinde açıklandığı gibi Uygurların konargöçer yaşam tarzını bırakıp şehirler kurması ve yerleşik hayata geçmesi, benimsedikleri yeni din olan Maniheizm'in kuralları ve öğretileri sonucunda gerçekleşmiştir.",
+    "hint": "İpucu: Parçada yaşam tarzındaki köklü değişimin başlangıç noktası olarak gösterilen olguyu arayınız."
+  },
+  {
+    "id": "TARIH1-T19-S01",
+    "prompt": "Tarih araştırmalarında; anıtlar, mezar taşları ve abide niteliğindeki büyük yapılar üzerine sert yüzeylere kazınmış yazıtları ve kitabeleri inceleyen bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Etnografya",
+      "Nümismatik",
+      "Kronoloji"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi; taş, mermer ve metal gibi sert cisimler üzerine kazınan kitabeleri ve anıt yazılarını inceleyen bilim dalıdır.",
+    "hint": "İpucu: Orhun Abideleri gibi abidevi anıtların üzerindeki yazıları inceleyen 'yazıt bilimi'ni hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T19-S02",
+    "prompt": "Tarihsel olaylar belirli bir yer ve zamanda gerçekleşen kısa süreli somut gelişmelerdir. Tarihsel olgular ise bu olayların sonuçlarına bağlı olarak ortaya çıkan, uzun bir zamana yayılan genel ve soyut süreçlerdir.\n\nBuna göre, aşağıdakilerden hangisi bir \"tarihsel olgu\"ya örnektir?",
+    "choices": [
+      "Kadeş Antlaşması'nın imzalanması",
+      "İstanbul'un fethinin gerçekleşmesi",
+      "Balkanların Türkleşmesi süreci",
+      "Malazgirt Savaşı'nın yapılması"
+    ],
+    "correct": 2,
+    "explanation": "Balkanların Türkleşmesi, tek bir anda bitmeyen, geniş bir zamana yayılan ve süreklilik gösteren soyut bir süreç olduğu için tarihsel olgudur.",
+    "hint": "İpucu: Belli bir günü veya yılı olan tekil bir olay değil, zamana yayılan uzun ve kapsamlı bir süreç arayınız."
+  },
+  {
+    "id": "TARIH1-T19-S03",
+    "prompt": "Tarih araştırmalarında doğrudan olayın geçtiği döneme ait olan; kitabeler, paralar, fermanlar, arkeolojik buluntular ve dönemin tanıkları tarafından kaleme alınan hatıratlar gibi malzemeler \"birinci elden kaynak\" olarak adlandırılır.\n\nBuna göre, aşağıdakilerden hangisi birinci elden kaynaklar arasında yer almaz?",
+    "choices": [
+      "Hitit krallarına ait yıllıklar (anallar)",
+      "Dönemin padişahı tarafından yayımlanan ferman",
+      "Cumhuriyet Dönemi'ni günümüzde anlatan bir araştırma kitabı",
+      "Göktürk Devleti'nden kalan Orhun Abideleri"
+    ],
+    "correct": 2,
+    "explanation": "Günümüzde kaleme alınan bir araştırma kitabı, olayın geçtiği döneme ait olmayıp birinci elden kaynaklar kullanılarak sonradan yazıldığı için ikinci elden kaynaktır.",
+    "hint": "İpucu: Olayın yaşandığı dönemde değil, o dönemden çok sonra günümüzde yazılmış olan eseri belirleyiniz."
+  },
+  {
+    "id": "TARIH1-T19-S04",
+    "prompt": "Dijital ortamda yürütülen bir tarih projesinde araştırmacı; temizleyip katalogladığı belgelerden, istatistiklerden ve haritalardan elde ettiği bulguları tablolaştırmış, yazılımlar yardımıyla bu verilerin tarihî anlamını ve birbirleriyle ilişkisini değerlendirerek sonuca ulaşmıştır.\n\nBuna göre araştırmacı, dijital tarih çalışmalarının hangi basamağını gerçekleştirmektedir?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri analiz etme ve yorumlama",
+      "Fiziksel belgeleri dijitalleştirme",
+      "Elde edilen sonuçları yayımlama"
+    ],
+    "correct": 1,
+    "explanation": "Toplanan ve düzenlenen verilerin yazılımlar aracılığıyla incelenmesi, anlamlandırılması ve tarihsel bir sonuca bağlanması 'verileri analiz etme ve yorumlama' aşamasıdır.",
+    "hint": "İpucu: Düzenlenmiş bilgilerin anlamının çözümlendiği ve değerlendirildiği çalışma sürecini düşününüz."
+  },
+  {
+    "id": "TARIH1-T19-S05",
+    "prompt": "Hititlerde kralın yanında \"Tavananna\" adı verilen kraliçe de devlet yönetiminde söz sahibiydi. Ayrıca \"Pankuş\" adı verilen soylulardan oluşan meclis, kralın yetkilerini denetleyebilir ve gerektiğinde kralı yargılayabilirdi.\n\nBu bilgiye göre Hitit Devleti ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Kralın yetkilerinin mutlak ve sınırsız olmadığına",
+      "Halkın tamamının meclis yönetimine katıldığına",
+      "Çok tanrılı dinî inanışın terk edildiğine",
+      "Merkezî otoritenin tamamen ortadan kalktığına"
+    ],
+    "correct": 0,
+    "explanation": "Pankuş meclisinin kralı denetleyebilmesi ve yargılayabilmesi, kraliçenin de yönetimde bulunması Hitit kralının yetkilerinin sınırsız olmadığını gösterir.",
+    "hint": "İpucu: Bir meclisin hükümdarı denetleyebilmesi kralın tek başına istediği her kararı uygulayamayacağını gösterir."
+  },
+  {
+    "id": "TARIH1-T19-S06",
+    "prompt": "Eski Mısır’da ölümden sonraki yaşama inanılması nedeniyle ölülerin bedenleri çeşitli kimyasal maddeler kullanılarak mumyalanmıştır. Bu uygulama sırasında iç organların çıkarılması ve vücut yapısının bozulmadan korunması sağlanmıştır.\n\nBu durumun Mısır’da aşağıdaki bilim alanlarından hangisinin gelişmesinde doğrudan etkili olduğu söylenebilir?",
+    "choices": [
+      "Astronomi",
+      "Anatomi ve tıp",
+      "Matematik",
+      "Geometri"
+    ],
+    "correct": 1,
+    "explanation": "Mumyalama sırasında insan bedeninin ve iç organlarının incelenmesi anatomi, tıp ve eczacılık gibi bilimlerin gelişmesine doğrudan zemin hazırlamıştır.",
+    "hint": "İpucu: Bedenin korunması, organların tanınması ve incelenmesi hangi bilim dalının alanına girer?"
+  },
+  {
+    "id": "TARIH1-T19-S07",
+    "prompt": "Batı Anadolu ve İç Anadolu bölgesinde hüküm süren Frigler; öküz kesene veya saban kırana ölüm cezası vermiş, ekili arazilere ve tarlalara zarar verenleri ağır şekilde cezalandırmışlardır.\n\nBuna göre, Friglerin hukuk kurallarıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Deniz ticaretini korumak amacıyla hazırlanmıştır.",
+      "Komşu devletlerin yasaları aynen kopyalanmıştır.",
+      "Temel geçim kaynağı olan tarımsal üretimi güvenceye almıştır.",
+      "Sınıfsız bir toplum yapısı oluşturmayı hedeflemiştir."
+    ],
+    "correct": 2,
+    "explanation": "Öküz ve saban tarımın temel araçlarıdır. Friglerin bu araçlara zarar verenlere ağır cezalar vermesi, hukuk kurallarının tarımsal üretimi korumaya yönelik olduğunu gösterir.",
+    "hint": "İpucu: 'Öküz' ve 'saban' kavramlarının hangi üretim faaliyetiyle doğrudan ilişkili olduğunu düşününüz."
+  },
+  {
+    "id": "TARIH1-T19-S08",
+    "prompt": "İlk Çağ’da Lübnan Dağları ile Doğu Akdeniz kıyıları arasındaki dar bir şeritte kurulan bu uygarlık; tarım arazilerinin yetersiz olması nedeniyle deniz ticaretine yönelmiş, Akdeniz havzasında koloniler kurmuş ve 22 sessiz harften oluşan tarihin ilk alfabesini icat etmiştir.\n\nBu bilgide bahsedilen İlk Çağ uygarlığı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Urartular",
+      "Fenikeliler",
+      "Sümerler",
+      "Persler"
+    ],
+    "correct": 1,
+    "explanation": "Akdeniz'de deniz koloniciliği yapan ve günümüz Latin alfabesinin temelini oluşturan ilk sesli/harf yazısını (alfabeyi) geliştiren uygarlık Fenikelilerdir.",
+    "hint": "İpucu: Doğu Akdeniz kıyısında yaşayan ve deniz ticaretiyle birlikte ilk harf alfabesini geliştiren topluluğu hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T19-S09",
+    "prompt": "Eski Türklerde devleti yönetme yetkisinin kağana Gök Tengri tarafından bağışlandığına inanılırdı. \"Kut\" olarak adlandırılan bu yetkinin kan yoluyla babadan oğullarına geçtiği kabul edilirdi.\n\nBu anlayışın ilk Türk devletlerinde aşağıdakilerden hangisine yol açtığı söylenebilir?",
+    "choices": [
+      "Hanedan üyeleri arasında taht kavgalarının yaşanmasına",
+      "Halk arasında katı bir kölelik sınıfının oluşmasına",
+      "Yerleşik hayata çok kısa sürede geçilmesine",
+      "Töre hukukunun tamamen yürürlükten kalkmasına"
+    ],
+    "correct": 0,
+    "explanation": "Kut yetkisinin kan yoluyla tüm hanedan üyelerine geçtiği inancı, hanedanın her erkek üyesinin tahtta hak iddia etmesine ve taht kavgalarına yol açmıştır.",
+    "hint": "İpucu: Hükümdar ailesindeki tüm erkeklerin tahtta hak sahibi olmasının yönetimde yaratacağı anlaşmazlığı düşününüz."
+  },
+  {
+    "id": "TARIH1-T19-S10",
+    "prompt": "İlk Türk devletlerinde ordu; ücretli askerlerden değil, eli silah tutan tüm kadın ve erkeklerin oluşturduğu gönüllü birliklerden meydana gelirdi. Savaş zamanında millet bir araya gelerek topyekûn ordu hâlini alırdı.\n\nBu durum ilk Türk topluluklarının aşağıdaki özelliklerinden hangisini yansıtır?",
+    "choices": [
+      "Teokratik yönetim anlayışını",
+      "Ordu-millet anlayışını",
+      "Feodal teşkilatlanmayı",
+      "Monarşik yetkilerin kaldırıldığını"
+    ],
+    "correct": 1,
+    "explanation": "Herkesin savaş zamanında asker kabul edilmesi ve ordunun tüm halktan meydana gelmesi Türklerdeki 'ordu-millet' anlayışının göstergesidir.",
+    "hint": "İpucu: Toplum ile askeri gücün bir bütün olarak kabul edildiği kavramı hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T20-S01",
+    "prompt": "Eski Türk topluluklarının giyim kuşam tarzlarını, düğün ve bayram kutlamalarını, gelenek ve göreneklerini inceleyerek tarih araştırmalarına katkı sağlayan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Heraldik",
+      "Etnografya",
+      "Paleografi",
+      "Nümismatik"
+    ],
+    "correct": 1,
+    "explanation": "Etnografya; toplumların örf, âdet, gelenek ve yaşam biçimlerini inceleyerek tarihe yardımcı olan kültür bilimidir.",
+    "hint": "İpucu: Toplumların gelenek, görenek, örf ve halk kültürünü inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "TARIH1-T20-S02",
+    "prompt": "Türklerin İslamiyet’i kabul ettikten sonra kullanmaya başladıkları, başlangıç noktası olarak Hz. Muhammed’in Mekke’den Medine’ye hicretini alan ve ay yılını esas alan takvim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Celali Takvim",
+      "On İki Hayvanlı Türk Takvimi",
+      "Hicri Takvim",
+      "Rumi Takvim"
+    ],
+    "correct": 2,
+    "explanation": "Hicri takvim, ay yılını (354 gün) esas alan ve başlangıç noktası 622 yılındaki Hicret olan takvimdir.",
+    "hint": "İpucu: İsmini İslam tarihindeki 622 göç olayından alan ve ay yılını esas alan takvimi hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T20-S03",
+    "prompt": "Bir tarih araştırmacısının elde ettiği bulguları ve analiz sonuçlarını web siteleri, dijital arşivler ve etkileşimli haritalar aracılığıyla kamuoyunun ve bilim dünyasının erişimine açması, dijital tarih çalışmalarının hangi basamağını oluşturur?",
+    "choices": [
+      "Verileri düzenleme ve kataloglama",
+      "Araştırma ve veri toplama",
+      "Verileri dijitalleştirme",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 3,
+    "explanation": "Araştırma sonucunda elde edilen verilerin web ortamında, haritalarla veya sanal sergilerle erişime sunulması 'Sonuçları paylaşma ve sunma' basamağına aittir.",
+    "hint": "İpucu: Araştırma tamamlandıktan sonra ulaşılan bilgilerin kitlelere ve araştırmacılara duyurulması aşamasını düşününüz."
+  },
+  {
+    "id": "TARIH1-T20-S04",
+    "prompt": "Şanlıurfa il sınırları içinde yer alan, günümüzden yaklaşık 12 bin yıl öncesine tarihlenen ve insanlık tarihinin bilinen en eski anıtsal tapınak kompleksi kabul edilen arkeolojik alan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Göbeklitepe",
+      "Çatalhöyük",
+      "Alacahöyük",
+      "Alişar"
+    ],
+    "correct": 0,
+    "explanation": "Şanlıurfa sınırları içindeki Göbeklitepe, insanlık tarihinin bilinen en eski anıtsal kült/inanç merkezidir.",
+    "hint": "İpucu: Şanlıurfa'da yer alan ve T biçimli dikilitaşlarıyla tanınan ilk inanç merkezini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T20-S05",
+    "prompt": "Babil Kralı Hammurabi, ülkesinde adaleti sağlamak ve merkezî otoriteyi korumak amacıyla hazırladığı kanunlarda; bir kişinin başkasına verdiği zararın aynısıyla cezalandırılmasını öngören sert kurallar uygulamıştır.\n\nBu ceza anlayışı aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Kısas",
+      "Diyet",
+      "Töre",
+      "Aforoz"
+    ],
+    "correct": 0,
+    "explanation": "'Göze göz, dişe diş' esasına dayanan ve suçlunun aynı eylemle cezalandırılmasını öngören ilkeye kısas denir.",
+    "hint": "İpucu: Suçlunun işlediği fiilin tıpatıp aynısıyla cezalandırılmasını ifade eden hukuki kavramı düşününüz."
+  },
+  {
+    "id": "TARIH1-T20-S06",
+    "prompt": "Doğu Anadolu’da Van merkezli olarak kurulan Urartular; dağlık ve engebeli bir coğrafyada yaşamalarına rağmen kayaları oyup barajlar, göletler ve günümüzde hâlâ kullanılan Şamran Kanalı gibi su kanalları yapmışlardır.\n\nBuna göre, Urartuların bu faaliyetleri öncelikle aşağıdakilerden hangisini geliştirmeye yöneliktir?",
+    "choices": [
+      "Deniz ticaretini",
+      "Tarımsal üretimi",
+      "Madencilik faaliyetlerini",
+      "Göçebe yaşam tarzını"
+    ],
+    "correct": 1,
+    "explanation": "Barajlar, göletler ve sulama kanalları toprağın verimli şekilde sulanmasını sağlayarak tarımsal üretimi artırmak amacıyla inşa edilmiştir.",
+    "hint": "İpucu: Sulama kanalları ve barajların doğrudan hangi ekonomik üretim alanını destekleyeceğini düşününüz."
+  },
+  {
+    "id": "TARIH1-T20-S07",
+    "prompt": "Eski Çağ’da İran coğrafyasında güçlü bir imparatorluk kuran Persler; sınırları genişleyen ülkede merkezî idareyi korumak amacıyla ülkeyi \"satraplık\" adı verilen eyaletlere bölmüş ve tarihin ilk düzenli posta teşkilatını kurmuşlardır.\n\nPerslerin bu uygulamalarının temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Merkezî otoriteyi güçlendirmek",
+      "Toplumsal sınıflaşmayı önlemek",
+      "Halkın yönetime katılımını sağlamak",
+      "Ticari faaliyetleri sınırlandırmak"
+    ],
+    "correct": 0,
+    "explanation": "Ülkenin eyaletlere ayrılarak merkezden yönetilmesi ve posta teşkilatıyla hızlı haberleşme sağlanması merkezî otoriteyi güçlendirmeyi amaçlar.",
+    "hint": "İpucu: Geniş topraklara sahip bir devlette hızlı haberleşme ve eyalet yönetimi yönetim gücünü (otoriteyi) nasıl etkiler?"
+  },
+  {
+    "id": "TARIH1-T20-S08",
+    "prompt": "Tarihte bilinen ilk Türk topluluğu olan, maden işlemeciliğindeki ustalıkları nedeniyle \"Bozkırın Kuyumcuları\" olarak adlandırılan ve Tomris Hatun gibi kadın hükümdarlarıyla tanınan topluluk aşağıdakilerden hangisidir?",
+    "choices": [
+      "Avarlar",
+      "Hazarlar",
+      "İskitler (Sakalar)",
+      "Kıpçaklar"
+    ],
+    "correct": 2,
+    "explanation": "Bozkırın Kuyumcuları olarak tanınan ve Tomris Hatun gibi kadın hükümdarları bulunan ilk Türk topluluğu İskitler (Sakalar)dir.",
+    "hint": "İpucu: Atı ilk evcilleştiren topluluklardan biri olan ve 'Sakalar' adıyla da bilinen ilk Türk topluluğunu hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T20-S09",
+    "prompt": "Eski Türklerde kahramanlığıyla tanınan kişilerin mezarlarının (kurgan) etrafına, hayattayken savaşıp öldürdüğü düşmanları simgeleyen ve öbür dünyada ona hizmet edeceğine inanılan küçük insan heykelleri dikilirdi.\n\nBu heykellere verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balbal",
+      "Tuğ",
+      "Yuğ",
+      "Toy"
+    ],
+    "correct": 0,
+    "explanation": "Eski Türklerde mezar taşları niteliğindeki düşman tasvirli taş heykellere balbal denir.",
+    "hint": "İpucu: Eski Türklerde mezar taşı niteliğinde olan ve öldürülen düşmanları temsil eden taş heykelciklerin adını düşününüz."
+  },
+  {
+    "id": "TARIH1-T20-S10",
+    "prompt": "Çin esareti altında yaşayan Türklerin bağımsızlıklarını yeniden kazanarak II. Göktürk Devleti'ni kurmalarında liderlik eden ve \"derleyip toplayan\" anlamına gelen \"İlteriş\" unvanını alan Türk hükümdarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bumin Kağan",
+      "Kutluk Kağan",
+      "Mete Han",
+      "Teoman"
+    ],
+    "correct": 1,
+    "explanation": "Kutluk Kağan, Türk boylarını derleyip toplayarak II. Göktürk Devleti'ni kurduğu için İlteriş unvanını almıştır.",
+    "hint": "İpucu: Kendi adıyla da anılan Kutluk Devleti'ni (II. Göktürk) kurup İlteriş unvanını alan hükümdarı hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T21-S01",
+    "prompt": "Tarihsel olay; başlangıç ve bitiş zamanı belli olan, somut ve kısa süreli gelişmelerdir. Tarihsel olgu ise bu olayların sonucunda uzun bir süreçte ortaya çıkan, zamana yayılmış soyut durumlardır.\n\nBuna göre, aşağıdakilerden hangisi bir tarihsel olaya örnektir?",
+    "choices": [
+      "Malazgirt Zaferi'nin kazanılması",
+      "Orta Doğu'da İslamlaşma süreci",
+      "Avrupa'da feodalizmin yaygınlaşması",
+      "Anadolu'nun Türk yurdu hâline gelmesi"
+    ],
+    "correct": 0,
+    "explanation": "Malazgirt Zaferi (1071), belirli bir zaman ve mekânda gerçekleşmiş, başlangıcı ve bitişi belli kısa süreli bir tarihsel olaydır. Diğer seçenekler ise uzun bir sürece yayılan tarihsel olgulardır.",
+    "hint": "İpucu: Belirli bir günde veya çok kısa bir zaman diliminde başlayıp tamamlanan somut gelişmeyi aramalısınız."
+  },
+  {
+    "id": "TARIH1-T21-S02",
+    "prompt": "Tarihî olaylar incelenirken araştırmacıların göz önünde bulundurması gereken en temel ilkelerden biri, olayları bugünün ahlaki ve hukuki ölçütleriyle değil, olayın geçtiği dönemin şartlarını ve değer yargılarını dikkate alarak değerlendirmektir.\n\nBu ilkeye dikkat edilmemesi tarih araştırmalarında aşağıdakilerden hangisine yol açar?",
+    "choices": [
+      "Yazılı kaynakların geçersiz sayılmasına",
+      "Olaylar arasında neden-sonuç bağının kopmasına",
+      "Tarafsız ve nesnel bir sonuca ulaşılamamasına",
+      "Kronolojik sıranın takip edilememesine"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişteki bir olayı günümüzün değerleriyle yargılamak (anakronizme düşmek), olayların doğru anlaşılmasını engeller ve tarih araştırmacısının nesnel (tarafsız) sonuçlara ulaşmasını önler.",
+    "hint": "İpucu: Tarihçinin tarafsızlığını kaybetmesi ve olayı kendi çağından kopararak yanlış yorumlaması ihtimalini düşününüz."
+  },
+  {
+    "id": "TARIH1-T21-S03",
+    "prompt": "Tarihte ilk yazılı kanunlar Mezopotamya'da ortaya çıkmıştır. Lagaş Kralı Urugakina, halk üzerindeki baskıyı ve haksız vergileri hafifletmek amacıyla borçları affetmiş ve mülkiyet hakkını güvence altına alan ilk yazılı kanunları yürürlüğe koymuştur.\n\nBuna göre Kral Urugakina Kanunları, aşağıdaki uygarlıklardan hangisine aittir?",
+    "choices": [
+      "Sümerler",
+      "Hititler",
+      "Mısırlılar",
+      "Babilliler"
+    ],
+    "correct": 0,
+    "explanation": "Tarihte bilinen ilk yazılı kanunlar, bir Mezopotamya uygarlığı olan Sümerlerde Lagaş Kralı Urugakina tarafından MÖ yaklaşık 2375 yılında hazırlanmıştır.",
+    "hint": "İpucu: Çivi yazısını icat eden ve 'site' adı verilen şehir devletleri hâlinde yaşayan ilk Mezopotamya uygarlığını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T21-S04",
+    "prompt": "Hitit Devleti'nde kraldan sonra en yetkili kişi olan ve gerektiğinde kral sefere çıktığında ülkeyi yöneten, dinî törenlere başkanlık eden kraliçeye verilen ünvan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tavananna",
+      "Patesi",
+      "Satrap",
+      "Ensi"
+    ],
+    "correct": 0,
+    "explanation": "Hititlerde kraliçeye 'Tavananna' adı verilirdi. Tavananna devlet yönetiminde, dinî ayinlerde ve elçi kabullerinde kralın yanında geniş yetkilere sahipti.",
+    "hint": "İpucu: Hititlerde geniş yönetsel ve dinî yetkilere sahip kraliçeyi ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "TARIH1-T21-S05",
+    "prompt": "Nil Nehri vadisinde kurulan Eski Mısır medeniyetinde, nehrin taşma zamanlarını hesaplamak amacıyla güneş takvimi geliştirilmiş; taşan tarlaların sınırlarını yeniden belirleme ihtiyacı ise geometri ve matematiğin ilerlemesini sağlamıştır. Ayrıca resim yazısı olarak bilinen hiyeroglifler ve papirüs kâğıdı kullanılmıştır.\n\nBu bilgiye göre, Mısır medeniyetiyle ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Doğa olaylarının bilimsel gelişmelere zemin hazırladığına",
+      "Kendilerine özgü bir yazı sistemi kullandıklarına",
+      "Coğrafi şartların toplumsal ihtiyaçları şekillendirdiğine",
+      "Mezopotamya medeniyetinin hukuk sisteminden etkilendiklerine"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Nil Nehri'nin taşkınlarının geometri, matematik ve takvim üzerindeki etkileri ile hiyeroglif yazısı yer almaktadır; ancak Mezopotamya hukuk sisteminden etkilendiklerine dair bir bilgi yoktur.",
+    "hint": "İpucu: Verilen parçada hukuki etkileşimlere ve başka uygarlıkların yasalarına değinilip değinilmediğini kontrol ediniz."
+  },
+  {
+    "id": "TARIH1-T21-S06",
+    "prompt": "Roma Cumhuriyeti Dönemi'nde soylu sınıfı oluşturan patriciler ile hiçbir siyasi hakkı bulunmayan plepler arasındaki sınıf çatışmalarını sona erdirmek amacıyla hazırlanan ve günümüz modern Avrupa hukukunun da temelini oluşturan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "12 Levha Kanunları",
+      "Urugakina Kanunları",
+      "Hammurabi Kanunları",
+      "Justinianus Kanunları"
+    ],
+    "correct": 0,
+    "explanation": "Roma'da patriciler ile plepler arasındaki mücadelelerin sonucunda hakları eşitlemek ve düzeni sağlamak amacıyla MÖ V. yüzyılda hazırlanan kanunlara '12 Levha Kanunları' denir.",
+    "hint": "İpucu: Roma'da sınıf ayrılıklarını gidermek üzere tunç levhalara kazınarak forumda sergilenen ünlü yasa derlemesini düşününüz."
+  },
+  {
+    "id": "TARIH1-T21-S07",
+    "prompt": "Asya Hun Hükümdarı Mete Han, MÖ 209 yılında Türk ordusunu tümen, tabur, bölük ve takım gibi onluk esasa dayalı hiyerarşik birimlere ayırmıştır. Bu sistem sayesinde ordu tek bir komutan tarafından disiplinli bir şekilde sevk ve idare edilebilmiştir.\n\nBu bilgiye göre, Mete Han'ın ordu teşkilatında gerçekleştirdiği bu düzenleme aşağıdakilerden hangisiyle adlandırılmıştır?",
+    "choices": [
+      "Kut sistemi",
+      "Onlu sistem",
+      "İkili teşkilat",
+      "Töre sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Mete Han tarafından kurulan ve askerlerin 10, 100, 1000 ve 10.000 kişilik birliklere ayrıldığı bu ordu yapılanması 'onlu sistem' olarak adlandırılır.",
+    "hint": "İpucu: Sayısal hiyerarşiye dayalı ve günümüz ordu teşkilatlarının da temelini oluşturan sisteme odaklanınız."
+  },
+  {
+    "id": "TARIH1-T21-S08",
+    "prompt": "İlk Türk devletlerinde hükümdarın yanında devlet işlerinin görüşülüp karara bağlandığı; boy beyleri, hatun ve üst düzey devlet yöneticilerinin katıldığı meclise ne ad verilirdi?",
+    "choices": [
+      "Kurultay",
+      "Senato",
+      "Pankuş",
+      "Agora"
+    ],
+    "correct": 0,
+    "explanation": "İlk Türk devletlerinde siyasi, askerî ve ekonomik konuların görüşüldüğü danışma ve yönetim meclisine 'Kurultay' (Toy veya Kengeş) adı verilirdi.",
+    "hint": "İpucu: Eski Türk devletlerinde 'toy' veya 'kengeş' olarak da anılan meclisi hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T21-S09",
+    "prompt": "Uygurlar, Bögü Kağan Dönemi'nde Maniheizm dinini resmî din olarak benimsemişlerdir. Bu dinin et yemeyi ve savaşmayı yasaklaması Türklerin yaşamında köklü değişiklikler yaratmış; Uygurlar göçebe yaşamdan yerleşik hayata geçmiş, şehirler, tapınaklar ve saraylar inşa etmişlerdir.\n\nBuna göre, Uygurların Maniheizm dinini kabul etmesinin aşağıdakilerden hangisine yol açtığı savunulamaz?",
+    "choices": [
+      "Mimari ve şehircilik faaliyetlerinin gelişmesine",
+      "Savaşçı ve askerî özelliklerinin zayıflamasına",
+      "Konargöçer yaşam tarzının tamamen güçlenmesine",
+      "Kültürel ve toplumsal yapının değişmesine"
+    ],
+    "correct": 2,
+    "explanation": "Maniheizm dininin kabulüyle Uygurlar yerleşik hayata geçmişlerdir; bu nedenle konargöçer yaşam tarzı güçlenmemiş, aksine terk edilmiştir.",
+    "hint": "İpucu: Şehirler, saraylar ve tapınaklar inşa eden bir toplumun yaşam biçiminde meydana gelen değişimi göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T21-S10",
+    "prompt": "Hitit kralları, tanrılara hesap vermek amacıyla bir yıl boyunca meydana gelen olayları; kazandıkları zaferlerin yanı sıra aldıkları yenilgileri de hiçbir şeyi gizlemeden \"anal\" adı verilen yıllıklara kaydettirmişlerdir.\n\nBu durumun Hititlerde aşağıdakilerden hangisinin gelişmesine ortam hazırladığı söylenebilir?",
+    "choices": [
+      "Merkezî idarenin güçlenmesine",
+      "Objektif tarih yazıcılığına",
+      "Demokratik yönetim biçimine",
+      "Sınıfsız bir toplum düzenine"
+    ],
+    "correct": 1,
+    "explanation": "Hitit krallarının tanrılarına hesap verme inancıyla başarılarının yanında yenilgilerini de dürüstçe anallara kaydetmeleri, olayların çarpıtılmadan aktarılmasını sağlayarak tarihte ilk kez tarafsız (objektif) tarih yazıcılığının gelişmesine zemin hazırlamıştır.",
+    "hint": "İpucu: Olayların hem olumlu hem de olumsuz yönleriyle, gerçeğe uygun şekilde ve gizlenmeden kaydedilmesinin tarih bilimine olan etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T22-S01",
+    "prompt": "Olayın geçtiği döneme ait olan veya o dönemin görgü tanıkları tarafından kaleme alınan her türlü belge 'birinci elden kaynak' olarak adlandırılır.\n\nBuna göre, aşağıdakilerden hangisi birinci elden kaynağa örnek gösterilemez?",
+    "choices": [
+      "Hititler ile Mısırlılar arasındaki Kadeş Antlaşması metni",
+      "Göktürkler Dönemi'nden kalan Orhun Kitabeleri",
+      "Millî Mücadele Dönemi'nde yayımlanan bir gazete nüshası",
+      "Günümüz tarihçileri tarafından yazılan İlk Çağ Tarihi kitabı"
+    ],
+    "correct": 3,
+    "explanation": "Olayların meydana geldiği dönemden çok sonra, o dönemin kaynakları incelenerek hazırlanan eserler ikinci elden kaynaktır.",
+    "hint": "İpucu: Olayın bizzat yaşandığı dönemde değil, yüzyıllar sonra araştırmacılar tarafından hazırlanan eseri arayınız."
+  },
+  {
+    "id": "TARIH1-T22-S02",
+    "prompt": "Bir araştırmacı; dijital arşivlerden ulaştığı belgeleri, istatistikleri ve haritaları sınıflandırdıktan sonra bu veriler arasında neden-sonuç bağlantıları kurmuş ve elde ettiği bulguları tarihsel bir sonuca ulaştırmıştır.\n\nBuna göre, bu araştırmacı dijital tarih çalışmalarında izlenen süreçlerin hangi basamağındadır?",
+    "choices": [
+      "Verileri analiz etme ve yorumlama",
+      "Araştırma ve veri toplama",
+      "Verileri kataloglama ve etiketleme",
+      "Sonuçları sunma ve yayımlama"
+    ],
+    "correct": 0,
+    "explanation": "Toplanan ve sınıflandırılan verilerin incelenmesi, anlamlandırılması ve aralarındaki neden-sonuç bağlarının kurulması 'verileri analiz etme ve yorumlama' basamağını ifade eder.",
+    "hint": "İpucu: Bilgilerin sadece toplanması veya düzenlenmesi değil, anlamlandırılarak tarihsel çıkarımlar yapılması sürecine odaklanınız."
+  },
+  {
+    "id": "TARIH1-T22-S03",
+    "prompt": "Neolitik Çağ’da toprağın işlenmeye başlanması ve hayvanların evcilleştirilmesi insanlık tarihinde 'Tarım Devrimi' olarak adlandırılan büyük bir değişime yol açmıştır.\n\nAşağıdakilerden hangisi bu sürecin ortaya çıkardığı sonuçlardan biri değildir?",
+    "choices": [
+      "Avcı ve toplayıcı göçebe yaşamın tek yaşam tarzı olarak sürdürülmesi",
+      "Üretim fazlası ürünlerin takasıyla ticaretin ortaya çıkması",
+      "Su kaynaklarına yakın alanlarda kalıcı köylerin kurulması",
+      "Besin kaynaklarının artması sonucunda hızlı nüfus artışının yaşanması"
+    ],
+    "correct": 0,
+    "explanation": "Tarım Devrimi ile birlikte insanlar üretici konuma gelmiş ve yerleşik hayata geçmiştir; avcı ve toplayıcı göçebelik gerilemiştir.",
+    "hint": "İpucu: Tarımla birlikte insanların tek bir yerde kalarak evler inşa etmesini ve üretici hâle gelmesini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T22-S04",
+    "prompt": "Sümerlerde tapınak (ziggurat) depolarına teslim edilen tahıl ve diğer ürünlerin kayıt altına alınması ihtiyacı, kil tabletler üzerine semboller çizilmesine ve zamanla çivi yazısının geliştirilmesine ortam hazırlamıştır.\n\nBu bilgiye göre, yazının icat edilmesinde aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Ekonomik ve ticari kayıtların tutulması zorunluluğu",
+      "Komşu devletlerle siyasi ittifak kurma isteği",
+      "Dinî metinlerin tek bir kutsal kitapta toplanması",
+      "Toplumdaki sınıf ayrılıklarının tamamen kaldırılması"
+    ],
+    "correct": 0,
+    "explanation": "Tapınaklara getirilen artı ürünlerin depolanması, miktarının ve sahiplerinin kaydedilmesi gerekliliği yazının icadını doğrudan tetiklemiştir.",
+    "hint": "İpucu: Tapınak depolarına giren ürünlerin miktarını ve kime ait olduğunu belirleme ihtiyacını göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T22-S05",
+    "prompt": "Eski Mısır medeniyeti; kuzeyinde Akdeniz, doğu ve batısında ise geniş çöllerle çevrili bir coğrafyada varlığını sürdürmüştür.\n\nBu coğrafi yapının Eski Mısır medeniyetine sağladığı en önemli etki aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kolonicilik faaliyetlerinde dünya lideri olması",
+      "Dış istilalardan korunarak özgün bir kültür geliştirmesi",
+      "Mezopotamya medeniyetleriyle siyasi birlik kurması",
+      "Çok tanrılı inanç sistemini zamanla tamamen terk etmesi"
+    ],
+    "correct": 1,
+    "explanation": "Mısır'ın etrafının çöller ve denizlerle çevrili olması, dışarıdan gelebilecek istilaları zorlaştırmış ve Mısır'ın dış etkilerden uzak, özgün bir medeniyet geliştirmesini sağlamıştır.",
+    "hint": "İpucu: Çöl ve deniz gibi doğal engellerin yabancı orduların saldırılarını nasıl etkilediğini düşününüz."
+  },
+  {
+    "id": "TARIH1-T22-S06",
+    "prompt": "İlk Çağ uygarlıklarından Friglerin kanunlarında; bir öküzü öldüren veya saban kıran kimseye doğrudan ölüm cezası verilmesi hükme bağlanmıştır.\n\nFriglerin bu denli ağır cezalar öngörmesinin temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Temel geçim kaynağı olan tarımsal üretimi korumak",
+      "Din adamlarının yönetimdeki gücünü artırmak",
+      "Şehir devletleri arasındaki rekabete son vermek",
+      "Askerî fetih hareketlerine kaynak oluşturmak"
+    ],
+    "correct": 0,
+    "explanation": "Friglerin ekonomisi bütünüyle tarım ve hayvancılığa dayalı olduğu için hukuk kurallarını tarımsal üretimi ve araçları güvence altına alacak biçimde sert düzenlemişlerdir.",
+    "hint": "İpucu: Saban ve öküz gibi unsurların hangi ekonomik faaliyetin temel araçları olduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T22-S07",
+    "prompt": "Eski Türk devletlerinde toplumsal düzeni sağlayan yazısız hukuk kurallarına töre denilirdi. Töre kuralları kağan dâhil herkes için bağlayıcı olup adaletin herkese eşit şekilde uygulanması esastı.\n\nBuna göre, ilk Türk devletlerindeki hukuk anlayışıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Hukukun üstünlüğü ilkesi kabul edilmiştir.",
+      "Hükümdarın yetkileri hiçbir kuralla sınırlandırılmamıştır.",
+      "Soylulara kanun önünde özel ayrıcalıklar tanınmıştır.",
+      "Hukuk kuralları yalnızca askerî durumlarda uygulanmıştır."
+    ],
+    "correct": 0,
+    "explanation": "Kağanın dahi töre kurallarına uymak zorunda olması, kanunların ve adaletin her şeyin üstünde tutulduğunu, yani hukukun üstünlüğü ilkesinin varlığını gösterir.",
+    "hint": "İpucu: En üst yöneticinin bile kurallara uymakla yükümlü olması durumuna ne ad verildiğini düşününüz."
+  },
+  {
+    "id": "TARIH1-T22-S08",
+    "prompt": "375 yılında Hunların batıya doğru ilerlemesiyle başlayan, Avrupa'daki kavimlerin yer değiştirmesine ve 395 yılında Roma İmparatorluğu'nun ikiye ayrılmasına yol açan tarihî gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kavimler Göçü",
+      "Pön Savaşları",
+      "Kadeş Savaşı",
+      "Yüzyıl Savaşları"
+    ],
+    "correct": 0,
+    "explanation": "Hunların batıya hareketiyle tetiklenen Kavimler Göçü, Roma İmparatorluğu'nun 395'te Doğu ve Batı olarak ikiye ayrılmasına ve Avrupa'nın etnik yapısının değişmesine zemin hazırlamıştır.",
+    "hint": "İpucu: Barbar kavimlerin birbirini iterek Roma sınırlarına doğru kitlesel olarak hareket ettiği büyük göç olayını düşününüz."
+  },
+  {
+    "id": "TARIH1-T22-S09",
+    "prompt": "Tarihsel olay; geçmişte belirli bir yer ve zamanda meydana gelen, başlangıcı ve bitişi belli olan somut gelişmelerdir. Tarihsel olgu ise olayların sonucunda uzun bir zaman diliminde gerçekleşen genel ve soyut süreçleri ifade eder.\n\nBuna göre, aşağıdakilerden hangisi bir “tarihsel olay”a örnektir?",
+    "choices": [
+      "Malazgirt Meydan Muharebesi",
+      "Anadolu’nun Türkleşmesi",
+      "İslamiyet’in yayılması",
+      "Avrupa’da feodalizmin zayıflaması"
+    ],
+    "correct": 0,
+    "explanation": "Malazgirt Meydan Muharebesi, 1071 yılında gerçekleşen, yeri ve zamanı kesin olarak belli, başlangıcı ve bitişi bulunan somut bir tarihsel olaydır. Diğer şıklar ise uzun zamana yayılan süreçler (olgu) niteliğindedir.",
+    "hint": "İpucu: Yeri, kesin tarihi ve aktörleri belirli olan, kısa sürede başlayıp biten somut gelişmeyi arayınız."
+  },
+  {
+    "id": "TARIH1-T22-S10",
+    "prompt": "Eski Çağ uygarlıklarından Lidyalılar, ticarette takas usulüne son vererek madenî parayı icat etmiş ve böylece ekonomik yaşamın canlanmasında önemli bir rol oynamıştır.\n\nTarihsel süreçte basılan bu madenî paraları, madenin cinsini ve üzerindeki sembolleri inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kronoloji",
+      "Epigrafi",
+      "Paleografya",
+      "Nümizmatik"
+    ],
+    "correct": 3,
+    "explanation": "Nümizmatik (meskûkat), geçmişte yaşamış devletlerin bastığı paraları ve madalyonları inceleyen tarihe yardımcı bilim dalıdır.",
+    "hint": "İpucu: Eski paraları ve sikkeleri inceleyen meskûkat bilimini düşününüz."
+  },
+  {
+    "id": "TARIH1-T23-S01",
+    "prompt": "Tarih araştırmalarında anıtlar, kitabeler ve mezar taşları üzerindeki yazıları inceleyerek çözümlenmesini sağlayan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Heraldik",
+      "Antropoloji",
+      "Etnografya"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi, anıtlar ve taş yazıtlar (kitabeler) üzerindeki yazıları inceleyen tarihe yardımcı bilim dalıdır.",
+    "hint": "İpucu: Kitabeleri ve anıtlar üzerindeki yazıları inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "TARIH1-T23-S02",
+    "prompt": "Türklerin tarih boyunca kullandığı ilk takvim olan On İki Hayvanlı Türk Takvimi ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+    "choices": [
+      "Ay yılı esasına göre düzenlenmiştir.",
+      "Güneş yılı esasına göre hazırlanmıştır.",
+      "Ayların her biri bir hayvan adıyla anılmıştır.",
+      "Hz. Muhammed'in Mekke'den Medine'ye hicretini başlangıç almıştır."
+    ],
+    "correct": 1,
+    "explanation": "On İki Hayvanlı Türk Takvimi Güneş yılı esasına göre düzenlenmiş olup her bir yıla bir hayvan adı verilmiştir.",
+    "hint": "İpucu: Bu takvimin esas aldığı gök cismini ve zaman birimini göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T23-S03",
+    "prompt": "Şanlıurfa yakınlarındaki Göbeklitepe'de yapılan kazılarda ulaşılan buluntular, avcı-toplayıcı insanların yerleşik hayata geçmeden önce de anıtsal dinî yapılar inşa ettiklerini ortaya koymuştur. Bu keşif, dinî mimarinin yerleşik hayattan sonra başladığına yönelik önceki tezleri geçersiz kılmıştır.\n\nBu durum, tarih bilimiyle ilgili aşağıdaki özelliklerden hangisinin bir kanıtıdır?",
+    "choices": [
+      "Tarihî olayların tekrarlanabilir olduğunun",
+      "Tarih araştırmalarında deney yönteminin kullanıldığının",
+      "Elde edilen yeni bulgularla mevcut bilgilerin değişebildiğinin",
+      "Tarihçilerin olayları kendi devrinin şartlarına göre açıkladığının"
+    ],
+    "correct": 2,
+    "explanation": "Tarih bilimi dinamiktir; yapılan yeni kazılar ve bulunan yeni belgeler mevcut bilgilerin değişmesine veya güncellenmesine neden olabilir.",
+    "hint": "İpucu: Yapılan yeni bir keşfin geçmişte kabul gören düşünceleri nasıl etkilediğine odaklanınız."
+  },
+  {
+    "id": "TARIH1-T23-S04",
+    "prompt": "Bir tarihçi, araştırması sırasında ulaştığı belgeleri incelerken bilgilerin güvenilirliğini, kaynakların doğruluğunu ve eserin yazarının taraflı davranıp davranmadığını sorgulamıştır.\n\nBuna göre araştırmacı, tarih metodolojisinin hangi basamağını uygulamaktadır?",
+    "choices": [
+      "Tarama (Kaynak arama)",
+      "Tasnif (Sınıflandırma)",
+      "Tahlil (Çözümleme)",
+      "Tenkit (Eleştiri)"
+    ],
+    "correct": 3,
+    "explanation": "Tarih araştırmalarında ulaşılan kaynakların orijinalliğinin, yazarlarının güvenilirliğinin ve bilgilerin doğruluğunun denetlenmesi aşamasına tenkit (eleştiri) adı verilir.",
+    "hint": "İpucu: Bilgilerin ve belgelerin güvenilirlik açısından sorgulandığı basamağı düşününüz."
+  },
+  {
+    "id": "TARIH1-T23-S05",
+    "prompt": "Doğu Akdeniz kıyılarında kurulan ve deniz ticaretinde ileri giden Fenikeliler, ticari ilişkilerini kolaylaştırmak amacıyla sesleri simgeleyen 22 harften oluşan alfabeyi geliştirmişlerdir. Bu alfabe daha sonra Yunan ve Latin alfabelerine zemin hazırlamıştır.\n\nBuna göre, Fenikelilerin uygarlık tarihine yaptığı en önemli katkı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İlk yazılı kanunları hazırlamaları",
+      "Günümüz yazı sisteminin gelişimine öncülük etmeleri",
+      "Tek tanrılı din inancını benimsemeleri",
+      "İlk madenî parayı icat etmeleri"
+    ],
+    "correct": 1,
+    "explanation": "Fenikelilerin 22 harfli ilk ses alfabesini oluşturması, günümüz Latin alfabesinin temelini teşkil ederek dünya yazı sisteminin gelişimine büyük katkı sağlamıştır.",
+    "hint": "İpucu: 22 harflik sistemin günümüz alfabelerine etkisini değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T23-S06",
+    "prompt": "Doğu Anadolu'da Van (Tuşpa) merkezli bir krallık kuran Urartular, engebeli coğrafyalarında tarımsal faaliyetleri geliştirmek amacıyla Şamran adı verilen sulama kanalları ve yapay göletler inşa etmişlerdir.\n\nBuna göre, Urartular ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Deniz ticaretinde önemli bir konuma geldiklerine",
+      "Üretimi artırmak için su mimarisine önem verdiklerine",
+      "İlk tek tanrılı din anlayışını benimsediklerine",
+      "Bütün Mezopotamya'ya egemen olduklarına"
+    ],
+    "correct": 1,
+    "explanation": "Urartuların sulama kanalları ve göletler inşa etmesi, tarımsal üretimi geliştirmek için su mimarisine yatırım yaptıklarını gösterir.",
+    "hint": "İpucu: Sulama kanalları yapmanın ekonomik ve üretimle ilgili amacını düşününüz."
+  },
+  {
+    "id": "TARIH1-T23-S07",
+    "prompt": "Babil Hükümdarı Hammurabi tarafından hazırlanan kanunlarda \"göze göz, dişe diş\" anlayışı geçerli kılınmış; bir insana zarar verenin aynı şekilde cezalandırılması hükme bağlanmıştır.\n\nBu bilgiye göre, Hammurabi Kanunları'nın aşağıdaki ceza hukuku ilkelerinden hangisine dayandığı söylenebilir?",
+    "choices": [
+      "Tazminat",
+      "Kısas",
+      "Uzlaşma",
+      "Kan parası"
+    ],
+    "correct": 1,
+    "explanation": "Bir suçluya, işlediği suçun niteliğine denk bir cezanın uygulanmasına hukukta kısas esası denir.",
+    "hint": "İpucu: 'Göze göz, dişe diş' ceza yöntemini ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "TARIH1-T23-S08",
+    "prompt": "İlk Çağ'da geniş topraklara yayılan Pers İmparatorluğu, ülkeyi \"satraplık\" adı verilen eyaletlere ayırmış ve başkentten bu eyaletlere valiler atamıştır. Ayrıca eyaletler arasındaki iletişimi ve haberleşmeyi sağlamak için ilk düzenli posta teşkilatını kurmuşlardır.\n\nPerslerin bu uygulamalarla ulaşmak istediği temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Toplumsal sınıflar arasındaki ayrımı ortadan kaldırmak",
+      "Merkezî otoriteyi ve devlet denetimini güçlendirmek",
+      "Tarımsal üretimi tamamen devlet denetimine almak",
+      "Farklı etnik unsurların kendi devletlerini kurmasını sağlamak"
+    ],
+    "correct": 1,
+    "explanation": "Geniş coğrafyalarda eyalet sistemi (satraplık) ve haberleşmeyi sağlayan posta örgütü kurmak doğrudan merkezî otoriteyi güçlendirmeyi hedefler.",
+    "hint": "İpucu: Geniş bir imparatorlukta başkentten uzak bölgeleri denetim altında tutma amacını göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T23-S09",
+    "prompt": "Eski Türk toplumlarında kadın ve erkek ayrımı yapılmaksızın eli silah tutan herkes savaş anında orduya katılırdı. Barış zamanında günlük işlerine devam eden halk, tehlike anında doğrudan askerî birlik durumuna gelirdi. Bu nedenle Türklerde askerlik özel bir meslek olarak görülmemiş ve orduda paralı askerlere yer verilmemiştir.\n\nBu durum, ilk Türk devletlerinde aşağıdaki anlayışlardan hangisinin uygulandığını gösterir?",
+    "choices": [
+      "Ordu-millet anlayışı",
+      "Kut inancı",
+      "Sosyal sınıf ayrımı",
+      "İkili teşkilatlanma"
+    ],
+    "correct": 0,
+    "explanation": "Halkın tamamının asker sayıldığı ve toplum ile ordunun bütünleştiği bu sisteme ordu-millet anlayışı denir.",
+    "hint": "İpucu: Toplumun tüm bireylerinin gerektiğinde doğrudan asker sayılmasını ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "TARIH1-T23-S10",
+    "prompt": "İlk Türk devletlerinde yönetme yetkisinin Gök Tengri tarafından kağana verildiğine inanılmış ve bu yetkiye \"kut\" adı verilmiştir. Kut yetkisinin kan bağı yoluyla hanedanın tüm erkek üyelerine geçtiği kabul edilmiştir.\n\nBu inancın Türk devletlerinde aşağıdakilerden hangisine neden olduğu söylenebilir?",
+    "choices": [
+      "Din adamlarının siyasi ayrıcalıklar kazanmasına",
+      "Taht kavgalarının yaşanmasına ve devletlerin bölünmesine",
+      "Halk arasında kölelik sisteminin yaygınlaşmasına",
+      "Devletlerin yalnızca tek bir kişi tarafından ömür boyu yönetilmesine"
+    ],
+    "correct": 1,
+    "explanation": "Kut yetkisinin hanedanın tüm erkek mensuplarında bulunması, her birinin tahta geçme hakkı olduğunu düşünmesine ve dolayısıyla sık sık taht kavgaları yaşanıp devletin bölünmesine yol açmıştır.",
+    "hint": "İpucu: Hanedandaki bütün erkeklerin hükümdar olma hakkına sahip olmasının ortaya çıkaracağı siyasi mücadeleyi düşününüz."
+  },
+  {
+    "id": "TARIH1-T24-S01",
+    "prompt": "Bir araştırmacı, Osmanlı Devleti'nin kuruluş dönemini araştırırken o döneme ait çağdaş bir kronik veya ferman yerine, Cumhuriyet Dönemi'nde yaşayan bir tarihçinin arşiv belgelerini inceleyerek yazdığı araştırma kitabından yararlanmıştır.\n\nBu araştırmacının faydalandığı eser, kaynak türleri bakımından aşağıdakilerden hangisine örnektir?",
+    "choices": [
+      "Birinci elden kaynak",
+      "İkinci elden kaynak",
+      "Sözlü kaynak",
+      "Arkeolojik buluntu"
+    ],
+    "correct": 1,
+    "explanation": "Olayın geçtiği döneme ait olmayan, o dönemin kaynaklarından yararlanılarak daha sonraki dönemlerde kaleme alınan eserler 'ikinci elden kaynak' olarak adlandırılır.",
+    "hint": "İpucu: Olayın meydana geldiği döneme ait doğrudan belgelerden yararlanılarak sonradan yazılan eserlerin hangi grupta yer aldığını düşünün."
+  },
+  {
+    "id": "TARIH1-T24-S02",
+    "prompt": "Tarihsel olaylar kısa sürede olup biten somut gelişmeler iken, tarihsel olgular bu olayların sonucunda uzun bir zaman diliminde meydana gelen genel ve soyut değişimlerdir.\n\nBuna göre, aşağıdakilerden hangisi bir \"tarihsel olgu\" örneğidir?",
+    "choices": [
+      "Kadeş Antlaşması'nın imzalanması",
+      "Malazgirt Savaşı'nın kazanılması",
+      "Feodalitenin Batı Avrupa'da çözülmesi",
+      "İstanbul'un fethedilmesi"
+    ],
+    "correct": 2,
+    "explanation": "Feodalitenin çözülmesi belirli bir günde başlayıp bitmeyen, yüzyıllara yayılan genel ve süreçsel bir değişim olduğu için olgu niteliği taşır. Diğer şıklar ise yeri ve zamanı kesin olan olaylardır.",
+    "hint": "İpucu: Tek bir günde ya da kısa sürede gerçekleşmeyip uzun zamana yayılan genel toplumsal süreçleri arayın."
+  },
+  {
+    "id": "TARIH1-T24-S03",
+    "prompt": "Dijital tarih çalışmaları yürüten bir araştırmacının, kütüphane ve arşivlerden elde ettiği dijital belgeleri inceleyip içerik çözümlemesi yaparak geçmiş olayların nedenlerini ve sonuçlarını ortaya koyması aşağıdaki basamaklardan hangisiyle açıklanır?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri düzenleme ve kataloglama",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 2,
+    "explanation": "Toplanan ve kataloglanan verilerin anlamlandırılması, olayların neden-sonuç bağlamında çözümlenmesi süreci verileri analiz etme ve yorumlama basamağını ifade eder.",
+    "hint": "İpucu: Toplanan verilerin içeriğinin incelenmesi ve tarihsel sonuçlar çıkarılması sürecine odaklanın."
+  },
+  {
+    "id": "TARIH1-T24-S04",
+    "prompt": "Hititlerde devlet yönetiminde kralın yanında \"Pankuş\" adı verilen bir meclis bulunurdu. Bu meclis, kralın ve kraliçenin yetkilerini denetleyebilir, hatta gerektiğinde kral ailesinden suç işleyenleri yargılayabilirdi.\n\nBu durum Hititlerle ilgili aşağıdakilerden hangisinin bir göstergesidir?",
+    "choices": [
+      "Kralların yetkilerinin sınırlandırılabildiğinin",
+      "Demokratik cumhuriyet yönetimine geçildiğinin",
+      "Din ile devlet işlerinin birbirinden tamamen ayrıldığının",
+      "Ordunun sadece meclis üyelerinden oluştuğunun"
+    ],
+    "correct": 0,
+    "explanation": "Pankuş meclisinin kralı yargılama ve denetleme yetkisine sahip olması, hükümdarın mutlak otoritesinin sınırlandırılabildiğini kanıtlar.",
+    "hint": "İpucu: Bir meclisin hükümdarı denetleyebilmesinin kralın mutlak gücü üzerindeki etkisini düşünün."
+  },
+  {
+    "id": "TARIH1-T24-S05",
+    "prompt": "Eski Mısır'da Nil Nehri'nin düzenli aralıklarla taşması, tarlaların sınırlarının bozulmasına ve ürünlerin zarar görmesine yol açmıştır. Mısırlılar tarlaların sınırlarını yeniden belirlemek ve taşma zamanlarını önceden hesaplamak amacıyla çalışmalar yapmışlardır.\n\nBu durumun Eski Mısır'da aşağıdaki bilim dallarından hangilerinin gelişmesinde doğrudan etkili olduğu söylenebilir?",
+    "choices": [
+      "Felsefe ve sosyoloji",
+      "Geometri ve astronomi",
+      "Filoloji ve nümismatik",
+      "Arkeoloji ve epigrafi"
+    ],
+    "correct": 1,
+    "explanation": "Tarla sınırlarının ölçülmesi geometrinin, Nil'in taşma zamanlarının takvimsel olarak hesaplanması ise gök cisimlerinin hareketlerini inceleyen astronominin gelişmesini sağlamıştır.",
+    "hint": "İpucu: Arazi ölçümleri ile gökyüzü ve mevsim döngülerini takip etmeye yarayan bilim alanlarını düşünün."
+  },
+  {
+    "id": "TARIH1-T24-S06",
+    "prompt": "Sümerler tarafından inşa edilen çok katlı tapınaklar olan zigguratların alt katları tahıl ambarı, orta katları tapınak ve okul, en üst katı ise gökyüzünün gözlemlendiği rasathane (gözlemevi) olarak kullanılmıştır.\n\nBuna göre, Sümerlerde zigguratların aşağıdaki alanlardan hangisinde bir gelişmeye katkı sağladığı söylenemez?",
+    "choices": [
+      "Astronomi",
+      "Din",
+      "Eğitim",
+      "Deniz ticareti"
+    ],
+    "correct": 3,
+    "explanation": "Zigguratlarda tapınak (din), okul (eğitim) ve gözlemevi (astronomi) yer alırken bu yapıların deniz ticaretiyle doğrudan bir ilgisi bulunmamaktadır.",
+    "hint": "İpucu: Metinde geçen 'okul', 'tapınak' ve 'rasathane' faaliyetlerinin hangi alanlarla ilişkili olduğunu eşleştirin."
+  },
+  {
+    "id": "TARIH1-T24-S07",
+    "prompt": "Orta Asya'nın sert karasal iklimi ve geniş bozkırları, Türklerin temel geçim kaynağı olarak hayvancılığı benimsemelerine ve buna bağlı olarak konargöçer bir hayat tarzı sürdürmelerine neden olmuştur.\n\nBu yaşam tarzının Türk topluluklarında aşağıdakilerden hangisine yol açtığı savunulamaz?",
+    "choices": [
+      "Kalıcı mimari eserlerin az olmasına",
+      "Savaşçı ve disiplinli bir yapının gelişmesine",
+      "Toprağa dayalı kölelik ve soyluluk sınıflarının oluşmasına",
+      "Taşınabilir eşya sanatının yaygınlaşmasına"
+    ],
+    "correct": 2,
+    "explanation": "Konargöçer yaşamda toprak mülkiyeti şahıslara ait olmayıp otlaklar ortak kullanıldığı için Orta Asya Türk toplumlarında Avrupa'daki gibi toprağa dayalı soyluluk ve kölelik sınıfları gelişmemiştir.",
+    "hint": "İpucu: Toprağın özel mülkiyete konu olmadığı ve sürekli yer değiştiren bir toplumda hangi sınıfsal ayrımların kurulamayacağını düşünün."
+  },
+  {
+    "id": "TARIH1-T24-S08",
+    "prompt": "İlk Türk devletlerinde devlet işlerinin görüşülüp karara bağlandığı kurultaya (toy); kağan, hatun, hanedan üyeleri, boy beyleri ve devletin ileri gelen yöneticileri katılırdı. Kağanın olmadığı durumlarda meclise bazen aygucı (başvezir) başkanlık ederdi.\n\nBuna göre kurultay ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Kadınların da devlet yönetiminde söz sahibi olduğuna",
+      "Yönetimde danışma ve ortak karar alma anlayışının bulunduğuna",
+      "Farklı kesimlerin yönetimde temsil edildiğine",
+      "Yalnızca dinî konuları görüşmek amacıyla toplandığına"
+    ],
+    "correct": 3,
+    "explanation": "Kurultay yalnızca dinî değil; askerî, siyasi, ekonomik ve hukuki olmak üzere devletin tüm temel meselelerinin karara bağlandığı genel bir yönetim meclisidir.",
+    "hint": "İpucu: 'Devlet işlerinin görüşülüp karara bağlandığı' ifadesinin meclisin faaliyet alanına dair ne anlattığına dikkat edin."
+  },
+  {
+    "id": "TARIH1-T24-S09",
+    "prompt": "Roma Cumhuriyeti Dönemi'nde patriciler (soylular) ile plepler (halk) arasında uzun yıllar süren çatışmalar yaşanmıştır. Bu çatışmaların sona erdirilmesi ve keyfî uygulamaların önüne geçilmesi amacıyla pleplerin haklarını güvenceye alan yazılı kanunlar hazırlanmıştır.\n\nRoma'da toplumsal eşitliği sağlamak ve iç karışıklıkları önlemek amacıyla hazırlanan bu kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "On İki Levha Kanunları",
+      "Urkagina Kanunları",
+      "Justinianus Kanunları"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patrici-plep mücadelesi sonucunda hazırlanan ve modern Avrupa hukukunun temeli sayılan yazılı kanunlar On İki Levha Kanunları'dır.",
+    "hint": "İpucu: Roma Cumhuriyeti'nde bronz levhalar üzerine kazınarak halka duyurulan ünlü hukuk metnini hatırlayın."
+  },
+  {
+    "id": "TARIH1-T24-S10",
+    "prompt": "Hitit kralları, her yıl başlarından geçen siyasi ve askerî olayları, kazandıkları zaferlerin yanı sıra aldıkları yenilgileri de gizlemeden tanrılarına hesap vermek amacıyla “anal” adı verilen yıllıklara kaydetmişlerdir.\n\nBu uygulamanın Hititlerde aşağıdakilerden hangisinin gelişmesine doğrudan katkı sağladığı söylenebilir?",
+    "choices": [
+      "Tarafsız (objektif) tarih yazıcılığının",
+      "Merkeziyetçi imparatorluk düzeninin",
+      "Çok tanrılı dinî inanış sisteminin",
+      "Deniz aşırı ticaret kolonilerinin"
+    ],
+    "correct": 0,
+    "explanation": "Hitit krallarının tanrılarına hesap vermek amacıyla sadece zaferlerini değil, yenilgilerini de olduğu gibi anallara yazdırmaları, olayların gerçeğe uygun aktarılmasını sağlamış ve tarafsız (objektif) tarih yazıcılığının ilk örneklerinin ortaya çıkmasına katkı sunmuştur.",
+    "hint": "İpucu: Kralların yenilgilerini dahi gizlemeden, olayları olduğu gibi kaydetmelerinin tarih anlatımının güvenilirliği üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T25-S01",
+    "prompt": "Tarih öncesi dönemlerin aydınlatılmasında henüz yazı kullanılmadığı için araştırmacılar daha çok arkeolojik buluntulardan ve maddi kalıntılardan yararlanırlar.\n\nBuna göre, aşağıdakilerden hangisi tarih öncesi dönemlerin incelenmesinde başvurulan kaynaklar arasında yer almaz?",
+    "choices": [
+      "Mağara resimleri",
+      "Kil tabletler",
+      "Taş baltalar",
+      "Çanak ve çömlekler"
+    ],
+    "correct": 1,
+    "explanation": "Kil tabletler yazılı belgelerdir; yazının icadıyla birlikte tarihî çağlar başladığından, tabletler tarih öncesi devirlere değil tarihî dönemlere ait kaynaklardır.",
+    "hint": "İpucu: Tarih öncesi çağlar ile tarihî çağları ayıran en temel unsurun 'yazı' olduğunu hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T25-S02",
+    "prompt": "Tarihsel olay; belirli bir yer ve zamanda meydana gelen, başlangıcı ve bitişi belli olan somut gelişmelerdir. Tarihsel olgu ise bu olayların bir sonucu olarak uzun bir zaman diliminde ortaya çıkan genel ve soyut değişimlerdir.\n\nBuna göre, aşağıdakilerden hangisi \"tarihsel olgu\"ya örnektir?",
+    "choices": [
+      "Anadolu'nun İslamlaşması",
+      "Malazgirt Savaşı",
+      "Kadeş Antlaşması",
+      "Lozan Barış Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "Malazgirt Savaşı veya antlaşmalar kısa sürede gerçekleşen somut birer tarihsel olay iken, Anadolu'nun İslamlaşması yüzyıllar süren genel bir süreç olduğundan tarihsel olgudur.",
+    "hint": "İpucu: Belli bir günde veya yılda başlayıp bitmeyen, yüzyıllara yayılan geniş süreci arayınız."
+  },
+  {
+    "id": "TARIH1-T25-S03",
+    "prompt": "Dijital tarih araştırmalarında; toplanan ve kataloglanan verilerin bilgisayar yazılımları, veri tabanları ve istatistik yöntemleri yardımıyla incelenmesi, metinler arası bağlantıların kurulması ve araştırma sorularına yanıt aranması hedeflenir.\n\nBu bilgide, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağından bahsedilmektedir?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri düzenleme ve kataloglama",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 2,
+    "explanation": "Elde edilen verilerin yazılımlar aracılığıyla irdelenmesi, anlamlandırılması ve ilişkilerin çözümlenmesi 'verileri analiz etme ve yorumlama' aşamasıdır.",
+    "hint": "İpucu: Toplanan verilerin çözümlenmesi, anlamlandırılması ve değerlendirilmesi sürecini ifade eden terime odaklanınız."
+  },
+  {
+    "id": "TARIH1-T25-S04",
+    "prompt": "İlk Çağ'da Batı Anadolu'da hâkimiyet kuran Lidyalılar, Doğu-Batı ticaretini canlandıran Kral Yolu üzerinde ticaret yapmışlardır. Ticarette takas usulünün getirdiği zorlukları aşmak amacıyla da tarihte ilk kez madenî parayı icat etmişlerdir.\n\nBuna göre, madenî paranın icadının aşağıdakilerden hangisine doğrudan katkı sağladığı söylenebilir?",
+    "choices": [
+      "Çok tanrılı inanç sisteminin terk edilmesine",
+      "Göçebe yaşam tarzının yaygınlaşmasına",
+      "Ticari ilişkilerin kolaylaşmasına ve hızlanmasına",
+      "Şehir devletlerinin yerini imparatorlukların almasına"
+    ],
+    "correct": 2,
+    "explanation": "Paranın icadı, takas (değiş tokuş) sisteminin güçlüklerini ortadan kaldırarak alışverişi, ticari faaliyetleri ve ekonomik ilişkileri son derece kolaylaştırmıştır.",
+    "hint": "İpucu: Takas usulünün yerine ortak bir değişim aracı kullanılmasının ekonomik faaliyete getirdiği kolaylığı düşününüz."
+  },
+  {
+    "id": "TARIH1-T25-S05",
+    "prompt": "Eski Mısır'da ölümden sonra yaşamın devam edeceğine inanıldığı için ölen kişilerin bedenleri mumyalanarak korunmuştur. Mumyalama işlemleri esnasında iç organlar ve beyin özel yöntemlerle çıkarılmış, bedenin çürümemesi için çeşitli bitkisel ve kimyasal maddeler kullanılmıştır.\n\nBu durumun Eski Mısır'da aşağıdaki alanlardan hangisinin gelişmesine doğrudan katkı sağladığı söylenebilir?",
+    "choices": [
+      "Tıp ve eczacılık",
+      "Astronomi",
+      "Hukuk",
+      "Coğrafya"
+    ],
+    "correct": 0,
+    "explanation": "Mumyalama faaliyetleri insan anatomisinin yakından tanınmasını sağlamış; bu durum insan vücudu ve kimyasal maddelerle ilgili tıp ve eczacılık bilimlerinin gelişmesine zemin hazırlamıştır.",
+    "hint": "İpucu: İnsan bedeninin incelenmesi, cerrahi işlemler ve ilaç yapımıyla ilgili bilim dallarını değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T25-S06",
+    "prompt": "Sakarya Nehri havzasında kurulan Friglerin hazırladıkları kanunlara göre; öküz öldüren veya saban kıran kişilere ölüm cezası verilirdi.\n\nFriglerde görülen bu sert cezai yaptırımların temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Komşu uygarlıklarla olan ticareti sınırlandırmak",
+      "Askerî sınıfın yönetimdeki egemenliğini korumak",
+      "Göçebe yaşam tarzını zorunlu kılmak",
+      "Tarımsal üretimin sürdürülebilirliğini güvenceye almak"
+    ],
+    "correct": 3,
+    "explanation": "Öküz ve saban tarımın temel araçlarıdır. Frigler bu araçlara zarar verenleri en ağır şekilde cezalandırarak en önemli geçim kaynakları olan tarımı korumayı amaçlamışlardır.",
+    "hint": "İpucu: Öküz ve sabanın hangi ekonomik faaliyetin temel unsurları olduğunu düşününüz."
+  },
+  {
+    "id": "TARIH1-T25-S07",
+    "prompt": "Roma İmparatorluğu'nda başlangıçta baskı gören ve gizlice yayılan Hristiyanlık, 313 yılında yayımlanan Milano Fermanı ile serbest bırakılmış; IV. yüzyılın sonlarında ise imparatorluğun resmî dini hâline getirilmiştir.\n\nBuna göre, Milano Fermanı'nın yayımlanması Roma Devleti'nde öncelikle aşağıdakilerden hangisini sağlamıştır?",
+    "choices": [
+      "İnanç ve ibadet serbestliğinin tanınmasını",
+      "Şehir devletleri sistemine geri dönülmesini",
+      "Sınıfsal ayrımların tamamen ortadan kalkmasını",
+      "Cumhuriyet rejiminin yeniden kurulmasını"
+    ],
+    "correct": 0,
+    "explanation": "Milano Fermanı ile Roma İmparatorluğu sınırları içerisinde Hristiyanlık üzerindeki baskılar kaldırılmış, Hristiyanlara inanç ve ibadet serbestliği tanınmıştır.",
+    "hint": "İpucu: Bir dinin üzerindeki yasakların kaldırılıp serbest ilan edilmesinin halka tanıdığı temel hakkı düşününüz."
+  },
+  {
+    "id": "TARIH1-T25-S08",
+    "prompt": "Asya Hun Devleti Hükümdarı Mete Han; ordusunu disipline etmek ve sevk idaresini kolaylaştırmak amacıyla askerleri onluk, yüzlük, binlik ve on binlik birliklere ayırmıştır. \"Onlu teşkilat\" adı verilen bu sistem, dünya askerî tarihine büyük bir katkı sağlamıştır.\n\nBuna göre, Mete Han'ın oluşturduğu bu sistemin temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ticaret yollarının güvenliğini yabancı tüccarlara bırakmak",
+      "Komşu devletlerle barış antlaşmaları imzalamak",
+      "Türk boyları arasındaki sınır çatışmalarını engellemek",
+      "Ordunun emir-komuta zincirini ve savaş gücünü artırmak"
+    ],
+    "correct": 3,
+    "explanation": "Onlu sistem, kalabalık orduların tek bir merkezden kolayca yönetilmesini, hızlı hareket etmesini ve emir-komuta zincirinin sağlıklı işlemesini sağlamıştır.",
+    "hint": "İpucu: Askerlerin belirli sayıda kademelere ayrılmasının ordunun yönetimine ve manevrasına sağladığı faydayı göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T25-S09",
+    "prompt": "İlk Türk devletlerinde genellikle bozkır kültürüne bağlı konargöçer yaşam tarzı sürdürülürken, Uygurlar benimsedikleri Maniheizm inancının da etkisiyle tarımsal faaliyetlere ağırlık vermiş, saraylar, tapınaklar ve kalıcı şehirler kurmuşlardır.\n\nBu bilgiye göre, Uygurlarla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "İlk kez denizcilik faaliyetlerine başladıkları",
+      "Yerleşik yaşama geçen ilk Türk devleti oldukları",
+      "Tüm komşu ülkeleri hâkimiyetleri altına aldıkları",
+      "Yazıyı kullanan ilk toplum oldukları"
+    ],
+    "correct": 1,
+    "explanation": "Kalıcı tapınaklar, evler, saraylar ve şehirler inşa etmeleri, Uygurların Türk tarihinde yerleşik hayata geçen ilk devlet olduğunu gösterir.",
+    "hint": "İpucu: Kalıcı yapılar inşa edip tarımla uğraşmanın hangi yaşam tarzının göstergesi olduğunu hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T25-S10",
+    "prompt": "Hititlerde devlet yönetiminde kralın yanında soylulardan oluşan bir meclis bulunmaktaydı. Devletin önemli meselelerinin görüşülüp karara bağlandığı bu meclis, gerektiğinde kral ve kraliçeyi dahi yargılama yetkisine sahipti.\n\nHititlerdeki bu danışma ve yönetim meclisine verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pankuş",
+      "Senato",
+      "Kurultay",
+      "Agora"
+    ],
+    "correct": 0,
+    "explanation": "Hitit Devleti'nde soylulardan oluşan ve kralın yetkilerini sınırlandırabilen meclise 'Pankuş' adı verilirdi.",
+    "hint": "İpucu: Eski Çağ Anadolu uygarlıklarından Hititlere özgü olan ve soyluların katıldığı yönetim organını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T26-S01",
+    "prompt": "Geçmişte yaşamış insan topluluklarının anıtlar, mezar taşları ve binalar üzerine sert zeminlere yazdıkları kitabeleri inceleyen, bu kitabelerin okunup çözümlenmesini sağlayarak tarih bilimine katkıda bulunan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Heraldik",
+      "Antropoloji",
+      "Nümizmatik"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi (kitabeler bilimi), taş, mermer veya maden gibi sert zeminler üzerine yazılmış anıt ve yazıtları inceleyen bilim dalıdır.",
+    "hint": "İpucu: Orhun Yazıtları gibi tarihî dikilitaş ve kitabeleri doğrudan inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T26-S02",
+    "prompt": "Tarihsel olay; belirli bir zamanda ve mekânda gerçekleşen, başlangıç ve bitiş tarihi belli olan somut gelişmelerdir. Tarihsel olgu ise olayların bir araya gelmesiyle ortaya çıkan, uzun bir sürece yayılan soyut ve genel değişimlerdir.\n\nBuna göre, aşağıdakilerden hangisi tarihsel bir olaya örnektir?",
+    "choices": [
+      "Anadolu'nun Türkleşmesi",
+      "Malazgirt Meydan Muharebesi",
+      "Avrupa'da feodalizmin yayılması",
+      "Sanayi Devrimi süreci"
+    ],
+    "correct": 1,
+    "explanation": "Malazgirt Meydan Muharebesi 1071 yılında gerçekleşmiş, yeri ve zamanı belli somut bir olaydır. Diğer şıklar uzun zamana yayılan süreçleri belirten birer olgudur.",
+    "hint": "İpucu: Belirli bir günde ya da kısa bir zaman aralığında başlayıp biten somut bir gelişmeyi aramalısınız."
+  },
+  {
+    "id": "TARIH1-T26-S03",
+    "prompt": "Bir tarihçi, yürüttüğü dijital araştırma projesinde elde ettiği analiz sonuçlarını, grafik ve veri tablolarını akademik bir makale, etkileşimli bir web sitesi ve çevrim içi açık erişimli bir veri tabanı yoluyla kamuoyunun ve araştırmacıların erişimine açmıştır.\n\nBuna göre araştırmacı, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağındadır?",
+    "choices": [
+      "Verileri kataloglama",
+      "Araştırma ve veri toplama",
+      "Sonuçları paylaşma ve sunma",
+      "Verileri temizleme ve sınıflandırma"
+    ],
+    "correct": 2,
+    "explanation": "Ulaşılan sonuçların web sitesi, makale veya çevrim içi sunumlarla araştırmacıların ve halkın bilgisine sunulması, dijital tarih çalışmalarındaki 'sonuçları paylaşma ve sunma' aşamasını oluşturur.",
+    "hint": "İpucu: Elde edilen bulguların hedef kitleye ve diğer araştırmacılara aktarılması sürecini göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T26-S04",
+    "prompt": "Lübnan Dağları ile Akdeniz kıyısı arasındaki dar şeritte yaşayan, tarıma elverişli toprakların azlığı nedeniyle deniz ticaretine yönelen ve Akdeniz'in farklı noktalarında ticaret kolonileri kurarak günümüz alfabe sisteminin temelini atan İlk Çağ uygarlığı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fenikeliler",
+      "Sümerler",
+      "Urartular",
+      "Babilliler"
+    ],
+    "correct": 0,
+    "explanation": "Fenikeliler Doğu Akdeniz kıyılarında deniz ticareti yapmış ve geliştirdikleri 22 harfli harf yazısıyla (Fenike alfabesi) modern alfabenin temelini atmışlardır.",
+    "hint": "İpucu: Akdeniz havzasında deniz kolonizasyonu yapan ve harf alfabesini geliştiren uygarlığı düşününüz."
+  },
+  {
+    "id": "TARIH1-T26-S05",
+    "prompt": "Doğu Anadolu'da Van (Tuşpa) merkezli olarak kurulan Urartular; dağlık ve engebeli bir coğrafyada yaşamalarına rağmen kayaları oyup anıtsal kaleler inşa etmiş, maden işlemeciliğinde ileri gitmiş ve tarımı geliştirmek için günümüzde bile varlığını koruyan \"Şamran Kanalı\" gibi sulama kanalları açmışlardır.\n\nBuna göre Urartular ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Taş işçiliği ve mimaride geliştikleri",
+      "Tarımsal üretimi artırmaya çalıştıkları",
+      "Geniş deniz aşırı koloniler kurdukları",
+      "Coğrafi şartların zorluklarını aşmaya gayret ettikleri"
+    ],
+    "correct": 2,
+    "explanation": "Urartular karasal ve dağlık bir bölge olan Doğu Anadolu'da kurulmuştur; deniz aşırı ticaret kolonileri kurmamışlardır.",
+    "hint": "İpucu: Urartuların kurulduğu coğrafyanın denizle bir kıyısı olup olmadığını değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T26-S06",
+    "prompt": "Eski Mısır'da her yıl meydana gelen Nil Nehri taşkınları tarlaların sınırlarını silmekteydi. Bu durum, taşkın sonrasında arazi sınırlarının yeniden hesaplanmasını zorunlu kılmıştır. Ayrıca taşkınların zamanını önceden kestirebilmek için gökyüzü hareketleri sürekli takip edilmiştir.\n\nBu durum Eski Mısır'da aşağıdaki bilim dallarından hangilerinin gelişmesinde doğrudan etkili olmuştur?",
+    "choices": [
+      "Felsefe ve Sosyoloji",
+      "Geometri ve Astronomi",
+      "Arkeoloji ve Filoloji",
+      "Paleografi ve Diplomatik"
+    ],
+    "correct": 1,
+    "explanation": "Tarlaların sınırlarının ölçülüp yeniden çizilmesi geometriyi, taşkın zamanlarını hesaplamak için gök cisimlerinin incelenmesi ise astronomiyi geliştirmiştir.",
+    "hint": "İpucu: Arazi ölçümleri ile gökyüzü ve takvim hesaplamalarına temel oluşturan bilim dallarını düşününüz."
+  },
+  {
+    "id": "TARIH1-T26-S07",
+    "prompt": "Şanlıurfa yakınlarında yer alan ve günümüzden yaklaşık 12 bin yıl öncesine tarihlenen Göbeklitepe; üzerinde kabartma hayvan figürleri bulunan devasa 'T' biçimli taş sütunlarıyla insanlık tarihinin bilinen en eski anıtsal tapınak kompleksi olarak kabul edilmektedir.\n\nBu bilgiye göre Göbeklitepe ile ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Yazılı döneme ait ilk resmî kanunların burada hazırlandığına",
+      "İnanç sistemlerinin ve dini yapıların düşünülenden çok daha eskiye dayandığına",
+      "Demir madeninin ilk kez bu yerleşimde işlendiğine",
+      "Şehir devletleri arasındaki ilk barış antlaşmasının burada imzalandığına"
+    ],
+    "correct": 1,
+    "explanation": "Göbeklitepe'nin dünyanın bilinen en eski anıtsal tapınak alanı olması, avcı-toplayıcı dönemde dahi gelişmiş dini inanç ve mabet yapımının var olduğunu göstermektedir.",
+    "hint": "İpucu: Göbeklitepe'nin bir ibadet/tapınak merkezi olarak tarih araştırmalarına getirdiği yeniliği göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T26-S08",
+    "prompt": "İlk Türk devletlerinde askerlik ayrı bir meslek olarak görülmemiş; kadın, erkek, genç ve yaşlı herkes gerektiğinde vatan savunmasında yer almıştır. Eli silah tutan herkesin savaşçı kabul edildiği bu sistemde barış zamanında sürdürülen avcılık ve binicilik, savaş zamanında askerî kabiliyetlerin kusursuzca sergilenmesini sağlamıştır.\n\nBu parçada Türklerin ordu yapısıyla ilgili aşağıdaki kavramlardan hangisi vurgulanmıştır?",
+    "choices": [
+      "Paralı askerlik",
+      "Ordu-millet anlayışı",
+      "Lejyoner teşkilatı",
+      "Devşirme usulü"
+    ],
+    "correct": 1,
+    "explanation": "Türk toplumunda kadın-erkek herkesin potansiyel bir asker kabul edilmesi ve ordunun halktan ayrı tutulmaması 'ordu-millet' anlayışı olarak adlandırılır.",
+    "hint": "İpucu: Halk ile ordunun bir bütün kabul edilmesini ifade eden ilkeyi hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T26-S09",
+    "prompt": "Eski Türklerde devleti yönetme yetkisinin kağana Gök Tengri tarafından verildiğine inanılırdı. \"Kut\" adı verilen bu yetkinin kan yoluyla hükümdarın tüm erkek çocuklarına geçtiği kabul edilirdi.\n\nBu inanç ve anlayışın Türk devletlerinde aşağıdakilerden hangisine yol açtığı söylenebilir?",
+    "choices": [
+      "Taht kavgalarının ve siyasi bölünmelerin yaşanmasına",
+      "Düzenli bir meclis yönetiminin kalıcı kılınmasına",
+      "Halk arasında katı sınıf farklılıklarının oluşmasına",
+      "Hükümdarların din adamı sınıfından seçilmesine"
+    ],
+    "correct": 0,
+    "explanation": "Kut yetkisinin kan yoluyla tüm erkek hanedan üyelerine geçmesi, her şehzadenin taht üzerinde hak iddia etmesine ve dolayısıyla sık sık taht kavgalarına yol açmıştır.",
+    "hint": "İpucu: Hanedandaki bütün erkeklerin hükümdar olma hakkına sahip olmasının siyasi istikrara etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T26-S10",
+    "prompt": "Tarihî bir olayın gerçekleştiği döneme ait olan, o dönemi bizzat yaşamış veya olaya tanıklık etmiş kişilerin bıraktığı her türlü belge ve buluntuya \"birinci elden kaynak\" denir.\n\nBuna göre, aşağıdakilerden hangisi birinci elden kaynaklara örnek gösterilemez?",
+    "choices": [
+      "Göktürk Devleti döneminden kalma Orhun Kitabeleri",
+      "Hititler ile Mısırlılar arasında imzalanan Kadeş Antlaşması metni",
+      "Lidyalılara ait üzerinde kabartma figürler bulunan madenî paralar",
+      "Günümüz tarihçileri tarafından hazırlanan ilk Türk devletleri ders kitabı"
+    ],
+    "correct": 3,
+    "explanation": "Tarihî olayın yaşandığı döneme ait olan yazıtlar, resmî antlaşma metinleri ve paralar doğrudan o çağdan kaldığı için birinci elden kaynaktır. Ancak olayın geçtiği dönemden çok sonra, mevcut kaynaklardan yararlanılarak günümüzde hazırlanan araştırma ve ders kitapları ikinci elden kaynak niteliği taşır.",
+    "hint": "İpucu: Olayın yaşandığı dönemde bizzat oluşturulmayıp çok sonradan başka araştırmacılar tarafından derlenen kaynak türünü düşününüz."
+  },
+  {
+    "id": "TARIH1-T27-S01",
+    "prompt": "Tarih araştırmalarında araştırmacının kişisel düşünce, inanç ve ön yargılarını incelediği konuya yansıtmaması, ulaştığı belgeleri tarafsız bir şekilde değerlendirmesi büyük önem taşır.\n\nBuna göre, tarih araştırmalarında bilimsel güvenilirliği sağlamak için araştırmacının aşağıdaki tutumlardan hangisini sergilemesi beklenir?",
+    "choices": [
+      "Olayları günümüzün ahlaki değerlerine göre yorumlaması",
+      "Kendi toplumunu öne çıkaran kaynakları tercih etmesi",
+      "Araştırma sürecinde objektif ve tarafsız davranması",
+      "Olaylar arasındaki neden-sonuç ilişkisini göz ardı etmesi"
+    ],
+    "correct": 2,
+    "explanation": "Tarih biliminde güvenilir ve bilimsel sonuçlara ulaşabilmek için araştırmacının ön yargılardan uzak, tarafsız ve objektif bir tutum sergilemesi şarttır.",
+    "hint": "İpucu: Bilimsel bir araştırmacının kişisel duygu ve kabullerini bir kenara bırakarak olaylara yaklaşım tarzını düşününüz."
+  },
+  {
+    "id": "TARIH1-T27-S02",
+    "prompt": "Tarihî süreçte devletlerin, hükümdar ailelerinin ve şehirlerin kullandıkları armaları, simgeleri ve sembolleri inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Heraldik",
+      "Paleografya",
+      "Nümismatik",
+      "Kronoloji"
+    ],
+    "correct": 0,
+    "explanation": "Heraldik, tarihte kullanılan arma ve mühür gibi sembolleri inceleyerek tarih araştırmalarına katkı sağlayan yardımcı bilim dalıdır.",
+    "hint": "İpucu: Soylu ailelerin ve devletlerin resmî sembollerini, armalarını inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T27-S03",
+    "prompt": "Bir araştırmacı, dijital arşivlerden topladığı nüfus kayıtları, vergi defterleri ve resmî yazışmaları bilgisayar destekli veri analiz araçlarına aktarmış; bu veriler arasındaki ilişkileri çözümleyerek tarihsel çıkarımlara ve yeni değerlendirmelere ulaşmıştır.\n\nBuna göre araştırmacı, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağındadır?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri dijitalleştirme",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 2,
+    "explanation": "Toplanan verilerin incelenmesi, aralarındaki bağlantıların çözümlenmesi ve bunlardan tarihsel sonuçlar çıkarılması 'verileri analiz etme ve yorumlama' aşamasına aittir.",
+    "hint": "İpucu: Toplanan ham verilerin incelenip tarihsel bir anlam ve sonuca dönüştürüldüğü aşamayı düşününüz."
+  },
+  {
+    "id": "TARIH1-T27-S04",
+    "prompt": "Tarihsel olay; başlangıç ve bitiş zamanı belli olan, belirli bir yerde gerçekleşen somut ve kısa süreli gelişmelerdir. Tarihsel olgu ise uzun bir süreçte ortaya çıkan, süreklilik gösteren genel ve soyut durumlardır.\n\nBuna göre, aşağıdakilerden hangisi tarihsel olguya örnektir?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Lozan Barış Antlaşması",
+      "Türkiye'nin modernleşmesi",
+      "Cumhuriyet'in ilanı"
+    ],
+    "correct": 2,
+    "explanation": "Malazgirt Savaşı, Lozan Antlaşması ve Cumhuriyet'in ilanı belirli bir tarihte gerçekleşen somut olaylardır; Türkiye'nin modernleşmesi ise uzun zamana yayılan bir süreç (olgu) niteliğindedir.",
+    "hint": "İpucu: Belirli bir günde tamamlanmayıp zamana yayılan, genel ve kesintisiz süreci bulunuz."
+  },
+  {
+    "id": "TARIH1-T27-S05",
+    "prompt": "Konya'nın Çumra ilçesi yakınlarında yer alan, sokakları bulunmayan ve birbirine bitişik kerpiç evlerden oluşan bu Neolitik yerleşim yeri; insanların çatılardaki açıklıklardan evlerine girdiği özgün mimarisiyle insanlık tarihinin ilk şehir yerleşmelerinden biri kabul edilmektedir.\n\nBu parçada sözü edilen tarih öncesi yerleşim yeri aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çatalhöyük",
+      "Alacahöyük",
+      "Alişar",
+      "Truva"
+    ],
+    "correct": 0,
+    "explanation": "Konya sınırları içinde yer alan ve bitişik nizamlı kerpiç konutlarıyla bilinen Çatalhöyük, Neolitik Dönem'in en önemli ilk şehir yerleşimlerinden biridir.",
+    "hint": "İpucu: Konya Ovası'nda yer alan ve UNESCO Dünya Miras Listesi'nde bulunan Neolitik kenti hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T27-S06",
+    "prompt": "Babil Hükümdarı Hammurabi, hazırladığı kanunların girişinde kendisini tanrılar tarafından adaleti tesis etmek üzere görevlendirilmiş bir yönetici olarak tanıtmıştır. Kanun maddelerinde ise suç işleyenlere yönelik 'göze göz, dişe diş' anlayışına dayanan sert yaptırımlar belirlenmiştir.\n\nBuna göre, Hammurabi Kanunları ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Hukuki kuralların meşruiyeti ilahi otoriteye dayandırılmıştır.",
+      "Cezalandırmada kısas esası benimsenmiştir.",
+      "Bütün suçlar sadece maddi tazminatla cezalandırılmıştır.",
+      "Merkezî otoriteyi korumak amaçlanmıştır."
+    ],
+    "correct": 2,
+    "explanation": "Hammurabi Kanunları'nda kısas ilkesine dayalı çok sert fiziksel ve ölüm cezaları yer almaktadır; bütün suçların sadece maddi tazminatla cezalandırıldığı söylenemez.",
+    "hint": "İpucu: Parçada geçen 'göze göz, dişe diş' ifadesinin ceza biçimini nasıl belirlediğini düşününüz."
+  },
+  {
+    "id": "TARIH1-T27-S07",
+    "prompt": "Eski Çağ'da Batı Anadolu'da kurulan Lidyalılar; Sardes'ten başlayıp Mezopotamya'ya kadar uzanan Kral Yolu'ndan faydalanmış, ticari ilişkilerde değiş tokuş usulünün yarattığı zorlukları aşmak amacıyla tarihte ilk kez madenî parayı kullanmışlardır.\n\nBuna göre Lidyalılarla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Deniz aşırı kolonizasyon hareketlerine öncülük ettiklerine",
+      "Ticari hayatı geliştirecek önemli uygulamalar yaptıklarına",
+      "Tarihteki ilk yazılı hukuk kurallarını oluşturduklarına",
+      "Yönetimde demokratik cumhuriyet idaresini benimsediklerine"
+    ],
+    "correct": 1,
+    "explanation": "Lidyalıların Kral Yolu'nu etkin kullanması ve madenî parayı basması, ticari hayatı kolaylaştırmaya ve geliştirmeye yönelik adımlardır.",
+    "hint": "İpucu: Paranın icat edilmesi ve ticaret yollarının aktif kullanımının hangi alandaki gelişmeyi sağladığını dikkate alınız."
+  },
+  {
+    "id": "TARIH1-T27-S08",
+    "prompt": "Eski Mısır'da insanların bedenlerini öldükten sonra da korumak amacıyla mumyalama yöntemine başvurması ve iç organları özel kaplara yerleştirmesi aşağıdaki bilim dallarından hangisinin gelişmesine doğrudan katkı sağlamıştır?",
+    "choices": [
+      "Astronomi",
+      "Tıp ve anatomi",
+      "Matematik",
+      "Coğrafya"
+    ],
+    "correct": 1,
+    "explanation": "Mumyalama sırasında insan bedeninin ve iç organlarının incelenmesi tıp, anatomi ve eczacılık alanlarının gelişmesini sağlamıştır.",
+    "hint": "İpucu: İnsan vücudunun yapısını, dokularını ve organlarını inceleyen tıp alanını düşününüz."
+  },
+  {
+    "id": "TARIH1-T27-S09",
+    "prompt": "İlk Türk devletlerinde ülke yönetiminin kolaylaştırılması amacıyla devlet idaresi doğu ve batı olmak üzere iki bölüme ayrılırdı. Kutsal kabul edilen doğuda asıl hükümdar olan kağan bulunurken, batıda kağana bağlı olarak hanedan mensubu yabgu görev yapardı.\n\nİlk Türk devletlerindeki bu yönetim uygulamasına ne ad verilir?",
+    "choices": [
+      "İkili teşkilat",
+      "Kurultay sistemi",
+      "Onlu teşkilat",
+      "Kut inancı"
+    ],
+    "correct": 0,
+    "explanation": "İlk Türk devletlerinde ülkenin doğu ve batı kanatlarına ayrılarak hanedan üyeleri tarafından yönetilmesine 'ikili teşkilat' adı verilir.",
+    "hint": "İpucu: Devletin coğrafi olarak iki ana kanada ayrılarak yönetilmesini ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T27-S10",
+    "prompt": "Roma Cumhuriyeti Dönemi'nde soylulardan oluşan patriciler ile halk sınıfını temsil eden plepler arasındaki toplumsal çatışmaları sona erdirmek amacıyla hazırlanan ve günümüz modern Avrupa hukukunun da temeli sayılan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "On İki Levha Kanunları",
+      "Urkagina Kanunları",
+      "Justinianus Kanunları"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patriciler ile plepler arasındaki mücadelelerin sonucunda hazırlanan On İki Levha Kanunları, Roma hukukunun ve modern Kıta Avrupası hukukunun temelidir.",
+    "hint": "İpucu: Roma'da tunç levhalara yazılarak meydanda sergilenen ünlü kanun metnini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T28-S01",
+    "prompt": "\"Tarih yazmak, tarih yapmak kadar mühimdir. Yazan yapana sadık kalmazsa değişmeyen hakikat insanlığı şaşırtacak bir mahiyet alır.\"\n\nMustafa Kemal Atatürk bu sözüyle tarih araştırmalarında aşağıdakilerden hangisinin önemini vurgulamıştır?",
+    "choices": [
+      "Olayların günümüz şartlarıyla yorumlanmasının",
+      "Tarafsızlık ve tarihî gerçeklere bağlı kalınmasının",
+      "Yalnızca sözlü kaynaklardan yararlanılmasının",
+      "Toplumun beklentilerine göre hareket edilmesinin"
+    ],
+    "correct": 1,
+    "explanation": "Atatürk bu sözüyle tarih yazıcısının gerçeğe sadık kalması gerektiğini belirterek tarihte tarafsızlık ve nesnellik ilkesine vurgu yapmıştır.",
+    "hint": "İpucu: 'Yazan yapana sadık kalmazsa' ifadesi gerçeği olduğu gibi aktarmayı ve öznellikten kaçınmayı işaret eder."
+  },
+  {
+    "id": "TARIH1-T28-S02",
+    "prompt": "Tarih araştırmacısı, dijital araçlar kullanarak ulaştığı sonuçları hazırladığı web sitesi, etkileşimli haritalar ve çevrim içi sergiler aracılığıyla kamuoyu ve diğer araştırmacılarla buluşturmuştur.\n\nBuna göre, araştırmacı dijital tarih çalışmalarında izlenen süreçlerin hangi basamağını gerçekleştirmektedir?",
+    "choices": [
+      "Verileri düzenleme ve kataloglama",
+      "Araştırma ve veri toplama",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 3,
+    "explanation": "Araştırmacının elde ettiği bulguları web siteleri, haritalar veya çevrim içi sergilerle kamuoyuna aktarması 'sonuçları paylaşma ve sunma' basamağıdır.",
+    "hint": "İpucu: Elde edilen araştırma çıktılarını başkalarına aktarma ve görünür kılma aşamasını düşününüz."
+  },
+  {
+    "id": "TARIH1-T28-S03",
+    "prompt": "Hitit kralları, tanrılara hesap vermek amacıyla bir yıl boyunca meydana gelen zaferlerin yanı sıra uğranılan yenilgileri de tarafsız bir şekilde anlatan yıllıklar tutmuşlardır.\n\n\"Anal\" adı verilen bu yıllıkların Hitit uygarlığında hazırlanması, aşağıdakilerden hangisinin bir başlangıcı kabul edilir?",
+    "choices": [
+      "Objektif (tarafsız) tarih yazıcılığının",
+      "Tek tanrılı din anlayışının",
+      "İlk kez paranın kullanılmasının",
+      "Demokratik cumhuriyet yönetiminin"
+    ],
+    "correct": 0,
+    "explanation": "Hitit kralları tanrılara hesap verirken yenilgilerini de saklamadan yazmışlardır; bu durum tarafsız ve objektif tarih yazıcılığının başlangıcı sayılır.",
+    "hint": "İpucu: Hem başarıların hem de başarısızlıkların olduğu gibi kaydedilmesi tarih yazımında nasıl bir nitelik kazandırır?"
+  },
+  {
+    "id": "TARIH1-T28-S04",
+    "prompt": "Sümerler ziggurat adı verilen çok katlı tapınakların alt katlarını tahıl ambarı olarak kullanmışlardır. Buraya teslim edilen ürünlerin miktarını ve kime ait olduğunu kaydetme zorunluluğu çivi yazısının geliştirilmesine zemin hazırlamıştır.\n\nBu bilgiye göre, Sümerlerde yazının icat edilmesinde aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Farklı dinlerin bir arada yaşatılması",
+      "Ekonomik ve ticari kayıtların tutulması ihtiyacı",
+      "Askerî fetihlerle sınırların genişletilmesi",
+      "Kralın mutlak yetkilerinin kısıtlanması"
+    ],
+    "correct": 1,
+    "explanation": "Tapınak ambarına getirilen tarımsal ürünlerin tespiti, saklanması ve kayıt altına alınması gibi ekonomik gereksinimler yazının icadını doğrudan sağlamıştır.",
+    "hint": "İpucu: Ambarlardaki ürün miktarlarını ve teslimatları belgeleme çabası hangi alanla ilgilidir?"
+  },
+  {
+    "id": "TARIH1-T28-S05",
+    "prompt": "Hitit Devleti'nde kralın yanında devlet işlerinin görüşüldüğü \"Pankuş\" adı verilen bir meclis bulunmaktaydı. Bu meclis, gerektiğinde kral ve kraliçeyi yargılama ve kralın kararlarını denetleme yetkisine sahipti.\n\nBu durum Hititlerle ilgili aşağıdakilerden hangisinin göstergesidir?",
+    "choices": [
+      "Kralın yetkilerinin sınırlandırıldığının",
+      "Halkın tamamının yönetime katıldığının",
+      "Merkezî otoritenin tamamen yok olduğunun",
+      "Çok tanrılı inancın sona erdiğinin"
+    ],
+    "correct": 0,
+    "explanation": "Pankuş meclisinin kralı yargılayabilmesi ve kararlarını denetleyebilmesi, Hititlerde kralın mutlak yetkilere sahip olmadığını ve yetkilerinin sınırlandığını gösterir.",
+    "hint": "İpucu: Bir hükümdarın kararlarının bir meclis tarafından denetlenebilmesi hükümdarın gücünü nasıl etkiler?"
+  },
+  {
+    "id": "TARIH1-T28-S06",
+    "prompt": "Asya Hun Devleti Hükümdarı Mete Han, Türk ordu teşkilatında disiplini ve komuta kontrolü kolaylaştırmak amacıyla ordusunu on, yüz, bin ve on bin kişilik birliklere ayırmıştır.\n\nMete Han tarafından kurulan ve Türk kara kuvvetlerinin de kuruluş tarihi olarak kabul edilen bu teşkilatlanma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hilal taktiği",
+      "Onlu sistem",
+      "İkili teşkilat",
+      "Boylar federasyonu"
+    ],
+    "correct": 1,
+    "explanation": "Mete Han tarafından kurulan ve askerlerin onar, yüzer, biner ve on biner kişilik birliklere ayrıldığı düzen 'Onlu sistem'dir.",
+    "hint": "İpucu: Askerî birliklerin sayısal olarak on ve katları şeklinde bölünmesini ifade eden sistemdir."
+  },
+  {
+    "id": "TARIH1-T28-S07",
+    "prompt": "İlk Türk devletlerinde hükümdarın, hatunun, boy beylerinin ve devletin ileri gelenlerinin katılımıyla toplanan; siyasi, askerî ve ekonomik kararların alındığı yönetim meclisine ne ad verilirdi?",
+    "choices": [
+      "Kurultay",
+      "Senato",
+      "Pankuş",
+      "Tigin"
+    ],
+    "correct": 0,
+    "explanation": "İlk Türk devletlerinde devlet işlerinin görüşülüp karara bağlandığı meclise 'Kurultay' (Toy veya Kengeş) adı verilir.",
+    "hint": "İpucu: Aynı zamanda 'Toy' veya 'Kengeş' adlarıyla da bilinen Türk meclisidir."
+  },
+  {
+    "id": "TARIH1-T28-S08",
+    "prompt": "Doğu Akdeniz kıyılarında kurulan, deniz ticareti ve kolonicilik faaliyetlerinde gelişen, günümüz modern alfabelerinin temelini oluşturan 22 harfli ilk sesli alfabeyi geliştiren Eski Çağ uygarlığı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbraniler",
+      "Fenikeliler",
+      "Babilliler",
+      "Hititler"
+    ],
+    "correct": 1,
+    "explanation": "Tarihte ilk harf yazısını (alfabeyi) geliştiren ve deniz aşırı koloniler kurarak bunu Akdeniz havzasına yayan uygarlık Fenikelilerdir.",
+    "hint": "İpucu: Deniz ticaretiyle uğraşan ve Latin alfabesinin temelini oluşturan Akdeniz uygarlığıdır."
+  },
+  {
+    "id": "TARIH1-T28-S09",
+    "prompt": "Geçmiş dönemlere ait fermanlar, beratlar, fetihnameler ve devletler arasında imzalanan resmî antlaşma metinlerini içerik ve şekil bakımından inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Diplomatik",
+      "Etnografya",
+      "Nümismatik"
+    ],
+    "correct": 1,
+    "explanation": "Diplomatik (belge bilimi); ferman, berat, vakfiye ve devletler arasındaki siyasi antlaşmalar gibi resmî belgeleri inceleyen bilim dalıdır.",
+    "hint": "İpucu: Resmî yazışmaları, devletler arası antlaşmaları ve ferman gibi belgeleri inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T28-S10",
+    "prompt": "Eski Mısır’da Nil Nehri’nin belirli dönemlerde taşması sonucu tarla sınırlarının bozulması, tarlaların yeniden ölçülüp sınırların belirlenmesi ihtiyacını ortaya çıkarmıştır. Bu durum geometri ve matematiğin gelişmesini sağlarken taşma zamanının önceden tespit edilebilmesi de astronomi alanında ilerlemelere ve takvimin geliştirilmesine zemin hazırlamıştır.\n\nBu parçaya göre, Eski Mısır’da bilimsel çalışmaların başlamasında ve gelişmesinde aşağıdakilerden hangisi temel etken olmuştur?",
+    "choices": [
+      "Geniş sınırlara ulaşan imparatorluk düzeni",
+      "Farklı toplumlarla kurulan ticari ilişkiler",
+      "Coğrafi koşullar ve günlük ihtiyaçlar",
+      "Merkezî yönetimin askerî yayılma politikası"
+    ],
+    "correct": 2,
+    "explanation": "Nil Nehri'nin taşması coğrafi bir özellik olup tarla sınırlarının belirlenmesi ve ürün hasadının planlanması gibi günlük yaşam ihtiyaçları geometri ve astronominin gelişmesini sağlamıştır.",
+    "hint": "İpucu: Nil Nehri'nin doğal döngüsünün halkın tarım ve sınır tespiti gibi pratik zorunlulukları üzerindeki etkisini değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T29-S01",
+    "prompt": "Tarih, bir milletin geçmişte yaşadığı sevinçleri, kederleri, zaferleri ve yenilgileri yeni nesillere aktararak ortak bir hafıza oluşturur. Bu hafıza sayesinde bireyler geçmişlerini öğrenir, aynı kökten geldiklerini fark eder ve geleceğe güvenle bakarlar.\n\nBu parçada tarih öğrenmenin bireye ve topluma sağladığı hangi fayda vurgulanmıştır?",
+    "choices": [
+      "Doğa olaylarını önceden tahmin edebilme",
+      "Millî kimlik ve aidiyet duygusunu güçlendirme",
+      "Gelecekte yaşanacakları kesin olarak bilme",
+      "Farklı dilleri hızlı bir şekilde öğrenme"
+    ],
+    "correct": 1,
+    "explanation": "Tarih bilimi, toplumların ortak hafızasını canlı tutarak millî kimlik, birlik ve toplumsal aidiyet duygusunun pekişmesine katkı sağlar.",
+    "hint": "İpucu: Bir milletin ortak bir hafızaya sahip olması, bireylerin kendi toplumuna bağlanmasını ve benliğini tanımasını ifade eder."
+  },
+  {
+    "id": "TARIH1-T29-S02",
+    "prompt": "Orhun Abideleri gibi taş, mermer ve sert zeminler üzerine yazılmış tarihî yazıtları, kitabeleri ve anıtları inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Nümismatik",
+      "Heraldik",
+      "Antropoloji"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi, kitabeler ve anıtlar üzerindeki yazıları inceleyen yazıt bilimidir.",
+    "hint": "İpucu: Kitabeleri ve anıt yazıtlarını inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T29-S03",
+    "prompt": "Bir araştırmacı, dijital ortama aktarılan tarihsel verileri bilgisayar destekli yöntemlerle inceler; kaynaklar arasındaki tutarlılıkları, farklılıkları ve tarihî bağlamı ortaya koyarak anlamlı sonuçlara ve çıkarımlara ulaşmaya çalışır.\n\nBu bilgide, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağından bahsedilmektedir?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri analiz etme ve yorumlama",
+      "Sonuçları paylaşma ve sunma",
+      "Verileri düzenleme ve kataloglama"
+    ],
+    "correct": 1,
+    "explanation": "Elde edilen verilerin incelenmesi, karşılaştırılması ve anlamlı sonuçlara dönüştürülmesi 'verileri analiz etme ve yorumlama' aşamasıdır.",
+    "hint": "İpucu: Bilgilerin anlamlandırılması ve değerlendirilmesi sürecine odaklanınız."
+  },
+  {
+    "id": "TARIH1-T29-S04",
+    "prompt": "Tarih öncesi dönemler isimlendirilirken ve çağlara ayrılırken aşağıdakilerden hangisi temel ölçüt olarak kabul edilmiştir?",
+    "choices": [
+      "Yazının kullanılıp geliştirilmesi",
+      "İnsanların kullandığı araç ve gereçlerin niteliği",
+      "Toplumlar arasında yapılan savaşların büyüklüğü",
+      "Büyük dinlerin ortaya çıkıp yayılması"
+    ],
+    "correct": 1,
+    "explanation": "Tarih öncesi çağlar, insanların araç ve gereç yapımında kullandıkları malzemelere (taş, maden) ve bunların işlenme düzeyine göre Taş ve Maden Devri olarak adlandırılmıştır.",
+    "hint": "İpucu: Taş Devri ve Maden Devri adlandırmalarının neye dayandığını düşününüz."
+  },
+  {
+    "id": "TARIH1-T29-S05",
+    "prompt": "Eski Mısır medeniyetinin doğu ve batısının çöllerle, kuzeyinin Akdeniz'le, güneyinin ise şelalelerle çevrili olması; bu bölgenin dışarıdan gelen istilalara uzun süre kapalı kalmasını sağlamıştır.\n\nBu durumun Mısır medeniyetinde aşağıdakilerden hangisine ortam hazırladığı söylenebilir?",
+    "choices": [
+      "Ticari faaliyetlerin tamamen sona ermesine",
+      "Kendine özgü ve korunaklı bir kültürün oluşmasına",
+      "Merkezî krallıkların kurulamamasına",
+      "Yazının icadının gecikmesine"
+    ],
+    "correct": 1,
+    "explanation": "Coğrafi etkenler nedeniyle dış dünyadan yalıtılmış olmak, Mısır medeniyetinin dış baskılardan uzak, özgün ve kendine has bir kültür geliştirmesini sağlamıştır.",
+    "hint": "İpucu: Dış saldırı ve etkileşimden uzak kalan toplumların kültürel yapılarının nasıl şekilleneceğini göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T29-S06",
+    "prompt": "Eski Roma Cumhuriyeti Dönemi'nde soylu sınıfı oluşturan patriciler ile halkı temsil eden plepler arasındaki toplumsal çatışmalar uzun süre devam etmiştir. Bu çatışmaları sonlandırmak ve toplumsal barışı sağlamak amacıyla hazırlanan ve modern Avrupa hukukunun da temeli sayılan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "Urukagina Kanunları",
+      "12 Levha Kanunları",
+      "Justinianus Kanunları"
+    ],
+    "correct": 2,
+    "explanation": "Roma'da patrici-plep mücadelesi sonucunda hazırlanan ve hakları yazılı hâle getiren düzenleme 12 Levha Kanunları'dır.",
+    "hint": "İpucu: Roma'da levhalara kazınarak forumda sergilenen ünlü hukuk kurallarını anımsayınız."
+  },
+  {
+    "id": "TARIH1-T29-S07",
+    "prompt": "Eski Türk topluluklarında temel geçim kaynağının hayvancılık olması ve bozkır coğrafyasının etkisiyle konargöçer bir hayat tarzı benimsenmiştir.\n\nBuna göre, aşağıdakilerden hangisi konargöçer yaşam tarzının Türklerin toplumsal ve kültürel hayatına etkilerinden biri değildir?",
+    "choices": [
+      "Taşınabilir sanat eserlerinin üretilmesi",
+      "Uzun süreli hapis cezalarının uygulanamaması",
+      "Anıtsal mimari ve kalıcı saray yapılarının yaygınlaşması",
+      "Dayanışma ve ordu-millet bilincinin gelişmesi"
+    ],
+    "correct": 2,
+    "explanation": "Konargöçer yaşamda sürekli yer değiştirildiğinden anıtsal ve kalıcı mimari eserler ile saraylar gelişmemiştir; bu durum yerleşik hayata geçildikten sonra ortaya çıkmıştır.",
+    "hint": "İpucu: Sürekli hareket hâlinde olan ve çadırlarda yaşayan bir toplumda hangi mimari faaliyetlerin zor olacağını düşününüz."
+  },
+  {
+    "id": "TARIH1-T29-S08",
+    "prompt": "İlk Türk devletlerinde hükümdara yönetme yetkisinin Gök Tengri tarafından verildiğine inanılan \"kut\" anlayışı hâkimdi. Bu anlayışa göre kut kan yoluyla hükümdarın ailesine geçtiğinden, tüm hanedan üyeleri taht üzerinde hak iddia edebilmekteydi.\n\nBu durumun Türk devletlerinde aşağıdakilerden hangisine neden olduğu söylenebilir?",
+    "choices": [
+      "Sık sık taht kavgalarının çıkmasına ve devletlerin bölünmesine",
+      "Savaşlarda düzenli ordu sisteminden vazgeçilmesine",
+      "Halkın yönetimdeki temsil gücünün artmasına",
+      "Farklı din ve inanışların hızla yayılmasına"
+    ],
+    "correct": 0,
+    "explanation": "Kut anlayışı ve ülkenin hanedanın ortak malı sayılması, hanedan üyeleri arasında taht kavgalarına ve Türk devletlerinin kısa sürede parçalanıp yıkılmasına zemin hazırlamıştır.",
+    "hint": "İpucu: Birçok hanedan üyesinin tahtta eşit hakka sahip olmasının siyasi istikrara etkisini değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T29-S09",
+    "prompt": "İlk Türk devletlerinde askerlik ayrı bir meslek sayılmamış, eli silah tutan kadın ve erkek herkes gerektiğinde savaşa hazır birer asker kabul edilmiştir. Barış zamanında günlük işleriyle uğraşan halk, savaş çıktığında derhâl orduya katılmıştır.\n\nBu durum Türk toplumlarında aşağıdaki anlayışlardan hangisinin benimsendiğini gösterir?",
+    "choices": [
+      "Ordu-millet",
+      "Cihan hâkimiyeti",
+      "İkili teşkilat",
+      "Feodal yapı"
+    ],
+    "correct": 0,
+    "explanation": "Türklerde askeri yapının tüm halkı kapsaması ve askerliğin ayrıcalıklı bir zümre değil tüm milletin görevi olması 'ordu-millet' anlayışıdır.",
+    "hint": "İpucu: Milletin tamamının aynı zamanda savaşçı sayılması kavramına odaklanınız."
+  },
+  {
+    "id": "TARIH1-T29-S10",
+    "prompt": "Tarih araştırmalarında olayın geçtiği döneme ait olan kitabe, para, mühür, resmî antlaşma ve arkeolojik buluntular gibi doğrudan o dönemi yansıtan materyallere \"birinci elden kaynak\" adı verilir.\n\nBuna göre, aşağıdakilerden hangisi birinci elden kaynaklara örnek gösterilemez?",
+    "choices": [
+      "Lidyalılara ait basılmış madenî sikkeler",
+      "Orhun Yazıtları'nın bulunduğu anıt taşlar",
+      "Kadeş Antlaşması'nın orijinal kil tableti",
+      "Günümüz tarihçilerinin yazdığı araştırma kitapları"
+    ],
+    "correct": 3,
+    "explanation": "Olayın geçtiği döneme ait olan veya doğrudan o dönemde oluşturulan para, kitabe ve antlaşma metinleri birinci elden kaynaktır. O döneme ait birinci elden kaynaklardan yararlanılarak çok sonradan hazırlanan kitap ve makaleler ise ikinci elden kaynaktır.",
+    "hint": "İpucu: Olayın yaşandığı çağda üretilmeyip o döneme ait bilgi ve belgelerin sonradan incelenip derlenmesiyle ortaya konan eserleri göz önüne alınız."
   }
 ]

@@ -1,119 +1,119 @@
 [
   {
-    "id": "TARIH1-T12-S01",
-    "prompt": "Tarihsel olay; başlangıç ve bitiş tarihi belli olan, belirli bir yerde gerçekleşen, kısa süreli somut gelişmelerdir. Tarihsel olgu ise olayların sonucunda uzun bir zaman diliminde meydana gelen soyut ve genel süreçlerdir.\n\nBuna göre, aşağıdakilerden hangisi bir tarihsel olaya örnek gösterilemez?",
+    "id": "TARIH1-T30-S01",
+    "prompt": "Tarihî bir olay hakkında araştırma yapan bir öğrenci, olayın geçtiği döneme ait olmayan ancak o dönemin kaynaklarından ve belgelerinden yararlanılarak sonradan yazılmış bir araştırma kitabını incelemiştir.\n\nBuna göre öğrencinin yararlandığı kaynak türü aşağıdakilerden hangisidir?",
     "choices": [
+      "Birinci elden kaynak",
+      "İkinci elden kaynak",
+      "Sözlü kaynak",
+      "Görsel kaynak"
+    ],
+    "correct": 1,
+    "explanation": "Olayın geçtiği döneme ait kaynaklardan yararlanılarak daha sonraki dönemlerde hazırlanan eserler ikinci elden kaynak olarak adlandırılır.",
+    "hint": "İpucu: Olayın bizzat yaşandığı dönemde değil, o dönemin belgelerine dayanılarak daha sonra üretilen kaynak türünü düşününüz."
+  },
+  {
+    "id": "TARIH1-T30-S02",
+    "prompt": "Tarihsel olay; başlangıç ve bitiş zamanı belli olan, somut ve kısa süreli gelişmelerdir. Tarihsel olgu ise olayların bir sonucu olarak uzun bir süreçte gerçekleşen soyut ve genel değişimlerdir.\n\nBuna göre, aşağıdakilerden hangisi tarihsel bir \"olay\"a örnektir?",
+    "choices": [
+      "Anadolu'nun Türkleşmesi",
       "Malazgirt Savaşı",
-      "Kadeş Antlaşması'nın imzalanması",
-      "İstanbul'un Fethi",
-      "Anadolu'nun İslamlaşması"
+      "İslamiyet'in yayılması",
+      "Feodalitenin çözülmesi"
     ],
-    "correct": 3,
-    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve İstanbul'un Fethi yeri ve zamanı kesin olarak belli, kısa süreli somut tarihsel olaylardır. Anadolu'nun İslamlaşması ise uzun bir zaman diliminde aşamalı biçimde gerçekleşen genel bir süreç olduğundan tarihsel olgudur.",
-    "hint": "İpucu: Uzun bir zamana yayılan, belirli bir başlangıç ve bitiş anı olmayan süreçleri düşününüz."
+    "correct": 1,
+    "explanation": "Malazgirt Savaşı, 1071 yılında gerçekleşen, başlangıç ve bitişi belirli somut bir tarihsel olaydır. Diğer şıklar ise zamana yayılan süreçleri belirten tarihsel olgudur.",
+    "hint": "İpucu: Belirli bir tarihte ve kısa sürede başlayıp biten, bir günde ya da kısa bir sürede gerçekleşen somut gelişmeyi arayınız."
   },
   {
-    "id": "TARIH1-T12-S02",
-    "prompt": "Geçmiş uygarlıklara ait devletler arası antlaşmaları, fermanları, beratları ve resmî yazışmaları biçim ve içerik bakımından inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "id": "TARIH1-T30-S03",
+    "prompt": "Tarih boyunca yaşamış toplumların örf, âdet, gelenek, yaşam biçimleri ve halk kültürlerini inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
     "choices": [
-      "Diplomatik",
-      "Nümismatik",
+      "Kronoloji",
       "Etnografya",
-      "Heraldik"
-    ],
-    "correct": 0,
-    "explanation": "Diplomatik (belge bilimi); fermanlar, beratlar, antlaşmalar ve resmî yazışmalar gibi her türlü resmî belgeyi inceleyen bilim dalıdır.",
-    "hint": "İpucu: Resmî yazışmaları ve devletler arası antlaşma metinlerini inceleyen belge bilimini hatırlayınız."
-  },
-  {
-    "id": "TARIH1-T12-S03",
-    "prompt": "Tarih öncesi dönemlerin aydınlatılmasında arkeolojik buluntular ve araç gereçler temel bilgi kaynaklarıdır. Ancak tarihî çağların başlamasıyla birlikte toplumların siyasi, askerî ve hukuki hayatlarına dair çok daha ayrıntılı bilgiler elde edilebilmiştir.\n\nTarih öncesi dönemler ile tarihî çağlar arasındaki bu ayrımın temel ölçütü aşağıdakilerden hangisidir?",
-    "choices": [
-      "Hayvanların evcilleştirilmesi",
-      "Yazının icat edilmesi",
-      "Tarımsal üretime geçilmesi",
-      "Madenlerin işlenmeye başlanması"
+      "Heraldik",
+      "Paleografya"
     ],
     "correct": 1,
-    "explanation": "Tarihî çağlar Sümerler tarafından yazının icat edilmesiyle (yaklaşık MÖ 3200) başlamıştır; yazı öncesi dönem ise tarih öncesi çağlar olarak adlandırılır.",
-    "hint": "İpucu: İnsanlık tarihinin devirlere ayrılmasında yazılı belgelerin ortaya çıkışını göz önünde bulundurunuz."
+    "explanation": "Etnografya; toplumların geleneklerini, örf ve âdetlerini, maddi ve manevi kültür ögelerini inceleyen kültür bilimidir.",
+    "hint": "İpucu: Halk kültürü, gelenek ve görenekleri inceleyen bilim dalını hatırlayınız."
   },
   {
-    "id": "TARIH1-T12-S04",
-    "prompt": "Sümerler; tapınaklara getirilen tarım ürünlerini kaydetmek amacıyla kil tabletler üzerine ucu sivri kamışlarla semboller kazımışlardır. Bu semboller zamanla sistemleşerek çivi yazısına dönüşmüştür.\n\nBu bilgiye göre, yazının ortaya çıkmasında aşağıdakilerden hangisinin doğrudan etkili olduğu söylenebilir?",
+    "id": "TARIH1-T30-S04",
+    "prompt": "Şanlıurfa kent merkezinin kuzeydoğusunda yer alan, günümüzden yaklaşık 12 bin yıl öncesine tarihlenen ve bilinen en eski anıtsal tapınak kalıntılarını barındıran arkeolojik yerleşim merkezi aşağıdakilerden hangisidir?",
     "choices": [
-      "Farklı toplumlarla yaşanan savaşların",
-      "Ekonomik ürünlerin kayıt altına alınması ihtiyacının",
-      "Şehir surlarının savunma amacıyla güçlendirilmesinin",
-      "Çok tanrılı inanç sisteminin yaygınlaştırılmasının"
+      "Çatalhöyük",
+      "Göbeklitepe",
+      "Alacahöyük",
+      "Alişar"
     ],
     "correct": 1,
-    "explanation": "Tapınaklara teslim edilen fazla ürünlerin (artı ürün) miktarını ve kime ait olduğunu belirleme zorunluluğu yazının icat edilmesini doğrudan tetiklemiştir.",
-    "hint": "İpucu: Zigguratlara getirilen tarımsal fazlalıkların ve depolanan malların idaresine odaklanınız."
+    "explanation": "Şanlıurfa sınırları içinde yer alan Göbeklitepe, tarihte bilinen en eski anıtsal kült/inanç merkezi olarak kabul edilmektedir.",
+    "hint": "İpucu: Şanlıurfa yakınlarında keşfedilen, 'Tarihin sıfır noktası' olarak nitelendirilen merkezi düşününüz."
   },
   {
-    "id": "TARIH1-T12-S05",
-    "prompt": "Eski Çağ’da Batı Anadolu’da kurulan Lidyalılar, Mezopotamya’dan başlayıp başkentleri Sardes’e kadar uzanan Kral Yolu üzerinde ticaret yapmışlardır. Ticarette takas usulünün getirdiği zorlukları aşmak amacıyla tarihte ilk kez madenî parayı icat ederek kullanmışlardır.\n\nBuna göre, Lidyalılar ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "id": "TARIH1-T30-S05",
+    "prompt": "Hitit kralları, kazandıkları zaferlerin yanında uğradıkları yenilgileri de tanrılarına hesap vermek amacıyla hazırlattıkları \"anal\" adı verilen yıllıklarına olduğu gibi kaydettirmişlerdir.\n\nBu durumun Hititlerde aşağıdakilerden hangisinin gelişmesine doğrudan ortam hazırladığı söylenebilir?",
     "choices": [
-      "Ticari faaliyetleri kolaylaştırmaya yönelik çözümler üretmişlerdir.",
-      "Doğu ile Batı arasında iktisadi ve kültürel bağ kurmuşlardır.",
-      "Madenleri işleme ve şekillendirme bilgisine sahiptirler.",
-      "Anadolu’da ilk yerleşik köyleri kuran medeniyettir."
-    ],
-    "correct": 3,
-    "explanation": "Anadolu'da ilk yerleşik köyler Lidyalılardan binlerce yıl önce Neolitik Dönem'de (Çayönü, Çatalhöyük vb.) kurulmuştur.",
-    "hint": "İpucu: Yerleşik yaşama geçişin Tarih Öncesi Çağlar'da (Neolitik) başladığını anımsayınız."
-  },
-  {
-    "id": "TARIH1-T12-S06",
-    "prompt": "Eski Mısır’da Nil Nehri’nin her yıl belirli dönemlerde taşması sonucu tarla sınırları bozulmuş, bu sınırların yeniden ölçülüp çizilmesi matematik ve geometrinin gelişmesini sağlamıştır. Ayrıca ölümden sonra yaşama inanılması sebebiyle yapılan mumyalama faaliyetleri tıp ve anatomi alanında önemli ilerlemelere yol açmıştır.\n\nBu parçadan hareketle Eski Mısır medeniyetiyle ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
-    "choices": [
-      "Coğrafi koşullar ve dinî inançlar bilimsel gelişmeleri etkilemiştir.",
-      "Komşu uygarlıkların etkisiyle tek tanrılı dine geçmişlerdir.",
-      "Askerî fetihler sonucunda ilk yazılı kanunları yapmışlardır.",
-      "Yazılı belgelerini yalnızca taş kabartmalar üzerine aktarmışlardır."
+      "Objektif (tarafsız) tarih yazıcılığının",
+      "Çok tanrılı inançtan tek tanrılı inanca geçilmesinin",
+      "Merkezî krallık yerine şehir devletlerinin kurulmasının",
+      "Ticari hayatın canlanması için paranın icat edilmesinin"
     ],
     "correct": 0,
-    "explanation": "Nil'in taşması (coğrafi etken) geometriyi, ahiret inancı ve mumyalama (dinî etken) ise tıp ve anatomiyi geliştirmiştir.",
-    "hint": "İpucu: Nehrin taşma periyodu ile mumyalama geleneğinin hangi etkenlere bağlı olduğunu değerlendiriniz."
+    "explanation": "Yenilgilerin de tanrılardan korkulduğu için gizlenmeden yazılması, olayların doğru aktarılmasını sağlayarak tarafsız (objektif) tarih yazıcılığının temelini atmıştır.",
+    "hint": "İpucu: Yenilgilerin bile saklanmadan açıkça yazılması yazılan tarihî bilginin hangi özelliğini artırır?"
   },
   {
-    "id": "TARIH1-T12-S07",
-    "prompt": "Roma Cumhuriyeti Dönemi’nde patrici adı verilen soylular ile plep adı verilen halk sınıfları arasında uzun süren çatışmalar yaşanmıştır. Bu çatışmaları sonlandırmak ve toplumsal barışı sağlamak amacıyla hazırlanan ve günümüz modern Avrupa hukukunun temelini oluşturan kanunlar aşağıdakilerden hangisidir?",
+    "id": "TARIH1-T30-S06",
+    "prompt": "Babil Kralı Hammurabi, hazırladığı kanunlarda suçlulara yönelik kısasa kısas prensibini uygulamış; kanunlarını güneş tanrısı Şamaş'tan aldığını belirterek taş bir stelin üzerine kazıtmıştır.\n\nBuna göre Hammurabi Kanunları ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
     "choices": [
-      "Hammurabi Kanunları",
-      "On İki Levha Kanunları",
-      "Urkagina Kanunları",
-      "Tösh Hukuku"
+      "Hapis cezalarının kısa süreli tutulduğuna",
+      "Kanunların dinî meşruiyete ve caydırıcılığa dayandırıldığına",
+      "Bütün toplumsal sınıflara eşit haklar tanındığına",
+      "Yalnızca tarımsal faaliyetleri korumayı amaçladığına"
     ],
     "correct": 1,
-    "explanation": "Roma'da patrici-plep mücadelesi sonucunda hazırlanan ve tunç levhalara yazılarak Roma forumuna asılan kanunlar 'On İki Levha Kanunları'dır.",
-    "hint": "İpucu: Roma'da sınıf mücadeleleri neticesinde hazırlanan ünlü levha kanunlarını hatırlayınız."
+    "explanation": "Yasaların tanrıdan alındığının belirtilmesi dinî meşruiyeti, kısas yöntemiyle sert cezaların verilmesi ise suçları önlemede caydırıcılığı amaçladığını gösterir.",
+    "hint": "İpucu: Yasaların bir tanrı tarafından verildiğinin söylenmesi ve sert cezalar içermesi durumunu değerlendiriniz."
   },
   {
-    "id": "TARIH1-T12-S08",
-    "prompt": "Eski Türklerin ana yurdu olan Orta Asya (Türkistan); kışların çok sert, yazların sıcak ve kurak geçtiği bozkırlardan oluşmaktaydı. Bu iklim ve coğrafi yapı nedeniyle Türkler konargöçer yaşam tarzını benimsemiş ve hayvancılıkla uğraşmışlardır.\n\nBu durumun Türk toplumu üzerinde aşağıdakilerden hangisine ortam hazırladığı söylenemez?",
+    "id": "TARIH1-T30-S07",
+    "prompt": "Eski Mısır medeniyetinde ölümden sonraki yaşama inanılması nedeniyle ölen kişilerin bedenleri mumyalanarak korunmuş ve mezarlarına kişisel eşyaları konulmuştur.\n\nBu uygulamanın Mısır'da aşağıdaki bilim dallarından hangisinin gelişmesinde doğrudan etkili olduğu savunulabilir?",
     "choices": [
-      "Kalıcı saray, tapınak ve anıtsal mimarinin gelişmesine",
-      "Taşınabilir eşya ve sanat anlayışının ortaya çıkmasına",
-      "Dayanıklı, mücadeleci ve disiplinli bir ordu yapısına",
-      "Hapis cezalarının kısa süreli tutulmasına"
+      "Astronomi",
+      "Tıp ve anatomi",
+      "Felsefe",
+      "Matematik"
     ],
-    "correct": 0,
-    "explanation": "Konargöçer yaşam tarzında sürekli yer değiştirildiğinden dolayı kalıcı taş binalar, saraylar ve tapınaklar yaygınlaşmamış; çadır kültürü ve taşınabilir eşyalar gelişmiştir.",
-    "hint": "İpucu: Sürekli hareket hâlinde olan konargöçer bir toplumda hangi mimari yapıların kurulamayacağını düşününüz."
+    "correct": 1,
+    "explanation": "Mumyalama işlemi insan vücudunun organlarının çıkarılması ve ilaçlanmasını gerektirdiği için tıp, anatomi ve eczacılık alanlarında önemli gelişmeler sağlanmıştır.",
+    "hint": "İpucu: İnsan bedenini korumak ve organları incelemekle ilişkili bilim alanını düşününüz."
   },
   {
-    "id": "TARIH1-T12-S09",
-    "prompt": "İlk Türk devletlerinde hükümdar dâhil herkes töre kurallarına uymak zorundaydı. Töre; milletin huzurunu, eşitliğini ve adaletini sağlamayı amaçlardı. Kağan bile töreye aykırı karar veremez ve keyfî davranamazdı.\n\nBu bilgiye göre, ilk Türk devletleriyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "id": "TARIH1-T30-S08",
+    "prompt": "İlk Türk devletlerinde geniş sınırlara ulaşıldığında ülke yönetimi doğu ve batı olmak üzere iki bölgeye ayrılırdı. Kutsal kabul edilen doğuyu asıl hükümdar olan kağan yönetirken batıyı ise kağana bağlı hanedan üyesi yabgu yönetirdi.\n\nBu yönetim teşkilatına verilen ad aşağıdakilerden hangisidir?",
     "choices": [
-      "Hukukun üstünlüğü anlayışının benimsendiğine",
-      "Tüm kuralların baştan beri yazılı hâle getirildiğine",
-      "Şehir devletleri federasyonu şeklinde yönetildiğine",
-      "Hükümdarın din adamları sınıfından seçildiğine"
+      "İkili teşkilat",
+      "Kurultay",
+      "Kut anlayışı",
+      "Töre"
     ],
     "correct": 0,
-    "explanation": "Devletin en yetkili kişisi olan kağanın dahi töre kurallarına bağlı olması, kanunun ve hukukun üstünlüğü ilkesinin kabul edildiğini kanıtlar.",
-    "hint": "İpucu: En yüksek yöneticinin bile kurallarla sınırlandırılmış olmasını ifade eden temel hukuk kavramına odaklanınız."
+    "explanation": "İlk Türk devletlerinde devletin doğu ve batı şeklinde bölünerek kağan ve yabgu tarafından idare edilmesi ikili teşkilat olarak adlandırılır.",
+    "hint": "İpucu: Devlet yönetiminin iki kanada ayrılarak yürütülmesini tanımlayan kavramı hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T30-S09",
+    "prompt": "Uygurlar, Bögü Kağan Dönemi'nde Maniheizm dinini resmî din olarak benimsemişlerdir. Bu dinin et yemeyi ve canlı öldürmeyi yasaklaması sebebiyle Uygurlar savaşçı özelliklerini büyük ölçüde kaybetmiş, toprağa bağlanarak yerleşik yaşama geçmiş ve kalıcı mimari eserler meydana getirmişlerdir.\n\nBu bilgiye göre, Uygurların yaşam tarzında görülen bu değişimin temel sebebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çin'e karşı askerî üstünlük kurmaları",
+      "Benimsedikleri dinî inancın kuralları",
+      "Bozkır ikliminin tamamen sona ermesi",
+      "Nüfuslarının kuraklık nedeniyle azalması"
+    ],
+    "correct": 1,
+    "explanation": "Uygurların konargöçerlikten yerleşik hayata geçmelerine ve savaşçılıklarını kaybetmelerine yol açan temel etken, benimsedikleri Maniheizm dininin getirdiği yasak ve kurallardır.",
+    "hint": "İpucu: Parçada yerleşik hayata geçişe neden olan inanç sistemindeki dönüşüme dikkat ediniz."
   }
 ]
