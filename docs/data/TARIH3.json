@@ -2468,5 +2468,135 @@
     "correct": 0,
     "explanation": "Tokat Niksar'da bulunan Yağıbasan Medresesi, Danişmentliler tarafından yaptırılmış olup Anadolu'da inşa edilen ilk medrese olma özelliğine sahiptir.",
     "hint": "İpucu: Danişmentli hükümdarı Nizameddin Yağıbasan'ın adını taşıyan eseri düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S01",
+    "prompt": "İzmir ve çevresinde kurulan, Türk tarihindeki ilk donanmayı oluşturarak Bizans’a ve Ege adalarına karşı deniz mücadeleleri yürüten ilk Türk denizci beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çaka Beyliği",
+      "Mengücekliler",
+      "Danişmentliler",
+      "Saltuklular"
+    ],
+    "correct": 0,
+    "explanation": "Türk denizcilik tarihinin başlangıcı kabul edilen ve İzmir merkezli kurulan ilk denizci beylik Çaka Beyliği'dir.",
+    "hint": "İpucu: 1081 yılında İzmir'de kendi adını taşıyan beyliği kuran ilk Türk denizcisini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T20-S02",
+    "prompt": "Osmanlı Devleti’nde Orhan Bey Dönemi’nde İznik’in fethinden sonra açılan ilk medreseye müderris olarak atanan ünlü mutasavvıf ve düşünür aşağıdakilerden hangisidir?",
+    "choices": [
+      "Davud-i Kayserî",
+      "Akşemseddin",
+      "Molla Fenârî",
+      "Kadızâde-i Rûmî"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı'nın ilk medresesi olan İznik Orhaniyesi'ne ilk müderris olarak Davud-i Kayserî tayin edilmiştir.",
+    "hint": "İpucu: Osmanlı medrese eğitiminin kurucu ismi sayılan ve adında Kayseri geçen bilgini düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S03",
+    "prompt": "I. Murad Dönemi’nde Bizans ve Bulgar kuvvetlerine karşı 1362 yılında kazanılan ve sonucunda Edirne’nin fethedilerek başkent yapılmasının yolunu açan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sazlıdere Savaşı",
+      "Sırpsındığı Savaşı",
+      "Çirmen Savaşı",
+      "Ploşnik Muharebesi"
+    ],
+    "correct": 0,
+    "explanation": "1362 yılında yapılan Sazlıdere Savaşı ile Bizans ve Bulgar orduları mağlup edilmiş, ardından Edirne fethedilerek başkent yapılmıştır.",
+    "hint": "İpucu: Edirne'nin fethiyle doğrudan bağlantılı olan 1362 tarihli muharebeyi hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T20-S04",
+    "prompt": "Osmanlı Devleti’nde devşirme sistemiyle toplanan gayrimüslim çocukların İslam dinini, Türk kültürünü ve askerî disiplini öğrenmek amacıyla ilk olarak yerleştirildikleri eğitim ocağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Acemi Ocağı",
+      "Yeniçeri Ocağı",
+      "Cebeci Ocağı",
+      "Topçu Ocağı"
+    ],
+    "correct": 0,
+    "explanation": "Devşirilen çocuklar Türk ailelerin yanındaki temel eğitimden sonra Kapıkulu Ocaklarının hazırlık basamağı olan Acemi Ocağına alınırlardı.",
+    "hint": "İpucu: Kapıkulu askerliğinin ilk basamağı olan hazırlık ocağının adını düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S05",
+    "prompt": "Türkiye Selçuklu Devleti’nde II. Gıyaseddin Keyhüsrev Dönemi’nde 1240 yılında çıkan, devleti askerî ve idari bakımdan yıpratarak yaklaşan Moğol istilasına karşı savunmasız bırakan isyan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Babailer İsyanı",
+      "Şeyh Bedreddin İsyanı",
+      "Celali İsyanları",
+      "Şahkulu İsyanı"
+    ],
+    "correct": 0,
+    "explanation": "1240 yılında çıkan Babailer İsyanı Türkiye Selçuklu Devleti'ni derinden sarsmış ve 1243 Kösedağ Savaşı'ndaki Moğol yenilgisine zemin hazırlamıştır.",
+    "hint": "İpucu: Baba İshak ve Baba İlyas önderliğinde Anadolu'da patlak veren isyanı anımsayınız."
+  },
+  {
+    "id": "TARIH3-T20-S06",
+    "prompt": "Anadolu Selçukluları Dönemi’nde merkezi Kırşehir olmak üzere esnaf ve sanatkârların ahlaki, iktisadi ve mesleki dayanışmasını sağlamak amacıyla kurulan teşkilatın lideri olan düşünür aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahi Evran",
+      "Hacı Bektaş-ı Veli",
+      "Yunus Emre",
+      "Hacı Bayram-ı Veli"
+    ],
+    "correct": 0,
+    "explanation": "Anadolu'da esnaf ve zanaatkârlar arasında yardımlaşmayı sağlayan Ahilik teşkilatının kurucusu Ahi Evran'dır.",
+    "hint": "İpucu: Dericilik (debbağlık) zanaatının piri sayılan ve esnaf teşkilatına adını veren mutasavvıfı düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S07",
+    "prompt": "Osmanlı Devleti, Rumeli ve Balkanlar’da fethettiği topraklarda yaşayan gayrimüslim halkın inançlarına, geleneklerine ve dillerine dokunmamış; halkı vergi ve güvenlik yönünden himaye ederek devlete bağlılıklarını sağlamıştır.\n\nOsmanlı Devleti’nin uyguladığı bu hoşgörü ve gönül alma politikasına ne ad verilir?",
+    "choices": [
+      "İstimalet",
+      "İskân",
+      "Pençik",
+      "Devşirme"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin gayrimüslim halka karşı uyguladığı hoşgörülü, adaletli ve koruyucu yönetim anlayışına istimalet politikası denir.",
+    "hint": "İpucu: 'Gönül alma, meylettirme ve hoşgörü gösterme' anlamına gelen Osmanlı siyasetini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T20-S08",
+    "prompt": "1444 yılında imzalanan Edirne-Segedin Antlaşması’nın Haçlılar tarafından bozulması üzerine, genç padişah II. Mehmed’in davetiyle ordunun başına geçen II. Murad’ın Haçlı kuvvetlerine karşı kazandığı zafer aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varna Savaşı",
+      "Sırpsındığı Savaşı",
+      "Niğbolu Muharebesi",
+      "Koyunhisar Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1444 yılında Haçlıların Edirne-Segedin Antlaşması'nı ihlal etmesi sonucunda II. Murad komutasındaki Osmanlı ordusu Varna Savaşı'nı kazanmıştır.",
+    "hint": "İpucu: Karadeniz kıyısındaki bir şehirde 1444 yılında gerçekleşen savaşı düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S09",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun’da padişahın ferman ve beratlarına onun tuğrasını çeken, fethedilen toprakların tahrir defterlerine kaydını tutarak dirliklerin dağıtımını organize eden görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Defterdar",
+      "Nişancı",
+      "Kazasker",
+      "Şeyhülislam"
+    ],
+    "correct": 1,
+    "explanation": "Nişancı; Divân-ı Hümâyun'da resmî belgelere padişahın tuğrasını çeken, fethedilen arazilerin kayıtlarını tahrir defterlerine işleyen ve örfi hukuk kurallarını iyi bilen kalemiye sınıfı görevlisidir.",
+    "hint": "İpucu: Padişahın resmî imzasını belgelere tatbik etme ve arazi kayıtlarını (tahrir) düzenleme sorumluluğu olan divan üyesini düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S10",
+    "prompt": "• Bizans İmparatorluğu’nun Türkleri Anadolu’dan çıkarma ümitleri tamamen sona ermiştir.\n• Türkler taarruza, Bizans ise savunmaya çekilmiştir.\n• Anadolu’nun kesin olarak bir Türk yurdu olduğu Avrupalılarca da kabul edilmiştir.\n\nBu sonuçlar aşağıdaki savaşlardan hangisine aittir?",
+    "choices": [
+      "Pasinler Savaşı",
+      "Kösedağ Savaşı",
+      "Miryokefalon Savaşı",
+      "Dandanakan Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "1176 yılında Türkiye Selçuklu Sultanı II. Kılıç Arslan komutasındaki Selçuklu ordusunun Bizans'ı mağlup ettiği Miryokefalon Savaşı ile Anadolu kesin olarak Türk yurdu hâline gelmiş ve Bizans taarruz gücünü kaybederek savunmaya çekilmiştir.",
+    "hint": "İpucu: II. Kılıç Arslan Dönemi'nde gerçekleşen ve Anadolu'nun kesin tapusu niteliğini taşıyan savaşı düşününüz."
   }
 ]
