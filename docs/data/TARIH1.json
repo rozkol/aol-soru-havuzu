@@ -1168,5 +1168,265 @@
     "correct": 0,
     "explanation": "Çin'den başlayıp Orta Asya'dan geçerek Avrupa'ya uzanan ve Türk devletlerinin Çin ile olan ilişkilerinde belirleyici rol oynayan ticaret yolu İpek Yolu'dur.",
     "hint": "İpucu: Çin'den başlayıp Orta Asya üzerinden batıya uzanan tarihî kervan yolunu düşününüz."
+  },
+  {
+    "id": "TARIH1-T10-S01",
+    "prompt": "Tarihsel olay, geçmişte belirli bir yer ve zamanda meydana gelen, başlangıcı ve bitişi belli olan, biricik ve somut gelişmelerdir. Tarihsel olgu ise olayların sonucunda uzun bir zaman diliminde meydana gelen soyut ve genel süreçlerdir.\n\nBuna göre, aşağıdakilerden hangisi tarihsel olguya örnektir?",
+    "choices": [
+      "Malazgirt Meydan Savaşı",
+      "Kadeş Barış Antlaşması",
+      "Anadolu'nun Türkleşmesi",
+      "İstanbul'un Fethi"
+    ],
+    "correct": 2,
+    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve İstanbul'un Fethi belirli bir tarihte ve yerde başlayıp biten somut birer olaydır; Anadolu'nun Türkleşmesi ise zamana yayılan genel ve soyut bir süreç olduğundan tarihsel olgudur.",
+    "hint": "İpucu: Belli bir günde veya kısa sürede başlayıp biten somut gelişmeler olay iken, zamana yayılan genel ve kesintisiz süreçler olgudur."
+  },
+  {
+    "id": "TARIH1-T10-S02",
+    "prompt": "Tarih araştırmalarında, özellikle yazının henüz kullanılmadığı veya yazılı belgelerin yetersiz kaldığı durumlarda geçmiş toplulukların örf, âdet, gelenek ve yaşam biçimlerini inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Etnografya",
+      "Paleografya",
+      "Kronoloji",
+      "Nümismatik"
+    ],
+    "correct": 0,
+    "explanation": "Etnografya; halkların ve toplumların örf, âdet, gelenek, görenek ve kültürel yaşam tarzlarını inceleyerek tarih bilimine kaynaklık eden yardımcı bilim dalıdır.",
+    "hint": "İpucu: Toplumların kültürel kimliklerini, halk geleneklerini ve yaşam alışkanlıklarını inceleyen bilim dalını düşününüz."
+  },
+  {
+    "id": "TARIH1-T10-S03",
+    "prompt": "Şanlıurfa yakınlarında yer alan Göbeklitepe’de yapılan kazılarda; insanlık tarihinin bilinen en eski anıtsal tapınak kompleksleri, üzerlerinde çeşitli hayvan kabartmaları bulunan T biçimli dikilitaşlar gün yüzüne çıkarılmıştır. Bu buluntular, insanların henüz yerleşik hayata geçmeden ve tarıma başlamadan önce de inançları doğrultusunda bir araya gelerek anıtsal yapılar inşa edebildiğini göstermiştir.\n\nBuna göre, Göbeklitepe buluntularıyla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Maden Çağları'nın bu bölgede başladığına",
+      "Dinî inançların toplumsal örgütlenmede etkili olduğuna",
+      "Yazılı belgelerin ilk kez bu merkezde kullanıldığına",
+      "Paranın ticari hayatta yaygınlaştığına"
+    ],
+    "correct": 1,
+    "explanation": "Göbeklitepe'deki anıtsal tapınaklar, insanların tarıma ve yerleşik yaşama geçmeden önce bile dinî inançlar etrafında bir araya gelerek organize olabildiğini ve ortak yapılar inşa ettiğini kanıtlamaktadır.",
+    "hint": "İpucu: İnsanların tapınak gibi ortak anıtsal yapılar etrafında toplanmasının sosyal birliktelik ve inançla bağını göz önüne alınız."
+  },
+  {
+    "id": "TARIH1-T10-S04",
+    "prompt": "Sümerler tarafından inşa edilen \"ziggurat\" adı verilen çok katlı tapınaklar; alt katlarında tarım ürünlerinin saklandığı depo, orta katlarında okul ve ibadethane, en üst katında ise gökyüzünün gözlemlendiği bir rasathane olarak kullanılmıştır.\n\nBu bilgiye göre zigguratların, Sümerlerde aşağıdaki alanlardan hangisinde gelişmeye doğrudan katkı sağladığı söylenemez?",
+    "choices": [
+      "Astronomi",
+      "Eğitim",
+      "Ekonomi",
+      "Deniz ticareti"
+    ],
+    "correct": 3,
+    "explanation": "Zigguratların rasathane olarak kullanılması astronomiye, okul içermesi eğitime, ürün deposu olması ekonomiye doğrudan katkı sağlamıştır. Ancak zigguratların deniz ticaretiyle doğrudan bir ilişkisi yoktur.",
+    "hint": "İpucu: Parçada zigguratın katlarında yürütülen faaliyetler arasında yer almayan alanı belirleyiniz."
+  },
+  {
+    "id": "TARIH1-T10-S05",
+    "prompt": "Hitit kralları, her yıl tanrılara hesap vermek amacıyla hem kazandıkları zaferleri hem de aldıkları yenilgileri hiçbir şeyi gizlemeden \"anal\" adı verilen yıllıklara yazdırmışlardır.\n\nHititlerdeki bu uygulamanın aşağıdakilerden hangisinin gelişimine doğrudan ortam hazırladığı söylenebilir?",
+    "choices": [
+      "Tarafsız ve objektif tarih yazıcılığının",
+      "Çok tanrılı inançtan tek tanrılı dine geçilmesinin",
+      "Askerî alanda yeni savaş taktikleri geliştirilmesinin",
+      "Kolonicilik faaliyetlerinin yaygınlaşmasının"
+    ],
+    "correct": 0,
+    "explanation": "Hitit krallarının tanrılara hesap verme düşüncesiyle zaferlerin yanı sıra yenilgilerini de dürüstçe anallara kaydetmesi, tarafsız ve objektif tarih yazıcılığının ilk örneklerini oluşturmuştur.",
+    "hint": "İpucu: Zaferlerin yanında yenilgilerin de gizlenmeden olduğu gibi kaydedilmesinin tarih bilimine katkısını düşününüz."
+  },
+  {
+    "id": "TARIH1-T10-S06",
+    "prompt": "Roma Cumhuriyeti Dönemi'nde soylu sınıfı oluşturan patriciler ile halkı temsil eden plepler arasındaki siyasi ve toplumsal çatışmaları sona erdirmek amacıyla hazırlanan ve günümüz modern Avrupa hukukunun temeli kabul edilen kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "12 Levha Kanunları",
+      "Urkagina Kanunları",
+      "Justinianus Kanunları"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patriciler ile plepler arasındaki toplumsal sınıf çatışmalarını önlemek amacıyla hazırlanan ve tunç levhalara yazılarak ilan edilen kanunlara 12 Levha Kanunları denir.",
+    "hint": "İpucu: Roma Cumhuriyeti'nde plep-patrici hak mücadelesi sonucunda hazırlanan ve levhalara kazınan ünlü kanunları hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T10-S07",
+    "prompt": "Uygurlar, Maniheizm dinini benimsedikten sonra konargöçer yaşam tarzını bırakıp yerleşik hayata geçmişlerdir.\n\nAşağıdakilerden hangisi, Uygurların yerleşik hayata geçmesinin bir sonucu değildir?",
+    "choices": [
+      "Saray, manastır ve tapınak gibi kalıcı mimari eserler yapmaları",
+      "Tarımsal üretim faaliyetlerine ve sulama kanallarına ağırlık vermeleri",
+      "Konargöçer yaşamın getirdiği savaşçı özelliklerinin zayıflaması",
+      "Türk ordusunda onlu teşkilat sistemini ilk kez kurmaları"
+    ],
+    "correct": 3,
+    "explanation": "Orduda onlu teşkilat sistemi Uygurlar tarafından değil, Asya Hun Devleti hükümdarı Mete Han tarafından kurulmuştur.",
+    "hint": "İpucu: Türk kara ordusunun temelini oluşturan onlu teşkilatın Hun hükümdarı Mete Han tarafından kurulduğunu hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T10-S08",
+    "prompt": "İlk Türk devletlerinde yönetme yetkisinin hükümdara Gök Tanrı tarafından verildiğine inanılan anlayışa \"kut\" denilmiştir. Kut'un kan bağı yoluyla hükümdarın tüm erkek çocuklarına ve hanedan üyelerine geçtiği kabul edilmiştir.\n\nBu durumun Türk devletlerinde aşağıdakilerden hangisine yol açtığı söylenebilir?",
+    "choices": [
+      "Sık sık taht kavgalarının yaşanmasına",
+      "Şehir devletleri şeklinde örgütlenilmesine",
+      "Sınıflı bir toplum yapısının doğmasına",
+      "Töre kurallarının tamamen geçersiz kalmasına"
+    ],
+    "correct": 0,
+    "explanation": "Kut inancına göre hükümdarlık hakkı hanedanın tüm erkek üyelerine ait sayıldığı için, tahta kimin geçeceği konusunda hanedan üyeleri arasında sık sık taht kavgaları yaşanmış ve bu durum devletlerin kısa sürede bölünmesine zemin hazırlamıştır.",
+    "hint": "İpucu: Hanedandaki bütün erkeklerin hükümdar olma hakkına sahip olmasının yönetimde ve veraset sisteminde yaratacağı rekabeti düşününüz."
+  },
+  {
+    "id": "TARIH1-T10-S09",
+    "prompt": "Mustafa Kemal Atatürk; \"Tarih yazmak, tarih yapmak kadar mühimdir. Yazan yapana sadık kalmazsa değişmeyen hakikat, insanlığı şaşırtacak bir mahiyet alır.\" demiştir.\n\nAtatürk bu sözüyle tarih araştırmacılarının aşağıdaki niteliklerden hangisine sahip olması gerektiğini vurgulamıştır?",
+    "choices": [
+      "Objektif ve gerçeğe bağlı olma",
+      "Geçmişi günümüz koşullarıyla yargılama",
+      "Yalnızca sözlü belgelere dayanma",
+      "Olayları kendi milletinin lehine yorumlama"
+    ],
+    "correct": 0,
+    "explanation": "Atatürk'ün 'Yazan yapana sadık kalmazsa hakikat şaşar' sözü; tarihçinin gerçekleri çarpıtmadan, tarafsız, dürüst ve objektif şekilde yazması gerektiğini vurgulamaktadır.",
+    "hint": "İpucu: 'Yazan yapana sadık kalmalıdır' ifadesinin dürüstlük, tarafsızlık ve gerçeğe bağlılık ilkeleriyle ilişkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T10-S10",
+    "prompt": "Hititlerde devlet yönetiminde kralın yanında soylulardan oluşan \"Pankuş\" adı verilen bir meclis bulunmaktaydı. Bu meclis, devletin önemli meselelerinin görüşülmesinde rol oynar, veliaht belirlenmesinde söz sahibi olur ve gerektiğinde kral ile kraliçeyi yargılama yetkisine sahip bulunurdu.\n\nBuna göre Hitit Devleti ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Kralların yetkilerinin mutlak ve sınırsız olmadığına",
+      "Halkın tamamının oy hakkına sahip olduğuna",
+      "Din kurallarının yönetimde etkisinin kalmadığına",
+      "Merkezî otoritenin tamamen ortadan kalktığına"
+    ],
+    "correct": 0,
+    "explanation": "Hititlerde Pankuş Meclisinin önemli devlet işlerinde söz sahibi olması ve gerektiğinde hükümdarı dahi yargılayabilmesi, kralın yetkilerinin sınırsız ve mutlak olmadığını gösterir.",
+    "hint": "İpucu: Meclisin devlet yönetiminde söz sahibi olmasını ve hükümdarı bile yargılayabilme yetkisini göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T11-S01",
+    "prompt": "Tarih biliminde bir doğa biliminde olduğu gibi deney ve gözlem yapılamaz. Tarihçiler geçmişte yaşanmış bir olayı aynı koşullarda laboratuvar ortamında yeniden canlandıramazlar.\n\nBuna göre tarihçilerin geçmişe ait güvenilir bilgilere ulaşabilmek için aşağıdakilerden hangisine başvurması zorunludur?",
+    "choices": [
+      "Efsane ve mitolojik anlatılara",
+      "Döneme ait yazılı ve arkeolojik belgelere",
+      "Geleceğe yönelik şahsi tahminlere",
+      "Günümüz toplumunun ahlaki kurallarına"
+    ],
+    "correct": 1,
+    "explanation": "Tarih biliminde geçmiş tekrar edilemeyeceği için deney ve gözlem yapılamaz; doğru ve objektif bilgiye ulaşmak ancak o döneme ait güvenilir kaynak ve belgelerin incelenmesiyle mümkündür.",
+    "hint": "İpucu: Geçmişteki olayların izlerini doğrudan yansıtan kanıtları düşününüz."
+  },
+  {
+    "id": "TARIH1-T11-S02",
+    "prompt": "Tarihî anıtlar, yapılar, mezar taşları ve kitabeler üzerindeki yazıları inceleyerek tarih araştırmalarına katkı sağlayan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Heraldik",
+      "Etnografya",
+      "Epigrafi",
+      "Antropoloji"
+    ],
+    "correct": 2,
+    "explanation": "Epigrafi, kitabeleri ve anıtlar üzerindeki yazıtları inceleyen tarihe yardımcı bilim dalıdır.",
+    "hint": "İpucu: Orhun Yazıtları gibi taşlar üzerine kazınmış anıt yazıları inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T11-S03",
+    "prompt": "Aşağıdakilerden hangisi tarih öğrenmenin bireye ve topluma sağladığı faydalardan biri değildir?",
+    "choices": [
+      "Millî kimlik ve aidiyet bilincini güçlendirir.",
+      "Farklı kültürlere karşı hoşgörülü bakış açısı kazandırır.",
+      "Geçmişten ders çıkararak geleceğe yön vermeyi sağlar.",
+      "Toplumsal olaylar için değişmez kesin kanunlar ortaya koyar."
+    ],
+    "correct": 3,
+    "explanation": "Tarihî olaylar biriciktir, her dönemin kendi şartları vardır; bu nedenle tarih doğa bilimleri gibi evrensel ve değişmez kesin kanunlar koyamaz.",
+    "hint": "İpucu: İnsan ve toplum davranışlarının doğa olayları gibi kesin ve değişmez kurallara bağlı olup olmadığını değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T11-S04",
+    "prompt": "Dijital tarih çalışmalarında araştırmacının; dijital arşivlerden derlediği verileri çeşitli yazılımlar yardımıyla incelemesi, olaylar arasındaki sebep-sonuç ilişkilerini tespit etmesi ve tarihsel çıkarımlara ulaşması hangi basamakta gerçekleşir?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri analiz etme ve yorumlama",
+      "Verileri kataloglama ve etiketleme",
+      "Sonuçları paylaşma ve sunma"
+    ],
+    "correct": 1,
+    "explanation": "Toplanan verilerin incelenmesi, aralarındaki bağlantıların çözümlenmesi ve anlamlandırılması süreci 'analiz etme ve yorumlama' basamağını oluşturur.",
+    "hint": "İpucu: Elde edilen bilgilerin çözümlenip anlamlı bir sonuca dönüştürüldüğü aşamayı düşününüz."
+  },
+  {
+    "id": "TARIH1-T11-S05",
+    "prompt": "İnsanlık tarihinde göçebe avcı-toplayıcı yaşam tarzından yerleşik yaşama geçilmesinde ve ilk köylerin kurulmasında aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Ateşin denetim altına alınması",
+      "Tarımsal üretimin başlaması",
+      "Madenlerin işlenmeye başlanması",
+      "İlk yazılı kanunların hazırlanması"
+    ],
+    "correct": 1,
+    "explanation": "Tarım Devrimi ile birlikte toprağı ekip biçmeye başlayan insanlar, tarlalarının yakınında kalıcı barınaklar inşa etmiş ve yerleşik hayata geçmiştir.",
+    "hint": "İpucu: İnsanları belirli bir toprağa bağımlı kılan ve sürekli bakım gerektiren üretim faaliyetini düşününüz."
+  },
+  {
+    "id": "TARIH1-T11-S06",
+    "prompt": "Eski Çağ’da Doğu Akdeniz kıyılarında yaşayan, deniz ticaretinde ilerleyerek Akdeniz havzasında koloniler kuran ve günümüz alfabe sisteminin temelini oluşturan ilk harf yazısını geliştiren uygarlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbraniler",
+      "Babiller",
+      "Fenikeliler",
+      "Urartular"
+    ],
+    "correct": 2,
+    "explanation": "Fenikeliler deniz ticareti ve kolonicilikle uğraşmış, ticari kayıtları kolaylaştırmak için 22 harften oluşan ilk alfabeyi geliştirmişlerdir.",
+    "hint": "İpucu: Deniz aşırı ticaret yapan ve Latin alfabesinin kökeni olan harf yazısını geliştiren medeniyeti hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T11-S07",
+    "prompt": "Eski Çağ Anadolu uygarlıklarından Friglerde; saban kıran veya öküz öldüren kişiye ölüm cezası verilmesi, en büyük tanrıça olarak tarım ve bereketi simgeleyen Kibele’nin görülmesi gibi durumlar yaşanmıştır.\n\nBu durum Friglerin hukuk kuralları ile dinî inanışlarını aşağıdakilerden hangisinin belirlediğini gösterir?",
+    "choices": [
+      "Siyasi rejimlerinin",
+      "Deniz ticaretinin",
+      "Temel geçim kaynaklarının",
+      "Geniş fetih hareketlerinin"
+    ],
+    "correct": 2,
+    "explanation": "Friglerin temel geçim kaynağı tarım ve hayvancılık olduğu için hukuk kurallarını ve dinî inanışlarını doğrudan tarımı koruma ihtiyacı şekillendirmiştir.",
+    "hint": "İpucu: Saban, öküz ve bereket kavramlarının hangi ekonomik faaliyetle ilişkili olduğuna odaklanınız."
+  },
+  {
+    "id": "TARIH1-T11-S08",
+    "prompt": "Başkenti Tuşpa (Van) olan, dağlık ve engebeli bir coğrafyada kurulan, taş işçiliğinde ilerlemenin yanı sıra tarımı geliştirmek için sulama kanalları ve barajlar inşa eden Eski Çağ Anadolu uygarlığı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İyonlar",
+      "Lidyalılar",
+      "Hititler",
+      "Urartular"
+    ],
+    "correct": 3,
+    "explanation": "Urartular Doğu Anadolu'da Van (Tuşpa) merkezli kurulmuş, gelişmiş taş işçiliği ve inşa ettikleri Şamran Kanalı gibi sulama bentleriyle tanınmıştır.",
+    "hint": "İpucu: Doğu Anadolu merkezli kurulan ve günümüzde hâlâ izleri bulunan su kanallarını inşa eden devleti düşününüz."
+  },
+  {
+    "id": "TARIH1-T11-S09",
+    "prompt": "Asya Hun Hükümdarı Mete Han tarafından kurulan; ordunun on, yüz, bin ve on bin kişilik birliklere ayrılarak komutanlarca yönetilmesini sağlayan ve günümüz modern ordu teşkilatlarına da temel oluşturan sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tımar sistemi",
+      "Onlu teşkilat",
+      "Lejyon sistemi",
+      "İkili teşkilat"
+    ],
+    "correct": 1,
+    "explanation": "Mete Han tarafından MÖ 209'da oluşturulan ve Türk ordusunun temelini oluşturan hiyerarşik askerî örgütlenme modeline 'onlu teşkilat' adı verilir.",
+    "hint": "İpucu: Ordunun birlik sayılarına ve katlarına göre yapılandırıldığı sisteme verilen adı düşününüz."
+  },
+  {
+    "id": "TARIH1-T11-S10",
+    "prompt": "İlk Türk devletlerinde siyasi, askerî ve iktisadi meselelerin görüşülüp karara bağlandığı; hükümdarın, hatunun ve boy beylerinin katıldığı yönetim meclisine ne ad verilirdi?",
+    "choices": [
+      "Pankuş",
+      "Senato",
+      "Kurultay (Toy)",
+      "Agora"
+    ],
+    "correct": 2,
+    "explanation": "İlk Türk devletlerinde devlet işlerinin danışıldığı ve karara bağlandığı meclise Kurultay (Toy veya Kengeş) adı verilirdi.",
+    "hint": "İpucu: Şıklarda yer alan kavramlardan Eski Türk devlet geleneğine ait olan meclis adını arayınız."
   }
 ]
