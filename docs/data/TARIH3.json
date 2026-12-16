@@ -1818,5 +1818,265 @@
     "correct": 0,
     "explanation": "Siyasetnâme eserinin yazarı ve Nizamiye Medreselerinin kurucusu, Büyük Selçuklu Devleti'nin ünlü veziri Nizamülmülk'tür.",
     "hint": "İpucu: Soruda verilen devlet adamı, kendi adıyla anılan medreseleri kuran ve Selçuklu Devleti'nin en parlak dönemlerinde vezirlik yapan kişidir."
+  },
+  {
+    "id": "TARIH3-T15-S01",
+    "prompt": "Karahanlılar Dönemi'nde Edip Ahmet Yükneki tarafından kaleme alınan, ahlaklı ve cömert insan olmanın erdemlerini İslami ilkeler çerçevesinde işleyen edebi eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı Hikmet",
+      "Mecalis-i Seb'a",
+      "Atabetü'l-Hakayık",
+      "Şehname"
+    ],
+    "correct": 2,
+    "explanation": "Atabetü'l-Hakayık (Hakikatlerin Eşiği), XII. yüzyılda Edip Ahmet Yükneki tarafından cömertlik, ahlak ve ilmin önemini anlatmak amacıyla kaleme alınmıştır.",
+    "hint": "İpucu: Eserin adı 'Hakikatlerin Eşiği' anlamına gelmektedir."
+  },
+  {
+    "id": "TARIH3-T15-S02",
+    "prompt": "Türkiye Selçuklu Devleti, Anadolu ticaretini canlandırmak amacıyla kervansaraylar inşa etmiş ve yollarda zarara uğrayan tüccarların kayıplarını devlet hazinesinden ödeme yoluna gitmiştir.\n\nBu uygulama aşağıdakilerden hangisinin varlığını göstermektedir?",
+    "choices": [
+      "İskân politikasının",
+      "Atabeylik sisteminin",
+      "Tımar usulünün",
+      "Devlet sigortacılığı sisteminin"
+    ],
+    "correct": 3,
+    "explanation": "Tüccarların zararlarının devlet hazinesinden karşılanması, dünyadaki ilk devlet sigortacılığı örneklerinden biridir ve ticareti geliştirmeyi amaçlar.",
+    "hint": "İpucu: Tüccarların mal ve can güvenliğini devlet güvencesi altına alan ticari mekanizmayı düşününüz."
+  },
+  {
+    "id": "TARIH3-T15-S03",
+    "prompt": "• Osmanlı Devleti'nin kuruluşunu ve hızlı gelişmesini din uğruna yapılan kutsal savaş düşüncesiyle açıklamıştır.\n• Görüşlerini \"Gaza Tezi\" başlığı altında kavramlaştırarak dünya tarihçiliğine kazandırmıştır.\n\nBu bilgiler aşağıdaki tarihçilerden hangisine aittir?",
+    "choices": [
+      "Paul Wittek",
+      "Halil İnalcık",
+      "Friedrich Giese",
+      "Mehmet Fuat Köprülü"
+    ],
+    "correct": 0,
+    "explanation": "Paul Wittek, Osmanlı İmparatorluğu'nun kuruluşunu din uğruna yapılan gaza anlayışına bağlayan 'Gaza Tezi' kuramının sahibidir.",
+    "hint": "İpucu: Osmanlı kuruluş teorilerinde 'Gaza Tezi' denilince akla gelen Avusturyalı tarihçiyi hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S04",
+    "prompt": "Osmanlı Devleti'ne katılan ilk Türk beyliğidir. Balıkesir ve Çanakkale çevresinde hüküm süren bu beyliğin Osmanlı idaresine geçmesiyle Osmanlı Devleti ilk kez donanma gücüne kavuşmuş ve Rumeli'ye geçiş kolaylaşmıştır.\n\nBu bilgiler aşağıdaki beyliklerden hangisine aittir?",
+    "choices": [
+      "Saruhanoğulları",
+      "Karesioğulları",
+      "Aydınoğulları",
+      "Menteşeoğulları"
+    ],
+    "correct": 1,
+    "explanation": "Orhan Gazi döneminde Osmanlı topraklarına katılan ilk beylik Karesioğulları'dır. Bu gelişmeyle Osmanlı Devleti denizcilik faaliyetlerine başlamıştır.",
+    "hint": "İpucu: Balıkesir ve Çanakkale bölgesinde kurulan ve Osmanlı'nın ilk deniz gücünü oluşturan beyliği hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S05",
+    "prompt": "I. Murad Dönemi'nde uygulanmaya başlanan ve savaşlarda elde edilen esirlerin beşte birinin asker olarak yetiştirilmek üzere devlet hizmetine alınmasını esas alan sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "İskân politikası",
+      "Devşirme Kanunu",
+      "İltizam sistemi",
+      "Pençik sistemi"
+    ],
+    "correct": 3,
+    "explanation": "Farsça 'beşte bir' anlamına gelen Pençik sistemi, savaş esirlerinin 1/5'inin Kapıkulu Ocağı için asker olarak yetiştirilmesidir.",
+    "hint": "İpucu: Kelime anlamı Farsça 'beşte bir' demektir."
+  },
+  {
+    "id": "TARIH3-T15-S06",
+    "prompt": "Osmanlı Devleti'nde Divân-ı Hümâyun'da ilmiye sınıfını temsil eden; adalet işlerine bakan, kadı ve müderrislerin atama ile terfi işlemlerini yürüten görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Sadrazam"
+    ],
+    "correct": 0,
+    "explanation": "Kazasker (kadıasker), Divân-ı Hümâyun'da ilmiye sınıfının başı olarak adalet ve eğitim sisteminden (kadı ve müderris tayinleri) sorumlu yetkilidir.",
+    "hint": "İpucu: Günümüzdeki Adalet ve Milli Eğitim bakanlıklarının görevlerini divanda üstlenen din/hukuk kökenli yetkiliyi düşününüz."
+  },
+  {
+    "id": "TARIH3-T15-S07",
+    "prompt": "1371 yılında gerçekleşen ve Osmanlı ordusunun Sırp kuvvetlerini mağlup etmesi sonucunda Makedonya'nın kapılarının Osmanlı Devleti'ne açılmasını sağlayan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varna Savaşı",
+      "Çirmen Savaşı",
+      "Koyunhisar Savaşı",
+      "Niğbolu Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "I. Murad Dönemi'nde 1371'de yapılan Çirmen Savaşı ile Sırplar bozguna uğratılmış ve Makedonya fetihleri kolaylaşmıştır.",
+    "hint": "İpucu: Sırpsındığı Savaşı'ndan sonra Balkanlar'daki Sırp direncini kıran 1371 tarihli savaşı hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S08",
+    "prompt": "Osmanlı Devleti’nde fethedilen toprakların tapu tahrir kayıtlarını tutan, devlet yazışmalarını idare eden ve resmi belgelere padişahın tuğrasını çeken Divân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadrazam",
+      "Nişancı",
+      "Defterdar",
+      "Kazasker"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti’nde fethedilen arazileri tahrir defterlerine kaydetmek ve padişahın tuğrasını belgelere çekmek Nişancı’nın temel görevidir.",
+    "hint": "İpucu: Bürokrasi işlerinden sorumlu olan ve belgelere padişah imzasını/mührünü işleyen görevliyi hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S09",
+    "prompt": "Kösedağ Savaşı sonrasında Anadolu’da kurulan Türk beyliklerinden hangisi, Kütahya ve çevresinde hüküm sürmüş ve akrabalık ilişkileri neticesinde çeyiz yoluyla topraklarının bir kısmını Osmanlı Devleti’ne devretmiştir?",
+    "choices": [
+      "Aydınoğulları",
+      "Germiyanoğulları",
+      "Candaroğulları",
+      "Saruhanoğulları"
+    ],
+    "correct": 1,
+    "explanation": "Kütahya ve çevresinde merkezlenen Germiyanoğulları Beyliği, Osmanlı ile akrabalık bağı kurarak çeyiz yoluyla bazı topraklarını Osmanlı Devleti'ne vermiştir.",
+    "hint": "İpucu: Kütahya merkezli kurulan ve Osmanlı Devleti ile çeyiz vasıtasıyla toprak paylaşımında bulunan beyliği düşününüz."
+  },
+  {
+    "id": "TARIH3-T15-S10",
+    "prompt": "Osman Gazi Dönemi’nde, 1302 yılında Bizans kuvvetlerine karşı kazanılan ve Osmanlı Beyliği ile Bizans İmparatorluğu arasında yapılan ilk savaş olarak kabul edilen muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maltepe Savaşı",
+      "Koyunhisar Savaşı",
+      "Sırpsındığı Savaşı",
+      "Sazlıdere Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "1302 yılında Osman Gazi komutasındaki Osmanlı kuvvetlerinin Bizans tekfurlarını mağlup ettiği Koyunhisar (Bafeus) Savaşı, Osmanlı Devleti ile Bizans İmparatorluğu arasındaki ilk askerî çarpışmadır.",
+    "hint": "İpucu: Ünlü tarihçi Halil İnalcık'ın da beyliğin gerçek kuruluş dönüm noktası olarak değerlendirdiği, 1302 yılında Osman Gazi'nin tekfurlara karşı kazandığı zaferi hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T16-S01",
+    "prompt": "Yusuf Has Hacib tarafından Karahanlı hükümdarı Tabgaç Buğra Han’a sunulan, Türk-İslam edebiyatının ilk siyasetnamesi kabul edilen ve \"mutluluk veren bilgi\" anlamına gelen eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı Hikmet",
+      "Kutadgu Bilig",
+      "Atabetü'l-Hakayık",
+      "Divânü Lugâti’t-Türk"
+    ],
+    "correct": 1,
+    "explanation": "Yusuf Has Hacib'in XI. yüzyılda kaleme aldığı Kutadgu Bilig, 'kut veren/mutluluk veren bilgi' anlamına gelir ve hükümdara adil bir devlet yönetimi için öğütler veren ilk Türk-İslam siyasetnamesidir.",
+    "hint": "İpucu: Eserin ismindeki ilk kelime eski Türklerde Tanrı tarafından hükümdara verildiğine inanılan yönetim yetkisini ifade eder."
+  },
+  {
+    "id": "TARIH3-T16-S02",
+    "prompt": "I. Haçlı Seferi sonucunda başkent İznik'in Haçlıların eline geçmesi üzerine, Türkiye Selçuklu Devleti merkezini aşağıdaki şehirlerden hangisine taşımıştır?",
+    "choices": [
+      "Sivas",
+      "Kayseri",
+      "Konya",
+      "Antalya"
+    ],
+    "correct": 2,
+    "explanation": "I. Kılıç Arslan, I. Haçlı Seferi sırasında başkent İznik düşünce devlet merkezini daha güvenli ve iç kesimlerde bulunan Konya'ya taşımıştır.",
+    "hint": "İpucu: Mevlana Celaleddin-i Rumi'nin de türbesinin bulunduğu, Türkiye Selçuklularının uzun yıllar payitahtlığını yapmış İç Anadolu şehrini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T16-S03",
+    "prompt": "I. Murad Dönemi’nde topraklarının bir kısmı para karşılığında (satın alınarak) Osmanlı Devleti sınırlarına katılan beylik aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hamitoğulları",
+      "Karesioğulları",
+      "Menteşeoğulları",
+      "Aydınoğulları"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti, Anadolu Türk siyasi birliğini sağlamak için farklı yollar izlemiştir. I. Murad Dönemi'nde Hamitoğulları'ndan Yalvaç, Beyşehir, Seydişehir gibi yerler 80 bin altın karşılığında satın alınmıştır.",
+    "hint": "İpucu: Isparta ve Eğirdir çevresinde kurulan ve Karamanoğulları baskısı nedeniyle topraklarının bir bölümünü Osmanlı'ya satan beyliği düşününüz."
+  },
+  {
+    "id": "TARIH3-T16-S04",
+    "prompt": "Yıldırım Bayezid’in 1396 yılında Haçlı ordusuna karşı kazandığı ve bu zaferin ardından Abbasi halifesi tarafından kendisine “Sultan-ı İklim-i Rûm” unvanının verildiği muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sırpsındığı Savaşı",
+      "Çirmen Savaşı",
+      "Niğbolu Savaşı",
+      "II. Kosova Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "Yıldırım Bayezid, 1396 Niğbolu Savaşı'nda büyük bir Haçlı ordusunu mağlup etmiş ve bu büyük başarısından ötürü Abbasi halifesi tarafından kendisine 'Sultan-ı İklim-i Rûm' (Anadolu Diyarının Sultanı) unvanı verilmiştir.",
+    "hint": "İpucu: Tuna Nehri kıyısında gerçekleşen ve Macar Kralı Sigismund'un önderliğindeki müttefik ordunun yenilgiye uğratıldığı savaşı düşününüz."
+  },
+  {
+    "id": "TARIH3-T16-S05",
+    "prompt": "Tımar sisteminde dirlik sahipleri, elde ettikleri gelirin belirli bir miktarı karşılığında devlete savaşa hazır, tam teçhizatlı atlı asker beslemek zorundaydı. Bu şekilde yetiştirilen atlı askerlere ne ad verilirdi?",
+    "choices": [
+      "Cebelü",
+      "Yeniçeri",
+      "Humbaracı",
+      "Lağımcı"
+    ],
+    "correct": 0,
+    "explanation": "Tımar sahiplerinin yıllık gelirlerinin her belirli dilimi (genellikle 3.000 veya 5.000 akçe) karşılığında orduya hazırlamakla yükümlü olduğu zırhlı ve atlı askere 'cebelü' denirdi.",
+    "hint": "İpucu: Kapıkulu ocaklarına mensup piyadelerin aksine, eyalet ordusunu oluşturan atlı tımarlı asker tipini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T16-S06",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun bünyesinde görev yapan; devletin maliye işlerinden sorumlu olan, hazine gelir ve giderlerini denetleyip bütçeyi hazırlayan divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Defterdar",
+      "Nişancı",
+      "Kaptan-ı Derya"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde kalemiye sınıfına mensup olan Defterdar, devletin maliye ve bütçe işlerinden doğrudan sorumlu en yetkili divan üyesiydi.",
+    "hint": "İpucu: Padişah malının ve devlet hazinesinin vekili sayılan, hesap defterlerini tutan maliye görevlisini düşününüz."
+  },
+  {
+    "id": "TARIH3-T16-S07",
+    "prompt": "Osmanlı Devleti’nin fethettiği Rumeli topraklarına Anadolu’dan göçebe Türkmen aileleri yerleştirmesi ve böylece yeni fethedilen yerlerde kalıcılığı sağlaması aşağıdaki politikalardan hangisiyle ifade edilir?",
+    "choices": [
+      "İstimalet politikası",
+      "İskân politikası",
+      "Pençik usulü",
+      "Müsadere sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin Balkanlar'da fethettiği bölgeleri Türkleştirmek, İslamlaştırmak ve egemenliğini kalıcı kılmak amacıyla Anadolu'dan Türkmen aileleri bu topraklara yerleştirmesi uygulamasına 'iskân politikası' denir.",
+    "hint": "İpucu: Kelime anlamı 'yerleştirme, yurt edindirme' olan ve demografik dengeyi sağlayan siyaseti düşününüz."
+  },
+  {
+    "id": "TARIH3-T16-S08",
+    "prompt": "Osmanlı şehirlerinde kumaş, mücevher ve silah gibi kıymetli eşyaların alınıp satıldığı, geceleyin kilitlenen sağlam ve kubbeli kapalı çarşı yapılarına ne ad verilirdi?",
+    "choices": [
+      "Külliye",
+      "Bedesten",
+      "İmarethane",
+      "Medrese"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı ticaret hayatında kıymetli malların pazarlandığı, kervan tüccarlarının ve sarrafların işlem yaptığı, yangın ve hırsızlığa karşı korunaklı, kubbeli yapılara bedesten denir.",
+    "hint": "İpucu: Çarşıların merkezinde yer alan, güvenliğe önem verilen taş ve kubbeli ticaret merkezini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T16-S09",
+    "prompt": "Türkiye Selçuklu Devleti ile Bizans İmparatorluğu arasında gerçekleşen, Bizans’ın Türkleri Anadolu’dan çıkarma umutlarını tamamen yok eden ve Anadolu’nun kesin olarak bir Türk yurdu olduğunu kanıtlayan zafer aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pasinler Savaşı",
+      "Malazgirt Zaferi",
+      "Miryokefalon Zaferi",
+      "Katvan Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "1176 yılında Sultan II. Kılıç Arslan komutasındaki Türkiye Selçuklu ordusunun kazandığı Miryokefalon Zaferi ile Bizans savunmaya çekilmiş ve Anadolu'nun kesin bir Türk yurdu olduğu tescillenmiştir.",
+    "hint": "İpucu: Sultan II. Kılıç Arslan Dönemi’nde Bizans’a karşı kazanılan bu zafer, tarihte \"Yurttutan Savaş\" olarak da adlandırılmaktadır."
+  },
+  {
+    "id": "TARIH3-T16-S10",
+    "prompt": "Osmanlı Devleti’nin Rumeli ve Balkanlar’da fethettiği bölgelerdeki halka din ve vicdan hürriyeti tanıması, onların can ve mal güvenliğini teminat altına alarak adalet ve hoşgörü esasına dayalı bir yönetim sergilemesi politikasına ne ad verilir?",
+    "choices": [
+      "İskân politikası",
+      "İstimâlet politikası",
+      "Devşirme sistemi",
+      "Pençik kanunu"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethettiği yerlerdeki halkı kendi idaresine alıştırmak, sevdirmek ve gönüllerini kazanmak için uyguladığı adalet ve hoşgörü siyasetine istimâlet politikası denir.",
+    "hint": "İpucu: Kelime anlamı \"meylettirme, cezbetme, gönül alma\" olan bu kavram, Osmanlı Devleti'nin gayrimüslim tebaaya karşı uyguladığı hoşgörü siyasetini ifade eder."
   }
 ]
