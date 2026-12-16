@@ -518,5 +518,135 @@
     "correct": 1,
     "explanation": "Friglerin temel geçim kaynağı tarım ve hayvancılıktır. Öküz ve saban tarımsal üretimin en temel unsurları olduğu için bunlara zarar verenlere ağır cezalar verilmiş, hukuk kuralları ekonomik yaşamı koruyacak şekilde düzenlenmiştir.",
     "hint": "İpucu: Öküz ve saban gibi unsurların toplumun hangi temel ekonomik faaliyetinde kullanıldığını dikkate alınız."
+  },
+  {
+    "id": "TARIH1-T05-S01",
+    "prompt": "Tarihî olaylar incelenirken araştırmacının günümüzün ahlaki ve hukuki değerleriyle geçmişi yargılaması, olayların yanlış yorumlanmasına yol açar. Tarihçinin olayları tarafsız ve doğru bir şekilde değerlendirebilmesi için incelediği dönemin koşullarını, zihniyetini ve değer yargılarını göz önünde bulundurması gerekir.\n\nBu parçada tarih araştırmalarında aşağıdakilerden hangisinin önemi vurgulanmaktadır?",
+    "choices": [
+      "Olayların geçtiği dönemin şartlarına göre değerlendirilmesinin",
+      "Doğa bilimlerinde uygulanan deney yöntemine başvurulmasının",
+      "Yalnızca sözlü gelenek ürünlerinden yararlanılmasının",
+      "Araştırmalarda sadece tek bir yazılı kaynağın esas alınmasının"
+    ],
+    "correct": 0,
+    "explanation": "Tarih biliminde geçmişteki olaylar incelenirken günümüzün değil, olayın meydana geldiği dönemin şartları ve değer yargıları göz önünde bulundurulmalıdır.",
+    "hint": "İpucu: Geçmişi bugünün bakış açısıyla değil, kendi zaman diliminin şartlarıyla anlamaya odaklanınız."
+  },
+  {
+    "id": "TARIH1-T05-S02",
+    "prompt": "Tarihî yapıların, anıtların ve mezar taşlarının üzerindeki yazıtları inceleyen, bu kitabelerin çözümlenmesi ve tarihlendirilmesinde tarih bilimine doğrudan katkı sağlayan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Epigrafi",
+      "Nümizmatik",
+      "Etnografya",
+      "Antropoloji"
+    ],
+    "correct": 0,
+    "explanation": "Epigrafi; anıtlar, mezar taşları ve kitabeler üzerindeki yazıları inceleyen bilim dalıdır.",
+    "hint": "İpucu: Özellikle taş ve mermer gibi sert zeminlere kazınmış anıt yazılarını ve kitabeleri inceleyen bilim dalını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T05-S03",
+    "prompt": "Dijital tarih çalışması yürüten bir araştırmacı; dijitalleştirilmiş ve etiketlenmiş arşiv verileri üzerinde metin madenciliği yapmış, kavramların kullanım sıklıklarını ve ilişkilerini haritalandırarak elde ettiği bulgular arasındaki neden-sonuç bağlantılarını ortaya koymuştur.\n\nBuna göre bu araştırmacı, dijital tarih çalışmalarında izlenen süreçlerin hangi basamağındadır?",
+    "choices": [
+      "Araştırma ve veri toplama",
+      "Verileri düzenleme ve kataloglama",
+      "Verileri analiz etme ve yorumlama",
+      "Verileri dijitalleştirme"
+    ],
+    "correct": 2,
+    "explanation": "Elde edilen düzenli veriler üzerinden anlam çıkarma, neden-sonuç bağlantıları kurma ve bulguları değerlendirme aşaması 'verileri analiz etme ve yorumlama' basamağıdır.",
+    "hint": "İpucu: Toplanan ve sınıflandırılan bilgilerin anlamlandırılması ve değerlendirilmesi sürecini düşününüz."
+  },
+  {
+    "id": "TARIH1-T05-S04",
+    "prompt": "Tarihsel olay, belirli bir yer ve zamanda meydana gelen, başlangıcı ve bitişi belli olan somut gelişmelerdir. Tarihsel olgu ise bu olayların sonucunda ortaya çıkan, uzun bir sürece yayılan soyut ve genel durumlardır.\n\nBuna göre aşağıdakilerden hangisi tarihsel bir olguya örnektir?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Kadeş Antlaşması",
+      "Balkanların Türkleşmesi",
+      "Talas Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve Talas Savaşı belirli bir tarihte ve yerde başlayıp biten somut olaylardır; Balkanların Türkleşmesi ise yüzyıllara yayılan bir olgudur.",
+    "hint": "İpucu: Belirli bir günde tamamlanamayan, uzun bir sürece ve değişime yayılan gelişmeyi arayınız."
+  },
+  {
+    "id": "TARIH1-T05-S05",
+    "prompt": "Babil Kralı Hammurabi’nin hazırladığı kanunlarda suç işleyen kişiye işlediği fiilin benzerinin uygulanması anlamına gelen \"kısasa kısas\" ilkesi benimsenmiştir. Örneğin bir soylunun gözünü kör eden kişinin gözü kör edilirdi. Ancak aynı suç bir köleye karşı işlendiğinde suçlu sadece tazminat öderdi.\n\nBu bilgiye göre Babil kanunlarıyla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Cezaların belirlenmesinde toplumsal sınıfların dikkate alındığına",
+      "Suçların tamamına sadece hafif para cezaları uygulandığına",
+      "Tüm vatandaşlara yönelik mutlak bir eşitlik sağlandığına",
+      "Toplumsal cezalandırmada dine dayalı kuralların terk edildiğine"
+    ],
+    "correct": 0,
+    "explanation": "Aynı suçun bir soyluya ve bir köleye karşı işlenmesi durumunda farklı cezalar verilmesi, toplumda sınıfsal ayrım olduğunu ve hukuk kurallarının bu statüye göre düzenlendiğini gösterir.",
+    "hint": "İpucu: Soylu ve köle ayrımının verilen cezalara nasıl yansıdığına dikkat ediniz."
+  },
+  {
+    "id": "TARIH1-T05-S06",
+    "prompt": "Arkeolojik bir kazı alanında yapılan çalışmalarda; toprağın en alt katmanında kaba yontulmuş taş aletler, onun üstündeki katmanda cilalı taştan yapılmış baltalar ve pişmiş kilden kaplar, en üst katmanda ise bronzdan ve demirden yapılmış araç gereçler bulunmuştur.\n\nBuna göre bu kazı alanı ve burada yaşamış insanlar hakkında aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Tarihsel gelişim sırasına uygun bir süreç yaşandığına",
+      "Zaman içinde kullanılan araç gereçlerin dayanıklılığının arttığına",
+      "İnsanların madenleri işlemeyi öğrendiğine",
+      "Bölgede yazılı tarihî çağlara geçildiğine"
+    ],
+    "correct": 3,
+    "explanation": "Metinde yalnızca taş, pişmiş toprak, bronz ve demirden yapılmış araç gereçlerden bahsedilmektedir. Yazının varlığına ya da yazılı belgelerin bulunduğuna dair bir kanıt yoktur.",
+    "hint": "İpucu: Metinde verilen buluntuların yazılı bir belge niteliği taşıyıp taşımadığına dikkat ediniz."
+  },
+  {
+    "id": "TARIH1-T05-S07",
+    "prompt": "Eski Mısır’da Nil Nehri’nin her yıl belirli dönemlerde taşması sonucu tarla sınırları bozulmuş, bu sınırların yeniden ölçülüp çizilmesi amacıyla - - - - bilimi gelişmiştir. Ayrıca nehrin taşma zamanlarını önceden belirleyebilmek için - - - - takvimi geliştirilmiştir.\n\nBu metinde boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "geometri - güneş yılı",
+      "astronomi - ay yılı",
+      "kimya - güneş yılı",
+      "fizik - ay yılı"
+    ],
+    "correct": 0,
+    "explanation": "Mısır'da taşkınlar sonrası arazi sınırlarının belirlenmesi geometri biliminin, taşkın dönemlerinin hesaplanması ise Güneş yılı esaslı takvimin gelişmesini sağlamıştır.",
+    "hint": "İpucu: Arazi ölçümü için gereken matematiksel disiplini ve Mısırlıların Güneş hareketlerine dayalı oluşturduğu takvimi düşününüz."
+  },
+  {
+    "id": "TARIH1-T05-S08",
+    "prompt": "İlk Türk devletlerinde hükümdara devleti yönetme yetkisinin Gök Tanrı tarafından verildiğine inanılırdı. \"Kut\" adı verilen bu yetkinin kan bağı yoluyla hükümdarın erkek çocuklarına ve hanedan üyelerine geçtiği kabul edilirdi.\n\nBu anlayışın Türk devletlerinde aşağıdakilerden hangisine yol açtığı söylenebilir?",
+    "choices": [
+      "Hanedan üyeleri arasında taht kavgalarının yaşanmasına",
+      "Din adamlarının devlet yönetiminde tek yetkili hâle gelmesine",
+      "Hükümdarların seçim usulüyle göreve gelmesine",
+      "Ordu içinde yalnızca paralı askerlerin görev yapmasına"
+    ],
+    "correct": 0,
+    "explanation": "Kut yetkisinin hanedanın tüm erkek üyelerine geçtiği kabul edildiği için her şehzade taht üzerinde hak iddia etmiş, bu durum taht kavgalarına ve devletlerin kısa sürede parçalanmasına yol açmıştır.",
+    "hint": "İpucu: Hanedanın tüm erkek üyelerinin tahtta hak sahibi olmasının siyasi istikrara etkisini düşününüz."
+  },
+  {
+    "id": "TARIH1-T05-S09",
+    "prompt": "İlk Türk devletlerinde siyasi, askerî ve ekonomik meselelerin görüşülüp karara bağlandığı; hükümdar, hatun ve boy beylerinin katıldığı yönetim meclisine - - - - adı verilmiştir.\n\nBu bilgide boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Kurultay",
+      "Senato",
+      "Pankuş",
+      "Agora"
+    ],
+    "correct": 0,
+    "explanation": "İlk Türk devletlerinde devlet işlerinin görüşüldüğü danışma ve yönetim meclisine kurultay (toy veya kengeş) adı verilirdi.",
+    "hint": "İpucu: Türk devlet geleneğinde boy beylerinin ve hükümdarın toplandığı meclisin adını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T05-S10",
+    "prompt": "Roma Cumhuriyeti Dönemi’nde siyasi ve hukuki hakları elinde bulunduran soylu sınıf (patriciler) ile bu haklardan mahrum bırakılan halk sınıfı (plepler) arasında uzun süreli mücadeleler yaşanmıştır. Bu çatışmaları sona erdirmek ve hukuki eşitliği sağlamak amacıyla hazırlanan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "On İki Levha Kanunları",
+      "Urkagina Kanunları",
+      "Hammurabi Kanunları",
+      "Justinianus Kanunları"
+    ],
+    "correct": 0,
+    "explanation": "Roma'da patrici-plep mücadelesini sona erdirmek ve Roma hukukunun temelini atmak amacıyla hazırlanan kanunlar On İki Levha Kanunları'dır.",
+    "hint": "İpucu: Roma Cumhuriyeti'nde bronz levhalar üzerine kazınarak halka ilan edilen ilk yazılı kanunları düşününüz."
   }
 ]
