@@ -1,0 +1,119 @@
+[
+  {
+    "id": "TARIH3-T15-S01",
+    "prompt": "Karahanlılar Dönemi'nde Edip Ahmet Yükneki tarafından kaleme alınan, ahlaklı ve cömert insan olmanın erdemlerini İslami ilkeler çerçevesinde işleyen edebi eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı Hikmet",
+      "Mecalis-i Seb'a",
+      "Atabetü'l-Hakayık",
+      "Şehname"
+    ],
+    "correct": 2,
+    "explanation": "Atabetü'l-Hakayık (Hakikatlerin Eşiği), XII. yüzyılda Edip Ahmet Yükneki tarafından cömertlik, ahlak ve ilmin önemini anlatmak amacıyla kaleme alınmıştır.",
+    "hint": "İpucu: Eserin adı 'Hakikatlerin Eşiği' anlamına gelmektedir."
+  },
+  {
+    "id": "TARIH3-T15-S02",
+    "prompt": "Türkiye Selçuklu Devleti, Anadolu ticaretini canlandırmak amacıyla kervansaraylar inşa etmiş ve yollarda zarara uğrayan tüccarların kayıplarını devlet hazinesinden ödeme yoluna gitmiştir.\n\nBu uygulama aşağıdakilerden hangisinin varlığını göstermektedir?",
+    "choices": [
+      "İskân politikasının",
+      "Atabeylik sisteminin",
+      "Tımar usulünün",
+      "Devlet sigortacılığı sisteminin"
+    ],
+    "correct": 3,
+    "explanation": "Tüccarların zararlarının devlet hazinesinden karşılanması, dünyadaki ilk devlet sigortacılığı örneklerinden biridir ve ticareti geliştirmeyi amaçlar.",
+    "hint": "İpucu: Tüccarların mal ve can güvenliğini devlet güvencesi altına alan ticari mekanizmayı düşününüz."
+  },
+  {
+    "id": "TARIH3-T15-S03",
+    "prompt": "• Osmanlı Devleti'nin kuruluşunu ve hızlı gelişmesini din uğruna yapılan kutsal savaş düşüncesiyle açıklamıştır.\n• Görüşlerini \"Gaza Tezi\" başlığı altında kavramlaştırarak dünya tarihçiliğine kazandırmıştır.\n\nBu bilgiler aşağıdaki tarihçilerden hangisine aittir?",
+    "choices": [
+      "Paul Wittek",
+      "Halil İnalcık",
+      "Friedrich Giese",
+      "Mehmet Fuat Köprülü"
+    ],
+    "correct": 0,
+    "explanation": "Paul Wittek, Osmanlı İmparatorluğu'nun kuruluşunu din uğruna yapılan gaza anlayışına bağlayan 'Gaza Tezi' kuramının sahibidir.",
+    "hint": "İpucu: Osmanlı kuruluş teorilerinde 'Gaza Tezi' denilince akla gelen Avusturyalı tarihçiyi hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S04",
+    "prompt": "Osmanlı Devleti'ne katılan ilk Türk beyliğidir. Balıkesir ve Çanakkale çevresinde hüküm süren bu beyliğin Osmanlı idaresine geçmesiyle Osmanlı Devleti ilk kez donanma gücüne kavuşmuş ve Rumeli'ye geçiş kolaylaşmıştır.\n\nBu bilgiler aşağıdaki beyliklerden hangisine aittir?",
+    "choices": [
+      "Saruhanoğulları",
+      "Karesioğulları",
+      "Aydınoğulları",
+      "Menteşeoğulları"
+    ],
+    "correct": 1,
+    "explanation": "Orhan Gazi döneminde Osmanlı topraklarına katılan ilk beylik Karesioğulları'dır. Bu gelişmeyle Osmanlı Devleti denizcilik faaliyetlerine başlamıştır.",
+    "hint": "İpucu: Balıkesir ve Çanakkale bölgesinde kurulan ve Osmanlı'nın ilk deniz gücünü oluşturan beyliği hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S05",
+    "prompt": "I. Murad Dönemi'nde uygulanmaya başlanan ve savaşlarda elde edilen esirlerin beşte birinin asker olarak yetiştirilmek üzere devlet hizmetine alınmasını esas alan sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "İskân politikası",
+      "Devşirme Kanunu",
+      "İltizam sistemi",
+      "Pençik sistemi"
+    ],
+    "correct": 3,
+    "explanation": "Farsça 'beşte bir' anlamına gelen Pençik sistemi, savaş esirlerinin 1/5'inin Kapıkulu Ocağı için asker olarak yetiştirilmesidir.",
+    "hint": "İpucu: Kelime anlamı Farsça 'beşte bir' demektir."
+  },
+  {
+    "id": "TARIH3-T15-S06",
+    "prompt": "Osmanlı Devleti'nde Divân-ı Hümâyun'da ilmiye sınıfını temsil eden; adalet işlerine bakan, kadı ve müderrislerin atama ile terfi işlemlerini yürüten görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Sadrazam"
+    ],
+    "correct": 0,
+    "explanation": "Kazasker (kadıasker), Divân-ı Hümâyun'da ilmiye sınıfının başı olarak adalet ve eğitim sisteminden (kadı ve müderris tayinleri) sorumlu yetkilidir.",
+    "hint": "İpucu: Günümüzdeki Adalet ve Milli Eğitim bakanlıklarının görevlerini divanda üstlenen din/hukuk kökenli yetkiliyi düşününüz."
+  },
+  {
+    "id": "TARIH3-T15-S07",
+    "prompt": "1371 yılında gerçekleşen ve Osmanlı ordusunun Sırp kuvvetlerini mağlup etmesi sonucunda Makedonya'nın kapılarının Osmanlı Devleti'ne açılmasını sağlayan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varna Savaşı",
+      "Çirmen Savaşı",
+      "Koyunhisar Savaşı",
+      "Niğbolu Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "I. Murad Dönemi'nde 1371'de yapılan Çirmen Savaşı ile Sırplar bozguna uğratılmış ve Makedonya fetihleri kolaylaşmıştır.",
+    "hint": "İpucu: Sırpsındığı Savaşı'ndan sonra Balkanlar'daki Sırp direncini kıran 1371 tarihli savaşı hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S08",
+    "prompt": "Osmanlı Devleti’nde fethedilen toprakların tapu tahrir kayıtlarını tutan, devlet yazışmalarını idare eden ve resmi belgelere padişahın tuğrasını çeken Divân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadrazam",
+      "Nişancı",
+      "Defterdar",
+      "Kazasker"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti’nde fethedilen arazileri tahrir defterlerine kaydetmek ve padişahın tuğrasını belgelere çekmek Nişancı’nın temel görevidir.",
+    "hint": "İpucu: Bürokrasi işlerinden sorumlu olan ve belgelere padişah imzasını/mührünü işleyen görevliyi hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T15-S09",
+    "prompt": "Kösedağ Savaşı sonrasında Anadolu’da kurulan Türk beyliklerinden hangisi, Kütahya ve çevresinde hüküm sürmüş ve akrabalık ilişkileri neticesinde çeyiz yoluyla topraklarının bir kısmını Osmanlı Devleti’ne devretmiştir?",
+    "choices": [
+      "Aydınoğulları",
+      "Germiyanoğulları",
+      "Candaroğulları",
+      "Saruhanoğulları"
+    ],
+    "correct": 1,
+    "explanation": "Kütahya ve çevresinde merkezlenen Germiyanoğulları Beyliği, Osmanlı ile akrabalık bağı kurarak çeyiz yoluyla bazı topraklarını Osmanlı Devleti'ne vermiştir.",
+    "hint": "İpucu: Kütahya merkezli kurulan ve Osmanlı Devleti ile çeyiz vasıtasıyla toprak paylaşımında bulunan beyliği düşününüz."
+  }
+]
