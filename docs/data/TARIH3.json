@@ -2208,5 +2208,265 @@
     "correct": 2,
     "explanation": "Osmanlı Devleti'nin kuruluşunu ve büyüme dinamizmini gazilik ideolojisine ve gaza ruhuna dayandıran 'Gaza Tezi' Avusturyalı tarihçi Paul Wittek tarafından ortaya atılmıştır.",
     "hint": "İpucu: Kuruluş dönemini gaza ideolojisi ekseninde açıklayan ve tezi uluslararası alanda uzun yıllar kabul gören Avusturyalı tarihçidir."
+  },
+  {
+    "id": "TARIH3-T18-S01",
+    "prompt": "Türkiye Selçuklu Devleti'nde deniz kuvvetlerinin komutanına ve sahillerin güvenliğinden sorumlu olan görevliye ne ad verilirdi?",
+    "choices": [
+      "Melikü's-sevâhil",
+      "Emîr-i dâd",
+      "Pervaneci",
+      "Subaşı"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye Selçuklu Devleti'nde donanma komutanına Melikü's-sevâhil (sahillerin meliki) veya Reisü'l-bahr unvanı verilirdi.",
+    "hint": "İpucu: Kelime anlamı sahil ve kıyıların yöneticisi olan bu unvan, denizcilik alanında kullanılmıştır."
+  },
+  {
+    "id": "TARIH3-T18-S02",
+    "prompt": "1071 Malazgirt Zaferi'nden sonra İzmir ve çevresinde kurulan, Türk tarihindeki ilk denizci beylik olarak kabul edilen beylik aşağıdakilerden hangisidir?",
+    "choices": [
+      "Saltuklular",
+      "Mengücekliler",
+      "Çaka Beyliği",
+      "Artuklular"
+    ],
+    "correct": 2,
+    "explanation": "Malazgirt Zaferi'nden sonra İzmir'de kurulan Çaka Beyliği, oluşturduğu donanmayla ilk Türk denizci beyliği olarak tarihe geçmiştir.",
+    "hint": "İpucu: Kurucusunun adıyla anılan bu beylik, Ege kıyılarında ilk Türk donanmasını inşa etmiştir."
+  },
+  {
+    "id": "TARIH3-T18-S03",
+    "prompt": "Osmanlı Devleti'nde Orhan Gazi Dönemi'nde eğitim faaliyetlerini kurumsallaştırmak amacıyla ilk Osmanlı medresesi aşağıdaki şehirlerin hangisinde açılmıştır?",
+    "choices": [
+      "Bursa",
+      "Edirne",
+      "Bilecik",
+      "İznik"
+    ],
+    "correct": 3,
+    "explanation": "Osmanlı Devleti'nin ilk medresesi, fethinden hemen sonra Orhan Gazi tarafından İznik'te açılmış ve başına Davud-i Kayserî müderris olarak atanmıştır.",
+    "hint": "İpucu: Bu şehir, Hristiyanlık için konsillerin toplandığı ve Osmanlı'nın fethettiğinde ilk yükseköğretim kurumunu kurduğu önemli bir merkezdir."
+  },
+  {
+    "id": "TARIH3-T18-S04",
+    "prompt": "1402 Ankara Savaşı'nın kaybedilmesinden sonra Yıldırım Bayezid'in oğulları arasında yaşanan ve devletin parçalanma tehlikesi geçirdiği yaklaşık on bir yıllık taht mücadeleleri dönemine ne ad verilir?",
+    "choices": [
+      "Lale Devri",
+      "Fetret Devri",
+      "İstibdat Dönemi",
+      "Tanzimat Dönemi"
+    ],
+    "correct": 1,
+    "explanation": "1402-1413 yılları arasında şehzadeler arasında geçen ve Çelebi Mehmed'in devleti yeniden toparlamasıyla sona eren döneme Fetret Devri denir.",
+    "hint": "İpucu: Kelime anlamı 'kesinti, aralık veya duraklama' olan bu dönemde merkezi yönetimde otorite boşluğu yaşanmıştır."
+  },
+  {
+    "id": "TARIH3-T18-S05",
+    "prompt": "Osmanlı Devleti'nde bürokrasi, yazışma ve maliye işlerinden sorumlu olan kalemiye sınıfının Divân-ı Hümâyun'daki üyeleri aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "choices": [
+      "Sadrazam - Kaptan-ı Derya",
+      "Kazasker - Şeyhülislam",
+      "Nişancı - Defterdar",
+      "Yeniçeri Ağası - Subaşı"
+    ],
+    "correct": 2,
+    "explanation": "Divân-ı Hümâyun'da devletin yazışmalarını yürüten Nişancı ile maliye işlerinden sorumlu olan Defterdar, kalemiye (bürokrasi) sınıfına mensuptur.",
+    "hint": "İpucu: Bu üyelerden biri fermanlara tuğra çeker, diğeri ise devlet gelir ve giderlerini hesaplar."
+  },
+  {
+    "id": "TARIH3-T18-S06",
+    "prompt": "Türkiye Selçuklu Devleti, Karadeniz ve Akdeniz'deki uluslararası deniz ticaretini geliştirmek amacıyla kıyı şehirlerinin fethine öncelik vermiştir.\n\nBuna göre, Türkiye Selçuklularının Karadeniz ticaretini geliştirmek amacıyla fethettiği önemli liman kenti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sinop",
+      "Erzurum",
+      "Sivas",
+      "Kayseri"
+    ],
+    "correct": 0,
+    "explanation": "I. İzzeddin Keykavus Dönemi'nde fethedilen Sinop, Türkiye Selçuklularının Karadeniz'e açılan en stratejik ticaret ve tersane limanı olmuştur.",
+    "hint": "İpucu: Karadeniz kıyısında yer alan ve Selçukluların ilk tersanelerinden birine ev sahipliği yapan liman kentidir."
+  },
+  {
+    "id": "TARIH3-T18-S07",
+    "prompt": "Osmanlı Devleti, Rumeli'de fethettiği topraklara Anadolu'dan getirdiği Türkmenleri yerleştirirken aralarında anlaşmazlık bulunan ailelerden birini göç ettirmeye özen göstermiştir. Ayrıca iskân edilen ailelere ziraat yapmaları için toprak vermiş ve bir süre onlardan vergi almamıştır.\n\nBuna göre Osmanlı Devleti'nin iskân politikasıyla aşağıdakilerden hangisini amaçladığı söylenemez?",
+    "choices": [
+      "Anadolu'da huzur ve asayişi sağlamayı",
+      "Yeni fethedilen topraklarda üretimi artırmayı",
+      "Rumeli'de kalıcı bir hâkimiyet kurmayı",
+      "Bölgedeki gayrimüslim halkı zorla asimile etmeyi"
+    ],
+    "correct": 3,
+    "explanation": "Osmanlı Devleti hoşgörü ve istimâlet politikası izlemiş, fethedilen yerlerdeki gayrimüslim halkı zorla asimile etmeye çalışmamış, onların inançlarına saygı göstermiştir.",
+    "hint": "İpucu: Osmanlı Devleti fethettiği yerlerdeki yerel halkın din ve kültürüne müdahale etmeyerek hoşgörü (istimâlet) politikası uygulamıştır."
+  },
+  {
+    "id": "TARIH3-T18-S08",
+    "prompt": "1402 Ankara Savaşı sonrasında kardeşler arasında yaşanan taht kavgalarına (Fetret Devri) son vererek merkezi otoriteyi yeniden sağlayan ve bu sebeple Osmanlı Devleti’nin “ikinci kurucusu” olarak kabul edilen padişah aşağıdakilerden hangisidir?",
+    "choices": [
+      "Orhan Gazi",
+      "I. Mehmed (Çelebi)",
+      "II. Murad",
+      "Yıldırım Bayezid"
+    ],
+    "correct": 1,
+    "explanation": "I. Mehmed (Çelebi Mehmed), 11 yıl süren taht mücadelelerine (Fetret Devri) son verip devletin dağılmasını engellediği için Osmanlı Devleti'nin ikinci kurucusu kabul edilir.",
+    "hint": "İpucu: 1413 yılında devletteki siyasi bölünmüşlüğü sona erdirerek Edirne'de tahta tek başına oturan hükümdarı hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T18-S09",
+    "prompt": "Yusuf Has Hacib tarafından kaleme alınarak Karahanlı hükümdarı Tabgaç Buğra Han’a sunulan, ideal devlet yönetiminin nasıl olması gerektiğini sembolik karakterlerle anlatan ve Türk-İslam edebiyatının ilk siyasetnamesi kabul edilen eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Atabetü’l-Hakâyık",
+      "Kutadgu Bilig",
+      "Divân-ı Hikmet",
+      "Şehnâme"
+    ],
+    "correct": 1,
+    "explanation": "Kutadgu Bilig ('Mutluluk Veren Bilgi'), Yusuf Has Hacib tarafından Karahanlılar Dönemi'nde yazılmış olup Türk-İslam tarihinin ilk siyasetnamesi ve mesnevi türündeki ilk eseridir.",
+    "hint": "İpucu: Adı 'mutluluk veren bilgi' anlamına gelen ve adalet, akıl, devlet yönetimi gibi kavramları işleyen Karahanlı dönemi eserini düşününüz."
+  },
+  {
+    "id": "TARIH3-T18-S10",
+    "prompt": "Türkiye Selçuklu Devleti ile Bizans İmparatorluğu arasında 1176 yılında yapılan Miryokefalon Savaşı’nın en önemli sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Anadolu’nun kesin olarak Türk yurdu hâline gelmesi",
+      "İlk Türk denizci beyliğinin bağımsızlığını kazanması",
+      "Bizans İmparatorluğu’nun tamamen ortadan kalkması",
+      "Haçlı Seferleri’nin kesin olarak sona ermesi"
+    ],
+    "correct": 0,
+    "explanation": "II. Kılıç Arslan Dönemi'nde Bizans'a karşı kazanılan Miryokefalon Savaşı ile Bizans'ın Türkleri Anadolu'dan çıkarma ümidi tamamen tükenmiş, Anadolu'nun kesin olarak bir Türk yurdu olduğu kesinleşmiştir.",
+    "hint": "İpucu: Bu savaştan sonra Bizans tamamen savunmaya çekilmiş ve Anadolu'nun tapusu kesin olarak Türklere geçmiştir."
+  },
+  {
+    "id": "TARIH3-T19-S01",
+    "prompt": "Türkiye Selçuklu Hükümdarı I. Kılıç Arslan Dönemi’nde, I. Haçlı Seferi sonucunda İznik’in Haçlıların ve Bizans’ın eline geçmesi üzerine devlet merkezi aşağıdaki şehirlerden hangisine taşınmıştır?",
+    "choices": [
+      "Konya",
+      "Kayseri",
+      "Sivas",
+      "Erzurum"
+    ],
+    "correct": 0,
+    "explanation": "I. Haçlı Seferi sırasında başkent İznik'in kaybedilmesi üzerine I. Kılıç Arslan, devlet merkezini güvenli bir bölge olan Konya'ya taşımıştır.",
+    "hint": "İpucu: İç Anadolu'da yer alan bu şehir, yıkılışına kadar Türkiye Selçuklu Devleti'ne başkentlik yapmaya devam etmiştir."
+  },
+  {
+    "id": "TARIH3-T19-S02",
+    "prompt": "Artuklular Dönemi’nde Diyarbakır çevresinde yaşamış olan, mekanik ve sibernetik biliminin öncüsü kabul edilen ve “Kitâbü’l-Hiyel” adlı eserinde su saatleri ile otomatik makineler tasarlayan Türk-İslam bilgini aşağıdakilerden hangisidir?",
+    "choices": [
+      "El-Cezerî",
+      "Hârizmî",
+      "İbnü'l-Heysem",
+      "Fârâbî"
+    ],
+    "correct": 0,
+    "explanation": "El-Cezerî, Artuklular döneminde yaşamış, sibernetik ve robotik alanında ilk adımları atmış ve icatlarını Kitâbü'l-Hiyel adlı eserinde toplamış önemli bir bilgindir.",
+    "hint": "İpucu: Cizre doğumlu olan ve tasarladığı su saatleri ile bilinen bilim insanını hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T19-S03",
+    "prompt": "Osmanlı Devleti, I. Murad Dönemi’nde Anadolu’daki Türk beylikleriyle çatışmaya girmeden barışçıl yollarla sınırlarını genişletmeye çalışmıştır.\n\nBu doğrultuda Akşehir, Beyşehir, Seydişehir ve Isparta gibi topraklarını 80 bin altın karşılığında Osmanlılara satan Türk beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hamitoğulları",
+      "Germiyanoğulları",
+      "Candaroğulları",
+      "Karesioğulları"
+    ],
+    "correct": 0,
+    "explanation": "I. Murad Dönemi'nde Hamitoğulları Beyliği'nden para karşılığında Isparta ve çevresindeki topraklar satın alınarak Osmanlı sınırlarına katılmıştır.",
+    "hint": "İpucu: Göller Yöresi ve Isparta çevresinde kurulmuş olan beyliği düşününüz."
+  },
+  {
+    "id": "TARIH3-T19-S04",
+    "prompt": "Osmanlı Devleti’nin kuruluş sürecini incelerken, 1302 yılında Bizans’a karşı kazanılan Koyunhisar (Bafeus) Savaşı’nı beyliğin bağımsızlığını kazanması ve hanedanın gerçek kuruluşu olarak kabul eden dünyaca ünlü Türk tarihçi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Halil İnalcık",
+      "Mehmet Fuat Köprülü",
+      "İsmail Hakkı Uzunçarşılı",
+      "Zeki Velidi Togan"
+    ],
+    "correct": 0,
+    "explanation": "Prof. Dr. Halil İnalcık, 1302 Bafeus (Koyunhisar) Zaferi ile Osman Gazi'nin karizmatik bir lider olarak öne çıktığını ve Osmanlı Devleti'nin fiilen bu zaferle kurulduğunu ileri sürmüştür.",
+    "hint": "İpucu: 'Tarihçilerin Şeyhi' unvanıyla da tanınan Osmanlı tarihi uzmanını anımsayınız."
+  },
+  {
+    "id": "TARIH3-T19-S05",
+    "prompt": "Osmanlı Devleti’nde dirlik sahiplerinin (tımar erbabı), kendilerine tahsis edilen arazinin yıllık gelirine göre beslemek ve savaşa hazır tutmakla yükümlü oldukları atlı askerlere ne ad verilir?",
+    "choices": [
+      "Cebelü",
+      "Yeniçeri",
+      "Azap",
+      "Levent"
+    ],
+    "correct": 0,
+    "explanation": "Tımar sisteminde dirlik sahipleri belirli miktardaki gelirlerine karşılık devlete 'cebelü' adı verilen tam teçhizatlı atlı asker yetiştirmek zorundaydı.",
+    "hint": "İpucu: Eyalet ordusunun temelini oluşturan Tımarlı Sipahilerin sefere götürdüğü atlı yardımcıları düşününüz."
+  },
+  {
+    "id": "TARIH3-T19-S06",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun’un tabiî başkanı, padişahın mutlak vekili olan ve padişah adına onun mührünü (mühr-i hümâyun) taşıyan seyfiye sınıfı mensubu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadrazam",
+      "Şeyhülislam",
+      "Nişancı",
+      "Defterdar"
+    ],
+    "correct": 0,
+    "explanation": "Sadrazam (vezîriâzam), padişahtan sonraki en yetkili devlet adamı olup padişahın mutlak vekilidir ve mühr-i hümâyunu taşır.",
+    "hint": "İpucu: Başvezir olarak da anılan en üst düzey idari yetkiliyi düşününüz."
+  },
+  {
+    "id": "TARIH3-T19-S07",
+    "prompt": "Türkiye Selçuklu Devleti’nde ordunun genel ihtiyaçlarının karşılanması, askerlerin maaş ve kayıt defterlerinin tutulmasıyla görevli olan ve başında “Emîr-i Arz”ın bulunduğu divan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divân-ı Arz",
+      "Divân-ı Tuğra",
+      "Divân-ı İstifâ",
+      "Divân-ı İşrâf"
+    ],
+    "correct": 0,
+    "explanation": "Divân-ı Arz, ordu işlerinden sorumlu olan ve ordunun donatımı ile kayıtlarını tutan divandır; başındaki görevliye Emîr-i Arz denir.",
+    "hint": "İpucu: 'Arz' kelimesinin askerî konuların sunulduğu divanla ilişkisini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T19-S08",
+    "prompt": "Orhan Gazi Dönemi’nde, 1329 yılında Bizans İmparatoru III. Andronikos’un ordusuyla yapılan ve Bizans’ın mağlup edilmesiyle İznik’in fethine doğrudan zemin hazırlayan muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Palekanon (Maltepe) Savaşı",
+      "Sırpsındığı Savaşı",
+      "Çirmen Savaşı",
+      "Koyunhisar Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1329 Palekanon (Maltepe) Savaşı'nda Orhan Gazi bizzat Bizans imparatorunun ordusunu yenmiş, ardından 1331'de İznik teslim alınmıştır.",
+    "hint": "İpucu: Maltepe Savaşı adıyla da bilinen bu muharebe, Bizans'ın Anadolu'daki son direnme çabalarından biridir."
+  },
+  {
+    "id": "TARIH3-T19-S09",
+    "prompt": "Osmanlı Devleti’nde mîrî araziler gelirlerinin kullanım amaçlarına göre farklı kısımlara ayrılmıştır.\n\nBuna göre, geliri doğrudan padişahın annesi, eşleri ve kızlarına ayrılan arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Paşmaklık",
+      "Yurtluk",
+      "Ocaklık",
+      "Mukataa"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı toprak sisteminde paşmaklık arazilerin gelirleri padişahın annesine, eşlerine ve kız çocuklarına tahsis edilirdi.",
+    "hint": "İpucu: Saray kadınlarının şahsi masrafları için ayrılan arazi çeşidini anımsayınız."
+  },
+  {
+    "id": "TARIH3-T19-S10",
+    "prompt": "Anadolu’da kurulan ilk Türk beyliklerinden Danişmentliler tarafından Tokat Niksar’da yaptırılan ve Anadolu’daki ilk medrese olarak kabul edilen tarihî yapı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yağıbasan Medresesi",
+      "Karatay Medresesi",
+      "Gök Medrese",
+      "Cacabey Medresesi"
+    ],
+    "correct": 0,
+    "explanation": "Tokat Niksar'da bulunan Yağıbasan Medresesi, Danişmentliler tarafından yaptırılmış olup Anadolu'da inşa edilen ilk medrese olma özelliğine sahiptir.",
+    "hint": "İpucu: Danişmentli hükümdarı Nizameddin Yağıbasan'ın adını taşıyan eseri düşününüz."
   }
 ]
