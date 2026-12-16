@@ -102,5 +102,18 @@
     "correct": 0,
     "explanation": "1444 yılında Haçlıların Edirne-Segedin Antlaşması'nı ihlal etmesi sonucunda II. Murad komutasındaki Osmanlı ordusu Varna Savaşı'nı kazanmıştır.",
     "hint": "İpucu: Karadeniz kıyısındaki bir şehirde 1444 yılında gerçekleşen savaşı düşününüz."
+  },
+  {
+    "id": "TARIH3-T20-S09",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun’da padişahın ferman ve beratlarına onun tuğrasını çeken, fethedilen toprakların tahrir defterlerine kaydını tutarak dirliklerin dağıtımını organize eden görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Defterdar",
+      "Nişancı",
+      "Kazasker",
+      "Şeyhülislam"
+    ],
+    "correct": 1,
+    "explanation": "Nişancı; Divân-ı Hümâyun'da resmî belgelere padişahın tuğrasını çeken, fethedilen arazilerin kayıtlarını tahrir defterlerine işleyen ve örfi hukuk kurallarını iyi bilen kalemiye sınıfı görevlisidir.",
+    "hint": "İpucu: Padişahın resmî imzasını belgelere tatbik etme ve arazi kayıtlarını (tahrir) düzenleme sorumluluğu olan divan üyesini düşününüz."
   }
 ]
