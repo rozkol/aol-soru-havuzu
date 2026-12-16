@@ -1,0 +1,119 @@
+[
+  {
+    "id": "TARIH1-T12-S01",
+    "prompt": "Tarihsel olay; başlangıç ve bitiş tarihi belli olan, belirli bir yerde gerçekleşen, kısa süreli somut gelişmelerdir. Tarihsel olgu ise olayların sonucunda uzun bir zaman diliminde meydana gelen soyut ve genel süreçlerdir.\n\nBuna göre, aşağıdakilerden hangisi bir tarihsel olaya örnek gösterilemez?",
+    "choices": [
+      "Malazgirt Savaşı",
+      "Kadeş Antlaşması'nın imzalanması",
+      "İstanbul'un Fethi",
+      "Anadolu'nun İslamlaşması"
+    ],
+    "correct": 3,
+    "explanation": "Malazgirt Savaşı, Kadeş Antlaşması ve İstanbul'un Fethi yeri ve zamanı kesin olarak belli, kısa süreli somut tarihsel olaylardır. Anadolu'nun İslamlaşması ise uzun bir zaman diliminde aşamalı biçimde gerçekleşen genel bir süreç olduğundan tarihsel olgudur.",
+    "hint": "İpucu: Uzun bir zamana yayılan, belirli bir başlangıç ve bitiş anı olmayan süreçleri düşününüz."
+  },
+  {
+    "id": "TARIH1-T12-S02",
+    "prompt": "Geçmiş uygarlıklara ait devletler arası antlaşmaları, fermanları, beratları ve resmî yazışmaları biçim ve içerik bakımından inceleyerek tarihe yardımcı olan bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diplomatik",
+      "Nümismatik",
+      "Etnografya",
+      "Heraldik"
+    ],
+    "correct": 0,
+    "explanation": "Diplomatik (belge bilimi); fermanlar, beratlar, antlaşmalar ve resmî yazışmalar gibi her türlü resmî belgeyi inceleyen bilim dalıdır.",
+    "hint": "İpucu: Resmî yazışmaları ve devletler arası antlaşma metinlerini inceleyen belge bilimini hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T12-S03",
+    "prompt": "Tarih öncesi dönemlerin aydınlatılmasında arkeolojik buluntular ve araç gereçler temel bilgi kaynaklarıdır. Ancak tarihî çağların başlamasıyla birlikte toplumların siyasi, askerî ve hukuki hayatlarına dair çok daha ayrıntılı bilgiler elde edilebilmiştir.\n\nTarih öncesi dönemler ile tarihî çağlar arasındaki bu ayrımın temel ölçütü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hayvanların evcilleştirilmesi",
+      "Yazının icat edilmesi",
+      "Tarımsal üretime geçilmesi",
+      "Madenlerin işlenmeye başlanması"
+    ],
+    "correct": 1,
+    "explanation": "Tarihî çağlar Sümerler tarafından yazının icat edilmesiyle (yaklaşık MÖ 3200) başlamıştır; yazı öncesi dönem ise tarih öncesi çağlar olarak adlandırılır.",
+    "hint": "İpucu: İnsanlık tarihinin devirlere ayrılmasında yazılı belgelerin ortaya çıkışını göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH1-T12-S04",
+    "prompt": "Sümerler; tapınaklara getirilen tarım ürünlerini kaydetmek amacıyla kil tabletler üzerine ucu sivri kamışlarla semboller kazımışlardır. Bu semboller zamanla sistemleşerek çivi yazısına dönüşmüştür.\n\nBu bilgiye göre, yazının ortaya çıkmasında aşağıdakilerden hangisinin doğrudan etkili olduğu söylenebilir?",
+    "choices": [
+      "Farklı toplumlarla yaşanan savaşların",
+      "Ekonomik ürünlerin kayıt altına alınması ihtiyacının",
+      "Şehir surlarının savunma amacıyla güçlendirilmesinin",
+      "Çok tanrılı inanç sisteminin yaygınlaştırılmasının"
+    ],
+    "correct": 1,
+    "explanation": "Tapınaklara teslim edilen fazla ürünlerin (artı ürün) miktarını ve kime ait olduğunu belirleme zorunluluğu yazının icat edilmesini doğrudan tetiklemiştir.",
+    "hint": "İpucu: Zigguratlara getirilen tarımsal fazlalıkların ve depolanan malların idaresine odaklanınız."
+  },
+  {
+    "id": "TARIH1-T12-S05",
+    "prompt": "Eski Çağ’da Batı Anadolu’da kurulan Lidyalılar, Mezopotamya’dan başlayıp başkentleri Sardes’e kadar uzanan Kral Yolu üzerinde ticaret yapmışlardır. Ticarette takas usulünün getirdiği zorlukları aşmak amacıyla tarihte ilk kez madenî parayı icat ederek kullanmışlardır.\n\nBuna göre, Lidyalılar ile ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Ticari faaliyetleri kolaylaştırmaya yönelik çözümler üretmişlerdir.",
+      "Doğu ile Batı arasında iktisadi ve kültürel bağ kurmuşlardır.",
+      "Madenleri işleme ve şekillendirme bilgisine sahiptirler.",
+      "Anadolu’da ilk yerleşik köyleri kuran medeniyettir."
+    ],
+    "correct": 3,
+    "explanation": "Anadolu'da ilk yerleşik köyler Lidyalılardan binlerce yıl önce Neolitik Dönem'de (Çayönü, Çatalhöyük vb.) kurulmuştur.",
+    "hint": "İpucu: Yerleşik yaşama geçişin Tarih Öncesi Çağlar'da (Neolitik) başladığını anımsayınız."
+  },
+  {
+    "id": "TARIH1-T12-S06",
+    "prompt": "Eski Mısır’da Nil Nehri’nin her yıl belirli dönemlerde taşması sonucu tarla sınırları bozulmuş, bu sınırların yeniden ölçülüp çizilmesi matematik ve geometrinin gelişmesini sağlamıştır. Ayrıca ölümden sonra yaşama inanılması sebebiyle yapılan mumyalama faaliyetleri tıp ve anatomi alanında önemli ilerlemelere yol açmıştır.\n\nBu parçadan hareketle Eski Mısır medeniyetiyle ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Coğrafi koşullar ve dinî inançlar bilimsel gelişmeleri etkilemiştir.",
+      "Komşu uygarlıkların etkisiyle tek tanrılı dine geçmişlerdir.",
+      "Askerî fetihler sonucunda ilk yazılı kanunları yapmışlardır.",
+      "Yazılı belgelerini yalnızca taş kabartmalar üzerine aktarmışlardır."
+    ],
+    "correct": 0,
+    "explanation": "Nil'in taşması (coğrafi etken) geometriyi, ahiret inancı ve mumyalama (dinî etken) ise tıp ve anatomiyi geliştirmiştir.",
+    "hint": "İpucu: Nehrin taşma periyodu ile mumyalama geleneğinin hangi etkenlere bağlı olduğunu değerlendiriniz."
+  },
+  {
+    "id": "TARIH1-T12-S07",
+    "prompt": "Roma Cumhuriyeti Dönemi’nde patrici adı verilen soylular ile plep adı verilen halk sınıfları arasında uzun süren çatışmalar yaşanmıştır. Bu çatışmaları sonlandırmak ve toplumsal barışı sağlamak amacıyla hazırlanan ve günümüz modern Avrupa hukukunun temelini oluşturan kanunlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "On İki Levha Kanunları",
+      "Urkagina Kanunları",
+      "Tösh Hukuku"
+    ],
+    "correct": 1,
+    "explanation": "Roma'da patrici-plep mücadelesi sonucunda hazırlanan ve tunç levhalara yazılarak Roma forumuna asılan kanunlar 'On İki Levha Kanunları'dır.",
+    "hint": "İpucu: Roma'da sınıf mücadeleleri neticesinde hazırlanan ünlü levha kanunlarını hatırlayınız."
+  },
+  {
+    "id": "TARIH1-T12-S08",
+    "prompt": "Eski Türklerin ana yurdu olan Orta Asya (Türkistan); kışların çok sert, yazların sıcak ve kurak geçtiği bozkırlardan oluşmaktaydı. Bu iklim ve coğrafi yapı nedeniyle Türkler konargöçer yaşam tarzını benimsemiş ve hayvancılıkla uğraşmışlardır.\n\nBu durumun Türk toplumu üzerinde aşağıdakilerden hangisine ortam hazırladığı söylenemez?",
+    "choices": [
+      "Kalıcı saray, tapınak ve anıtsal mimarinin gelişmesine",
+      "Taşınabilir eşya ve sanat anlayışının ortaya çıkmasına",
+      "Dayanıklı, mücadeleci ve disiplinli bir ordu yapısına",
+      "Hapis cezalarının kısa süreli tutulmasına"
+    ],
+    "correct": 0,
+    "explanation": "Konargöçer yaşam tarzında sürekli yer değiştirildiğinden dolayı kalıcı taş binalar, saraylar ve tapınaklar yaygınlaşmamış; çadır kültürü ve taşınabilir eşyalar gelişmiştir.",
+    "hint": "İpucu: Sürekli hareket hâlinde olan konargöçer bir toplumda hangi mimari yapıların kurulamayacağını düşününüz."
+  },
+  {
+    "id": "TARIH1-T12-S09",
+    "prompt": "İlk Türk devletlerinde hükümdar dâhil herkes töre kurallarına uymak zorundaydı. Töre; milletin huzurunu, eşitliğini ve adaletini sağlamayı amaçlardı. Kağan bile töreye aykırı karar veremez ve keyfî davranamazdı.\n\nBu bilgiye göre, ilk Türk devletleriyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Hukukun üstünlüğü anlayışının benimsendiğine",
+      "Tüm kuralların baştan beri yazılı hâle getirildiğine",
+      "Şehir devletleri federasyonu şeklinde yönetildiğine",
+      "Hükümdarın din adamları sınıfından seçildiğine"
+    ],
+    "correct": 0,
+    "explanation": "Devletin en yetkili kişisi olan kağanın dahi töre kurallarına bağlı olması, kanunun ve hukukun üstünlüğü ilkesinin kabul edildiğini kanıtlar.",
+    "hint": "İpucu: En yüksek yöneticinin bile kurallarla sınırlandırılmış olmasını ifade eden temel hukuk kavramına odaklanınız."
+  }
+]
