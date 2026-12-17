@@ -3118,5 +3118,395 @@
     "correct": 0,
     "explanation": "1364 yılında meydana gelen Sırpsındığı Savaşı, Osmanlı Devleti'nin Edirne'yi fethinin ardından Balkan devletlerinin oluşturduğu Haçlı ordusuyla yapılan ilk savaştır ve Osmanlı zaferiyle sonuçlanmıştır.",
     "hint": "İpucu: I. Murad Dönemi'nde Edirne'nin fethinden sonra Haçlı birliklerinin düzenlediği ani baskının Osmanlı ordusu tarafından püskürtüldüğü ilk muharebedir."
+  },
+  {
+    "id": "TARIH3-T25-S01",
+    "prompt": "Malazgirt Zaferi’nin ardından Batı Anadolu’da İzmir ve civarında kurulan, kendi tersanesinde inşa ettiği gemilerle Ege Denizi’nde Bizans ile mücadele eden ilk Türk denizci beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Danişmentliler",
+      "Çaka Beyliği",
+      "Saltuklular",
+      "Mengücekliler"
+    ],
+    "correct": 1,
+    "explanation": "İzmir merkezli kurulan Çaka Beyliği, Türk tarihinin ilk denizci beyliği ve Çaka Bey de ilk Türk amirali olarak kabul edilir.",
+    "hint": "İpucu: Türk Deniz Kuvvetlerinin kuruluş yılı olarak da kabul edilen dönemin denizci beyliğini hatırla."
+  },
+  {
+    "id": "TARIH3-T25-S02",
+    "prompt": "1302 yılında Osman Gazi komutasındaki Türkmen kuvvetleri ile Bizans tekfurlarının birleşik ordusu arasında gerçekleşen ve Osmanlı Devleti’nin Bizans’a karşı kazandığı ilk askerî zafer kabul edilen muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Koyunhisar Savaşı",
+      "Varna Savaşı",
+      "Niğbolu Savaşı",
+      "I. Kosova Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1302 yılında yapılan Koyunhisar (Bafeus) Savaşı, Osmanlı Devleti ile Bizans ordusu arasındaki ilk savaştır ve Osmanlı zaferiyle sonuçlanmıştır.",
+    "hint": "İpucu: Bafeus adıyla da bilinen ve Halil İnalcık'a göre beyliğin gerçek kuruluşunu müjdeleyen savaşı düşünmelisin."
+  },
+  {
+    "id": "TARIH3-T25-S03",
+    "prompt": "Osmanlı Padişahı Yıldırım Bayezid, İstanbul’u kuşattığı sırada Karadeniz üzerinden Bizans’a gelebilecek Haçlı ve Ceneviz yardımlarını kesmek ve Boğaz’ın kontrolünü sağlamak amacıyla aşağıdaki yapılardan hangisini inşa ettirmiştir?",
+    "choices": [
+      "Rumeli Hisarı",
+      "Çimpe Kalesi",
+      "Anadolu Hisarı",
+      "Kilitbahir Kalesi"
+    ],
+    "correct": 2,
+    "explanation": "Yıldırım Bayezid tarafından İstanbul kuşatması sırasında Boğaz'ın Anadolu yakasında inşa ettirilen hisar Anadolu Hisarı'dır (Güzelce Hisar). Rumeli Hisarı ise II. Mehmed döneminde yaptırılmıştır.",
+    "hint": "İpucu: 'Güzelce Hisar' olarak da bilinen ve Boğaz'ın Anadolu kıyısında yer alan yapıyı düşünmelisin."
+  },
+  {
+    "id": "TARIH3-T25-S04",
+    "prompt": "Ahilik teşkilatı, Osmanlı Devleti’nin kuruluş sürecinde hem toplumsal barışın korunmasında hem de fethedilen yerlerde iktisadi hayatın düzenlenmesinde önemli roller üstlenmiştir.\n\nBuna göre, aşağıdakilerden hangisi Ahilik teşkilatının işlevlerinden biri değildir?",
+    "choices": [
+      "Üretilen malların kalitesini ve narhını denetlemek",
+      "Çırak, kalfa ve usta ilişkisi içinde mesleki eğitim vermek",
+      "Esnaf ve sanatkârlar arasında dayanışma sandıkları kurmak",
+      "Divân-ı Hümâyun’da alınan siyasi kararları onaylamak"
+    ],
+    "correct": 3,
+    "explanation": "Ahilik esnaf, meslek ve ahlak teşkilatıdır; devletin merkezî yönetiminde siyasi kararları onaylama veya yürütme yetkisi bulunmaz.",
+    "hint": "İpucu: Ahiliğin bir devlet yönetimi organı mı yoksa meslek ve ahlak örgütlenmesi mi olduğunu göz önünde bulundur."
+  },
+  {
+    "id": "TARIH3-T25-S05",
+    "prompt": "1402 yılında Yıldırım Bayezid ile Timur arasında meydana gelen Ankara Savaşı’nın ardından Osmanlı şehzadeleri arasında taht mücadeleleri başlamış ve devlet otoritesi sarsılmıştır.\n\nOsmanlı tarihinde yaklaşık on bir yıl süren ve Çelebi Mehmed’in birliği yeniden sağlamasıyla sona eren bu dönem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fetret Devri",
+      "Lale Devri",
+      "Tanzimat Dönemi",
+      "İstibdat Dönemi"
+    ],
+    "correct": 0,
+    "explanation": "1402-1413 yılları arasında şehzadeler arasında yaşanan taht kavgaları ve otorite boşluğunun yaşandığı döneme Fetret Devri denir.",
+    "hint": "İpucu: 'Bunalım' veya 'duraklama/kesinti' anlamına gelen ve 1402-1413 yıllarını kapsayan dönemi hatırla."
+  },
+  {
+    "id": "TARIH3-T25-S06",
+    "prompt": "Osmanlı Devleti’nde fetihlerin genişlemesi üzerine sınır boylarındaki düzensiz aşiret birliklerinin yetersiz kalması sebebiyle Orhan Gazi Dönemi’nde kurulan ilk düzenli ve maaşlı ordu teşkilatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yaya ve Müsellemler",
+      "Yeniçeri Ocağı",
+      "Tımarlı Sipahiler",
+      "Leventler"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nde ilk düzenli ordu Orhan Gazi zamanında Bursa'nın fethinden sonra vezir Çandarlı Halil Paşa'nın teklifiyle kurulan 'Yaya ve Müsellem' birlikleridir.",
+    "hint": "İpucu: Biri piyade diğeri atlı olan Türk gençlerinden oluşturulmuş ilk düzenli askerî birliği düşünmelisin."
+  },
+  {
+    "id": "TARIH3-T25-S07",
+    "prompt": "II. Murad komutasındaki Osmanlı ordusunun 1448 yılında Haçlı müttefiklerine karşı kazandığı, Avrupalıların Türkleri Balkanlar’dan atma ümidini tamamen sona erdiren ve Osmanlıların Balkanlar’daki hâkimiyetini kesinleştiren savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Niğbolu Savaşı",
+      "II. Kosova Savaşı",
+      "I. Kosova Savaşı",
+      "Koyunhisar Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "1448 II. Kosova Savaşı ile Haçlılar savunmaya çekilmiş ve Türklerin Balkanlar'daki egemenliği kesin olarak kabul edilmiştir.",
+    "hint": "İpucu: Miryokefalon'un Anadolu için sağladığı kesinliği Balkanlar için sağlayan 1448 tarihli savaşı hatırla."
+  },
+  {
+    "id": "TARIH3-T25-S08",
+    "prompt": "Osmanlı Devleti’nde gelirleri doğrudan doğruya devlet hazinesine aktarılan; vergi toplama hakkı genellikle iltizam usulüyle mültezimlere devredilen mirî arazi çeşidi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mukataa",
+      "Vakıf",
+      "Paşmaklık",
+      "Yurtluk"
+    ],
+    "correct": 0,
+    "explanation": "Geliri doğrudan merkez hazinesine giden ve iltizam sistemi ile peşin olarak işletilen mirî arazilere mukataa denir.",
+    "hint": "İpucu: İltizam usulüyle vergi toplanan ve hazineye nakit para girişi sağlayan arazi türünü düşünmelisin."
+  },
+  {
+    "id": "TARIH3-T25-S09",
+    "prompt": "Osmanlı Devleti’nde mirî araziler kullanım amaçlarına göre farklı türlere ayrılmıştır. Bunlardan geliri padişahın annesi, eşleri ve kızları gibi saray kadınlarının masrafları için ayrılan arazi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Paşmaklık",
+      "Yurtluk",
+      "Ocaklık",
+      "Mukataa"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı toprak düzeninde geliri doğrudan padişahın annesine, eşlerine ve kızlarına tahsis edilen topraklara paşmaklık denir.",
+    "hint": "İpucu: Padişahın aile bireylerinin kişisel masrafları için ayrılan dirlik dışı toprak türünü düşününüz."
+  },
+  {
+    "id": "TARIH3-T25-S10",
+    "prompt": "Osmanlı Devleti’nde dirlik araziler yıllık gelir miktarına göre farklı sınıflara ayrılmıştır.\n\nBuna göre, yıllık geliri 100 bin akçeden fazla olan ve padişah, hanedan üyeleri ile vezirler gibi üst düzey devlet adamlarına tahsis edilen dirlik arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Has",
+      "Zeamet",
+      "Tımar",
+      "Yurtluk"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nde geliri 100.000 akçeden fazla olan dirlik araziler 'Has' olarak adlandırılır ve üst düzey devlet yöneticilerine ayrılırdı.",
+    "hint": "İpucu: Dirlik arazileri içinde en yüksek gelire sahip olan ve hükümdar ile en üst kademe idarecilere verilen toprak kategorisini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T26-S01",
+    "prompt": "Türkiye Selçuklu Sultanı II. Kılıç Arslan liderliğinde Bizans İmparatorluğu'na karşı kazanılan ve Bizans'ın Türkleri Anadolu'dan atma umutlarını tamamen sona erdiren savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Miryokefalon Savaşı",
+      "Pasinler Savaşı",
+      "Malazgirt Savaşı",
+      "Kösedağ Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1176 yılında gerçekleşen Miryokefalon Savaşı ile Bizans'ın Türkleri Anadolu'dan çıkarma ümidi tamamen bitmiş ve Anadolu kesin olarak Türk yurdu olmuştur.",
+    "hint": "İpucu: Bu zafer sonucunda Avrupalı tarihçiler ve devletler Anadolu'yu kesin olarak \"Türkiye\" ismiyle anmaya başlamışlardır."
+  },
+  {
+    "id": "TARIH3-T26-S02",
+    "prompt": "Türkiye Selçuklu Devleti’nde mali işlerin yürütülmesinden, devletin gelir ve gider hesaplarının tutulmasından sorumlu olan divan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı İstifa",
+      "Divan-ı Arz",
+      "Divan-ı Tuğra",
+      "Divan-ı Pervane"
+    ],
+    "correct": 0,
+    "explanation": "Divan-ı İstifa, Türkiye Selçuklu Devleti'nde mali işleri ve devletin hazine kayıtlarını yürütmekle görevli divandır.",
+    "hint": "İpucu: Bu divanın başında bulunan görevliye \"müstevfî\" unvanı verilirdi."
+  },
+  {
+    "id": "TARIH3-T26-S03",
+    "prompt": "Haçlı Seferleri sonrasında Avrupalıların Doğu dünyasıyla temasa geçmesiyle birlikte derebeylik (feodalite) rejiminin zayıflamasında ve krallıkların güçlenmesinde aşağıdakilerden hangisi etkili olmuştur?",
+    "choices": [
+      "Derebeylerin birçoğunun seferler sırasında hayatını kaybetmesi",
+      "Papa ve kilisenin siyasi alandaki otoritesinin giderek artması",
+      "Kervansarayların Anadolu genelinde hızla yaygınlaşması",
+      "Türklerin İslamiyet'i kitleler hâlinde kabul etmeye başlaması"
+    ],
+    "correct": 0,
+    "explanation": "Seferlere katılan pek çok feodal beyin (derebeyi) savaşlarda ölmesi veya mülklerini kaybetmesi, Avrupa'da merkezi krallıkların güçlenmesine yol açmıştır.",
+    "hint": "İpucu: Seferlere katılan soyluların topraklarını satması veya geri dönememesi siyasi yapıyı doğrudan sarsmıştır."
+  },
+  {
+    "id": "TARIH3-T26-S04",
+    "prompt": "Malazgirt Zaferi’nin ardından Erzurum ve çevresinde kurulan, Anadolu’daki en eski Türk eserlerinden biri olan Erzurum Ulu Cami ile Mama Hatun Külliyesi'ni inşa eden Türk beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Saltuklular",
+      "Mengücekliler",
+      "Artuklular",
+      "Danişmentliler"
+    ],
+    "correct": 0,
+    "explanation": "Erzurum merkezli kurulan Saltuklular, Anadolu'da Malazgirt sonrası kurulan ilk Türk beyliklerindendir.",
+    "hint": "İpucu: Ebü’l-Kāsım Saltuk Bey tarafından Erzurum ve civarında kurulan ilk Anadolu beyliğidir."
+  },
+  {
+    "id": "TARIH3-T26-S05",
+    "prompt": "Osmanlı Devleti’nin Rumeli’de fethettiği topraklara Anadolu’dan getirdiği Türkmen aileleri yerleştirmesi uygulamasına \"iskân politikası\" denir.\n\nBuna göre, aşağıdakilerden hangisi Osmanlı Devleti’nin iskân politikasını uygularken hedeflediği amaçlardan biri değildir?",
+    "choices": [
+      "Fethedilen bölgelerde kalıcı egemenlik sağlamak",
+      "Ülkedeki veraset sistemini tamamen değiştirmek",
+      "Gayrimüslim halkın ayaklanma ihtimalini azaltmak",
+      "Üretimde sürekliliği ve güvenliği temin etmek"
+    ],
+    "correct": 1,
+    "explanation": "İskân politikası; fethedilen yerlerin kalıcı olarak elde tutulmasını, huzur ve üretimin devamlılığını amaçlar. Veraset sistemini değiştirmekle ilgisi yoktur.",
+    "hint": "İpucu: İskân uygulaması sosyo-ekonomik ve askerî hedefler taşır, tahtın babadan oğula geçiş kurallarıyla alakası yoktur."
+  },
+  {
+    "id": "TARIH3-T26-S06",
+    "prompt": "Osmanlı Devleti ile Haçlı ordusu arasında 1444 yılında gerçekleşen ve Macar Kralı Ladislas'ın hayatını kaybettiği, Osmanlıların Balkanlar'daki hâkimiyetini daha da pekiştiren zafer aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varna Savaşı",
+      "Çirmen Savaşı",
+      "Malazgirt Savaşı",
+      "Kösedağ Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1444 yılında yapılan Varna Savaşı'nda II. Murad komutasındaki Osmanlı ordusu Haçlı müttefiklerini ağır bir yenilgiye uğratmıştır.",
+    "hint": "İpucu: II. Murad'ın tahtı genç yaştaki oğlu II. Mehmed'e devrettiği sırada gerçekleşen Haçlı atağı üzerine kazanılan zaferdir."
+  },
+  {
+    "id": "TARIH3-T26-S07",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun üyelerinden olan sadrazam, vezirler ve kaptan-ı derya; yönetim ve askerlik işlerinden sorumlu olan bürokratik sınıfı oluştururlardı.\n\nBu görevlilerin ait olduğu Divân-ı Hümâyun sınıfı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Seyfiye",
+      "İlmiye",
+      "Kalemiye",
+      "Reaya"
+    ],
+    "correct": 0,
+    "explanation": "Yönetim ve askerlik işlerini üstlenen askeri/idari zümreye \"Seyfiye\" (kılıç ehli) adı verilirdi. Sadrazam ve vezirler bu gruptadır.",
+    "hint": "İpucu: Kelime anlamı \"kılıç sahibi\" olan ve idari-askerî yönetimi temsil eden sınıftır."
+  },
+  {
+    "id": "TARIH3-T26-S08",
+    "prompt": "Osmanlı Devleti’nde dirlik toprakların dışında yer alan ve geliri cami, medrese, hastane, imaret gibi halkın sosyal ve dinî ihtiyaçlarını karşılayan hayır kurumlarına tahsis edilen arazilere ne ad verilir?",
+    "choices": [
+      "Vakıf arazi",
+      "Paşmaklık arazi",
+      "Yurtluk arazi",
+      "Mukataa arazi"
+    ],
+    "correct": 0,
+    "explanation": "Geliri kamu yararına çalışan dinî, ilmî ve sosyal kurumlara harcanan topraklara vakıf araziler denir.",
+    "hint": "İpucu: Toplumsal dayanışmayı güçlendirmek ve kamu hizmetlerini yürütmek amacıyla gelirleri ayrılan hayır topraklarıdır."
+  },
+  {
+    "id": "TARIH3-T26-S09",
+    "prompt": "Büyük Selçuklu Devleti Dönemi’nde vezirlik yapmış, devlet teşkilatlanması üzerine \"Siyasetnâme\" adında ünlü eserini yazmış ve Bağdat’ta Nizamiye Medreselerini kurarak eğitim alanında önemli adımlar atmış olan devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nizamülmülk",
+      "Ömer Hayyam",
+      "Gazali",
+      "İbn Sina"
+    ],
+    "correct": 0,
+    "explanation": "Büyük Selçuklu devlet adamı Nizamülmülk, Siyasetnâme isimli eserin yazarı ve Nizamiye Medreselerinin kurucusudur.",
+    "hint": "İpucu: Sultan Alparslan ve Melikşah dönemlerinde vezirlik makamında bulunmuş dünyaca ünlü Selçuklu devlet adamıdır."
+  },
+  {
+    "id": "TARIH3-T26-S10",
+    "prompt": "Osmanlı Devleti’nde tımar (dirlik) sahiplerinin elde ettikleri yıllık gelire karşılık beslemek ve savaşa hazırlamakla yükümlü oldukları atlı askerlere ne ad verilirdi?",
+    "choices": [
+      "Cebelü",
+      "Yeniçeri",
+      "Azap",
+      "Lağımcı"
+    ],
+    "correct": 0,
+    "explanation": "Tımar sisteminde dirlik sahibinin geliri oranında yetiştirdiği tam teçhizatlı atlı askerlere \"cebelü\" denilmektedir.",
+    "hint": "İpucu: Eyalet ordusunun temelini oluşturan Tımarlı Sipahilerin seferlere beraberinde götürdüğü atlı askerlerdir."
+  },
+  {
+    "id": "TARIH3-T27-S01",
+    "prompt": "Haçlı Seferleri sonucunda Papa ve Katolik Kilisesi’ne olan güven sarsılmış, din adamlarının halk üzerindeki otoritesi zayıflamıştır.\n\nBu durum Haçlı Seferleri’nin aşağıdaki alanlardan hangisiyle ilgili doğrudan bir sonucudur?",
+    "choices": [
+      "Siyasi",
+      "Dinî",
+      "Ekonomik",
+      "Askerî"
+    ],
+    "correct": 1,
+    "explanation": "Papa ve kiliseye olan inancın sarsılması, din adamlarının itibar kaybetmesi Haçlı Seferleri'nin dinî sonuçları arasında yer alır.",
+    "hint": "İpucu: Soruda din kurumları ve inanç sistemi üzerindeki değişimlerden bahsedilmektedir."
+  },
+  {
+    "id": "TARIH3-T27-S02",
+    "prompt": "Osmanlı Devleti, Anadolu Türk siyasi birliğini sağlamak amacıyla barışçıl yollar da dâhil olmak üzere farklı yöntemler izlemiştir. I. Murad Dönemi’nde topraklarının bir kısmı para karşılığında satın alınan Türk beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Candaroğulları",
+      "Germiyanoğulları",
+      "Hamitoğulları",
+      "Karesioğulları"
+    ],
+    "correct": 2,
+    "explanation": "I. Murad Dönemi'nde Hamitoğulları Beyliği'nden Isparta, Eğirdir, Akşehir gibi yerler para karşılığında satın alınarak Osmanlı topraklarına katılmıştır.",
+    "hint": "İpucu: Göller Yöresi ve çevresinde hüküm sürmüş bu beylik, altın karşılığında topraklarının bir kısmını devretmiştir."
+  },
+  {
+    "id": "TARIH3-T27-S03",
+    "prompt": "Büyük Selçuklu Devleti Dönemi’nde Bağdat’ta kurulan Nizamiye Medresesinde başmüderrislik yapmış, 'El-Munkızü min ed-Dalâl' adlı eseriyle tanınan ünlü İslam bilgini aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gazali",
+      "Biruni",
+      "İbn-i Rüşd",
+      "Harezmi"
+    ],
+    "correct": 0,
+    "explanation": "Büyük Selçuklu Dönemi'nin en önemli felsefeci ve mutasavvıflarından olan Gazali, Nizamiye Medresesinde eğitim vermiş ünlü bir bilgindir.",
+    "hint": "İpucu: Vezir Nizamülmülk'ün desteğiyle medresenin başına geçen düşünür ve fıkıh âlimidir."
+  },
+  {
+    "id": "TARIH3-T27-S04",
+    "prompt": "Osmanlı Devleti’nin Edirne’yi fethetmesi üzerine Papa’nın teşvikiyle oluşturulan ve Hacı İlbeyi liderliğindeki Osmanlı birliklerinin Haçlı ordusunu bozguna uğrattığı ilk Osmanlı-Haçlı savaşı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sırpsındığı Savaşı",
+      "II. Kosova Savaşı",
+      "Varna Savaşı",
+      "Çirmen Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1364 yılında yapılan Sırpsındığı Savaşı, Osmanlı Devleti ile Haçlı müttefik kuvvetleri arasında gerçekleşen ilk askerî mücadeledir.",
+    "hint": "İpucu: 1364 yılında Meriç Nehri kenarında gece baskınıyla kazanılan ilk Haçlı zaferidir."
+  },
+  {
+    "id": "TARIH3-T27-S05",
+    "prompt": "1402 Ankara Savaşı’nın ardından Osmanlı Devleti’nde şehzadeler arasında taht kavgalarının yaşandığı ve devletin bir süreliğine otorite boşluğu içine girdiği döneme verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Lale Devri",
+      "Fetret Devri",
+      "İstibdat Dönemi",
+      "Tanzimat Dönemi"
+    ],
+    "correct": 1,
+    "explanation": "1403-1413 yılları arasında Yıldırım Bayezid'in oğulları arasında yaşanan ve 11 yıl süren kargaşa ve taht kavgaları dönemine Fetret Devri denir.",
+    "hint": "İpucu: Yıldırım Bayezid'in vefatı sonrası oğulları arasında geçen fasıla/duraklama dönemidir."
+  },
+  {
+    "id": "TARIH3-T27-S06",
+    "prompt": "Osmanlı Devleti’nde mülkiyeti kişilere ait olan, sahibinin satma, devretme ve miras bırakma hakkı bulunan mülk arazilerin Müslümanlara ait olan kısmına ne ad verilir?",
+    "choices": [
+      "Haraciyye",
+      "Öşriyye",
+      "Mukataa",
+      "Paşmaklık"
+    ],
+    "correct": 1,
+    "explanation": "Müslüman halkın elinde bulunan kişisel mülk arazilere Öşriyye (öşri arazi) adı verilir.",
+    "hint": "İpucu: Adını Müslüman mükelleflerden alınan üretim vergisinden alan mülk arazi türüdür."
+  },
+  {
+    "id": "TARIH3-T27-S07",
+    "prompt": "1040 yılında Selçuklular ile Gazneliler arasında gerçekleşen ve Büyük Selçuklu Devleti’nin resmen kurulmasını sağlayan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pasinler Savaşı",
+      "Malazgirt Savaşı",
+      "Dandanakan Savaşı",
+      "Katvan Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "1040 Dandanakan Savaşı sonucunda Selçuklular zafer kazanarak bağımsızlıklarını ilan etmiş, Gazneliler ise yıkılış sürecine girmiştir.",
+    "hint": "İpucu: Tuğrul ve Çağrı Beylerin Gazneli Sultan Mesud'u mağlup ederek devleti resmen kurdukları savaştır."
+  },
+  {
+    "id": "TARIH3-T27-S08",
+    "prompt": "Osmanlı Devleti’nde merkez ordusu olan Kapıkulu Ocağına bağlı piyade (yaya) birlikleri arasında aşağıdakilerden hangisi yer almaz?",
+    "choices": [
+      "Cebeciler",
+      "Topçular",
+      "Yeniçeriler",
+      "Tımarlı Sipahiler"
+    ],
+    "correct": 3,
+    "explanation": "Tımarlı Sipahiler, merkeze bağlı Kapıkulu piyadelerinden biri olmayıp eyaletlerde dirlik gelirleriyle beslenen atlı askerlerdir.",
+    "hint": "İpucu: Şıklar arasında yer alan ve maaşını devlet hazinesinden almayıp eyaletlerde dirlik geliriyle geçinen atlı asker sınıfıdır."
+  },
+  {
+    "id": "TARIH3-T27-S09",
+    "prompt": "Türkiye Selçuklu Devleti’nde dirlik topraklarının ikta sahiplerine dağıtılması, kayıtlara geçirilmesi ve bu işlemlere ait idari düzenlemelerin yapılmasıyla görevli divan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı Arz",
+      "Divan-ı İstifa",
+      "Divan-ı Pervane",
+      "Divan-ı İşraf"
+    ],
+    "correct": 2,
+    "explanation": "Türkiye Selçuklu Devleti’nde dirlik ve ikta topraklarının tayini, dağıtımı ve bunlara ait defterlerin tutulması işlemlerinden Divan-ı Pervane sorumludur.",
+    "hint": "İpucu: Bu divan, Selçuklularda arazi dağıtımı ve kayıtların tutulması işlemlerini yürütmekle görevliydi."
+  },
+  {
+    "id": "TARIH3-T27-S10",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun üyelerinden biri olan, padişah adına yazılan ferman ve beratlara tuğra çeken, ayrıca fethedilen toprakların kayıtlarını tahrir defterlerine işleyen görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadrazam",
+      "Kazasker",
+      "Nişancı",
+      "Defterdar"
+    ],
+    "correct": 2,
+    "explanation": "Kalemiye sınıfına mensup olan Nişancı, resmî yazışmalara ve fermanlara padişahın tuğrasını çekmek ve arazi kayıtlarını (tahrir) tutmakla görevli Divân-ı Hümâyun üyesidir.",
+    "hint": "İpucu: Resmî belgelere hükümdarın imzasını atma yetkisine sahip bürokrasi yöneticisidir."
   }
 ]

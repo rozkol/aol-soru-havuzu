@@ -1,0 +1,106 @@
+[
+  {
+    "id": "TARIH3-T28-S01",
+    "prompt": "Haçlı Seferleri sonucunda Akdeniz limanlarının önem kazanması, Doğu ile Batı arasında ticaretin gelişmesi ve İtalyan şehir devletlerinin zenginleşmesi aşağıdaki alanlardan hangisiyle ilgilidir?",
+    "choices": [
+      "Dinî",
+      "Ekonomik",
+      "Siyasi",
+      "Askerî"
+    ],
+    "correct": 1,
+    "explanation": "Ticaretin gelişmesi ve limanların değer kazanması Haçlı Seferleri'nin ekonomik sonuçları arasında yer alır.",
+    "hint": "İpucu: Ticaret, gelir artışı ve liman faaliyetleri doğrudan iktisadi hayatla ilişkilidir."
+  },
+  {
+    "id": "TARIH3-T28-S02",
+    "prompt": "Anadolu'da Sinop, Kastamonu ve çevresinde kurulan, denizcilikle uğraşan ve Fatih Sultan Mehmed Dönemi'nde Osmanlı Devleti'ne katılan Türk beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Candaroğulları",
+      "Saruhanoğulları",
+      "Menteşeoğulları",
+      "Karesioğulları"
+    ],
+    "correct": 0,
+    "explanation": "Kastamonu ve Sinop merkezli kurulan Candaroğulları (İsfendiyaroğulları) Beyliği, denizcilikle uğraşmış ve Fatih Dönemi'nde Osmanlı'ya katılmıştır.",
+    "hint": "İpucu: Karadeniz kıyısında Sinop merkezli hüküm sürmüş denizci beyliği düşününüz."
+  },
+  {
+    "id": "TARIH3-T28-S03",
+    "prompt": "Osmanlı Devleti'nde dirlik toprakları dışında kalan ve geliri doğrudan padişahın annesine, eşlerine ile kızlarına ayrılan arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yurtluk",
+      "Ocaklık",
+      "Paşmaklık",
+      "Mukataa"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı toprak sisteminde geliri padişahın eşlerine, kızlarına veya annesine tahsis edilen topraklara paşmaklık denir.",
+    "hint": "İpucu: Hane halkı kadınlarının kişisel giderleri için ayrılan özel dirlik türünü hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T28-S04",
+    "prompt": "Osmanlı Devleti ile Bizans İmparatorluğu arasında 1302 yılında gerçekleşen ve Osmanlı Beyliği'nin kazandığı ilk teşkilatlı meydan muharebesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Koyunhisar Savaşı",
+      "Palekanon Savaşı",
+      "Sırpsındığı Savaşı",
+      "Varna Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "Osman Gazi Dönemi'nde 1302 yılında yapılan Koyunhisar (Bapheus) Savaşı, Bizans ile yapılan ilk resmi meydan muharebesidir.",
+    "hint": "İpucu: Osman Gazi Dönemi'nde Bizans tekfurlarına karşı kazanılan ilk büyük zaferdir."
+  },
+  {
+    "id": "TARIH3-T28-S05",
+    "prompt": "Osmanlı Devleti'nde Divân-ı Hümâyun içerisinde yer alan ve devletin iç-dış yazışmalarını yürüten, fethedilen toprakları tapu kadastro defterlerine kaydeden 'kalemiye' sınıfı temsilcisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Sadrazam",
+      "Kaptan-ı Derya"
+    ],
+    "correct": 1,
+    "explanation": "Nişancı, kalemiye sınıfına mensup olup padişahın tuğrasını çeker ve yazı/kayıt işlerini yürütür.",
+    "hint": "İpucu: Padişahın tuğrasını çekmek ve arazi kayıtlarını tutmakla görevli divan üyesini hatırla."
+  },
+  {
+    "id": "TARIH3-T28-S06",
+    "prompt": "Türkiye Selçuklu Devleti Dönemi'nde tüccarların güvenliğini sağlamak, konaklama ve temel ihtiyaçlarını karşılamak amacıyla ticaret yolları üzerine inşa edilen mimari yapılar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Medrese",
+      "Kervansaray",
+      "Kümbet",
+      "Bimarhane"
+    ],
+    "correct": 1,
+    "explanation": "Kervansaraylar, ana ticaret yolları üzerinde kervanların güvenle konaklaması ve ticaretin gelişmesi amacıyla yapılan yapılardır.",
+    "hint": "İpucu: Ticaret kervanlarının konakladığı ve ihtiyaçlarının bedelsiz karşılandığı yapı türüdür."
+  },
+  {
+    "id": "TARIH3-T28-S07",
+    "prompt": "Osmanlı Devleti'nin Rumeli'de fethettiği topraklara Anadolu'dan getirdiği Türkmen nüfusu yerleştirerek bölgede kalıcılık sağlamayı hedeflediği politika aşağıdakilerden hangisidir?",
+    "choices": [
+      "İstimâlet politikası",
+      "İskân politikası",
+      "Devşirme sistemi",
+      "Pençik usulü"
+    ],
+    "correct": 1,
+    "explanation": "İskân politikası, yeni fethedilen yerlere Türk nüfusun yerleştirilerek bölgenin Türkleşmesini ve güvenliğini sağlama uygulamasıdır.",
+    "hint": "İpucu: Yerleştirme, yurt edindirme anlamına gelen demografik düzenleme politikasını düşününüz."
+  },
+  {
+    "id": "TARIH3-T28-S08",
+    "prompt": "Türklerin İslamiyet'i kabul etmesinden sonra İslam dinini korumak ve yaymak amacıyla gayrimüslim devletlerle yaptıkları askerî mücadelelere verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kut anlayışı",
+      "Gaza ve cihat",
+      "İkili teşkilat",
+      "Atabeylik sistemi"
+    ],
+    "correct": 1,
+    "explanation": "İslamiyet'in kabulüyle Türk devlet anlayışına giren gaza ve cihat, din uğruna yapılan kutsal mücadeleleri ifade eder.",
+    "hint": "İpucu: İslam dinini yaymak maksadıyla yapılan kutsal fetih ve savaş anlayışını hatırlayınız."
+  }
+]
