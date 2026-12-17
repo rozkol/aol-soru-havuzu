@@ -3638,5 +3638,265 @@
     "correct": 1,
     "explanation": "Osmanlı Devleti'nde mali işlerden sorumlu olan, hazine gelir ve giderlerini denetleyip bütçeyi hazırlayan divan görevlisi defterdardır.",
     "hint": "İpucu: Günümüzdeki Hazine ve Maliye Bakanlığı görevini yürüten ve devlet hazinesinin sorumluluğunu üstlenen yetkilidir."
+  },
+  {
+    "id": "TARIH3-T29-S01",
+    "prompt": "1071 Malazgirt Zaferi'nden sonra Sultan Alparslan'ın komutanlarından Ebulkasım tarafından Erzurum ve çevresinde kurulan, bölgede Erzurum Ulu Camii ve Mama Hatun Kümbeti gibi önemli mimari eserler bırakan ilk Türk beyliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Saltuklular",
+      "Mengücekliler",
+      "Danişmentliler",
+      "Artuklular"
+    ],
+    "correct": 0,
+    "explanation": "Malazgirt Zaferi sonrasında Erzurum ve civarında kurulan ilk Türk beyliği Saltuklulardır. Erzurum Ulu Camii ve Mama Hatun Türbesi bu beyliğe ait önemli eserlerdendir.",
+    "hint": "İpucu: Erzurum ve Kars dolaylarında kurulan ve Anadolu'daki ilk Türk beyliği olarak kabul edilen oluşumu düşününüz."
+  },
+  {
+    "id": "TARIH3-T29-S02",
+    "prompt": "Büyük Selçuklu Devleti'nin ünlü veziri olan, kendi adıyla anılan medreseleri kuran ve hükümdarlara devlet yönetimi hakkında öğütler içeren \"Siyâsetnâme\" adlı eseri kaleme alan devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nizamülmülk",
+      "Ömer Hayyam",
+      "Cüveyni",
+      "İmam Gazali"
+    ],
+    "correct": 0,
+    "explanation": "Alparslan ve Melikşah dönemlerinde vezirlik yapan Nizamülmülk, Nizamiye medreselerini kurmuş ve devlet yönetimi ilkelerini anlattığı Siyâsetnâme adlı eseri yazmıştır.",
+    "hint": "İpucu: Nizamiye Medreselerine adını veren ve Sultan Melikşah'a devlet idaresiyle ilgili tavsiyelerde bulunan ünlü Selçuklu vezirini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T29-S03",
+    "prompt": "Osmanlı Devleti'nde Kapıkulu Ocaklarına asker yetiştirmek amacıyla esir alınan Hristiyan çocukların Türk ve İslam geleneklerine göre eğitildiği, temeli I. Murad Dönemi'nde atılan askerî kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Acemi Ocağı",
+      "Yeniçeri Ocağı",
+      "Topçu Ocağı",
+      "Cebeci Ocağı"
+    ],
+    "correct": 0,
+    "explanation": "Pençik ve devşirme usulüyle toplanan asker adayları doğrudan orduya alınmaz, önce Acemi Ocağı adı verilen teşkilatta askerî ve dinî temel eğitimden geçerlerdi.",
+    "hint": "İpucu: Yeniçeri Ocağının hazırlık ve intibak okulu niteliğindeki ilk askerî eğitim basamağını düşününüz."
+  },
+  {
+    "id": "TARIH3-T29-S04",
+    "prompt": "Yıldırım Bayezid'in 1402 Ankara Savaşı'nda esir düşmesiyle başlayan, şehzadeler arasındaki taht kavgalarıyla devletin dağılma tehlikesi geçirdiği Fetret Devri'ne son vererek Osmanlı siyasi birliğini yeniden sağlayan padişah aşağıdakilerden hangisidir?",
+    "choices": [
+      "I. Mehmed",
+      "II. Murad",
+      "Orhan Gazi",
+      "II. Mehmed"
+    ],
+    "correct": 0,
+    "explanation": "1402-1413 yılları arasında yaşanan Fetret Devri'ne son verip kardeşlerini saf dışı bırakan Çelebi Mehmed (I. Mehmed), Osmanlı Devleti'nin ikinci kurucusu sayılır.",
+    "hint": "İpucu: Kardeşleriyle girdiği taht mücadelelerini kazanarak devleti toparlayan 'Çelebi' lakaplı Osmanlı padişahını anımsayınız."
+  },
+  {
+    "id": "TARIH3-T29-S05",
+    "prompt": "Haçlı Seferleri sonucunda İslam dünyasını yakından tanıyan Avrupalıların kilisenin anlattığı dünyayla gerçeklerin uyuşmadığını görmesi, aşağıdakilerden hangisine yol açmıştır?",
+    "choices": [
+      "Katolik Kilisesi ve din adamlarına duyulan güvenin azalmasına",
+      "Feodalite (derebeylik) rejiminin daha da güçlenmesine",
+      "Avrupa'da merkezi krallıkların tamamen yıkılmasına",
+      "Akdeniz ticaretinin tamamen önemini kaybetmesine"
+    ],
+    "correct": 0,
+    "explanation": "Haçlı Seferleri'nin başarısızlıkla sonuçlanması ve Avrupalıların Doğu medeniyetini yakından görmesi, Katolik Kilisesi ile din adamlarının otoritesini ve güvenilirliğini sarsmıştır.",
+    "hint": "İpucu: Seferleri vaatlerle başlatan dinî liderlerin ve papalık kurumunun toplum nezdindeki itibarını değerlendiriniz."
+  },
+  {
+    "id": "TARIH3-T29-S06",
+    "prompt": "Selçuklular ve Osmanlılarda esnaf ve zanaatkârlar arasında mesleki dayanışmayı sağlayan, haksız rekabeti önleyen, çırak-kalfa-usta ilişkisiyle mesleki eğitim veren ve malın kalitesini denetleyen teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahilik teşkilatı",
+      "İkta sistemi",
+      "Kapıkulu ocağı",
+      "Tımar teşkilatı"
+    ],
+    "correct": 0,
+    "explanation": "Ahi Evran tarafından Anadolu'da temelleri atılan Ahilik teşkilatı, esnaf ve zanaatkârların hem mesleki hem de ahlaki eğitimini üstlenen sosyo-ekonomik bir yapıdır.",
+    "hint": "İpucu: Ahi Evran öncülüğünde kurulan ve üretilen malların standartlarını (narh) belirleyen esnaf birliğini hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T29-S07",
+    "prompt": "Türkiye Selçuklu Devleti’nde ülke topraklarının kayıt altına alınması, iktaların (dirliklerin) dağıtımı ve araziyle ilgili işlerin yürütülmesinden sorumlu olan divan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divan-ı Pervane",
+      "Divan-ı İstifa",
+      "Divan-ı Arz",
+      "Divan-ı İşraf"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye Selçuklu Devleti'nde iktaların dağıtımından, arazi kayıtlarının defterlere işlenmesinden sorumlu olan teşkilat Divan-ı Pervane'dir ve başında pervaneci bulunurdu.",
+    "hint": "İpucu: Bu divanın başında görevli olan ve arazi işlerini yöneten bürokrat 'pervane' unvanını taşır."
+  },
+  {
+    "id": "TARIH3-T29-S08",
+    "prompt": "Osmanlı Devleti’nin fethettiği bölgelerdeki yerli halkın inanç, adet ve geleneklerine saygı göstererek can ve mal güvenliklerini teminat altına aldığı, onları adaletle yöneterek devlete bağlılıklarını sağlamayı amaçladığı hoşgörü politikası aşağıdakilerden hangisidir?",
+    "choices": [
+      "İltizam sistemi",
+      "İstimâlet politikası",
+      "Müsadere usulü",
+      "İkili teşkilat"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin Balkanlar'da ve fethettiği diğer topraklarda uyguladığı, halkı hoşgörü ve adaletle devlete bağlamayı amaçlayan uzlaştırıcı politikaya istimâlet denir.",
+    "hint": "İpucu: Kelime anlamı 'meylettirme, gönül alma, cezbetme' olan ve Osmanlı'nın Balkanlar'da kalıcı olmasını sağlayan hoşgörü anlayışıdır."
+  },
+  {
+    "id": "TARIH3-T29-S09",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun üyesi olup ilmiye sınıfına mensup olan, adalet ve eğitim işlerine bakan, divandaki büyük davaları karara bağlayan, ayrıca kadı ve müderrislerin atama işlemlerini yürüten görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadrazam",
+      "Nişancı",
+      "Kazasker",
+      "Defterdar"
+    ],
+    "correct": 2,
+    "explanation": "Kazasker, Divân-ı Hümâyun'da ilmiye sınıfını temsil eden; eğitim, adalet ve şeri işlerden sorumlu, kadı ve müderrislerin tayin ve terfilerini yapan üst düzey görevlidir.",
+    "hint": "İpucu: Adı 'askerî kadı' anlamına gelen ve Osmanlı yargı ile eğitim teşkilatının başında yer alan Divan üyesidir."
+  },
+  {
+    "id": "TARIH3-T29-S10",
+    "prompt": "Edirne’nin fethinden sonra Bizans ve Papa’nın çağrısıyla toplanan Haçlı ordusuna karşı 1364 yılında Meriç Nehri kıyısında yapılan ve Osmanlı Devleti’nin Haçlı ittifakına karşı kazandığı ilk zafer olan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sırpsındığı Savaşı",
+      "Çirmen Savaşı",
+      "Varna Savaşı",
+      "Ploşnik Muharebesi"
+    ],
+    "correct": 0,
+    "explanation": "1364 yılında yapılan Sırpsındığı Savaşı, Osmanlı Devleti ile Haçlı kuvvetleri arasında yapılan ilk savaştır ve Osmanlıların zaferiyle sonuçlanmıştır.",
+    "hint": "İpucu: Haçlı birliğinin baskınla imha edildiği, 'Sırpların kırıldığı yer' anlamına gelen savaşı düşününüz."
+  },
+  {
+    "id": "TARIH3-T30-S01",
+    "prompt": "Türkiye Selçuklu Sultanı I. Alâeddin Keykubad Dönemi'nde, doğudan yaklaşan Moğol tehlikesine karşı birtakım önlemler alınmıştır.\n\nAşağıdakilerden hangisi bu önlemler arasında gösterilemez?",
+    "choices": [
+      "Konya ve Sivas gibi önemli şehirlerin surlarının tahkim edilmesi",
+      "Eyyübilerle dostane ilişkiler kurularak ittifak arayışına girilmesi",
+      "Doğu sınırındaki beyliklerin itaat altına alınması",
+      "Haçlılarla ittifak yapılarak Bizans topraklarının paylaşılması"
+    ],
+    "correct": 3,
+    "explanation": "I. Alâeddin Keykubad Moğol istilasına karşı kale ve surları onartmış, Eyyübilerle anlaşmış ve doğudaki sınır boylarını güçlendirmiştir. Haçlılarla ittifak yapıp Bizans'ı paylaşmak gibi bir politika izlememiştir.",
+    "hint": "İpucu: Selçukluların Moğol tehlikesine karşı aldığı tedbirler doğu sınırlarının güvenliğine ve savunmaya yöneliktir."
+  },
+  {
+    "id": "TARIH3-T30-S02",
+    "prompt": "Türkiye Selçuklu Devleti'nde ordunun genel ihtiyaçlarının karşılanması, askerlerin maaş ve kayıtlarının tutulması ile teftiş edilmesinden sorumlu olan divan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divân-ı İşraf",
+      "Divân-ı Arz",
+      "Divân-ı Tuğra",
+      "Divân-ı İstifa"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye Selçuklularında askerî işlerden sorumlu olan, askerin kayıtlarını tutan ve ihtiyaçlarını karşılayan divan Divân-ı Arz'dır (başında Emir-i Arz bulunur).",
+    "hint": "İpucu: Türk-İslam devletlerinde askerî teşkilatla ve ordu teftişiyle ilgilenen kurumu düşününüz."
+  },
+  {
+    "id": "TARIH3-T30-S03",
+    "prompt": "Karesioğulları Beyliği’nin Orhan Bey Dönemi’nde Osmanlı topraklarına katılması, Osmanlı Devleti’ne öncelikle aşağıdaki alanların hangisinde önemli bir avantaj sağlamıştır?",
+    "choices": [
+      "Denizcilik faaliyetlerine başlanmasında",
+      "Halifelik makamının korunmasında",
+      "Balkan fetihlerinin kesin olarak sonlanmasında",
+      "Anadolu'da Moğol egemenliğinin kırılmasında"
+    ],
+    "correct": 0,
+    "explanation": "Balıkesir ve Çanakkale civarında kurulmuş bir denizci beylik olan Karesioğullarının Osmanlıya katılmasıyla beyliğin donanması Osmanlı hizmetine geçmiş ve denizcilik faaliyetleri başlamıştır.",
+    "hint": "İpucu: Bu beyliğin kıyı beyliği olması ve Osmanlı donanmasının temelini oluşturması özelliğini göz önüne alınız."
+  },
+  {
+    "id": "TARIH3-T30-S04",
+    "prompt": "II. Murad'ın tahtı genç yaştaki oğlu II. Mehmed'e bırakmasını fırsat bilen Avrupalı devletlerin Edirne-Segedin Antlaşması'nı bozarak Osmanlı topraklarına saldırması üzerine 1444 yılında yapılan ve Osmanlı zaferiyle sonuçlanan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Koyunhisar Savaşı",
+      "Niğbolu Savaşı",
+      "Varna Savaşı",
+      "Sırpsındığı Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "1444 yılında II. Murad'ın tekrar ordunun başına geçerek Haçlı ordusunu mağlup ettiği savaş Varna Savaşı'dır.",
+    "hint": "İpucu: II. Murad'ın tahttan çekilmesiyle Haçlıların antlaşmayı bozması üzerine gerçekleşen savaşı hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T30-S05",
+    "prompt": "Osmanlı Devleti’nin kuruluş sürecinde Anadolu’daki toplumsal zümrelerden bahseden Âşıkpaşazâde'nin eserinde geçen \"Bâciyân-ı Rûm\" ifadesi aşağıdakilerden hangisini tanımlamaktadır?",
+    "choices": [
+      "Anadolu kadınları teşkilatını",
+      "Sınır boylarındaki akıncı birliklerini",
+      "Fetihlere öncülük eden dervişleri",
+      "Şehirlerdeki esnaf örgütlenmesini"
+    ],
+    "correct": 0,
+    "explanation": "Âşıkpaşazâde'nin bahsettiği Bâciyân-ı Rûm (Anadolu Bacıları), Fatma Bacı önderliğinde kurulan kadınlar teşkilatıdır.",
+    "hint": "İpucu: Kelime kökenindeki 'bacı' ifadesinin anlamını dikkate alınız."
+  },
+  {
+    "id": "TARIH3-T30-S06",
+    "prompt": "Osman Gazi Dönemi'nde Bizans tekfurlarının birleşik ordusuna karşı 1302 yılında kazanılan ve Osmanlı Devleti ile Bizans arasındaki ilk düzenli meydan savaşı olarak kabul edilen mücadele aşağıdakilerden hangisidir?",
+    "choices": [
+      "Palekanon (Maltepe) Savaşı",
+      "I. Kosova Savaşı",
+      "Koyunhisar (Bapheus) Savaşı",
+      "Çirmen Savaşı"
+    ],
+    "correct": 2,
+    "explanation": "1302 yılında Bizans tekfurlarına karşı kazanılan Koyunhisar (Bapheus) Savaşı, Osmanlı Devleti ile Bizans arasındaki ilk savaştır.",
+    "hint": "İpucu: Osman Gazi döneminde İznik kuşatması sırasında Bizans kuvvetlerine karşı yapılan savaşı düşününüz."
+  },
+  {
+    "id": "TARIH3-T30-S07",
+    "prompt": "Ankara Savaşı'ndan sonra yaşanan ve Fetret Devri olarak adlandırılan taht kavgalarına son vererek Osmanlı Devleti'nde siyasi birliği yeniden sağladığı için \"devletin ikinci kurucusu\" olarak kabul edilen padişah aşağıdakilerden hangisidir?",
+    "choices": [
+      "II. Murad",
+      "I. Murad",
+      "Orhan Gazi",
+      "Çelebi Mehmed"
+    ],
+    "correct": 3,
+    "explanation": "1402-1413 yılları arasındaki Fetret Devri'ne kardeşleriyle girdiği mücadeleyi kazanarak son veren ve devleti toparlayan I. Mehmed (Çelebi Mehmed), ikinci kurucu olarak anılır.",
+    "hint": "İpucu: Fetret Devri'ni sona erdirip Osmanlı birliğini tekrar kuran hükümdarı hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T30-S08",
+    "prompt": "Osmanlı Devleti’nde Divân-ı Hümâyun’da alınan kararlara, padişah adına ferman ve berātlara tuğra çekmekle ve fethedilen toprakların kayıtlarını tahrir defterlerine işlemekle görevli devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Sadrazam"
+    ],
+    "correct": 1,
+    "explanation": "Nişancı, kalemiye sınıfına mensup olup padişahın ferman ve beratlarına tuğra çeker ve fethedilen arazilerin tahrir kayıtlarını tutar.",
+    "hint": "İpucu: Divanda fermanlara padişahın imzasını (tuğrasını) basan görevliyi düşününüz."
+  },
+  {
+    "id": "TARIH3-T30-S09",
+    "prompt": "XIII. yüzyılda Anadolu’da yaşamış; \"Mesnevî\" ve \"Dîvân-ı Kebîr\" gibi eserleriyle tüm insanlığı sevgi, birlik ve hoşgörüye çağıran ünlü mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mevlânâ Celâleddîn-i Rûmî",
+      "Yunus Emre",
+      "Hacı Bektâş-ı Velî",
+      "Ahi Evran"
+    ],
+    "correct": 0,
+    "explanation": "Konya'da yaşamış olan ve Mesnevî ile Dîvân-ı Kebîr gibi meşhur eserleri kaleme alan mutasavvıf Mevlânâ Celâleddîn-i Rûmî'dir.",
+    "hint": "İpucu: Konya'da türbesi bulunan ve Mesnevî adlı eseriyle bilinen büyük düşünürü hatırlayınız."
+  },
+  {
+    "id": "TARIH3-T30-S10",
+    "prompt": "Türkiye Selçuklu Devleti ile Bizans İmparatorluğu arasında 1176 yılında yapılan, Bizans’ın Türkleri Anadolu’dan çıkarma ümidini tamamen sona erdiren ve Anadolu’nun kesin olarak Türk yurdu olduğunu kanıtlayan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dandanakan Savaşı",
+      "Miryokefalon Savaşı",
+      "Yassıçemen Savaşı",
+      "Katvan Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "1176 yılında Sultan II. Kılıç Arslan komutasındaki Selçuklu ordusunun Bizans'ı mağlup ettiği Miryokefalon Savaşı ile Bizans'ın Türkleri Anadolu'dan atma ümidi tamamen sona ermiş ve Anadolu kesin olarak Türk yurdu hâline gelmiştir.",
+    "hint": "İpucu: Sultan II. Kılıç Arslan Dönemi'nde kazanılan bu zafer, tarihte \"Anadolu'nun tapusu\" olarak nitelendirilir."
   }
 ]
