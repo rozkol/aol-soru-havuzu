@@ -908,5 +908,2995 @@
     "correct": 0,
     "explanation": "Fatih Sultan Mehmet tarafından çıkarılan ve devlet teşkilatı ile kamu hukukunu düzenleyen Kanunname-i Âl-i Osman ile nizam-ı âlem için kardeş katli meşru kılınmıştır.",
     "hint": "İpucu: Fatih'in yürürlüğe koyduğu ve Osmanlı Devleti'nin ilk kapsamlı örfi kanunnamesi olan metni hatırlayın."
+  },
+  {
+    "id": "TARIH4-T08-S01",
+    "prompt": "Osmanlı Devleti’nin Rumeli ve Balkanlar’da fethettiği topraklara Anadolu’dan göçebe Türkmen aileleri getirip yerleştirmesiyle hem bu bölgelerin Türkleşip İslamlaşması sağlanmış hem de yeni fetihler için güvenli üsler elde edilmiştir.\n\nOsmanlı Devleti’nde uygulanan bu yerleştirme politikasına ne ad verilir?",
+    "choices": [
+      "İskân politikası",
+      "İltizam sistemi",
+      "Pençik sistemi",
+      "Müsadere usulü"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethedilen yerlere Anadolu'dan Türkmenleri yerleştirerek bölgeyi Türkleştirme ve kalıcılığı sağlama uygulamasına iskân politikası denir.",
+    "hint": "İpucu: Kelime kökeni 'yerleşmek, yurt edinmek' anlamına gelen Arapça 'seken' kökünden türemiştir."
+  },
+  {
+    "id": "TARIH4-T08-S02",
+    "prompt": "Topkapı Sarayı’nda padişahın özel hizmetlerinin görüldüğü, aynı zamanda yetenekli gençlerin eğitilerek sadrazam, vezir ve komutan gibi üst düzey devlet yöneticisi olarak yetiştirildiği iç bölüm ve okul aşağıdakilerden hangisidir?",
+    "choices": [
+      "Enderun",
+      "Birun",
+      "Divanhane",
+      "Küttâb"
+    ],
+    "correct": 0,
+    "explanation": "Topkapı Sarayı'nın iç saray bölümü olan Enderun, devlet kademelerine yönetici, idareci ve komutan yetiştiren önemli bir saray mektebidir.",
+    "hint": "İpucu: Kelime anlamı 'iç kısım' olan bu bölüm, sarayın dış hizmetlerinin görüldüğü 'Birun'un karşıtıdır."
+  },
+  {
+    "id": "TARIH4-T08-S03",
+    "prompt": "Fatih Sultan Mehmet Dönemi’nde;\n• 1459’da Amasra’nın Cenevizlilerden alınması,\n• 1461’de Sinop’un Candaroğullarından alınması,\n• 1461’de Trabzon Rum İmparatorluğu’na son verilmesi\n\ngelişmeleriyle doğrudan aşağıdakilerden hangisi amaçlanmıştır?",
+    "choices": [
+      "Karadeniz ticaretinde hâkimiyet kurmak",
+      "Baharat Yolu üzerindeki kontrolü sağlamak",
+      "Mora Yarımadası'nın fethini kolaylaştırmak",
+      "Akdeniz'deki Haçlı donanmasını etkisiz kılmak"
+    ],
+    "correct": 0,
+    "explanation": "Amasra, Sinop ve Trabzon gibi kıyı şehirlerinin fethiyle Osmanlı Devleti Karadeniz kıyılarını güvenlik altına almayı ve Karadeniz ticaretini denetlemeyi amaçlamıştır.",
+    "hint": "İpucu: Amasra, Sinop ve Trabzon kentlerinin ortak kıyısı olan denizi düşününüz."
+  },
+  {
+    "id": "TARIH4-T08-S04",
+    "prompt": "Yavuz Sultan Selim Dönemi’nde, 1514 yılında Safevi Devleti ile yapılan ve Doğu Anadolu Bölgesi’nin Osmanlı denetimine girmesinde belirleyici olan muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çaldıran Muharebesi",
+      "Mercidabık Muharebesi",
+      "Ridaniye Muharebesi",
+      "Otlukbeli Muharebesi"
+    ],
+    "correct": 0,
+    "explanation": "1514 Çaldıran Muharebesi ile Şah İsmail komutasındaki Safevi ordusu mağlup edilmiş ve Doğu Anadolu'da Osmanlı kontrolü pekişmiştir.",
+    "hint": "İpucu: Şah İsmail'in ordusuna karşı Van Gölü'nün kuzeydoğusundaki ovada kazanılan zaferdir."
+  },
+  {
+    "id": "TARIH4-T08-S05",
+    "prompt": "1522 yılında Kanuni Sultan Süleyman tarafından fethedilerek Osmanlı Devleti'nin Ege ve Doğu Akdeniz ticaret yollarının güvenliğini pekiştiren, St. Jean Şövalyelerinin elinden alınan ada aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rodos",
+      "Kıbrıs",
+      "Girit",
+      "Malta"
+    ],
+    "correct": 0,
+    "explanation": "1522'de Kanuni Sultan Süleyman Rodos'u fethederek Şövalyelerin korsanlık faaliyetlerine son vermiş ve Doğu Akdeniz deniz yolunu güvene almıştır.",
+    "hint": "İpucu: Ege Denizi'nin güneydoğusunda yer alan ve Şövalyelerin merkezi olan adadır."
+  },
+  {
+    "id": "TARIH4-T08-S06",
+    "prompt": "Osmanlı Devleti’nde ilmiye sınıfının başında yer alan, Dîvân-ı Hümâyunda alınan kararlar ile padişah fermanlarının İslam dinine uygunluğu konusunda fetva veren devlet görevlisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şeyhülislam",
+      "Kazasker",
+      "Nişancı",
+      "Defterdar"
+    ],
+    "correct": 0,
+    "explanation": "İlmiye sınıfının en üst yetkilisi olan Şeyhülislam, devlet işlerinin ve kanunların şeriata uygunluğu yönünde fetva makamıydı.",
+    "hint": "İpucu: Dini konularda son sözü söyleyen ve 'müftî' sıfatını taşıyan en üst din bilginidir."
+  },
+  {
+    "id": "TARIH4-T08-S07",
+    "prompt": "Osmanlı Devleti’nde yıllık geliri 100.000 akçenin üzerinde olan; padişah, hanedan üyeleri, veziriazam ve beylerbeyi gibi üst düzey yöneticilere ayrılan dirlik arazisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Has",
+      "Zeamet",
+      "Tımar",
+      "Yurtluk"
+    ],
+    "correct": 0,
+    "explanation": "Dirlik toprakları gelirlerine göre üçe ayrılır; geliri en yüksek (100.000 akçeden fazla) olan topraklara 'has' adı verilir.",
+    "hint": "İpucu: Kelime olarak 'özel, hükümdara ve en üst makamlara ait' anlamını taşır."
+  },
+  {
+    "id": "TARIH4-T08-S08",
+    "prompt": "Avrupa’da 1618-1648 yılları arasında meydana gelen Otuz Yıl Savaşları’nı sona erdiren, modern devletler hukuku ile uluslararası diplomatik düzenin temellerini atan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Westphalia Antlaşması",
+      "Augsburg Antlaşması",
+      "Versay Antlaşması",
+      "Utrecht Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1648 Westphalia Antlaşması ile Otuz Yıl Savaşları sona ermiş, egemen devletlerin eşitliği ve diplomasi temelli modern Avrupa düzeni kurulmuştur.",
+    "hint": "İpucu: 1648 yılında Almanya'nın Münster ve Osnabrück kentlerinde imzalanan barış antlaşmasıdır."
+  },
+  {
+    "id": "TARIH4-T08-S09",
+    "prompt": "Osmanlı Lonca Teşkilatında üretilen ürünlerin belirlenen kalite kurallarına uygunluğunu denetleyen, fiyat belirleme ve ürün değerleme süreçlerinde bilirkişi olarak görev yapan meslek uzmanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ehl-i hibre",
+      "Kethüda",
+      "Yiğitbaşı",
+      "Mültezim"
+    ],
+    "correct": 0,
+    "explanation": "Loncalarda malların kalitesini kontrol eden ve standartları denetleyen bilirkişi/uzman heyetine 'ehl-i hibre' denirdi.",
+    "hint": "İpucu: 'Haber alan, işin ehli, bilirkişi' anlamına gelen uzmanlar heyetidir."
+  },
+  {
+    "id": "TARIH4-T08-S10",
+    "prompt": "I. Ahmet Dönemi’nde veraset sisteminde yapılan düzenlemeyle taht kavgalarını önlemek amacıyla padişahlığın hanedanın en yaşlı ve aklı başında olan şehzadesine geçmesi kuralı getirilmiştir.\n\nBu veraset kuralına ne ad verilir?",
+    "choices": [
+      "Ekber ve erşed sistemi",
+      "Sancağa çıkma usulü",
+      "Devşirme sistemi",
+      "Müsadere uygulaması"
+    ],
+    "correct": 0,
+    "explanation": "XVII. yüzyıl başında I. Ahmet tarafından getirilen 'ekber ve erşed' sistemi ile tahta hanedanın en yaşlı (ekber) ve en olgun/akıllı (erşed) üyesinin geçmesi esası benimsenmiştir.",
+    "hint": "İpucu: Kelimeler Arapçada 'en büyük' ve 'en doğru yolu bulan, en reşit' anlamlarına gelir."
+  },
+  {
+    "id": "TARIH4-T09-S01",
+    "prompt": "Fatih Sultan Mehmet, İstanbul'un fethi hazırlıkları kapsamında Bizans'a Karadeniz'den gelebilecek askerî ve ekonomik yardımları engellemek amacıyla Boğaz'ın en dar yerine aşağıdaki yapılardan hangisini inşa ettirmiştir?",
+    "choices": [
+      "Rumeli Hisarı",
+      "Anadolu Hisarı",
+      "Kilitbahir Kalesi",
+      "Çimenlik Kalesi"
+    ],
+    "correct": 0,
+    "explanation": "Fatih Sultan Mehmet, fetihten önce Karadeniz'den Bizans'a gelebilecek yardımları kesmek için Boğazkesen olarak da bilinen Rumeli Hisarı'nı yaptırmıştır.",
+    "hint": "İpucu: Boğazkesen adıyla da anılan bu yapı, Yıldırım Bayezid'in yaptırdığı Güzelcehisar'ın tam karşısına inşa edilmiştir."
+  },
+  {
+    "id": "TARIH4-T09-S02",
+    "prompt": "Osmanlı Devleti'nde Dîvân-ı Hümâyun üyelerinden biri olup kalemiye sınıfına mensup olan, devletin gelir ve giderlerini hesaplayıp bütçeyi hazırlayan ve hazineden sorumlu olan görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Defterdar",
+      "Kazasker",
+      "Nişancı",
+      "Kaptanıderya"
+    ],
+    "correct": 0,
+    "explanation": "Dîvân-ı Hümâyunda devletin maliyesinden, hazine gelir ve giderlerinin takibinden sorumlu kalemiye mensubu defterdardır.",
+    "hint": "İpucu: Günümüzdeki Hazine ve Maliye Bakanlığı görevini üstlenen divan üyesini düşününüz."
+  },
+  {
+    "id": "TARIH4-T09-S03",
+    "prompt": "Osmanlı Devleti'nde sancağa yönetici olarak gönderilen şehzadelerin idari ve askerî alanda tecrübe kazanmalarını sağlayan, onların eğitiminden sorumlu deneyimli devlet adamlarına ne ad verilirdi?",
+    "choices": [
+      "Lala",
+      "Kadı",
+      "Subaşı",
+      "Müderris"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nde şehzadeleri sancaklarda devlet yönetimi ve askerlik konularında eğiten tecrübeli hocalara veya devlet adamlarına lala adı verilirdi.",
+    "hint": "İpucu: Selçuklulardaki 'atabey' unvanının Osmanlı Devleti'ndeki karşılığıdır."
+  },
+  {
+    "id": "TARIH4-T09-S04",
+    "prompt": "1533 yılında Avusturya ile Osmanlı Devleti arasında imzalanan İstanbul Antlaşması'nda, Avusturya kralının protokol ve siyasi açıdan Osmanlı sadrazamına denk sayılması kararlaştırılmıştır.\n\nBu maddeye dayanarak aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Osmanlı Devleti'nin diplomatik alanda üstünlük kurduğuna",
+      "Avusturya ile olan tüm sınır çatışmalarının son bulduğuna",
+      "Osmanlı Devleti'nin batı yönündeki fetihlerini durdurduğuna",
+      "Avusturya'nın Akdeniz'deki deniz ticaretine hâkim olduğuna"
+    ],
+    "correct": 0,
+    "explanation": "Avusturya kralının Osmanlı padişahına değil, Osmanlı sadrazamına denk sayılması Osmanlı Devleti'nin Avusturya üzerinde siyasi ve diplomatik üstünlük sağladığını gösterir.",
+    "hint": "İpucu: Bir devlet başkanının diğer devletin iki numaralı yöneticisine protokolde eşit kabul edilmesinin siyasi etkisini düşününüz."
+  },
+  {
+    "id": "TARIH4-T09-S05",
+    "prompt": "Yavuz Sultan Selim Dönemi'nde 1516 Mercidâbık ve 1517 Ridâniye Savaşları sonucunda varlığına son verilen ve Suriye, Filistin ile Mısır toprakları Osmanlı denetimine giren devlet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Memlûk Devleti",
+      "Akkoyunlu Devleti",
+      "Karamanoğulları Beyliği",
+      "Safevi Devleti"
+    ],
+    "correct": 0,
+    "explanation": "Mısır Seferi neticesinde 1516 Mercidâbık ve 1517 Ridâniye muharebeleriyle Memlûk Devleti yıkılmış ve toprakları Osmanlı Devleti'ne geçmiştir.",
+    "hint": "İpucu: Mısır ve Suriye'de hüküm sürmüş, halifeliği himayesinde bulundurmuş Türk-İslam devletini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T09-S06",
+    "prompt": "Coğrafi Keşifler sonucunda yeni ticaret yollarının bulunması ve Okyanus ticaretinin canlanması Akdeniz limanlarının önem kaybetmesine yol açmıştır.\n\nOsmanlı Devleti bu gelişmenin olumsuz ekonomik etkilerini hafifletmek ve Akdeniz ticaretini canlandırmak amacıyla öncelikle aşağıdaki tedbirlerden hangisine başvurmuştur?",
+    "choices": [
+      "Avrupalı devletlere ticari ayrıcalıklar (kapitülasyon) tanımak",
+      "Yeniçeri Ocağındaki asker sayısını sınırlandırmak",
+      "Tımar sistemini bütünüyle kaldırıp nakit vergileri artırmak",
+      "Medreselerde pozitif bilimlerin eğitimine son vermek"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti, Coğrafi Keşifler ile canlılığını yitiren Akdeniz limanlarını yeniden cazip kılmak için Fransa gibi Avrupalı devletlere kapitülasyonlar vermiştir.",
+    "hint": "İpucu: Yabancı tüccarları Osmanlı limanlarına çekmek amacıyla verilen ticari imtiyazları düşününüz."
+  },
+  {
+    "id": "TARIH4-T09-S07",
+    "prompt": "Osmanlı Devleti'nde gelirleri devlet görevlilerine hizmetleri karşılığında tahsis edilen dirlik araziler üç kısma ayrılmıştır. Yıllık geliri 20.000 ile 100.000 akçe arasında olan ve genellikle orta dereceli memurlar ile subaşılara verilen dirlik türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zeamet",
+      "Has",
+      "Tımar",
+      "Yurtluk"
+    ],
+    "correct": 0,
+    "explanation": "Yıllık geliri 20.000 ile 100.000 akçe arasında olan dirlikler zeamet olup kadı ve subaşı gibi orta kademedeki yöneticilere verilirdi.",
+    "hint": "İpucu: Gelir bakımından has ile tımar arasında yer alan orta seviyedeki dirlik kategorisidir."
+  },
+  {
+    "id": "TARIH4-T09-S08",
+    "prompt": "Osmanlı padişahı II. Osman (Genç Osman), 1621 yılındaki Hotin Seferi sırasında disiplinsizliğini ve gayretsizliğini gördüğü aşağıdaki askerî ocaklardan hangisini kaldırmayı planlamıştır?",
+    "choices": [
+      "Yeniçeri Ocağı",
+      "Cebeci Ocağı",
+      "Topçu Ocağı",
+      "Tımarlı Sipahiler"
+    ],
+    "correct": 0,
+    "explanation": "II. Osman, Hotin Seferi'nde yetersizliğini ve disiplinsizliğini tespit ettiği Yeniçeri Ocağını kaldırma düşüncesi nedeniyle çıkan isyanda tahttan indirilip katledilmiştir.",
+    "hint": "İpucu: Kapıkulu piyadelerinin en kalabalık ve etkili grubunu oluşturan askerî birliği düşününüz."
+  },
+  {
+    "id": "TARIH4-T09-S09",
+    "prompt": "XVI. yüzyılda Almanya'da Katolik Kilisesi'nin para karşılığı günah bağışlama (endüljans) uygulamasına karşı çıkarak Wittenberg Kilisesi'nin kapısına 95 maddelik bildiri asan ve Reform hareketinin başlamasına öncülük eden din bilgini kimdir?",
+    "choices": [
+      "Martin Luther",
+      "Jean Calvin",
+      "Ignatius Loyola",
+      "Thomas More"
+    ],
+    "correct": 0,
+    "explanation": "1517'de Wittenberg Kilisesi'nin kapısına astığı tezlerle endüljans satışını protesto eden ve Almanya'da Reform hareketini başlatan kişi Martin Luther'dir.",
+    "hint": "İpucu: Protestanlık mezhebinin Almanya'daki kurucusu kabul edilen Alman din adamını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T09-S10",
+    "prompt": "Mimar Sinan, inşa ettiği abidevi eserleri meslek hayatının evrelerine göre sınıflandırmıştır.\n\nBuna göre Mimar Sinan'ın \"kalfalık eserim\" olarak nitelendirdiği ve Kanuni Sultan Süleyman adına İstanbul'da inşa ettiği külliye yapısı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süleymaniye Camisi",
+      "Şehzade Camisi",
+      "Selimiye Camisi",
+      "Rüstem Paşa Camisi"
+    ],
+    "correct": 0,
+    "explanation": "Mimar Sinan; Şehzade Camisi'ni 'çıraklık', Süleymaniye Camisi'ni 'kalfalık', Edirne Selimiye Camisi'ni ise 'ustalık' eseri olarak tanımlamıştır.",
+    "hint": "İpucu: Çıraklık eseri Şehzade, ustalık eseri ise Edirne'deki Selimiye'dir."
+  },
+  {
+    "id": "TARIH4-T10-S01",
+    "prompt": "Osmanlı Devleti, fethettiği bölgelerde yaşayan halkın dil, din ve geleneklerine müdahale etmemiş, onlara hoşgörüyle yaklaşarak devlete olan bağlılıklarını güçlendirmeyi hedeflemiştir. Bu fetih anlayışı Osmanlı tarih yazıcılığında aşağıdaki kavramlardan hangisiyle ifade edilmektedir?",
+    "choices": [
+      "İskân politikası",
+      "İstimalet politikası",
+      "Tımar sistemi",
+      "Devşirme usulü"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethettiği bölge halkına gösterdiği adaletli ve hoşgörülü yönetim anlayışına istimalet politikası denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin gayrimüslim halkın gönlünü kazanmaya yönelik izlediği hoşgörü siyasetini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T10-S02",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde Amasra, Sinop ve Trabzon'un alınması ile Kırım'ın Osmanlı yönetimine katılması aşağıdaki denizlerden hangisindeki Türk hâkimiyetini pekiştirmiştir?",
+    "choices": [
+      "Ege Denizi",
+      "Kızıldeniz",
+      "Karadeniz",
+      "Akdeniz"
+    ],
+    "correct": 2,
+    "explanation": "Amasra, Sinop, Trabzon ve Kırım'ın fethiyle Karadeniz bir Türk gölü hâline gelmiştir.",
+    "hint": "İpucu: Anadolu'nun kuzeyinde yer alan ve Kırım ile kıyısı bulunan denizi düşününüz."
+  },
+  {
+    "id": "TARIH4-T10-S03",
+    "prompt": "Osmanlı Devleti'nde Dîvân-ı Hümâyunda ilmiye sınıfını temsil eden, kadı ve müderrislerin atama veya azil işlerinden sorumlu olan divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Veziriazam"
+    ],
+    "correct": 0,
+    "explanation": "Kazasker, Osmanlı Devleti'nde adalet ve eğitim işlerinden sorumlu olup kadı ve müderris tayinlerini yapardı.",
+    "hint": "İpucu: Osmanlı adalet ve eğitim teşkilatının başında bulunan ilmiye sınıfı üyesini düşününüz."
+  },
+  {
+    "id": "TARIH4-T10-S04",
+    "prompt": "Coğrafi Keşifler sonrasında Amerika kıtasından Avrupa'ya bol miktarda altın ve gümüşün getirilmesi Avrupa'da ve Osmanlı ekonomisinde aşağıdakilerden hangisine doğrudan neden olmuştur?",
+    "choices": [
+      "Tarım üretiminin tamamen durmasına",
+      "Akdeniz ticaretinin hızla canlanmasına",
+      "Fiyatların yükselmesine ve enflasyona",
+      "Feodalite rejiminin yeniden güçlenmesine"
+    ],
+    "correct": 2,
+    "explanation": "Değerli madenlerin Avrupa'ya girmesi ve oradan Osmanlı pazarlarına yayılması piyasadaki para miktarını artırarak fiyat artışlarına (enflasyona) yol açmıştır.",
+    "hint": "İpucu: Piyasadaki değerli maden bolluğunun paranın alım gücüne ve eşya fiyatlarına etkisini değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T10-S05",
+    "prompt": "Osmanlı Devleti'nde kişilerin kendi mülklerini toplumun yararına cami, medrese, hastane gibi kurumların giderlerini karşılamak amacıyla devretmesi esasına dayanan sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Müsadere sistemi",
+      "Vakıf sistemi",
+      "İltizam sistemi",
+      "Dirlik sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Vakıf sistemi, toplumsal ve kültürel hizmetlerin devlet bütçesine yük olmadan yürütülmesini sağlayan kurumdur.",
+    "hint": "İpucu: Toplumsal dayanışmayı sağlayan ve kamu hizmetlerinin yürütülmesine katkıda bulunan hayır sistemini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T10-S06",
+    "prompt": "XVII. yüzyılda Anadolu'da ortaya çıkan Celâli İsyanları'nın temel sebeplerinden biri aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şehzadelerin sancağa çıkma usulünün kaldırılması",
+      "Eyaletlerde tımar sisteminin bozulması ve vergi yükünün artması",
+      "Kapıkulu askerlerine dağıtılan cülus bahşişinin yetersiz kalması",
+      "Avrupa'da matbaanın kullanılmaya başlanması"
+    ],
+    "correct": 1,
+    "explanation": "Anadolu'daki Celâli İsyanları ekonomik sıkıntılar, tımarlı sipahi sisteminin bozulması ve halk üzerindeki ağır vergiler nedeniyle çıkmıştır.",
+    "hint": "İpucu: Celâli İsyanları'nın başkentte değil, Anadolu kırsalında ve köylü nüfus arasında yaşandığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH4-T10-S07",
+    "prompt": "Osmanlı Devleti'nde sancağa gönderilen şehzadelere idari ve askerî konularda rehberlik eden, onların devlet yönetimi alanında yetişmesini sağlayan tecrübeli görevlilere ne ad verilirdi?",
+    "choices": [
+      "Lala",
+      "Subaşı",
+      "Kadı",
+      "Kethüda"
+    ],
+    "correct": 0,
+    "explanation": "Şehzadelerin sancaklardaki eğitimi ve idari tecrübe kazanmaları lala denilen tecrübeli idarecilerin gözetiminde gerçekleşirdi.",
+    "hint": "İpucu: Şehzadelerin sancağa çıkma uygulamasında onlara hocalık ve danışmanlık yapan görevliyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T10-S08",
+    "prompt": "III. Murat Dönemi'nde İstanbul'da bir rasathane kurarak astronomi alanında gözlemler yapan ve dönemin önemli bilim insanları arasında yer alan bilgin aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kâtip Çelebi",
+      "Naîmâ",
+      "Takıyyüddin er-Râsıd",
+      "Evliya Çelebi"
+    ],
+    "correct": 2,
+    "explanation": "Takıyyüddin er-Râsıd, III. Murat döneminde Tophane sırtlarında kurduğu rasathanede astronomi çalışmaları yürütmüştür.",
+    "hint": "İpucu: Osmanlı Devleti'nde ilk rasathaneyi kuran astronomi bilginini düşününüz."
+  },
+  {
+    "id": "TARIH4-T10-S09",
+    "prompt": "Kanuni Sultan Süleyman Dönemi'nde Avusturya ile imzalanan ve Avusturya kralının protokol bakımından Osmanlı sadrazamına denk sayılmasını kabul eden antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Amasya Antlaşması",
+      "İstanbul Antlaşması",
+      "Kudüs Antlaşması",
+      "Bucaş Antlaşması"
+    ],
+    "correct": 1,
+    "explanation": "1533 İstanbul Antlaşması ile Avusturya kralı protokolde Osmanlı sadrazamına denk sayılmış ve Osmanlı Devleti'nin Avusturya üzerindeki üstünlüğü kabul edilmiştir.",
+    "hint": "İpucu: Osmanlı Devleti'nin Avusturya karşısında belirgin bir diplomasi ve protokol üstünlüğü elde ettiği 1533 tarihli antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T10-S10",
+    "prompt": "Osmanlı Devleti'nde Dîvân-ı Hümâyunda başlangıçta Nişancı'ya bağlı olarak çalışan, divan kararlarını kaydetmek ve resmî yazışmaları yürütmekle görevli olan bürokrattır. XVII. yüzyıldan itibaren devletler arası diplomasi ve dış ilişkilerin önem kazanmasıyla birlikte doğrudan dış işlerinden sorumlu bir makam hâline gelmiştir.\n\nBu parçada söz edilen Dîvân-ı Hümâyun görevlisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Reisülküttab",
+      "Kazasker",
+      "Defterdar",
+      "Subaşı"
+    ],
+    "correct": 0,
+    "explanation": "Reisülküttab, kalemiye sınıfına mensup olup başlangıçta Nişancı'ya bağlı çalışan ve resmî belgeleri kaleme alan görevlidir. XVII. yüzyıldan itibaren diplomasinin ön plana çıkmasıyla devletin dış işlerinden sorumlu ana makam konumuna gelmiştir.",
+    "hint": "İpucu: Günümüzdeki dışişleri bakanlığı görevinin Osmanlı bürokrasisindeki tarihsel karşılığı olan Dîvân-ı Hümâyun görevlisidir."
+  },
+  {
+    "id": "TARIH4-T11-S01",
+    "prompt": "Osmanlı Devleti, Rumeli’de fethettiği yerlerde yaşayan yerli halkın dinî inançlarına ve geleneklerine müdahale etmemiş, halkın can ve mal güvenliğini koruma altına almıştır. Bu sayede bölge halkının Osmanlı idaresine olan bağlılığı güçlenmiştir.\n\nOsmanlı Devleti’nin fethettiği bölgelerdeki halka karşı uyguladığı bu hoşgörülü ve uzlaştırıcı politika aşağıdakilerden hangisidir?",
+    "choices": [
+      "İltizam politikası",
+      "İskân politikası",
+      "İstimalet politikası",
+      "Müsadere politikası"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nin fethedilen yerlerdeki halka adil, hoşgörülü ve koruyucu davranarak onları yönetime bağlama politikasına istimalet politikası denir.",
+    "hint": "İpucu: Kelime anlamı 'gönül alma' ve 'meylettirme' olan adaletli yönetim anlayışını düşününüz."
+  },
+  {
+    "id": "TARIH4-T11-S02",
+    "prompt": "Osmanlı mimarisinde bir caminin etrafında yer alan; medrese, kütüphane, aşevi (imaret), şifaevi ve hamam gibi toplumsal ihtiyacı karşılayan yapıların bir arada bulunduğu komplekse ne ad verilir?",
+    "choices": [
+      "Külliye",
+      "Bedesten",
+      "Kervansaray",
+      "Kışla"
+    ],
+    "correct": 0,
+    "explanation": "Cami merkezli olarak inşa edilen ve bünyesinde sosyal, eğitimsel ile sağlık kurumlarını barındıran yapılar topluluğuna külliye denir.",
+    "hint": "İpucu: İçinde birden fazla sosyal ve dinî kurumu bir arada toplayan mimari yapıyı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T11-S03",
+    "prompt": "Fatih Sultan Mehmet Dönemi’nde Amasra’nın Cenevizlilerden, Sinop’un Candaroğullarından alınması ve Trabzon Rum İmparatorluğu’na son verilmesi gibi gelişmeler yaşanmıştır.\n\nBu fetih hareketlerinin temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Baharat Yolu’nun kontrolünü tamamen ele geçirmek",
+      "Karadeniz’de Türk hâkimiyetini ve ticaret güvenliğini sağlamak",
+      "Batı Akdeniz’deki Haçlı donanmasının gücünü kırmak",
+      "Avusturya ile sınır güvenliğini kesin olarak oluşturmak"
+    ],
+    "correct": 1,
+    "explanation": "Amasra, Sinop ve Trabzon'un fethi Osmanlı Devleti'nin Karadeniz hâkimiyetini pekiştirmeyi ve ticaret yollarını güvenceye almayı amaçlamıştır.",
+    "hint": "İpucu: Kuzey denizindeki ticaret limanlarının Osmanlı denetimine alınması amacını değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T11-S04",
+    "prompt": "1533 yılında Avusturya ile Osmanlı Devleti arasında imzalanan İstanbul Antlaşması’na göre Avusturya kralı, protokol bakımından Osmanlı sadrazamına denk sayılmıştır.\n\nBu durum aşağıdakilerden hangisinin bir göstergesidir?",
+    "choices": [
+      "Avusturya’nın Osmanlı üzerindeki askerî baskısının arttığının",
+      "İki devlet arasında eşitliğe dayalı ilişkilerin başladığının",
+      "Osmanlı Devleti’nin diplomatik üstünlük kazandığının",
+      "Avrupa’daki mezhep savaşlarının sona erdiğinin"
+    ],
+    "correct": 2,
+    "explanation": "Avusturya kralının Osmanlı sadrazamına eşit sayılması, Osmanlı Devleti'nin Avusturya karşısında siyasi ve diplomatik üstünlük elde ettiğini gösterir.",
+    "hint": "İpucu: Devlet başkanının karşı devletin iki numaralı yetkilisiyle denk tutulmasının siyasi anlamını düşününüz."
+  },
+  {
+    "id": "TARIH4-T11-S05",
+    "prompt": "Osmanlı Devleti’nde XVII. yüzyıl başlarında I. Ahmed Dönemi’nde getirilen 'Ekber ve Erşed' sistemiyle hanedanın en yaşlı ve en aklı başında üyesinin tahta geçmesi kuralı benimsenmiştir.\n\nBu düzenlemenin yapılmasındaki temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Taht kavgalarını önleyerek merkezî otoriteyi korumak",
+      "Eyalet idarecilerinin yetkilerini artırmak",
+      "Divân-ı Hümâyun üyelerinin nüfuzunu kırmak",
+      "Şehzadelerin sancaklardaki tecrübesini pekiştirmek"
+    ],
+    "correct": 0,
+    "explanation": "Ekber ve erşed sistemi, tahta kimin geçeceğini belirsizlikten kurtararak şehzadeler arasındaki taht kavgalarını engellemeyi ve merkezî otoriteyi korumayı amaçlamıştır.",
+    "hint": "İpucu: Tahta çıkış sırasının net kurala bağlanmasının hanedan içi çekişmelere etkisini dikkate alınız."
+  },
+  {
+    "id": "TARIH4-T11-S06",
+    "prompt": "Osmanlı Devleti’nde mali işlerden sorumlu olan, devletin gelir ve gider hesaplarını tutan, bütçeyi hazırlayan ve hazineyi denetleyen Divân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Defterdar",
+      "Kazasker",
+      "Sadrazam"
+    ],
+    "correct": 1,
+    "explanation": "Defterdar, Osmanlı Devleti'nde maliyenin başı olup devletin gelir-gider dengesini kontrol eden Divân-ı Hümâyun üyesidir.",
+    "hint": "İpucu: Devletin hazine kayıtlarından ve mali işlerinden sorumlu olan görevliyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T11-S07",
+    "prompt": "XVI. yüzyılda Almanya’da Martin Luther’in öncülüğünde başlayan Reform hareketleri sonucunda Protestanlık mezhebi ortaya çıkmıştır. Kutsal Roma-Germen İmparatoru ile Protestan prensler arasında yapılan uzun mücadelelerden sonra 1555 Augsburg Antlaşması imzalanmıştır.\n\nBu antlaşmanın temel sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Avrupa’da dinî birliğin yeniden sağlanması",
+      "Protestanlık mezhebinin hukuki varlığının tanınması",
+      "Katolik Kilisesi’nin otoritesinin güçlenmesi",
+      "Sömürgecilik faaliyetlerinin sona ermesi"
+    ],
+    "correct": 1,
+    "explanation": "1555 Augsburg Antlaşması ile Almanya'da Protestanlık mezhebi resmen ve hukuken tanınmıştır.",
+    "hint": "İpucu: Antlaşmanın yeni bir mezhebin yasal statü kazanması üzerindeki sonucunu düşününüz."
+  },
+  {
+    "id": "TARIH4-T11-S08",
+    "prompt": "Osmanlı Devleti’nde gelirleri doğrudan devlet görevlilerine hizmetleri karşılığında verilen dirlik toprakları gelir miktarına göre üç bölüme ayrılırdı.\n\nBuna göre yıllık geliri 100.000 akçeden fazla olan, üst düzey devlet görevlilerine (vezirler, beylerbeyleri vb.) tahsis edilen toprak çeşidi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zeamet",
+      "Tımar",
+      "Has",
+      "Yurtluk"
+    ],
+    "correct": 2,
+    "explanation": "Yıllık geliri 100.000 akçenin üzerinde olan ve yüksek kademedeki devlet adamlarına verilen dirlik arazisine 'has' adı verilir.",
+    "hint": "İpucu: Yüksek rütbeli görevlilere tahsis edilen en büyük gelirli dirlik türünü hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T11-S09",
+    "prompt": "XVII. yüzyılda Osmanlı Devleti’nde tımar sisteminin bozulması, vergi yükünün artması, uzun süren savaşlar ve kuraklık gibi nedenlerle Anadolu’da çiftçilerin topraklarını terk etmesi ve isyan etmesiyle ortaya çıkan ayaklanmalara ne ad verilir?",
+    "choices": [
+      "Kapıkulu İsyanları",
+      "Celâli İsyanları",
+      "Eyalet İsyanları",
+      "Suhte İsyanları"
+    ],
+    "correct": 1,
+    "explanation": "XVII. yüzyılda Anadolu'da ekonomik ve sosyal sıkıntılardan dolayı köylüler ve yerel unsurlar tarafından çıkarılan isyanlara Celâli İsyanları denir.",
+    "hint": "İpucu: Anadolu'daki iç huzursuzluklar ve sosyo-ekonomik nedenlerle çıkan halk ayaklanmalarını düşününüz."
+  },
+  {
+    "id": "TARIH4-T11-S10",
+    "prompt": "Osmanlı Devleti’nde esnaf ve tüccarların oluşturduğu lonca teşkilatında, esnaf ile devlet arasındaki ilişkileri düzenleyen, loncanın idari işlerini yürüten yetkili aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kethüda",
+      "Müderris",
+      "Subaşı",
+      "Defterdar"
+    ],
+    "correct": 0,
+    "explanation": "Lonca teşkilatında esnafın idari işlerini yürüten ve esnafı devlete karşı temsil eden sorumluya kethüda (kâhya) denir.",
+    "hint": "İpucu: Lonca yapısında esnafın başı sayılan ve idari temsil görevini üstlenen kişiyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T12-S01",
+    "prompt": "Osmanlı Devleti Balkanlar'da fethettiği bölgelerdeki halkın dinî inançlarına ve geleneklerine dokunmamış, adil yönetim anlayışıyla halkın devlete bağlılığını artırmayı hedeflemiştir. Osmanlı Devleti’nin uyguladığı bu hoşgörü ve meylettirme politikasına ne ad verilir?",
+    "choices": [
+      "İstimalet",
+      "Müsadere",
+      "İltizam",
+      "Çifthane"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethedilen yerlerdeki halkı kendi yönetimine ısındırmak için uyguladığı adil ve hoşgörülü siyasete istimalet adı verilir.",
+    "hint": "İpucu: Kelime anlamı meylettirme ve gönül alma olan hoşgörü odaklı yönetim siyasetidir."
+  },
+  {
+    "id": "TARIH4-T12-S02",
+    "prompt": "Osmanlı şehir mimarisinde merkezinde bir caminin yer aldığı; medrese, kütüphane, aşevi, şifahane ve hamam gibi sosyal ve toplumsal kurumların bir arada bulunduğu yapılar topluluğuna ne ad verilir?",
+    "choices": [
+      "Bedesten",
+      "Külliye",
+      "Kervansaray",
+      "Hisar"
+    ],
+    "correct": 1,
+    "explanation": "Merkezinde cami bulunan ve toplumun eğitim, sağlık ile sosyal ihtiyaçlarını karşılayan yapılar topluluğuna külliye adı verilir.",
+    "hint": "İpucu: Bir ana dinî yapının etrafında şekillenen çok işlevli mimari kompleksidir."
+  },
+  {
+    "id": "TARIH4-T12-S03",
+    "prompt": "1538 yılında Barbaros Hayreddin Paşa komutasındaki Osmanlı donanmasının Haçlı donanmasını mağlup etmesiyle Akdeniz'deki Türk hâkimiyetini kesinleştiren deniz savaşı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnebahtı Deniz Savaşı",
+      "Çeşme Baskını",
+      "Preveze Deniz Savaşı",
+      "Navarin Baskını"
+    ],
+    "correct": 2,
+    "explanation": "Preveze Deniz Savaşı zaferiyle Osmanlı Devleti Akdeniz'deki üstünlüğünü ve hâkimiyetini kesinleştirmiştir.",
+    "hint": "İpucu: Kanuni Sultan Süleyman Dönemi'nde Akdeniz'i Türk gölü yapan zaferdir."
+  },
+  {
+    "id": "TARIH4-T12-S04",
+    "prompt": "Osmanlı Devleti'nde şehzadelerin idari ve askerî alanda tecrübe kazanmaları amacıyla lalar rehberliğinde vilayetlere vali olarak gönderilmeleri uygulaması aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devşirme usulü",
+      "Sancağa çıkma usulü",
+      "Müsadere sistemi",
+      "İltizam usulü"
+    ],
+    "correct": 1,
+    "explanation": "Şehzadelerin devlet yönetimi konusunda pratik tecrübe edinmeleri için sancaklara gönderilmesine sancağa çıkma usulü denir.",
+    "hint": "İpucu: Şehzadelerin saray dışında yöneticilik eğitimi aldığı gelenektir."
+  },
+  {
+    "id": "TARIH4-T12-S05",
+    "prompt": "Osmanlı Devleti'nde Divân-ı Hümâyundan çıkan ferman ve berat gibi resmî belgelere padişahın tuğrasını çekmekle ve arazi kayıtlarını tahrir defterlerine işlemekle görevli divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Kazasker",
+      "Defterdar",
+      "Veziriazam"
+    ],
+    "correct": 0,
+    "explanation": "Resmî evraka padişahın tuğrasını çeken ve tahrir kayıtlarını tutan bürokrat Nişancı'dır.",
+    "hint": "İpucu: Padişahın imzasını belgelere tatbik eden Divan-ı Hümayun üyesidir."
+  },
+  {
+    "id": "TARIH4-T12-S06",
+    "prompt": "Yeni Çağ'da Amerika kıtasının keşfi sonrasında sömürgelerde ortaya çıkan iş gücü ihtiyacını karşılamak amacıyla Afrika'dan milyonlarca insanın zorla Amerika'ya taşınması olayı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Feodalizmin yayılması",
+      "Atlantik köle ticareti",
+      "Sanayi Devrimi",
+      "Meşrutiyet ilanı"
+    ],
+    "correct": 1,
+    "explanation": "Avrupalı devletlerin sömürgelerindeki tarım ve maden işlerinde çalıştırmak için Afrika halklarını zorla taşımasına Atlantik köle ticareti adı verilir.",
+    "hint": "İpucu: Kıtalar arası insan gücü transferi ve köleleştirme sürecidir."
+  },
+  {
+    "id": "TARIH4-T12-S07",
+    "prompt": "XVII. yüzyılda Kapıkulu askerlerinin cülus bahşişlerinin gecikmesi veya ulufelerinin ayarı düşürülmüş akçe ile ödenmesi sebebiyle isyan etmesi, bu ayaklanmaların temelinde aşağıdaki alanların hangisindeki sorunların yattığını gösterir?",
+    "choices": [
+      "Eğitim",
+      "Ekonomi",
+      "Askerî teknoloji",
+      "Hukuk reformu"
+    ],
+    "correct": 1,
+    "explanation": "Maaş ödemeleri ve para ayarı doğrudan devlet ekonomisi ve maliye ile ilgilidir.",
+    "hint": "İpucu: Paranın değeri ve maaşların ödenmesi doğrudan bu alanla bağlantılıdır."
+  },
+  {
+    "id": "TARIH4-T12-S08",
+    "prompt": "Osmanlı toprak sisteminde mülkiyeti devlete ait olan mirî arazilerin yıllık gelirlerine göre has, zeamet ve tımar şeklinde ayrılan bölümüne ne ad verilir?",
+    "choices": [
+      "Dirlik",
+      "Mukataa",
+      "Vakıf",
+      "Yurtluk"
+    ],
+    "correct": 0,
+    "explanation": "Devlet görevlilerine ve askerlere hizmet karşılığı verilen, gelirine göre üç kategoriye ayrılan topraklara dirlik denir.",
+    "hint": "İpucu: Has, zeamet ve tımar bölümlerinden oluşan mirî arazi çeşididir."
+  },
+  {
+    "id": "TARIH4-T12-S09",
+    "prompt": "Osmanlı Devleti'nde esnafın ürettiği malın kalitesini denetleyen, lonca içi ham madde dağıtımını ve düzeni sağlayan görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Lala",
+      "Yiğitbaşı",
+      "Müderris",
+      "Reisülküttab"
+    ],
+    "correct": 1,
+    "explanation": "Lonca teşkilatında disiplin, üretim denetimi ve ham madde dağıtımı gibi işleri Yiğitbaşı yürütür.",
+    "hint": "İpucu: Lonca içi düzen ve ustalar arası ilişkileri denetleyen görevlidir."
+  },
+  {
+    "id": "TARIH4-T12-S10",
+    "prompt": "Fatih Sultan Mehmet Dönemi’nde İstanbul’a davet edilen, Akkoyunlu elçisi olarak geldiğinde Osmanlı sarayında saygıyla karşılanıp Sahn-ı Semân Medresesinde ders vermesi sağlanan; astronomi ve matematik alanındaki çalışmalarıyla tanınan ünlü bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ali Kuşçu",
+      "Takıyyüddin er-Râsıd",
+      "Sabuncuoğlu Şerefeddin",
+      "Kâtip Çelebi"
+    ],
+    "correct": 0,
+    "explanation": "Ali Kuşçu, Semerkand matematik ve astronomi okulunun temsilcisi olup Fatih Sultan Mehmet Dönemi'nde İstanbul'a gelerek medreselerde matematik ve astronomi dersleri vermiş, Osmanlı bilim hayatının gelişmesine önemli katkılarda bulunmuştur.",
+    "hint": "İpucu: Uluğ Bey'in öğrencisi olan ve Fatih Sultan Mehmet'in davetiyle İstanbul'a gelerek medreselerde müderrislik yapan astronomu düşününüz."
+  },
+  {
+    "id": "TARIH4-T13-S01",
+    "prompt": "Osmanlı Devleti, Balkanlar’da gerçekleştirdiği fetihler sonrasında fethettiği bölge halkının dinî inançlarına, diline ve geleneklerine müdahale etmemiş; halka adil ve hoşgörülü yaklaşarak devlete olan bağlılıklarını artırmayı hedeflemiştir. Osmanlı Devleti’nin fethettiği bölgelerdeki yerli halkı kazanmaya yönelik bu adil ve hoşgörülü politikasına ne ad verilir?",
+    "choices": [
+      "İstimalet",
+      "Müsadere",
+      "İltizam",
+      "Devşirme"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethedilen yerlerdeki gayrimüslim halka uyguladığı adalet ve hoşgörü esasına dayalı gönül alma politikasına istimalet adı verilir.",
+    "hint": "İpucu: Bu kavram, fethedilen bölge halkının gönlünü kazanmayı ve onları devlete ısındırmayı ifade eden hoşgörü politikasıdır."
+  },
+  {
+    "id": "TARIH4-T13-S02",
+    "prompt": "Dîvân-ı Hümâyun’da adalet işlerinden sorumlu olan bu görevli, büyük davalara bakar; kadıların ve müderrislerin atama, tayin ve azil işlerini yürütürdü. Hem askerî hem de dinî hukuk alanında yetki sahibiydi. Bu parçada bahsedilen Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Reisülküttab"
+    ],
+    "correct": 0,
+    "explanation": "Kadı ve müderris atamalarından, adalete ilişkin üst düzey davalardan sorumlu Divan üyesi kazaskerdir.",
+    "hint": "İpucu: Eğitim ve adalet teşkilatının başı sayılan, kadıların ve müderrislerin tayinini yapan görevlidir."
+  },
+  {
+    "id": "TARIH4-T13-S03",
+    "prompt": "Osmanlı Devleti’nde mülkiyeti şahıslara ait olan ve sahiplerinin satma, devretme veya miras bırakma hakkına sahip olduğu topraklardır. Bu arazilerden alınan vergiler müslüman veya gayrimüslim olma durumuna göre öşür ya da haraç olarak adlandırılırdı. Bu parçada özellikleri verilen arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mülk arazi",
+      "Vakıf arazi",
+      "Paşmaklık arazi",
+      "Yurtluk arazi"
+    ],
+    "correct": 0,
+    "explanation": "Şahısların kişisel mülkiyetinde bulunan, satılabilen ve miras bırakılabilen topraklara mülk arazi denir.",
+    "hint": "İpucu: Devlet mülkiyetinde (mirî) olmayan, doğrudan kişilerin özel tasarrufunda bulunan topraklardır."
+  },
+  {
+    "id": "TARIH4-T13-S04",
+    "prompt": "1618-1648 yılları arasında Avrupa’da yaşanan Otuz Yıl Savaşları sonucunda imzalanan ve modern diplomasinin başlangıcı sayılan, devletlerin egemenlik haklarını ve dinî serbestliğini tanıyan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Westphalia Antlaşması",
+      "Augsburg Antlaşması",
+      "Kardeşlik Antlaşması",
+      "Versay Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "Otuz Yıl Savaşları'nı sona erdiren ve Avrupa'da mezhep serbestliği ile devletlerin egemenliğini esas alan antlaşma Westphalia Antlaşması'dır.",
+    "hint": "İpucu: 1648 tarihinde imzalanan ve dinî savaşları bitirerek laik/seküler diplomasi esasını getiren antlaşmadır."
+  },
+  {
+    "id": "TARIH4-T13-S05",
+    "prompt": "Osmanlı Devleti’nde geleceğin padişah adayları olan şehzadelerin, devlet yönetimi ve idari konularda tecrübe kazanmaları amacıyla sancaklara vali olarak gönderilmesi uygulamasına 'sancağa çıkma' denirdi. Şehzadelere bu süreçte rehberlik eden tecrübeli devlet adamlarına ise özel bir unvan verilirdi. Bu bilgide bahsedilen tecrübeli devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Lala",
+      "Subaşı",
+      "Kethüda",
+      "Naib"
+    ],
+    "correct": 0,
+    "explanation": "Sancaklarda şehzadelere danışmanlık yapan, onları idari ve askeri alanlarda eğiten tecrübeli yöneticilere lala denirdi.",
+    "hint": "İpucu: Şehzadenin hem eğitmeni hem de idari rehberi olan tecrübeli devlet adamıdır."
+  },
+  {
+    "id": "TARIH4-T13-S06",
+    "prompt": "Osmanlı şehirlerinde kumaş, mücevher ve değerli eşyaların alınıp satıldığı, kapalı ve güvenlikli ticari yapılara ne ad verilir?",
+    "choices": [
+      "Bedesten",
+      "Kapan hanı",
+      "İmarathane",
+      "Külliye"
+    ],
+    "correct": 0,
+    "explanation": "Değerli kumaşlar, mücevherler ve kıymetli malların satıldığı korunaklı kapalı çarşılara bedesten denir.",
+    "hint": "İpucu: Şehir ticaretinin kalbi sayılan, değerli ticari emtiaların korunduğu ve satıldığı kapalı yapı türüdür."
+  },
+  {
+    "id": "TARIH4-T13-S07",
+    "prompt": "XVII. yüzyılda yaşamış; coğrafya ve tarih alanındaki çalışmalarıyla bilinen, 'Cihannümâ' ve 'Keşfü'z-Zünûn' adlı önemli eserleri kaleme alan Osmanlı alimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kâtip Çelebi",
+      "Evliya Çelebi",
+      "Naîmâ",
+      "Matrakçı Nasuh"
+    ],
+    "correct": 0,
+    "explanation": "Cihannümâ ve Keşfü'z-Zünûn adlı eserlerin yazarı XVII. yüzyılın ünlü Osmanlı bilim insanı Kâtip Çelebi'dir.",
+    "hint": "İpucu: XVII. yüzyıl Osmanlı düşünürü olup coğrafya alanında Cihannümâ eserini kaleme almıştır."
+  },
+  {
+    "id": "TARIH4-T13-S08",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde Karadeniz kıyısında bulunan Amasra alınmış, ardından Sinop ele geçirilmiş ve 1461 yılında Trabzon Rum İmparatorluğu’na son verilmiştir.\n\nBu fetih hareketlerinin temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kızıldeniz’de Portekiz üstünlüğünü kırmak",
+      "Karadeniz kıyı güvenliğini ve ticaretini sağlamak",
+      "Avusturya ile olan sınır çatışmalarını sonlandırmak",
+      "Akdeniz’deki Haçlı donanmasını etkisiz hâle getirmek"
+    ],
+    "correct": 1,
+    "explanation": "Fatih Sultan Mehmed'in Amasra, Sinop ve Trabzon'u fethetmesindeki temel amaç Karadeniz kıyılarının güvenliğini sağlamak ve bölgedeki deniz ticaret yollarını denetim altına almaktır.",
+    "hint": "İpucu: Söz konusu şehirlerin Karadeniz kıyısında yer almasını ve deniz ticareti açısından önemini göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH4-T13-S09",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun’da mali işlerden sorumlu üyedir. Devletin gelir ve gider dengesini sağlamak, yıllık bütçeyi hazırlamak ve hazineye ait kayıtları tutmak başlıca görevlerindendir.\n\nHakkında bilgi verilen Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Defterdar",
+      "Nişancı",
+      "Kazasker",
+      "Sadrazam"
+    ],
+    "correct": 0,
+    "explanation": "Dîvân-ı Hümâyun'da devletin tüm mali işlerinden, bütçenin hazırlanmasından ve hazine kayıtlarının tutulmasından sorumlu görevli Defterdar'dır.",
+    "hint": "İpucu: Devlet hazinesini ve mali kayıtları idare eden yetkiliyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T13-S10",
+    "prompt": "Osmanlı Devleti’nde devlete ait mirî arazilerin vergi gelirlerinin, nakit ihtiyacını karşılamak amacıyla açık artırma yoluyla mültezim adı verilen kişilere peşin olarak kiralanması uygulamasına ne ad verilir?",
+    "choices": [
+      "Çifthane sistemi",
+      "İltizam sistemi",
+      "Müsadere usulü",
+      "Lonca teşkilatı"
+    ],
+    "correct": 1,
+    "explanation": "Devletin acil nakit ihtiyacını karşılamak amacıyla vergi toplama hakkının açık artırma yoluyla mültezimlere peşin para karşılığında devredilmesi sistemine iltizam sistemi denir.",
+    "hint": "İpucu: Açık artırma usulüyle vergi toplama hakkının mültezimlere devredildiği ve devlete sıcak para sağlayan uygulamayı düşününüz."
+  },
+  {
+    "id": "TARIH4-T14-S01",
+    "prompt": "Osmanlı Devleti'nin Balkanlar'da fethettiği bölgelerdeki yerel halkın dinine, diline ve geleneklerine müdahale etmeyerek adil ve hoşgörülü bir yönetim sergilemesi esasına dayanan politika aşağıdakilerden hangisidir?",
+    "choices": [
+      "İstimalet politikası",
+      "İltizam sistemi",
+      "Devşirme usulü",
+      "Müsaadere uygulaması"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethedilen bölgelerdeki halkı adalet ve hoşgörüyle kendine bağlama, meylettirme politikasına istimalet politikası adı verilir.",
+    "hint": "İpucu: Bu politika, fethedilen bölge halkının gönlünü kazanmayı ve onları devlete bağlamayı hedefler."
+  },
+  {
+    "id": "TARIH4-T14-S02",
+    "prompt": "Osmanlı kent mimarisinde bir caminin merkezinde yer aldığı; medrese, kütüphane, hastane ve aşevi gibi sosyal kurumların topluca inşa edilmesiyle oluşan yapı topluluğu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Külliye",
+      "Bedesten",
+      "Kervansaray",
+      "Kışla"
+    ],
+    "correct": 0,
+    "explanation": "Cami merkezli inşa edilen ve eğitim, sağlık, din ile sosyal hizmet kurumlarını bir arada barındıran mimari yapılara külliye denir.",
+    "hint": "İpucu: Merkezinde caminin bulunduğu ve halkın eğitim ile sağlık ihtiyaçlarını karşılayan toplu yapı düzenini düşününüz."
+  },
+  {
+    "id": "TARIH4-T14-S03",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde 1473 yılında gerçekleşen ve Doğu Anadolu'nun güvenliğini sağlayarak Akkoyunlu Devleti'nin zayıflama sürecine girmesine yol açan zafer aşağıdakilerden hangisidir?",
+    "choices": [
+      "Otlukbeli Muharebesi",
+      "Mohaç Muharebesi",
+      "Çaldıran Savaşı",
+      "Turnadağ Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1473 Otlukbeli Muharebesi'nde Fatih Sultan Mehmet, Akkoyunlu Hükümdarı Uzun Hasan'ı mağlup ederek Doğu Anadolu sınır güvenliğini sağlamıştır.",
+    "hint": "İpucu: Fatih Sultan Mehmet ile Akkoyunlu Devleti arasında gerçekleşen meydan savaşını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T14-S04",
+    "prompt": "Osmanlı Devleti'nde padişahın mutlak vekili sayılan, padişahın mührünü taşıyan ve devlet idaresinde en yüksek yetkiye sahip olan Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadrazam (Veziriazam)",
+      "Kazasker",
+      "Nişancı",
+      "Defterdar"
+    ],
+    "correct": 0,
+    "explanation": "Sadrazam, padişahtan sonraki en yetkili devlet görevlisidir ve padişahın mührünü taşıyan mutlak vekilidir.",
+    "hint": "İpucu: Padişah adına yürütme gücünü elinde tutan en üst düzey devlet adamını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T14-S05",
+    "prompt": "XV ve XVI. yüzyıllarda Avrupalı devletlerin yeni ticaret yolları keşfetmesi sonucunda Akdeniz limanları ticari önemini kaybederken aşağıdaki deniz veya okyanuslardan hangisinin kıyısındaki limanlar öne çıkmıştır?",
+    "choices": [
+      "Atlas Okyanusu",
+      "Basra Körfezi",
+      "Kızıldeniz",
+      "Karadeniz"
+    ],
+    "correct": 0,
+    "explanation": "Coğrafi Keşifler sonrasında ticaret yolları Akdeniz'den Atlas Okyanusu kıyılarına kaymış, Lizbon, Londra gibi liman kentleri önem kazanmıştır.",
+    "hint": "İpucu: Yeni Dünya (Amerika) ile ticaretin yapıldığı ve Avrupa'nın batısında yer alan okyanusu düşününüz."
+  },
+  {
+    "id": "TARIH4-T14-S06",
+    "prompt": "XVII. yüzyılda I. Ahmet Dönemi'nde yapılan düzenlemeyle taht kavgalarını önlemek amacıyla Osmanlı hanedanının en yaşlı ve en olgun üyesinin tahta geçmesi esası getirilmiştir.\n\nBu veraset kuralı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ekber ve erşed sistemi",
+      "Devşirme sistemi",
+      "Dirlik sistemi",
+      "İltizam sistemi"
+    ],
+    "correct": 0,
+    "explanation": "Hanedanın en yaşlı ve akli dengesi yerinde üyesinin tahta geçmesini öngören sisteme ekber ve erşed sistemi adı verilir.",
+    "hint": "İpucu: Kelime anlamı 'en büyük ve en olgun/akıllı' olan veraset kuralını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T14-S07",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde yaşayan, Türkçe olarak kaleme aldığı 'Cerrâhiyyetü'l-Hâniyye' adlı eseri ve cerrahi yöntemleriyle tanınan ünlü Osmanlı tıp bilgini aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sabuncuoğlu Şerefeddin",
+      "Takıyyüddin er-Râsıd",
+      "Matrakçı Nasuh",
+      "Molla Fenari"
+    ],
+    "correct": 0,
+    "explanation": "Sabuncuoğlu Şerefeddin, tıp ve cerrahi alanında çalışmalar yapmış, Amasya'da hekimlik etmiş ünlü Osmanlı bilim insanıdır.",
+    "hint": "İpucu: Amasya Darüşşifası'nda görev yapmış resimli cerrahi kitabının müellifini düşününüz."
+  },
+  {
+    "id": "TARIH4-T14-S08",
+    "prompt": "Osmanlı Devleti'nde geliri doğrudan devlet hazinesine aktarılan ve nakit para ihtiyacını karşılamak amacıyla iltizam usulüyle işletilen mirî arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mukataa",
+      "Paşalık",
+      "Yurtluk",
+      "Ocaklık"
+    ],
+    "correct": 0,
+    "explanation": "Geliri doğrudan merkezî hazineye aktarılan ve mültezimler vasıtasıyla ihale usulüyle toplanan mirî topraklara mukataa adı verilir.",
+    "hint": "İpucu: Devletin peşin para ihtiyacını karşılayan merkeze bağlı mirî toprak çeşidini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T14-S09",
+    "prompt": "XVII. yüzyılda Osmanlı Devleti'nde Anadolu'da baş gösteren, asayişin bozulması ve tımar sisteminin aksamasına bağlı olarak köylünün toprağını terk etmesine yol açan iç isyanlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Celâli İsyanları",
+      "Suhte İsyanları",
+      "Babai İsyanları",
+      "Şeyh Bedrettin İsyanı"
+    ],
+    "correct": 0,
+    "explanation": "XVII. yüzyılda Anadolu'da ekonomik, sosyal ve idari sebeplerle çıkan halk ayaklanmalarına Celâli İsyanları denir.",
+    "hint": "İpucu: Anadolu'da güvenlik ve üretim düzenini bozan eyalet kaynaklı isyan dizisini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T14-S10",
+    "prompt": "Osmanlı Devleti’nde taşra teşkilatının temel idari birimlerinden biri olan kazalarda hem yargı görevini yerine getiren hem de merkezî idarenin emirlerini halka ulaştırıp denetimi sağlayan mülki idareci aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kadı",
+      "Subaşı",
+      "Muhtesip",
+      "Müderris"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı taşra sisteminde kaza idari biriminin başında bulunan kadılar, adli davalara bakma görevinin yanı sıra merkezin emirlerini duyurmak ve idari işleri denetlemekle de görevliydi.",
+    "hint": "İpucu: Günümüzdeki hakimlik yetkisinin yanında kaza düzeyinde idari ve mülki sorumlulukları da yürüten Osmanlı yetkilisini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T15-S01",
+    "prompt": "Osmanlı Devleti, Rumeli’de fethettiği bölgelere Anadolu’dan getirdiği göçebe Türkmen aileleri yerleştirmiştir. Bu sayede fethedilen topraklarda Türk-İslam nüfusu artırılmış, bölgenin güvenliği sağlanmış ve tarımsal üretim süreklilik kazanmıştır.\n\nOsmanlı Devleti’nin Balkanlar’da uyguladığı bu sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "İltizam sistemi",
+      "İskân politikası",
+      "Müsadere usulü",
+      "Devşirme sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti’nin fethedilen Balkan topraklarını Türkleştirmek, bölgenin güvenliğini sağlamak ve üretimi artırmak amacıyla Anadolu'daki konargöçer Türkmenleri buraya yerleştirmesine iskân politikası denir.",
+    "hint": "İpucu: Fethedilen bölgelerin nüfus yapısını düzenlemek ve kalıcılığı sağlamak amacıyla uygulanan yerleştirme siyasetini düşününüz."
+  },
+  {
+    "id": "TARIH4-T15-S02",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde 1461 yılında gerçekleşen sefer sonucunda Bizans İmparatorluğu’nun devamı niteliğindeki devlete son verilmiş ve Karadeniz sahillerindeki Türk hâkimiyeti pekiştirilmiştir.\n\nSözü edilen bu gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kırım’ın fethi",
+      "Trabzon’un fethi",
+      "Mora’nın alınması",
+      "Belgrad’ın kuşatılması"
+    ],
+    "correct": 1,
+    "explanation": "Fatih Sultan Mehmed, 1461 yılında Trabzon Rum İmparatorluğu’na son vererek Doğu Karadeniz sahillerinin güvenlik ve denetimini sağlamıştır.",
+    "hint": "İpucu: 1461 yılında Doğu Karadeniz kıyısındaki Rum varlığına son verilmesini sağlayan seferi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T15-S03",
+    "prompt": "Yavuz Sultan Selim Dönemi’nde gerçekleşen Mercıdâbık (1516) ve Ridâniye (1517) savaşları sonucunda Memlûk Devleti yıkılmış, Suriye, Filistin, Hicaz ve Mısır Osmanlı topraklarına katılmıştır.\n\nBu seferin sonucında ortaya çıkan gelişmelerden biri aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kutsal emanetler ve Halifelik makamı Osmanlı Devleti’ne geçmiştir.",
+      "Karadeniz ticaret yolu tamamen Türk denetimine girmiştir.",
+      "Avusturya ile ilk resmi barış antlaşması imzalanmıştır.",
+      "Akdeniz'deki Haçlı üstünlüğü kesin olarak sona ermiştir."
+    ],
+    "correct": 0,
+    "explanation": "Mısır Seferi sonucunda Memlûk Devleti yıkılmış, Kutsal Emanetler İstanbul'a getirilmiş ve Halifelik Osmanlı hanedanına geçerek devletin teokratik yapısı güçlenmiştir.",
+    "hint": "İpucu: Mısır Seferi'nin ardından Osmanlı padişahlarının tüm İslam dünyasının lideri konumuna gelmesini sağlayan gelişmeyi düşününüz."
+  },
+  {
+    "id": "TARIH4-T15-S04",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun’da adalet ve eğitim işlerinden sorumlu divan üyesidir. Kadıların ve müderrislerin atama, tayin ve azil işlerini yürütür, büyük davalara bakardı.\n\nHukuk ve eğitim sisteminin başında bulunan bu divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Defterdar",
+      "Nişancı",
+      "Kaptan-ı Derya"
+    ],
+    "correct": 0,
+    "explanation": "Kazasker (Kadıasker), Divan-ı Hümayun'da adalet, hukuk ve eğitim işlerine bakar, kadı ve müderris atamalarını gerçekleştirirdi.",
+    "hint": "İpucu: Kadı ve müderrislerin atamasından sorumlu adalet ve eğitim yetkilisini düşününüz."
+  },
+  {
+    "id": "TARIH4-T15-S05",
+    "prompt": "Osmanlı Devleti’nde şehzadeler küçük yaşlardan itibaren sancağa gönderildiklerinde kendilerine tecrübeli devlet adamları rehberlik eder ve onların devlet yönetimi alanında yetişmelerini sağlardı.\n\nŞehzadelerin eğitmeni ve danışmanı olan bu görevlilere ne ad verilirdi?",
+    "choices": [
+      "Müderris",
+      "Lala",
+      "Atabey",
+      "Subaşı"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde sancağa çıkan şehzadelere idari ve askeri tecrübe kazandırmak, onları tahta hazırlamakla görevli tecrübeli devlet adamlarına 'Lala' denirdi.",
+    "hint": "İpucu: Osmanlı'da şehzadelere eyaletlerde rehberlik eden devlet adamı unvanını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T15-S06",
+    "prompt": "XVII. yüzyılda İstanbul’da devlet merkezinde çıkan Kapıkulu isyanları genel olarak maaşların düşük ayarlı akçeyle ödenmesi, cülus bahşişinin aksaması veya devlet adamlarının kışkırtmaları sonucu gerçekleşmiştir.\n\nBu bilgilere göre Kapıkulu İsyanları ile ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Taşrada huzur ve güvenliğin tamamen bozulduğu",
+      "Doğrudan devlet merkezinde ve askeri alanda yaşandığı",
+      "Halkın dinî inançlarına müdahale edilmesinden kaynaklandığı",
+      "Avrupa'daki bilimsel gelişmelerin takip edilmek istenmesinden doğduğu"
+    ],
+    "correct": 1,
+    "explanation": "Kapıkulu (Yeniçeri ve Sipahiler) devlete bağlı merkez ordusudur. Bu nedenle Kapıkulu isyanları merkezde (İstanbul'da) meydana gelen askeri ve mali nitelikli ayaklanmalardır.",
+    "hint": "İpucu: Başkentte konuşlu merkez ordusu olan Kapıkullarının çıkardığı olayların odak noktasını değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T15-S07",
+    "prompt": "Otuz Yıl Savaşları (1618-1648) sonrasında imzalanan ve Avrupa'da mezhep özgürlüğünü genişletirken modern diplomasinin ve ulus devlet anlayışının temelini atan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Westphalia Antlaşması",
+      "Augsburg Antlaşması",
+      "Karlofça Antlaşması",
+      "Passarofça Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1648 Westphalia Antlaşması ile Otuz Yıl Savaşları sona ermiş, Avrupa'da din merkezli devlet anlayışı yerine seküler diplomasi ve ulus devlet anlayışı güç kazanmıştır.",
+    "hint": "İpucu: Otuz Yıl Savaşları'nı sona erdiren ve modern uluslararası ilişkilerin başlangıcı sayılan antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T15-S08",
+    "prompt": "Osmanlı Devleti’nde esnaf ve zanaatkârların oluşturduğu Lonca Teşkilatı, üretilen malların kalitesini denetler, çırak-kalfa-usta hiyerarşisi içinde mesleki eğitim verir ve haksız rekabeti önlerdi. Ayrıca devlet, tüketicileri korumak amacıyla satılacak malların tavan fiyatını belirlerdi.\n\nOsmanlı Devleti’nde fiyatların devlet tarafından kontrol edilip tavan fiyat belirlenmesi uygulamasına ne ad verilir?",
+    "choices": [
+      "Müsadere",
+      "İltizam",
+      "Narh",
+      "Dirlik"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nde fiyatlarda aşırı yükselmeleri engellemek ve halkı korumak amacıyla devletin mallara koyduğu resmî fiyat sınırına 'Narh' (narh kesmek) adı verilir.",
+    "hint": "İpucu: Osmanlı esnaf sisteminde malların tavan ve taban satış fiyatının devlet tarafından sabitlenmesi terimini düşününüz."
+  },
+  {
+    "id": "TARIH4-T15-S09",
+    "prompt": "XVI. yüzyılda yaşamış ünlü Osmanlı denizcisi ve coğrafyacısıdır. Dünya haritasını çizmiş ve Akdeniz’in coğrafi yapısını, kıyılarını, limanlarını detaylıca anlattığı 'Kitâb-ı Bahriye' adlı eseri kaleme almıştır.\n\nHakkında bilgi verilen Osmanlı bilim ve devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Seydi Ali Reis",
+      "Piri Reis",
+      "Matrakçı Nasuh",
+      "Evliya Çelebi"
+    ],
+    "correct": 1,
+    "explanation": "Piri Reis, çizdiği dünya haritaları ve 'Kitâb-ı Bahriye' isimli ünlü denizcilik eseriyle tanınan önemli Osmanlı coğrafyacısı ve denizcisidir.",
+    "hint": "İpucu: Çizdiği dünya haritası ve Kitâb-ı Bahriye adlı eseriyle tanınan ünlü Osmanlı kaptan-ı deryasını düşününüz."
+  },
+  {
+    "id": "TARIH4-T15-S10",
+    "prompt": "Kanuni Sultan Süleyman Dönemi’nde Avusturya ile imzalanan 1533 İstanbul Antlaşması’nda yer alan “Avusturya kralı, protokol bakımından Osmanlı Devleti’nin sadrazamına denk sayılacaktır.” maddesi aşağıdakilerden hangisini doğrudan gösterir?",
+    "choices": [
+      "Avusturya’nın Osmanlı Devleti’nin siyasi üstünlüğünü kabul ettiğini",
+      "İki devlet arasında askerî bir ittifak kurulduğunu",
+      "Osmanlı Devleti’nin Batı’daki fetihlerini sonlandırdığını",
+      "Avusturya’nın Akdeniz ticari ayrıcalığı elde ettiğini"
+    ],
+    "correct": 0,
+    "explanation": "1533 İstanbul Antlaşması ile Avusturya kralının Osmanlı padişahına değil, onun altındaki sadrazama eşit sayılması, Osmanlı Devleti'nin Avusturya üzerindeki diplomatik ve siyasi üstünlüğünü açıkça göstermektedir.",
+    "hint": "İpucu: Bir ülkenin en üst kademedeki yöneticisinin, diğer ülkenin hükümdarına değil de sadrazamına denk görülmesi taraflar arasındaki diplomatik güç dengesini yansıtır."
+  },
+  {
+    "id": "TARIH4-T16-S01",
+    "prompt": "Osmanlı Devleti, Balkanlar’da fethettiği bölgelerde yerel halkın inanç, dil ve geleneklerine müdahale etmemiş; din adamlarına serbestlik tanıyarak halkın devlete olan bağlılığını artırmayı amaçlamıştır.\n\nBu parçada Osmanlı Devleti’nin uyguladığı hangi politikadan bahsedilmektedir?",
+    "choices": [
+      "İskân politikası",
+      "İstimalet politikası",
+      "İltizam sistemi",
+      "Devşirme sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethedilen bölgelerdeki gayrimüslim halka adaletli ve hoşgörülü davranarak onları idaresine bağlama siyasetine istimalet politikası denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin fethedilen bölgelerdeki halkı hoşgörü ve adaletle devlete bağlama anlayışını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T16-S02",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde Cenevizlilerden Amasra’nın alınması, Candaroğulları’ndan Sinop’un fethi ve son olarak Kırım Hanlığı’nın Osmanlı egemenliğine girmesiyle elde edilen temel başarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Akdeniz’in Türk gölü hâline gelmesi",
+      "Karadeniz’in bir Türk gölü hâline gelmesi",
+      "Baharat Yolu’nun tamamen denetim altına alınması",
+      "Avusturya üzerindeki siyasi üstünlüğün kurulması"
+    ],
+    "correct": 1,
+    "explanation": "Amasra, Sinop, Trabzon ve Kırım'ın alınmasıyla Karadeniz'deki yabancı hâkimiyetine son verilmiş ve Karadeniz bir Türk gölü hâline gelmiştir.",
+    "hint": "İpucu: Amasra, Sinop ve Kırım gibi liman kentlerinin coğrafi konumunu dikkate alınız."
+  },
+  {
+    "id": "TARIH4-T16-S03",
+    "prompt": "Dîvân-ı Hümâyunda devletin her türlü gelir ve giderini hesaplamak, bütçeyi hazırlamak ve akçenin değerini korumakla görevli olan divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Kazasker",
+      "Defterdar",
+      "Sadrazam"
+    ],
+    "correct": 2,
+    "explanation": "Defterdar, Osmanlı Devleti'nde mali işlerden, gelir-gider dengesinden ve bütçeden sorumlu en üst düzey divan üyesidir.",
+    "hint": "İpucu: Osmanlı Devleti'nde maliye ve bütçe işlerinden sorumlu olan görevliyi hatırınızda canlandırınız."
+  },
+  {
+    "id": "TARIH4-T16-S04",
+    "prompt": "Osmanlı Devleti’nde gelirleri yüksek devlet memurlarına ve hanedan üyelerine ayrılan, yıllık geliri 100 bin akçeden fazla olan dirlik toprağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Has",
+      "Zeamet",
+      "Tımar",
+      "Vakıf"
+    ],
+    "correct": 0,
+    "explanation": "Dirlik toprakları gelirlerine göre üç gruba ayrılır. Yıllık geliri 100 bin akçeden fazla olan topraklar 'has' olarak adlandırılır.",
+    "hint": "İpucu: Dirlik topraklarının yıllık gelir miktarına göre yapılan üçlü sınıflandırmasını hatırınızda canlandırınız."
+  },
+  {
+    "id": "TARIH4-T16-S05",
+    "prompt": "XVI. yüzyılda Coğrafi Keşifler sonrasında Hint Okyanusu’nda ticaret yapan Müslüman tüccarların Portekiz saldırılarına karşı Osmanlı Devleti’nden yardım istemesi üzerine düzenlenen askerî seferler aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haçlı Seferleri",
+      "Hint Deniz Seferleri",
+      "Celâli İsyanları",
+      "Mora Seferleri"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti, Portekiz'in Hint Okyanusu'ndaki baskısını kırmak ve Güneydoğu Asya'daki Müslümanlara yardım etmek için Hint Deniz Seferleri'ni düzenlemiştir.",
+    "hint": "İpucu: Müslüman tüccarlara destek vermek için Hint Okyanusu'na düzenlenen seferlerin adını düşününüz."
+  },
+  {
+    "id": "TARIH4-T16-S06",
+    "prompt": "Coğrafi Keşifler sonrasında Avrupa’da ekonominin temel dayanağı topraktan çok, altın ve gümüş gibi değerli madenlere kaymıştır. Bir ülkenin zenginliğini sahip olduğu değerli maden miktarıyla ölçen bu iktisadi anlayışa ne ad verilir?",
+    "choices": [
+      "Derebeylik",
+      "Merkantilizm",
+      "Feodalizm",
+      "Sosyalizm"
+    ],
+    "correct": 1,
+    "explanation": "Yeni Çağ Avrupa'sında değerli madenlerin biriktirilmesini ve dış ticareti ön plana çıkaran ekonomik model merkantilizm olarak bilinir.",
+    "hint": "İpucu: Coğrafi Keşifler sonrası Avrupa'da kıymetli maden biriktirmeye dayalı iktisadi anlayışı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T16-S07",
+    "prompt": "Osmanlı Lonca Teşkilatında üretilen malların kalitesini denetleyen, fiyat belirlenmesinde (narh) yönetime yardımcı olan ve alanında uzman esnaf temsilcisine ne ad verilirdi?",
+    "choices": [
+      "Ehl-i hibre",
+      "Lala",
+      "Levent",
+      "Subaşı"
+    ],
+    "correct": 0,
+    "explanation": "Ehl-i hibre, esnaf teşkilatında ürünlerin kalitesini kontrol eden ve fiyat biçmede uzmanlığına başvurulan meslek bilirkişisidir.",
+    "hint": "İpucu: Esnaf arasında uzmanlığıyla mal kalitesi denetimi yapan bilirkişiyi hatırınızda canlandırınız."
+  },
+  {
+    "id": "TARIH4-T16-S08",
+    "prompt": "Mimar Sinan, mimarlık kariyerindeki gelişimini üç önemli eserle tanımlamıştır. Bu doğrultuda Mimar Sinan’ın “kalfalık eserim” olarak nitelendirdiği İstanbul’daki görkemli yapı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şehzade Camisi",
+      "Süleymaniye Camisi",
+      "Selimiye Camisi",
+      "Sultanahmet Camisi"
+    ],
+    "correct": 1,
+    "explanation": "Mimar Sinan; Şehzade Camisi'ni çıraklık, Süleymaniye Camisi'ni kalfalık, Edirne'deki Selimiye Camisi'ni ise ustalık eseri olarak adlandırmıştır.",
+    "hint": "İpucu: Mimar Sinan'ın Kanuni Sultan Süleyman adına İstanbul'da inşa ettiği kalfalık yapısını hatırınızda canlandırınız."
+  },
+  {
+    "id": "TARIH4-T16-S09",
+    "prompt": "Osmanlı Devleti’nde Topkapı Sarayı’nın bölümlerinden biri olan, devlet adamı ve bürokrat yetiştirmek amacıyla devşirme kökenli öğrencilerin üst düzey eğitim aldığı saray okulu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Birun",
+      "Enderun",
+      "Darüşşafaka",
+      "Sahn-ı Seman"
+    ],
+    "correct": 1,
+    "explanation": "Enderun, Topkapı Sarayı'nın iç bölümünde yer alan ve devlet kademelerine nitelikli idareciler yetiştiren saray mektebidir.",
+    "hint": "İpucu: Sarayın iç kısmında yer alan ve yetenekli gençlerin eğitildiği kurumu düşününüz."
+  },
+  {
+    "id": "TARIH4-T16-S10",
+    "prompt": "1514 yılında Osmanlı Padişahı Yavuz Sultan Selim ile Safevi Hükümdarı Şah İsmail arasında yapılan ve Doğu Anadolu’daki Safevi tehdidini büyük ölçüde etkisiz hâle getiren savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çaldıran Savaşı",
+      "Mohaç Savaşı",
+      "Ridâniye Savaşı",
+      "Otlukbeli Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1514 yılında gerçekleşen Çaldıran Savaşı ile Osmanlı Devleti Safevileri mağlup etmiş ve Doğu Anadolu sınır güvenliğini teminat altına almıştır.",
+    "hint": "İpucu: 1514 yılında Safeviler üzerine düzenlenen ve doğu sınırındaki tehdidi kıran savaşı hatırınızda canlandırınız."
+  },
+  {
+    "id": "TARIH4-T17-S01",
+    "prompt": "Osmanlı Devleti, Balkanlar’da fethettiği topraklara Anadolu’dan getirdiği konar-göçer Türkmenleri yerleştirmiş; bu sayede hem fethedilen bölgelerin Türkleşmesini ve İslamlaşmasını sağlamış hem de göçebelerin yerleşik halka zarar vermesini engellemiştir.\n\nBuna göre, Osmanlı Devleti’nin uyguladığı bu iskân politikası ile aşağıdakilerden hangisi amaçlanmış olamaz?",
+    "choices": [
+      "Fethedilen bölgelerde kalıcı hâkimiyet kurmak",
+      "Tarımsal üretimin sürekliliğini sağlamak",
+      "Göçebe nüfusu denetim altına almak",
+      "Avrupalı devletlerle askerî ittifaklar kurmak"
+    ],
+    "correct": 3,
+    "explanation": "İskân politikası; fethedilen yerlerin güvenliğini sağlama, bölgeyi Türkleştirme, tarımsal üretimi kesintisiz sürdürme ve göçebe unsurları yerleşik düzene geçirme amaçları taşır. Avrupalı devletlerle askerî ittifak kurma gibi bir amacı yoktur.",
+    "hint": "İpucu: İskân politikası iç düzen, nüfus dengesi ve fethedilen toprakların elde tutulması ile ilgili bir uygulamadır."
+  },
+  {
+    "id": "TARIH4-T17-S02",
+    "prompt": "Osmanlı kent yapısında merkezinde cami bulunan; etrafında medrese, darüşşifa, imaret, hamam ve kütüphane gibi sosyal, askerî veya dinî ihtiyaçları karşılayan yapılardan oluşan topluluğa ne ad verilir?",
+    "choices": [
+      "Külliye",
+      "Bedesten",
+      "Ribat",
+      "Lonca"
+    ],
+    "correct": 0,
+    "explanation": "Cami merkezli olarak inşa edilen ve içinde medrese, imaret, darüşşifa gibi çeşitli sosyal ve dinî yapıları barındıran mimari topluluklara külliye adı verilmektedir.",
+    "hint": "İpucu: Birden fazla hayır kurumunun bir merkez etrafında toplandığı mimari yapı grubunu düşününüz."
+  },
+  {
+    "id": "TARIH4-T17-S03",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde 1475 yılında Gedik Ahmet Paşa komutasındaki Osmanlı donanmasının düzenlediği sefer sonucunda Kırım Hanlığı Osmanlı egemenliğine alınmıştır.\n\nBu gelişmenin Osmanlı Devleti’ne sağladığı en önemli kazanç aşağıdakilerden hangisidir?",
+    "choices": [
+      "İpek Yolu'nun güney güzergâhını denetim altına almak",
+      "Karadeniz’i bir Türk gölü hâline getirmek",
+      "Akdeniz’deki Haçlı donanmasını tamamen yok etmek",
+      "Avusturya ile doğrudan kara sınırı komşusu olmak"
+    ],
+    "correct": 1,
+    "explanation": "Kırım Hanlığı'nın Osmanlı egemenliğine girmesiyle Karadeniz ticaret yolları kontrol altına alınmış ve Karadeniz bir Türk gölü haline gelmiştir.",
+    "hint": "İpucu: Kırım'ın coğrafi konumu Karadeniz ticaret ve güvenlik hattının kilit noktasıdır."
+  },
+  {
+    "id": "TARIH4-T17-S04",
+    "prompt": "Osmanlı Devleti, fethettiği yerlerdeki halkın dinî inançlarına, örf ve adetlerine müdahale etmemiş, onlara adil ve hoşgörülü davranarak Osmanlı idaresine ısınmalarını sağlamıştır.\n\nOsmanlı Devleti’nin izlediği bu fetih ve yönetim politikasına verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "İltizam",
+      "İskân",
+      "İstimalet",
+      "Müsadere"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nin gayrimüslim halka uyguladığı adaletli, hoşgörülü ve onları yönetime kazandırmayı hedefleyen fetih politikasına istimalet denir.",
+    "hint": "İpucu: Halkı yönetime ısındırma ve hoşgörü politikasını ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T17-S05",
+    "prompt": "1538 yılında Osmanlı Kaptan-ı Deryası Barbaros Hayreddin Paşa ile Haçlı donanması komutanı Andrea Doria arasında gerçekleşen ve Akdeniz’deki Osmanlı üstünlüğünü kesinleştiren deniz savaşı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnebahtı Deniz Savaşı",
+      "Preveze Deniz Savaşı",
+      "Cerbe Deniz Savaşı",
+      "Çeşme Baskını"
+    ],
+    "correct": 1,
+    "explanation": "1538 Preveze Deniz Savaşı zaferiyle Haçlı donanması mağlup edilmiş ve Akdeniz'deki üstünlük tamamen Osmanlı Devleti'ne geçmiştir.",
+    "hint": "İpucu: Kanuni Sultan Süleyman Dönemi'nde gerçekleşen ünlü deniz zaferini düşününüz."
+  },
+  {
+    "id": "TARIH4-T17-S06",
+    "prompt": "Osmanlı Devleti’nde şehzadeler, devlet yönetimi konusunda pratik tecrübe kazanmaları için sancaklara gönderilirdi. Bu süreçte şehzadelere idari ve askerî konularda rehberlik eden tecrübeli devlet adamlarına verilen unvan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Subaşı",
+      "Lala",
+      "Mültezim"
+    ],
+    "correct": 2,
+    "explanation": "Sancaklarda şehzadelere devlet yönetimi ve askerlik konularında eğitmenlik ve danışmanlık yapan tecrübeli yöneticilere lala denirdi.",
+    "hint": "İpucu: Selçuklulardaki atabeylik kurumunun Osmanlı Devleti'ndeki karşılığını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T17-S07",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun üyesi olup adalet ve eğitim işlerinden sorumlu olan, kadıların ve müderrislerin atama ile tayin işlerini yürüten yetkili aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Kazasker",
+      "Defterdar",
+      "Reisülküttab"
+    ],
+    "correct": 1,
+    "explanation": "Dîvân-ı Hümâyunda büyük davalara bakan, adalet işlerini düzenleyen, kadı ve müderrislerin atamalarından sorumlu üye kazaskerdir.",
+    "hint": "İpucu: Kadı ve müderrislerin bağlı olduğu üst düzey yargı ve eğitim yetkilisini arıyoruz."
+  },
+  {
+    "id": "TARIH4-T17-S08",
+    "prompt": "XV. yüzyılın sonlarından itibaren Avrupalı devletlerin yeni kıtaları keşfetmesiyle birlikte bu bölgelerin doğal kaynaklarını ele geçirme, yerli halkları çalıştırma ve kendi pazarlarına aktarma sürecine verilen genel ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Feodalizm",
+      "Merkantilizm",
+      "Sömürgecilik",
+      "Skolastik düşünce"
+    ],
+    "correct": 2,
+    "explanation": "Coğrafi Keşifler sonrasında Batılı devletlerin keşfedilen bölgelerdeki zenginlik kaynaklarını ele geçirip kendi ülkelerine taşıması ve yerel halkı istismar etmesi sömürgecilik faaliyetidir.",
+    "hint": "İpucu: Güçlü devletlerin zayıf bölgelerin kaynaklarını kendi menfaatine kullanma sistemini düşününüz."
+  },
+  {
+    "id": "TARIH4-T17-S09",
+    "prompt": "XVII. yüzyılda Osmanlı Devleti’nde tımarlı sipahilerin bozulması, vergilerin ağırlığı ve yerel yöneticilerin haksız uygulamaları sonucunda Anadolu’da çıkan, merkezî otoritenin sarsılmasına ve köylünün toprağını terk etmesine yol açan isyanlara ne ad verilir?",
+    "choices": [
+      "Eyalet İsyanları",
+      "Kapıkulu İsyanları",
+      "Celâli İsyanları",
+      "Azınlık İsyanları"
+    ],
+    "correct": 2,
+    "explanation": "XVII. yüzyılda Anadolu'da iktisadi bozulmalar, ağır vergiler ve idari düzensizlikler nedeniyle çıkan taşra isyanlarına Celâli İsyanları denir.",
+    "hint": "İpucu: Yavuz Sultan Selim döneminde Bozoklu Celâl ile başlayan ve sonraki benzer taşra isyanlarına adını veren kavramı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T17-S10",
+    "prompt": "Osmanlı Devleti’nde mülkiyeti devlete ait olan mîrî topraklar gelirlerine göre bölümlere ayrılmıştır. Yıllık geliri 20.000 akçeye kadar olan ve genellikle savaşlarda yararlılık gösteren askerlere verilen dirlik toprağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Has",
+      "Zeamet",
+      "Tımar",
+      "Mülk"
+    ],
+    "correct": 2,
+    "explanation": "Dirlik toprakları geliri bakımından Has (100 binden fazla), Zeamet (20 bin-100 bin arası) ve Tımar (20 bin akçeye kadar) olarak üçe ayrılır.",
+    "hint": "İpucu: Tımarlı sipahilerin yetiştirilmesini sağlayan en alt düzeydeki dirlik türüdür."
+  },
+  {
+    "id": "TARIH4-T18-S01",
+    "prompt": "Osmanlı Devleti, Rumeli ve Balkanlar’da gerçekleştirdiği fetihlerin ardından bölge halkının dinî inançlarına, örf ve âdetlerine dokunmamış; kilise ve manastırların varlığını korumasına izin vererek adil bir yönetim anlayışı sergilemiştir.\nOsmanlı Devleti’nin izlediği bu uzlaştırıcı ve hoşgörülü fetih siyasetine ne ad verilir?",
+    "choices": [
+      "İskân politikası",
+      "İstimalet politikası",
+      "Müsadere usulü",
+      "Devşirme sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethedilen bölgelerdeki halkı yönetime bağlamak ve fetihleri kalıcı kılmak amacıyla uyguladığı hoşgörü ve uzlaşma siyasetine istimalet politikası denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin halkın gönlünü kazanmaya ve onları yönetime ısındırmaya yönelik uyguladığı meylettirme ve adalet siyasetini hatırla."
+  },
+  {
+    "id": "TARIH4-T18-S02",
+    "prompt": "Yavuz Sultan Selim Dönemi’nde gerçekleştirilen Mısır Seferi sonucunda Memlûk Devleti yıkılmış, Kutsal Emanetler İstanbul’a getirilmiş ve halifelik Osmanlı hanedanına geçmiştir.\nBuna göre Mısır Seferi’nin sonuçlarıyla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Osmanlı Devleti'nin İslam dünyasındaki liderliği pekişmiştir.",
+      "Balkanlar'daki mezhep çatışmaları tamamen sona ermiştir.",
+      "Avrupa'daki Feodalite rejimi kesin olarak yıkılmıştır.",
+      "İpek Yolu'nun denetimi tamamen Avrupalı devletlere geçmiştir."
+    ],
+    "correct": 0,
+    "explanation": "Halifeliğin Osmanlı Devleti'ne geçmesi ve kutsal emanetlerin İstanbul'a getirilmesi, Osmanlı Devleti'nin İslam dünyasındaki dinî ve siyasi liderliğini güçlendirmiştir.",
+    "hint": "İpucu: Halifelik makamının Osmanlı padişahlarına geçmesinin dinî ve siyasi sonuçlarını değerlendirmelisin."
+  },
+  {
+    "id": "TARIH4-T18-S03",
+    "prompt": "Dîvân-ı Hümâyun’da adalet ve eğitim işlerinden sorumlu olan bu görevli, büyük davalara bakar; kadıların ve müderrislerin atama ile azil işlerini yürütürdü.\nHakkında bilgi verilen bu Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Defterdar",
+      "Kazasker",
+      "Kaptanıderya"
+    ],
+    "correct": 2,
+    "explanation": "Dîvân-ı Hümâyun'da adalet ve eğitim teşkilatının başında bulunan, kadı ve müderrislerin atamalarından sorumlu üye kazaskerdir (kadıasker).",
+    "hint": "İpucu: Osmanlı Devleti'nde kadı (yargıç) ve müderrislerin (öğretmen) bağlı olduğu adalet ve eğitim sorumlusunu düşünmelisin."
+  },
+  {
+    "id": "TARIH4-T18-S04",
+    "prompt": "Kutsal Roma-Germen İmparatorluğu ile Protestan prensler arasında yapılan uzun süreli mücadelelerin ardından 1555 yılında imzalanan Augsburg Antlaşması ile Protestanlık mezhebi Almanya’da resmen tanınmıştır.\nBu durum Yeni Çağ Avrupası ile ilgili aşağıdakilerden hangisini kanıtlar?",
+    "choices": [
+      "Katolik Kilisesinin Avrupa genelinde tek mezhep olarak kaldığını",
+      "Hristiyanlıkta dinî ve mezhepsel birliğin parçalandığını",
+      "Avrupa'da feodal beyliklerin güçlenerek imparatorluğu yıktığını",
+      "Sömürgecilik faaliyetlerinin tamamen sona erdiğini"
+    ],
+    "correct": 1,
+    "explanation": "Augsburg Antlaşması ile Protestanlığın resmen tanınması, Katolik Kilisesinin tekelini kırmış ve Avrupa'da Hristiyanlık dünyasındaki mezhep birliğinin parçalandığını göstermiştir.",
+    "hint": "İpucu: Katolik mezhebi dışında yeni bir mezhebin hukuken kabul edilmesinin dinî birlik üzerindeki etkisine odaklanmalısın."
+  },
+  {
+    "id": "TARIH4-T18-S05",
+    "prompt": "Osmanlı Devleti’nde mülkiyeti devlete ait olan mîrî araziler; gelirlerine ve hizmet karşılıklarına göre bölümlere ayrılarak komutan ve devlet adamlarına verilmiştir.\nMülkiyeti devlete ait olan bu arazilerin askerî ve sivil görevlilere hizmet karşılığı tahsis edilen genel adı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vakıf",
+      "Dirlik",
+      "Mülk",
+      "Mukataa"
+    ],
+    "correct": 1,
+    "explanation": "Mülkiyeti devlete ait olup geliri devlet görevlilerine maaş veya hizmet karşılığı verilen topraklara dirlik (has, zeamet, tımar) denir.",
+    "hint": "İpucu: Geliri devlet görevlilerinin hizmetlerine ve maaşlarına ayrılan mîrî toprak türünü hatırlamalısın."
+  },
+  {
+    "id": "TARIH4-T18-S06",
+    "prompt": "III. Murat Dönemi’nde padişahın izniyle 1577 yılında Tophane sırtlarında bir rasathane kurarak astronomi alanında gözlemler yapan ve Osmanlı Devleti’nde ilk rasathaneyi kuran ünlü bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sabuncuoğlu Şerefeddin",
+      "Takıyyüddin er-Râsıd",
+      "Matrakçı Nasuh",
+      "Ali Kuşçu"
+    ],
+    "correct": 1,
+    "explanation": "1577 yılında İstanbul Tophane sırtlarında ilk Osmanlı rasathanesini kuran ve astronomi çalışmaları yapan bilim insanı Takıyyüddin er-Râsıd'dır.",
+    "hint": "İpucu: XVI. yüzyılda rasathane kurarak astronomik gözlemlerde bulunan ünlü bilgini anımsa."
+  },
+  {
+    "id": "TARIH4-T18-S07",
+    "prompt": "1533 yılında Osmanlı Devleti ile Avusturya arasında imzalanan İstanbul Antlaşması’na göre Avusturya kralı, protokol bakımından Osmanlı sadrazamına denk sayılacaktır.\nBu maddeye dayanarak Osmanlı Devleti ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Avusturya karşısında diplomatik ve siyasi üstünlük kurduğuna",
+      "Avrupa'da Protestanlık mezhebini resmen kabul ettirdiğine",
+      "Akdeniz'deki donanma üstünlüğünü kaybettiğine",
+      "Taht kavgalarını önlemek için veraset sistemini değiştirdiğine"
+    ],
+    "correct": 0,
+    "explanation": "Avusturya kralının Osmanlı sadrazamına eşit sayılması, Osmanlı padişahının makam olarak Avusturya kralından üstün tutulduğunu ve siyasi üstünlük sağlandığını gösterir.",
+    "hint": "İpucu: Bir devlet başkanının diğer devletin ikinci adamı (sadrazam) seviyesinde sayılmasının siyasi anlamına odaklanmalısın."
+  },
+  {
+    "id": "TARIH4-T18-S08",
+    "prompt": "XVII. yüzyılda Osmanlı Devleti’nde merkezi otoritelerin zayıflamasıyla birlikte Kapıkulu askerleri İstanbul’da sık sık ayaklanmışlardır.\nBu ayaklanmaların temelinde yatan maddi gerekçe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sancağa çıkma usulünün kaldırılması",
+      "Ulufe ve cülus bahşişlerinin ödenmesinde yaşanan sıkıntılar",
+      "Batı tarzında yeni askerî okulların açılması",
+      "Tımar sisteminin yerine iltizamın getirilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Kapıkulu ocakları maaşlı askerler olduğu için maaşların (ulufe) düşük ayarlı akçeyle verilmesi veya bahşişlerin aksatılması isyanların başlıca iktisadi nedenidir.",
+    "hint": "İpucu: Askerlerin maaş ve taht değişikliklerinde aldıkları bahşiş ödemelerindeki aksaklıkları düşünmelisin."
+  },
+  {
+    "id": "TARIH4-T18-S09",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde Karadeniz’i bir \"Türk gölü\" hâline getirmek ve İpek Yolu’nun kuzey kanadını kontrol altına almak amacıyla 1475 yılında fethedilen stratejik bölge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mora",
+      "Kırım",
+      "Belgrad",
+      "Rodos"
+    ],
+    "correct": 1,
+    "explanation": "1475 yılında Gedik Ahmet Paşa komutasındaki Osmanlı donanması tarafından alınan Kırım, Karadeniz hâkimiyetini pekiştirmiştir.",
+    "hint": "İpucu: Karadeniz'in kuzeyinde yer alan ve Karadeniz hâkimiyetini kesinleştiren yarımadayı hatırla."
+  },
+  {
+    "id": "TARIH4-T18-S10",
+    "prompt": "Osmanlı Devleti’nde merkezinde cami bulunan; çevresinde medrese, imaret, darüşşifa, kütüphane ve dükkân gibi sosyal, dinî ve ticari yapıların topluca yer aldığı mimari yapılara ne ad verilir?",
+    "choices": [
+      "Bedesten",
+      "Külliye",
+      "Kervansaray",
+      "Mektep"
+    ],
+    "correct": 1,
+    "explanation": "Bir caminin etrafında inşa edilen ve toplumsal, dinî, eğitim ile sağlık hizmetlerini bir arada sunan yapı topluluğuna külliye denir.",
+    "hint": "İpucu: İçinde cami, medrese, hastane, aşevi gibi pek çok kurumu bir arada barındıran mimari kompleksi hatırla."
+  },
+  {
+    "id": "TARIH4-T19-S01",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde 1473 yılında gerçekleşen bu muharebe ile Akkoyunlu Devleti ağır bir yenilgiye uğratılmış ve Osmanlı Devleti’nin Doğu Anadolu üzerindeki hâkimiyeti pekişmiştir. Bu bilgide bahsedilen savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Otlukbeli Muharebesi",
+      "Turnadağ Savaşı",
+      "Çaldıran Savaşı",
+      "Mohaç Muharebesi"
+    ],
+    "correct": 0,
+    "explanation": "1473 yılında gerçekleşen Otlukbeli Muharebesi ile Fatih Sultan Mehmed, Akkoyunlu Hükümdarı Uzun Hasan'ı mağlup ederek Doğu Anadolu'daki hâkimiyetini pekiştirmiştir.",
+    "hint": "İpucu: Fatih Sultan Mehmed Dönemi'nde Akkoyunlu Devleti ile yapılan ve Doğu Anadolu güvenliğini sağlayan savaşı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T19-S02",
+    "prompt": "Kanuni Sultan Süleyman Dönemi’nde Fransa’ya verilen kapitülasyonlarla Fransız tüccarlara Osmanlı limanlarında düşük gümrük vergisiyle ticaret yapma hakkı tanınmıştır. Osmanlı Devleti’nin bu uygula-mayla ulaşmak istediği temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Akdeniz ticaretini yeniden canlı hâle getirmek",
+      "Hint deniz seferlerini tamamen sonlandırmak",
+      "Avrupalı devletlerle olan askerî bağları koparmak",
+      "Karadeniz’i yabancı tüccarların ticaretine kapatmak"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti Coğrafi Keşifler ile önemi azalan Akdeniz ticaretini canlandırmak ve Avrupa'da Hristiyan birliğini parçalamak amacıyla Fransa'ya kapitülasyonlar vermiştir.",
+    "hint": "İpucu: Coğrafi Keşifler sonrası ticari yolların yön değiştirmesini göz önüne alarak Osmanlı'nın Akdeniz limanlarını hareketlendirme düşüncesini değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T19-S03",
+    "prompt": "Dîvân-ı Hümâyunda devletin her türlü mali işlerinden sorumlu olan, gelir ve gider hesaplarını tutarak yıllık bütçeyi hazırlayan üst düzey görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Defterdar",
+      "Nişancı",
+      "Kazasker",
+      "Sadrazam"
+    ],
+    "correct": 0,
+    "explanation": "Dîvân-ı Hümâyun'un asli üyelerinden olan defterdar, Osmanlı Devleti'nde mali işlerden, gelir-gider dengesinden ve bütçeden sorumludur.",
+    "hint": "İpucu: Osmanlı Devleti'nde hazine ve ekonomi işlerini idare eden divan üyesini düşününüz."
+  },
+  {
+    "id": "TARIH4-T19-S04",
+    "prompt": "Coğrafi Keşifler sonucunda Avrupalı gemicilerin yeni ticaret yolları bulmasıyla Akdeniz limanları ve İpek-Baharat yolları eski önemini kaybetmiştir. Bu durum Osmanlı Devleti’nde aşağıdakilerden hangisine doğrudan yol açmıştır?",
+    "choices": [
+      "Gümrük gelirlerinin önemli ölçüde azalmasına",
+      "Devşirme sisteminin tamamen kaldırılmasına",
+      "Sancağa çıkma usulünün uygulamaya konmasına",
+      "Veraset sisteminde kural değişikliği yapılmasına"
+    ],
+    "correct": 0,
+    "explanation": "Ticaret yollarının Atlas Okyanusu'na kayması Akdeniz limanlarının işlekliğini azaltmış ve Osmanlı Devleti'nin gümrük gelirlerinin düşmesine sebep olmuştur.",
+    "hint": "İpucu: Ticaret yollarının değişmesinin Osmanlı ekonomisine ve gümrük vergilerine etkisini dikkate alınız."
+  },
+  {
+    "id": "TARIH4-T19-S05",
+    "prompt": "Osmanlı Devleti’nde haksız kazanç sağlayan veya görevdeyken vefat eden devlet adamlarının mallarına devlet tarafından el konulması uygulamasına ne ad verilir?",
+    "choices": [
+      "Müsadere",
+      "İltizam",
+      "Malikâne",
+      "İstimalet"
+    ],
+    "correct": 0,
+    "explanation": "Müsadere sistemi, haksız kazancı önlemek ve özel mülkiyet yoluyla merkezi otoriteye rakip sermaye birikimini engellemek için devletin kişilerin mallarına el koyması usulüdür.",
+    "hint": "İpucu: Osmanlı'da devlet adamlarının servetlerine devletçe el konulması usulünün adını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T19-S06",
+    "prompt": "Osmanlı Lonca Teşkilatında üretilen malların kalitesini denetleyen, hileli üretimi engelleyen ve mesleki uzmanlığıyla fiyat belirleme (narh) süreçlerine katkı sağlayan görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ehl-i hibre",
+      "Müderris",
+      "Kazasker",
+      "Sancak beyi"
+    ],
+    "correct": 0,
+    "explanation": "Ehl-i hibre, loncalarda malın kalitesini kontrol eden, standartlara uygunluğunu denetleyen meslek uzmanıdır.",
+    "hint": "İpucu: Lonca yapısında üretim kalitesini ve standartları inceleyen bilirkişiyi düşününüz."
+  },
+  {
+    "id": "TARIH4-T19-S07",
+    "prompt": "XVII. yüzyılda I. Ahmet Dönemi’nde veraset sisteminde yapılan düzenlemeyle hanedanın en yaşlı ve en akıllı üyesinin tahta geçmesini öngören 'ekber ve erşed' usulüne geçilmiştir. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Taht kavgalarını önleyip tahta geçişi kurala bağlamak",
+      "Sancak sistemini güçlendirerek eyalet yönetimini artırmak",
+      "Yeniçeri ocağının siyasi gücünü tamamen ortadan kaldırmak",
+      "Divan-ı Hümayun toplantılarını padişahsız gerçekleştirmek"
+    ],
+    "correct": 0,
+    "explanation": "Ekber ve erşed sistemi ile kimsede belirsizlik kalmayacak şekilde tahta kimin geçeceği kurala bağlanmış ve taht kavgaları önlenmek istenmiştir.",
+    "hint": "İpucu: Veraset sisteminde belirsizliği ortadan kaldırarak taht kavgalarının önüne geçme amacını değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T19-S08",
+    "prompt": "Mimar Sinan, Osmanlı mimarisinin zirve noktası kabul edilen eserler vermiştir. İstanbul’daki Şehzade Camisi’ni 'çıraklık', Süleymaniye Camisi’ni 'kalfalık' eseri olarak tanımlamıştır. Buna göre Mimar Sinan’ın Edirne’de inşa ettiği ve 'ustalık eserim' olarak nitelendirdiği yapı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Selimiye Camisi",
+      "Sultanahmet Camisi",
+      "Bayezid Camisi",
+      "Nuruosmaniye Camisi"
+    ],
+    "correct": 0,
+    "explanation": "Mimar Sinan Edirne'deki Selimiye Camisi'ni ustalık eseri olarak adlandırmıştır.",
+    "hint": "İpucu: Mimar Sinan'ın Edirne kentinde inşa ettiği ve Türk-İslam mimarisinin başyapıtı kabul edilen eseri hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T19-S09",
+    "prompt": "Osmanlı Devleti’nde devşirme kökenli yetenekli çocukların saray içinde eğitilerek üst düzey devlet memuru, komutan ve yönetici olarak yetiştirildiği saray bölümü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Enderun",
+      "Birun",
+      "Harem",
+      "Kubbealtı"
+    ],
+    "correct": 0,
+    "explanation": "Enderun, Topkapı Sarayı'nda iç saray bölümünde yer alan ve devlet memuru ile idareci yetiştiren saray mektebidir.",
+    "hint": "İpucu: Topkapı Sarayı'nda devlet adamı yetiştirmek üzere kurulmuş saray mektebini düşününüz."
+  },
+  {
+    "id": "TARIH4-T19-S10",
+    "prompt": "1533 yılında Osmanlı Devleti ile Avusturya arasında imzalanan İstanbul Antlaşması’nda Avusturya kralının protokol bakımından Osmanlı sadrazamına denk sayılması kararlaştırılmıştır. Bu antlaşma maddesi aşağıdakilerden hangisini göstermektedir?",
+    "choices": [
+      "Osmanlı Devleti’nin Avusturya’ya karşı siyasi üstünlük sağladığını",
+      "Avusturya’nın Osmanlı iç işlerine müdahale hakkı kazandığını",
+      "Akdeniz’deki deniz ticaretinin tamamen sona erdiğini",
+      "İki devlet arasındaki mezhep savaşlarının başladığını"
+    ],
+    "correct": 0,
+    "explanation": "Avusturya kralının Osmanlı padişahı yerine sadrazama denk kabul edilmesi, Osmanlı Devleti'nin Avusturya karşısında belirgin bir siyasi ve protokol üstünlüğü elde ettiğini kanıtlar.",
+    "hint": "İpucu: Osmanlı sadrazamının yabancı bir krala eşit sayılmasının diplomasi ve siyasi güç bakımından ne anlama geldiğini düşününüz."
+  },
+  {
+    "id": "TARIH4-T20-S01",
+    "prompt": "Osmanlı Devleti’nin fethettiği Balkan topraklarında yerli halkın dinî inançlarına, geleneklerine ve yaşam tarzına müdahale etmeyerek onları koruma altına alma politikasına ne ad verilir?",
+    "choices": [
+      "İskân politikası",
+      "İstimalet politikası",
+      "Devşirme sistemi",
+      "Müsadere usulü"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethedilen bölge halkına hoşgörülü ve adaletli davranma, gönüllerini kazanma anlayışına 'istimalet politikası' denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin fethedilen yerlerde uyguladığı hoşgörü ve adalet merkezli halkı kazanma siyasetini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T20-S02",
+    "prompt": "Osmanlı Devleti’nde merkezinde bir cami yer alan; etrafında medrese, kütüphane, darüşşifa, hamam ve imaret gibi sosyal kurumları barındıran mimari yapı topluluğuna ne ad verilir?",
+    "choices": [
+      "Bedesten",
+      "Külliye",
+      "Kapan",
+      "Kervansaray"
+    ],
+    "correct": 1,
+    "explanation": "Bir caminin etrafında kümelenmiş dinî, eğitimsel, ticari ve sosyal binalar topluluğuna külliye adı verilir.",
+    "hint": "İpucu: Birden fazla toplumsal işlevi bulunan mimari yapı kompleksini düşününüz."
+  },
+  {
+    "id": "TARIH4-T20-S03",
+    "prompt": "Yavuz Sultan Selim Dönemi’nde 1516 Mercidabık ve 1517 Ridaniye Savaşları sonucunda Osmanlı Devleti’nin egemenliğine giren ve halifelik makamının Osmanlıya geçmesini sağlayan coğrafya aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kırım",
+      "Mısır",
+      "Mora",
+      "Belgrad"
+    ],
+    "correct": 1,
+    "explanation": "Yavuz Sultan Selim'in Mısır Seferi sonucunda Memlûk Devleti yıkılmış, Mısır Osmanlı yönetimine girmiş ve Halifelik Osmanlıya geçmiştir.",
+    "hint": "İpucu: Baharat Yolu'nun denetimini sağlayan ve Memlûk Devleti'nin merkezinin yer aldığı bölgeyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T20-S04",
+    "prompt": "Avrupalı devletlerin XV. ve XVI. yüzyıllarda yeni ticaret yolları keşfetmesi (Coğrafi Keşifler) Osmanlı Devleti’nde aşağıdaki gelişmelerden hangisine doğrudan yol açmıştır?",
+    "choices": [
+      "Akdeniz limanlarının ticari önemini yitirmesine",
+      "Yeniçeri Ocağı'nın kaldırılmasına",
+      "Tımar sisteminin daha verimli çalışmasına",
+      "Celâli İsyanları'nın tamamen sona ermesine"
+    ],
+    "correct": 0,
+    "explanation": "Coğrafi Keşifler ile ticaret yolları Okyanuslara kaymış, Akdeniz limanları ve İpek-Baharat yolları önemini kaybetmiştir.",
+    "hint": "İpucu: Dünya ticaret yollarının Atlas Okyanusu'na kaymasının Akdeniz havzasına etkisini değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T20-S05",
+    "prompt": "Osmanlı Lonca Teşkilatında esnaf ile devlet arasındaki ilişkileri yürüten ve loncanın resmî temsilcisi olan görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kethüda",
+      "Müderris",
+      "Kazasker",
+      "Subaşı"
+    ],
+    "correct": 0,
+    "explanation": "Lonca teşkilatında Kethüda, esnaf ile hükûmet arasındaki iletişimi sağlayan resmî temsilcidir.",
+    "hint": "İpucu: Esnaf birliğinin idari ve resmî ilişkilerinden sorumlu lonca yetkilisini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T20-S06",
+    "prompt": "XVII. yüzyılda Anadolu’da yaşanan Celâli İsyanları’nın ortaya çıkış nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+    "choices": [
+      "Uzun süren savaşların ekonomiyi olumsuz etkilemesi",
+      "Yerel yöneticilerin halktan ağır vergiler toplaması",
+      "Tımar sisteminin bozulması ve tarımsal üretimin düşmesi",
+      "Batı tarzında yeniliklerin halk tarafından tepkiyle karşılanması"
+    ],
+    "correct": 3,
+    "explanation": "XVII. yüzyıldaki Celâli İsyanları döneminde henüz Batı tarzı yenilikler yapılmamıştır; isyanlar askeri, ekonomik ve idari sebeplerle çıkmıştır.",
+    "hint": "İpucu: Osmanlı Devleti'nde Batı tarzı yeniliklerin yapılmaya başlandığı dönemi ve Celali İsyanları'nın zamanını kıyaslayınız."
+  },
+  {
+    "id": "TARIH4-T20-S07",
+    "prompt": "Avrupa’da 1618-1648 yılları arasında yaşanan Otuz Yıl Savaşları’nı sonlandıran ve günümüz modern devletler hukukunun temeli sayılan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Augsburg Antlaşması",
+      "Westphalia Antlaşması",
+      "Hotin Antlaşması",
+      "Pasarofça Antlaşması"
+    ],
+    "correct": 1,
+    "explanation": "1648 Westphalia Antlaşması ile Otuz Yıl Savaşları sona ermiş, uluslararası alanda seküler ve egemen devletler anlayışı doğmuştur.",
+    "hint": "İpucu: 1648 tarihinde imzalanan ve mezhep savaşlarına son vererek modern diplomasi esaslarını belirleyen antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T20-S08",
+    "prompt": "Fatih Sultan Mehmet Dönemi’nde Cenevizlilerden Amasra’nın alınması ve Trabzon Rum İmparatorluğu’na son verilmesi aşağıdaki amaçlardan hangisine yöneliktir?",
+    "choices": [
+      "Akdeniz’deki Hristiyan ittifakını parçalamak",
+      "Karadeniz ticaretini ve kıyı güvenlik kontrolünü sağlamak",
+      "İpek Yolu’nun Hint Okyanusu kolunu ele geçirmek",
+      "Balkanlar’da mezhep birliğini tam olarak kurmak"
+    ],
+    "correct": 1,
+    "explanation": "Amasra ve Trabzon'un fethi, Osmanlı Devleti'nin Karadeniz kıyılarındaki hâkimiyetini pekiştirerek Karadeniz ticaretini ve güvenliğini sağlama amacına hizmet etmiştir.",
+    "hint": "İpucu: Söz konusu bölgelerin coğrafi konumunu ve Osmanlı Devleti'nin bu denizdeki hâkimiyet hedeflerini dikkate alınız."
+  },
+  {
+    "id": "TARIH4-T20-S09",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun kararlarının İslam dinine ve şeriata uygunluğunu denetleyen, gerekli durumlarda fetva veren üye aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Şeyhülislam",
+      "Defterdar",
+      "Nişancı"
+    ],
+    "correct": 1,
+    "explanation": "Şeyhülislam, Osmanlı Devleti'nde alınan kararların ve hukuki düzenlemelerin dine uygunluğu konusunda nihai fetvayı veren en yüksek dinî yetkilidir.",
+    "hint": "İpucu: Osmanlı devlet düzeninde en yüksek dinî yetkiye sahip fetva makamını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T20-S10",
+    "prompt": "XVI. yüzyılda Almanya’da Martin Luther’in Katolik Kilisesi’nin uygulamalarına karşı çıkmasıyla başlayan ve Avrupa’da dinî alanda yaşanan yeniden yapılanma sürecine ne ad verilir?",
+    "choices": [
+      "Hümanizm",
+      "Rönesans",
+      "Reform",
+      "Sanayi İhtilali"
+    ],
+    "correct": 2,
+    "explanation": "XVI. yüzyılda Katolik Kilisesi'ndeki bozulmalara karşı başlayan ve Hristiyanlıkta yeni mezheplerin ortaya çıkmasına zemin hazırlayan dinî yenileşme hareketlerine Reform denir.",
+    "hint": "İpucu: Avrupa'da dinî alanda gerçekleşen köklü yenileşme ve değişim hareketini düşününüz."
+  },
+  {
+    "id": "TARIH4-T21-S01",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde 1475 yılında Gedik Ahmet Paşa komutasındaki Osmanlı donanmasının gerçekleştirdiği sefer sonucunda Kırım Osmanlı topraklarına katılmıştır.\n\nBu gelişmenin Osmanlı Devleti açısından en önemli sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Karadeniz'in bir Türk gölü hâline gelmesi",
+      "Akdeniz ticaret yolunun tamamen kontrol altına alınması",
+      "Mısır üzerindeki Memlûk nüfuzunun kırılması",
+      "Hint Deniz Seferleri'nin başlatılması"
+    ],
+    "correct": 0,
+    "explanation": "Kırım'ın fethinin en önemli sonucu, Karadeniz'deki Ceneviz üstünlüğünün sona erdirilmesi ve Karadeniz'in bir Türk gölü hâline getirilmesidir.",
+    "hint": "İpucu: Kırım'ın coğrafi konumu Karadeniz'deki ticaret ve egemenlik alanı ile doğrudan ilişkilidir."
+  },
+  {
+    "id": "TARIH4-T21-S02",
+    "prompt": "Osmanlı Devleti'nde Dîvân-ı Hümâyun'da devletin her türlü mali işlerinden sorumlu olan, bütçeyi hazırlayan, gelir ve gider kayıtlarını tutan divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Reisülküttab"
+    ],
+    "correct": 2,
+    "explanation": "Defterdar, Osmanlı Devleti'nde mali işlerden, bütçenin hazırlanmasından ve hazine kayıtlarının tutulmasından sorumlu divan üyesidir.",
+    "hint": "İpucu: Devletin hazine kayıtları ve bütçe dengesinden sorumlu olan görevliyi düşününüz."
+  },
+  {
+    "id": "TARIH4-T21-S03",
+    "prompt": "Osmanlı Devleti'nde mülkiyeti devlete ait olan dirlik toprakları gelirlerine göre üçe ayrılırdı. Geliri yıllık 100 bin akçeden fazla olan ve padişah, hanedan üyeleri, vezirler ile beylerbeylerine tahsis edilen dirlik toprağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zeamet",
+      "Tımar",
+      "Mukataa",
+      "Has"
+    ],
+    "correct": 3,
+    "explanation": "Geliri 100 bin akçeden fazla olan dirlik topraklarına Has adı verilir ve üst düzey devlet yöneticilerine ayrılırdı.",
+    "hint": "İpucu: En yüksek gelir getiren ve hükümdar ile en üst kademedeki devlet adamlarına ayrılan dirlik türünü hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T21-S04",
+    "prompt": "Osmanlı Devleti'nde ölen ya da haksız kazanç sağladığı tespit edilen devlet adamlarının mallarına devlet tarafından el konulması uygulamasına 'müsadere' denirdi.\n\nOsmanlı Devleti'nin müsadere sistemini uygulamadaki temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zengin bir aristokrat sınıfın oluşmasını önleyerek merkezî otoriteyi korumak",
+      "Lonca teşkilatındaki üreticiler arasındaki rekabeti artırmak",
+      "Eyaletlerdeki tımarlı sipahi sayısını yükseltmek",
+      "Yabancı devletlere verilen ticari imtiyazları sınırlamak"
+    ],
+    "correct": 0,
+    "explanation": "Müsadere sistemi, kişilerin aşırı zenginleşip hanedana rakip bir aristokrat güç oluşturmasını engelleyerek merkezî otoriteyi korumayı amaçlamıştır.",
+    "hint": "İpucu: Devlet içinde padişahın otoritesine rakip olabilecek güçlü ailelerin veya aristokrat bir sınıfın doğmasını engelleme düşüncesini değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T21-S05",
+    "prompt": "1538 yılında Osmanlı donanması ile Haçlı donanması arasında gerçekleşen Preveze Deniz Savaşı'nda Osmanlı ordusuna komuta ederek Akdeniz'deki Türk hâkimiyetini pekiştiren ünlü denizci aşağıdakilerden hangisidir?",
+    "choices": [
+      "Barbaros Hayrettin Paşa",
+      "Pîrî Reis",
+      "Turgut Reis",
+      "Seydi Ali Reis"
+    ],
+    "correct": 0,
+    "explanation": "Kaptan-ı Derya Barbaros Hayrettin Paşa, Preveze Deniz Savaşı'nda Haçlı donanmasını bozguna uğratarak Akdeniz'de Türk üstünlüğünü kesinleştirmiştir.",
+    "hint": "İpucu: Kaptan-ı deryalık görevine getirilen ve Preveze zaferini Osmanlı Devleti'ne kazandıran efsanevi denizciyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T21-S06",
+    "prompt": "Osmanlı Devleti'nde sancaklara vali olarak gönderilen şehzadelerin yanında onlara devlet yönetimi, idari ve askerî konularda rehberlik etmek ve eğitimlerini sürdürmekle görevli tecrübeli devlet adamlarına ne ad verilirdi?",
+    "choices": [
+      "Atabey",
+      "Lala",
+      "Nişancı",
+      "Kadı"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde şehzadelerin sancaklardaki eğitimi ve danışmanlığından sorumlu tecrübeli devlet adamlarına 'lala' adı verilirdi.",
+    "hint": "İpucu: Selçuklu Devleti'ndeki 'atabey' kurumunun Osmanlı Devleti'ndeki karşılığı olan unvanı düşününüz."
+  },
+  {
+    "id": "TARIH4-T21-S07",
+    "prompt": "Avrupa'da XV. yüzyılın ortalarında hareketli harflerle çalışan matbaanın icat edilmesi ve kitap basımının kolaylaşması bilim ve kültür hayatında büyük değişimlere yol açmıştır.\n\nAşağıdakilerden hangisi matbaanın yaygınlaşmasının doğrudan bir sonucudur?",
+    "choices": [
+      "Derebeylik sisteminin tamamen sona ermesi",
+      "Bilgiye ulaşımın kolaylaşması ve okuma-yazma oranının artması",
+      "Amerika kıtasındaki yerli halkların köleleştirilmesi",
+      "Coğrafi Keşifler ile yeni kıtaların keşfedilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Matbaayla birlikte kitap basımı ucuzlamış, bilgi geniş halk kitlelerine ulaşmış ve okuma-yazma oranı artmıştır.",
+    "hint": "İpucu: Ucuza ve bol miktarda basılan kitapların toplumdaki okuryazarlık ve bilgi yayılımı üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "TARIH4-T21-S08",
+    "prompt": "XVII. yüzyılda İstanbul'da çıkan Kapıkulu (Yeniçeri) ayaklanmaları doğrudan devlet merkezini ve sarayı hedef almıştır.\n\nAşağıdakilerden hangisi bu ayaklanmaların ortaya çıkardığı sonuçlardan biridir?",
+    "choices": [
+      "Celâli isyanlarının tamamen sona ermesi",
+      "Padişah ve devlet adamlarının sık sık değişmesi",
+      "Eyaletlerdeki tarımsal üretimin rekor düzeyde artması",
+      "Avrupa'da yeni mezheplerin ortaya çıkması"
+    ],
+    "correct": 1,
+    "explanation": "Kapıkulu isyanları sonucunda veziriazamlar ve hatta padişahlar tahttan indirilmiş, siyasi istikrar bozulmuştur.",
+    "hint": "İpucu: Başkentte askerlerin çıkardığı isyanların devletin en üst yönetim kademesine etkisini göz önüne alınız."
+  },
+  {
+    "id": "TARIH4-T21-S09",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde yaşamış, Amasya Darüşşifası'nda uzun yıllar hekimlik yapmış, kaleme aldığı 'Cerrâhiyyetü'l-Hâniyye' adlı eseriyle Osmanlı tıp tarihine ve cerrahi yöntemlerine önemli katkılar sağlamış bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Akşemseddin",
+      "Sabuncuoğlu Şerefeddin",
+      "Ali Kuşçu",
+      "Molla Fenarî"
+    ],
+    "correct": 1,
+    "explanation": "Sabuncuoğlu Şerefeddin, Fatih Dönemi'nin ünlü Türk hekimi olup yazdığı 'Cerrâhiyyetü'l-Hâniyye' adlı eserle tanınır.",
+    "hint": "İpucu: Amasya'da hekimlik yapan ve cerrahi müdahaleleri çizimlerle anlatan tıp bilginini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T21-S10",
+    "prompt": "Osmanlı Devleti'nde vakıf sistemi bünyesinde kurulan; medrese öğrencilerine, yoksullara, kimsesizlere ve yolculara sıcak yemek dağıtmak amacıyla hizmet veren sosyal hayır kurumu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bedesten",
+      "Darüşşifa",
+      "İmaret",
+      "Tabhane"
+    ],
+    "correct": 2,
+    "explanation": "İmaret (imarethane), Osmanlı Devleti'nde yoksullara, talebelere ve yolculara ücretsiz yemek sağlayan vakıf kurumudur.",
+    "hint": "İpucu: Osmanlı külliyeleri içerisinde yer alan ve toplumsal yardımlaşmayı sağlayan yemek dağıtım yerini düşününüz."
+  },
+  {
+    "id": "TARIH4-T22-S01",
+    "prompt": "Osmanlı Devleti, Rumeli’de fethettiği topraklara Anadolu’dan getirdiği göçebe Türkmen aileleri yerleştirmiştir. Bu sayede fethettiği bölgelerde kalıcı egemenlik kurmayı ve nüfus dengesini kendi lehine çevirmeyi amaçlamıştır. Osmanlı Devleti’nin uyguladığı bu sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "İskan politikası",
+      "İltizam sistemi",
+      "Dirlik sistemi",
+      "Devşirme sistemi"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethettiği yerlere Anadolu'dan Türk nüfusu yerleştirerek bölgeyi Türkleştirme ve kalıcı hâkimiyet sağlama uygulamasına iskan politikası denir.",
+    "hint": "İpucu: Fethedilen yeni topraklara nüfus yerleştirerek yurt edinme faaliyetini ifade eder."
+  },
+  {
+    "id": "TARIH4-T22-S02",
+    "prompt": "Fatih Sultan Mehmet Dönemi’nde Cenevizlilerin elinde bulunan Amasra alınmış, ardından İsfendiyaroğulları Beyliği’nden Sinop ve Trabzon Rum İmparatorluğu’ndan Trabzon fethedilmiştir. Bu askerî ve siyasi gelişmelerin temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Akdeniz ticaret yollarını tamamen ele geçirmek",
+      "Karadeniz’i bir Türk gölü hâline getirmek",
+      "İpek Yolu’nun Güneydoğu Asya kolunu denetlemek",
+      "Balkanlar’daki Haçlı ittifakını parçalamak"
+    ],
+    "correct": 1,
+    "explanation": "Amasra, Sinop ve Trabzon'un fethedilmesi Karadeniz kıyısındaki hâkimiyeti güçlendirerek Karadeniz'i bir Türk gölü hâline getirme amacına yöneliktir.",
+    "hint": "İpucu: Kuzey denizimiz üzerindeki hâkimiyet ve güvenlik stratejisini düşününüz."
+  },
+  {
+    "id": "TARIH4-T22-S03",
+    "prompt": "Padişahtan sonra devletin en yetkili kademesinde yer alan, padişahın mührünü taşıyan ve padişah sefere katılmadığı zamanlarda Serdâr-ı Ekrem unvanıyla ordunun başında sefere çıkan Divân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Veziriazam",
+      "Nişancı",
+      "Defterdar"
+    ],
+    "correct": 1,
+    "explanation": "Padişahın mutlak vekili olan veziriazam (sadrazam), padişahın mührünü taşır ve sefere padişah katılmadığında Serdâr-ı Ekrem sıfatıyla komuta ederdi.",
+    "hint": "İpucu: Padişahın mutlak vekili konumundaki en üst düzey devlet görevlisini düşününüz."
+  },
+  {
+    "id": "TARIH4-T22-S04",
+    "prompt": "XV. ve XVI. yüzyıllarda Avrupalı denizcilerin yeni kıtalar ve deniz ticaret yolları keşfetmesiyle birlikte İpek ve Baharat yolları ile Akdeniz limanları eski önemini yitirmiştir. Bu durum Osmanlı Devleti’nde aşağıdakilerden hangisine doğrudan sebep olmuştur?",
+    "choices": [
+      "Tarımsal üretimin tamamen durmasına",
+      "Gümrük gelirlerinin azalmasına",
+      "Sancağa çıkma usulünün kaldırılmasına",
+      "Celâli İsyanları'nın tamamen bitmesine"
+    ],
+    "correct": 1,
+    "explanation": "Akdeniz limanları ve geleneksel ticaret yollarının önemini kaybetmesi Osmanlı Devleti'nin gümrük ve ticaret gelirlerinin düşmesine neden olmuştur.",
+    "hint": "İpucu: Ticaret yollarının değişmesi devlet hazinesine giren geçiş ve gümrük gelirlerini nasıl etkiler?"
+  },
+  {
+    "id": "TARIH4-T22-S05",
+    "prompt": "XV. yüzyılın sonlarında İtalya’da başlayan, edebiyat, sanat ve bilim alanında eski Yunan ve Latin eserlerinin incelenmesiyle insana ve doğaya değer veren düşünce akımının geliştiği dönem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Derebeylik",
+      "Sanayi İnkılabı",
+      "Rönesans",
+      "Reform"
+    ],
+    "correct": 2,
+    "explanation": "XV. ve XVI. yüzyıllarda Avrupa'da edebiyat, bilim ve sanat alanında yaşanan yeniden doğuş ve hümanist gelişmeler Rönesans olarak adlandırılır.",
+    "hint": "İpucu: İtalya'da edebiyat, sanat ve bilim alanında 'yeniden doğuş' anlamına gelen dönemi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T22-S06",
+    "prompt": "Osmanlı Devleti’nde şehirlerde tek bir cins ticari malın (un, ipek, yağ gibi) toptan satışının yapıldığı ve dağıtıldığı kapalı pazar yerlerine verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kapan",
+      "Medrese",
+      "İmarethane",
+      "Kışla"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı şehirlerinde belirli gıda veya ham maddelerin toptan satıldığı ve vergilendirildiği merkezlere kapan (Un Kapanı, Yağ Kapanı gibi) denirdi.",
+    "hint": "İpucu: Günümüzde İstanbul'daki Unkapanı semtinin adına da kaynaklık eden toptancı pazar yeridir."
+  },
+  {
+    "id": "TARIH4-T22-S07",
+    "prompt": "Osmanlı Devleti’nde XVII. yüzyılda İstanbul’da çıkan Kapıkulu (Yeniçeri) isyanlarının en belirgin özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğrudan rejimi değiştirmeyi hedeflemeleri",
+      "Sarayı ve merkez idareyi hedef almaları",
+      "Dış devletlerin kışkırtmasıyla başlamaları",
+      "Fransız İhtilali'nin fikirlerinden etkilenmeleri"
+    ],
+    "correct": 1,
+    "explanation": "Yeniçeri isyanları rejimi veya devleti yıkmayı değil, sarayı ve merkezî idaredeki padişah ya da devlet adamlarını hedef alan başkent isyanlarıdır.",
+    "hint": "İpucu: Yeniçerilerin başkent İstanbul'da doğrudan bizzat yönetim merkezine yönelttiği tepkiyi göz önüne alınız."
+  },
+  {
+    "id": "TARIH4-T22-S08",
+    "prompt": "Akkoyunlu elçisi olarak İstanbul’a geldikten sonra Fatih Sultan Mehmet’in davetiyle Osmanlı hizmetine giren, Ayasofya Medresesine başmüderris tayin edilen astronomi ve matematik bilgini aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pîrî Reis",
+      "Ali Kuşçu",
+      "Seydi Ali Reis",
+      "Akşemseddin"
+    ],
+    "correct": 1,
+    "explanation": "Ali Kuşçu, Fatih Sultan Mehmet Dönemi'nde İstanbul'a davet edilmiş ve Ayasofya Medresesinde müderrislik yapmış ünlü matematik ve astronomi bilginidir.",
+    "hint": "İpucu: Fatih Dönemi'nde Semerkand ekolünden İstanbul'a getirilen ünlü astronomi ve matematik bilginidir."
+  },
+  {
+    "id": "TARIH4-T22-S09",
+    "prompt": "Osmanlı Devleti’nde tımar sahiplerinin elde ettikleri gelir karşılığında beslemek ve savaşa hazır tutmak zorunda oldukları atlı askerlere ne ad verilir?",
+    "choices": [
+      "Devşirme",
+      "Cebelü",
+      "Yeniçeri",
+      "Nizam-ı Cedid"
+    ],
+    "correct": 1,
+    "explanation": "Tımar sisteminde dirlik sahibinin topladığı gelir oranında beslemek zorunda olduğu zırhlı ve donanımlı atlı askerlere cebelü denir.",
+    "hint": "İpucu: Tımarlı sipahinin toprağının geliriyle yetiştirdiği zırhlı atlı askeri ifade eden terimdir."
+  },
+  {
+    "id": "TARIH4-T22-S10",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun üyelerinden biri olan bu görevli; devletin gelir ve giderlerinin hesaplanması, bütçenin hazırlanması ve hazineye ait kayıtların tutulmasından sorumludur. Bu parçada görevleri açıklanan Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Defterdar",
+      "Kazasker",
+      "Sadrazam"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde devletin mali işlerinden, gelir ve giderlerin denk tutulup bütçenin hazırlanmasından sorumlu Dîvân-ı Hümâyun üyesi defterdardır.",
+    "hint": "İpucu: Bahsedilen görevli devletin hazine ve maliye işlerini yürütmekle yükümlüdür."
+  },
+  {
+    "id": "TARIH4-T23-S01",
+    "prompt": "Osmanlı Devleti'nin Rumeli ve Balkanlar'da gerçekleştirdiği fetihlerin kalıcı olmasında fethettiği bölgelerdeki halkın inanç, dil ve örflerine dokunmayarak onlara adaletli ve hoşgörülü davranması belirleyici olmuştur. Osmanlı Devleti'nin uyguladığı bu adaletli ve hoşgörülü yönetim politikasına ne ad verilir?",
+    "choices": [
+      "İskân politikası",
+      "İstimalet politikası",
+      "İltizam sistemi",
+      "Devşirme sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethedilen yerlerdeki halka karşı gösterdiği adaletli, hoşgörülü ve koruyucu yönetim politikasına istimalet politikası denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin Balkanlar'daki yerli halkın gönlünü kazanmayı hedefleyen hoşgörü anlayışını düşününüz."
+  },
+  {
+    "id": "TARIH4-T23-S02",
+    "prompt": "Osmanlı Devleti'nde şehzadeler, küçük yaşlardan itibaren devlet yönetimi konusunda pratik tecrübe kazanmaları amacıyla sancaklara vali olarak gönderilirdi. Şehzadelere bu süreçte rehberlik eden tecrübeli devlet adamlarına ne ad verilirdi?",
+    "choices": [
+      "Atabey",
+      "Lala",
+      "Kethüda",
+      "Subaşı"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde sancağa çıkan şehzadelerin eğitimi ve idari tecrübe kazanmasından sorumlu tecrübeli danışmanlara lala adı verilir.",
+    "hint": "İpucu: Selçuklulardaki atabeylik kurumunun Osmanlı Devleti'ndeki karşılığını düşününüz."
+  },
+  {
+    "id": "TARIH4-T23-S03",
+    "prompt": "Kanuni Sultan Süleyman Dönemi'nde 1536 yılında Fransa'ya ticari ve hukuki ayrıcalıklar (kapitülasyonlar) tanınmıştır. Osmanlı Devleti'nin bu uygulamayla hedeflediği temel siyasi amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Avrupa'da Haçlı ittifakının oluşmasını engellemek",
+      "Fransa'yı Osmanlı veraset sistemine dâhil etmek",
+      "Hint Deniz Seferleri için Fransa'dan donanma almak",
+      "Protestanlık mezhebinin yayılmasını durdurmak"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti Fransa'ya kapitülasyon vererek Hristiyan birliğini bölmeyi ve Avrupa'da Osmanlı karşıtı bir Haçlı ittifakının kurulmasını engellemeyi amaçlamıştır.",
+    "hint": "İpucu: Osmanlı Devleti'nin Avrupa devletleri arasındaki siyasi rekabetten faydalanma stratejisini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T23-S04",
+    "prompt": "Martin Luther'in öncülüğünde başlayan Reform hareketleri sonucunda Avrupa'da din savaşları yaşanmıştır. 1555 yılında imzalanan bu antlaşma ile Kutsal Roma-Germen İmparatorluğu'nda Protestanlık mezhebi resmen tanınmıştır. Parçada bahsedilen antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Westphalia Antlaşması",
+      "Augsburg Antlaşması",
+      "Verdun Antlaşması",
+      "Nantes Fermanı"
+    ],
+    "correct": 1,
+    "explanation": "1555 Augsburg Antlaşması ile Almanya'da Protestanlık mezhebi resmen tanınmıştır.",
+    "hint": "İpucu: 1555 yılında Almanya'da Protestanlık mezhebinin hukuki varlık kazandığı antlaşmayı anımsayınız."
+  },
+  {
+    "id": "TARIH4-T23-S05",
+    "prompt": "Osmanlı Devleti'nde Lonca Teşkilatında üretilen malların kalitesini kontrol eden, fiyat biçen (narh koyan) ve üretim standartlarına uyulup uyulmadığını denetleyen uzman kişilere ne ad verilirdi?",
+    "choices": [
+      "Ehl-i hibre",
+      "Müderris",
+      "Kazasker",
+      "Sipahi"
+    ],
+    "correct": 0,
+    "explanation": "Lonca teşkilatında ürün kalitesini belirleyen, fiyat takdiri yapan ve mesleki yeterliliği denetleyen bilirkişilere ehl-i hibre denir.",
+    "hint": "İpucu: Osmanlı esnaf teşkilatındaki kalite ve fiyat denetçisi olan ehil kimseleri hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T23-S06",
+    "prompt": "XVI. yüzyılda Osmanlı Devleti'nde yaşamış, III. Murat Dönemi'nde Tophane sırtlarında İstanbul Rasathanesini kurarak astronomi alanında önemli gözlemler yapmış bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ali Kuşçu",
+      "Takıyyüddin er-Râsıd",
+      "Kâtip Çelebi",
+      "Evliya Çelebi"
+    ],
+    "correct": 1,
+    "explanation": "Takıyyüddin er-Râsıd, III. Murat zamanında İstanbul Rasathanesini kurarak gözlemlerde bulunmuş ünlü bir astronomdur.",
+    "hint": "İpucu: Osmanlı Devleti'nde ilk rasathaneyi kuran astronomi ve matematik bilginini düşününüz."
+  },
+  {
+    "id": "TARIH4-T23-S07",
+    "prompt": "Osmanlı Devleti'nde dirlik toprakları, elde edilen yıllık gelire göre bölümlere ayrılırdı. Geliri 100.000 akçeden fazla olan ve genellikle hanedan üyelerine, sadrazama, vezirlere ve beylerbeyine tahsis edilen dirlik toprağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zeamet",
+      "Tımar",
+      "Has",
+      "Vakıf"
+    ],
+    "correct": 2,
+    "explanation": "Yıllık geliri 100.000 akçe ve üzeri olan dirlik topraklarına 'Has' arazi denir ve üst düzey devlet görevlilerine verilir.",
+    "hint": "İpucu: En yüksek gelirli dirlik toprağı kategorisini anımsayınız."
+  },
+  {
+    "id": "TARIH4-T23-S08",
+    "prompt": "Osmanlı Devleti’nin Karadeniz’i bir Türk gölü hâline getirme politikası doğrultusunda Fatih Sultan Mehmet Dönemi’nde Amasra, Sinop ve Trabzon fethedilmiş; ardından Kırım Osmanlı yönetimine katılmıştır.\n\nBu fetihlerin gerçekleştirilmesinde aşağıdakilerden hangisi temel amaç olarak gösterilebilir?",
+    "choices": [
+      "İpek Yolu’nun kuzey güzergâhını ve Karadeniz ticaretini denetim altına almak",
+      "Avrupalı devletlere tanınan malî ve adli ayrıcalıkları tamamen kaldırmak",
+      "Akdeniz’deki Venedik ve Ceneviz üstünlüğüne son vererek Mısır’ı ele geçirmek",
+      "Hint deniz ticaret yolunun Osmanlı Devleti’nin kontrolüne girmesini sağlamak"
+    ],
+    "correct": 0,
+    "explanation": "Karadeniz kıyıları ile Kırım'ın fethi, İpek Yolu'nun kuzey hatlarının ve bölgedeki deniz ticaretinin Osmanlı Devleti'nin denetimine geçmesini sağlamıştır.",
+    "hint": "İpucu: Karadeniz ve Kırım bölgesi tarih boyunca İpek Yolu'nun kuzey kolu üzerinde yer alan stratejik ticaret merkezleridir."
+  },
+  {
+    "id": "TARIH4-T23-S09",
+    "prompt": "Coğrafi Keşifler sonrasında Avrupa’ya bol miktarda altın ve gümüş girmesiyle birlikte devletlerin zenginliği, sahip oldukları toprak büyüklüğü ile değil, ellerinde tuttukları değerli maden miktarı ile ölçülmeye başlanmıştır.\n\nAvrupa’da ortaya çıkan bu ekonomik anlayış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Feodalizm",
+      "Merkantilizm",
+      "Hümanizm",
+      "Fizyokrasi"
+    ],
+    "correct": 1,
+    "explanation": "Bir devletin zenginliğini ve gücünü sahip olduğu altın ve gümüş gibi değerli maden miktarıyla ölçen iktisadi anlayış merkantilizmdir.",
+    "hint": "İpucu: Sömürgecilik dönemiyle güçlenen ve kıymetli maden birikimine dayanan ekonomi modelini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T23-S10",
+    "prompt": "Osmanlı Devleti, Yavuz Sultan Selim Dönemi'nde gerçekleştirdiği Mısır Seferi (1516 Mercidabık ve 1517 Ridaniye Savaşları) sonucunda Memlûk Devleti'ne son vermiştir. Bu seferin sonucunda Osmanlı Devleti'nde gerçekleşen durum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Karadeniz'in Türk gölü hâline gelmesi",
+      "Halifelik makamının Osmanlı hanedanına geçmesi",
+      "Avusturya ile ilk diplomatik temasın kurulması",
+      "Hint Deniz Seferleri'nin zaferle tamamlanması"
+    ],
+    "correct": 1,
+    "explanation": "Yavuz Sultan Selim'in gerçekleştirdiği Mısır Seferi sonucunda Memlûk Devleti yıkılmış, Kutsal Topraklar (Hicaz) Osmanlı egemenliğine girmiş ve İslam dünyasının dinî ve siyasi liderliğini simgeleyen Halifelik makamı Osmanlı hanedanına geçmiştir.",
+    "hint": "İpucu: Bu sefer sonucunda Osmanlı padişahları İslam dünyasındaki dinî liderlik konumunu da üstlenmişlerdir."
+  },
+  {
+    "id": "TARIH4-T24-S01",
+    "prompt": "Osmanlı Devleti'nin Balkanlar'da fethettiği yerlerdeki gayrimüslim halka din ve vicdan hürriyeti tanıması, adil ve hoşgörülü bir yönetim sergilemesi \"istimalet politikası\" olarak adlandırılır.\n\nBu politikanın Osmanlı Devleti'ne sağladığı temel fayda aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fethedilen bölgelerde kalıcılığın ve huzurun sağlanması",
+      "Sadece Müslüman nüfusun devlet kademelerine getirilmesi",
+      "Mezhep savaşlarının Osmanlı ülkesine sıçraması",
+      "Tarımsal üretimin tamamen durma noktasına gelmesi"
+    ],
+    "correct": 0,
+    "explanation": "İstimalet (hoşgörü) politikası sayesinde fethedilen bölge halkı Osmanlı yönetimine ısındırılmış, bölgede isyan ihtimalleri azalmış ve egemenlik kalıcı hâle gelmiştir.",
+    "hint": "İpucu: Halkın yönetime olan güveni ve bağlılığı bölgedeki hâkimiyetin uzun ömürlü olmasını etkiler."
+  },
+  {
+    "id": "TARIH4-T24-S02",
+    "prompt": "Fatih Sultan Mehmet, 1461 yılında gerçekleştirdiği seferle Karadeniz ticaret yolunun güvenliğini pekiştirmiş ve Bizans İmparatorluğu'nu yeniden diriltme umutlarını boşa çıkarmıştır.\n\nBu bilgi doğrultusunda Fatih Sultan Mehmet'in 1461'de Osmanlı topraklarına kattığı stratejik merkez aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mora Yarımadası",
+      "Trabzon",
+      "Belgrad",
+      "Rodos"
+    ],
+    "correct": 1,
+    "explanation": "Fatih Sultan Mehmet 1461 yılında Trabzon Rum İmparatorluğu'na son vererek Trabzon'u Osmanlı sınırlarına dahil etmiş ve Karadeniz hâkimiyetini güçlendirmiştir.",
+    "hint": "İpucu: Doğu Karadeniz kıyısında yer alan ve Komnenos Hanedanı tarafından yönetilen tarihi liman kentini düşününüz."
+  },
+  {
+    "id": "TARIH4-T24-S03",
+    "prompt": "Dîvân-ı Hümâyunda adalet, eğitim ve din işlerinden sorumlu olan bu görevli; kadıların ve müderrislerin atama veya azil işlerini yürütür, büyük davalara bakardı.\n\nBu parçada bahsedilen Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Kazasker",
+      "Defterdar",
+      "Reisülküttab"
+    ],
+    "correct": 1,
+    "explanation": "Kazasker (Kadıasker), adalet ve eğitim teşkilatının başı olup kadı ve müderris atamalarından sorumlu Divan üyesidir.",
+    "hint": "İpucu: Adı 'kadı' ve 'asker' kelimelerinin birleşiminden türeyen adli-idari görevliyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T24-S04",
+    "prompt": "XVII. yüzyıl başlarında I. Ahmet Dönemi'nde yapılan düzenlemeyle Osmanlı veraset sisteminde \"ekber ve erşed\" usulüne geçilmiştir.\n\nBu uygulamanın getirdiği temel kural aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanedanın en yaşlı ve en aklı başında üyesinin tahta geçmesi",
+      "Şehzadelerin küçük yaşta sancağa vali olarak gönderilmesi",
+      "Padişahın tahtı sadece kendi erkek evladına devretmesi",
+      "Yeniçerilerin oy birliğiyle yeni padişahı seçmesi"
+    ],
+    "correct": 0,
+    "explanation": "Ekber (en büyük) ve erşed (en olgun/aklı başında) sistemiyle tahta hanedanın yaşça en büyük ve yetkin üyesinin geçmesi kuralı getirilmiş, veraset belirsizliği giderilmeye çalışılmıştır.",
+    "hint": "İpucu: 'Ekber' kelimesi en büyük, 'erşed' kelimesi ise en olgun anlamına gelmektedir."
+  },
+  {
+    "id": "TARIH4-T24-S05",
+    "prompt": "Barbaros Hayrettin Paşa komutasındaki Osmanlı donanmasının, Andrea Doria idaresindeki Haçlı donanmasını bozguna uğratarak Akdeniz'i bir \"Türk gölü\" hâline getirdiği deniz savaşı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnebahtı Deniz Savaşı",
+      "Preveze Deniz Savaşı",
+      "Çeşme Baskını",
+      "Cerbe Deniz Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "1538 yılında gerçekleşen Preveze Deniz Savaşı kazanılarak Akdeniz'deki Türk üstünlüğü kesinleşmiştir.",
+    "hint": "İpucu: Kanuni Sultan Süleyman Dönemi'nde 1538'de gerçekleşen tarihi deniz zaferini düşününüz."
+  },
+  {
+    "id": "TARIH4-T24-S06",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde Amasya Darüşşifasında başhekimlik yapan, Türkçe yazdığı \"Cerrahiyyetü'l-Haniyye\" adlı tıp eserinde cerrahi müdahaleleri resimlerle/minyatürlerle açıklayan Osmanlı bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takıyyüddin er-Râsıd",
+      "Sabuncuoğlu Şerefeddin",
+      "Katip Çelebi",
+      "Akşemseddin"
+    ],
+    "correct": 1,
+    "explanation": "Sabuncuoğlu Şerefeddin, Amasya'da çalışmış ve Cerrahiyyetü'l-Haniyye adlı minyatürlü ünlü cerrahi kitabını kaleme almıştır.",
+    "hint": "İpucu: Amasya darüşşifası ile özdeşleşmiş Osmanlı cerrahı ve tabibini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T24-S07",
+    "prompt": "Osmanlı Devleti’nde mülkiyeti devlete ait olan mirî arazilerin gelirleri hizmet karşılığı devlet görevlilerine bırakılırdı. Dirlik adı verilen bu topraklardan yıllık geliri 20.000 ile 100.000 akçe arasında olanlar; kadı, subaşı gibi orta kademedeki yöneticilere tahsis edilirdi.\n\nBu parçada söz edilen dirlik arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Has",
+      "Zeamet",
+      "Yurtluk",
+      "Vakıf"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde yıllık geliri 20.000 ile 100.000 akçe arasında olan dirlik topraklarına zeamet adı verilir.",
+    "hint": "İpucu: Geliri 100.000 akçeden fazla olan topraklara has, 20.000 akçeye kadar olanlara ise tımar denirdi."
+  },
+  {
+    "id": "TARIH4-T24-S08",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyun üyesi olan bu görevli; devletin her türlü gelir ve gider hesaplarını tutar, hazine tutanaklarını tutar ve yıllık bütçeyi hazırlardı. Hazine konularında doğrudan padişah adına hareket etme yetkisine sahipti.\n\nBu bilgiler aşağıdaki Dîvân-ı Hümâyun üyelerinden hangisine aittir?",
+    "choices": [
+      "Kazasker",
+      "Nişancı",
+      "Defterdar",
+      "Reisülküttab"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nde mali işlerden, gelir-gider hesaplarından ve bütçe hazırlamaktan sorumlu olan Divan üyesi defterdardır.",
+    "hint": "İpucu: Maliye ve bütçe işlerinden sorumlu olan divan üyesini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T24-S09",
+    "prompt": "Coğrafi Keşifler sonrasında Avrupa’da ekonomi anlayışında köklü değişiklikler yaşanmıştır. Tarıma dayalı zenginlik ölçütünün yerini, ülkenin sahip olduğu altın ve gümüş gibi değerli maden miktarının zenginlik göstergesi sayıldığı yeni bir sistem almıştır.\n\nAvrupa’da uygulanan bu ekonomik anlayış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Feodalizm",
+      "Merkantilizm",
+      "Sosyalizm",
+      "Fizyokrasi"
+    ],
+    "correct": 1,
+    "explanation": "Bir devletin servetini ve zenginliğini sahip olduğu değerli madenlerin (altın ve gümüş) miktarıyla ölçen ekonomik anlayışa merkantilizm denir.",
+    "hint": "İpucu: Değerli maden birikimini ve ihracatı öne çıkaran Yeni Çağ Avrupa ekonomi sistemini düşününüz."
+  },
+  {
+    "id": "TARIH4-T24-S10",
+    "prompt": "Akkoyunlu elçisi olarak İstanbul’a gelen, Fatih Sultan Mehmet’in daveti üzerine Osmanlı hizmetine girerek Ayasofya Medresesine müderris olan ve astronomi-matematik alanında önemli eserler veren bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takıyyüddin er-Râsıd",
+      "Ali Kuşçu",
+      "Sabuncuoğlu Şerefeddin",
+      "Matrakçı Nasuh"
+    ],
+    "correct": 1,
+    "explanation": "Semerkand matematik ekolünün temsilcilerinden olan ve Fatih Sultan Mehmet tarafından İstanbul Ayasofya Medresesine başmüderris olarak atanan bilim insanı Ali Kuşçu'dur.",
+    "hint": "İpucu: Fatih Sultan Mehmet Dönemi'nde Semerkand'dan İstanbul'a gelerek astronomi ve matematik dersleri veren ünlü bilgini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T25-S01",
+    "prompt": "Osmanlı Devleti, Rumeli’de fethettiği bölgelere Anadolu’dan getirdiği konargöçer Türkmen aşiretlerini yerleştirmiştir. Bu sayede fethettiği topraklarda hem kalıcı egemenlik kurmuş hem de üretimin sürekliliğini sağlamıştır.\nOsmanlı Devleti’nin uyguladığı bu yöntem aşağıdakilerden hangisidir?",
+    "choices": [
+      "İskân politikası",
+      "İltizam sistemi",
+      "Devşirme sistemi",
+      "Veraset sistemi"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethettiği yerlere Türk nüfusunu yerleştirerek bölgeyi Türkleştirme ve kalıcılık sağlama uygulamasına iskân politikası denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin Balkanlar'ı Türkleştirmek ve bölgede kalıcılık sağlamak amacıyla yürüttüğü yerleştirme siyasetini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T25-S02",
+    "prompt": "Osmanlı şehir hayatında değerli eşyaların, kumaşların ve takıların satıldığı, bünyesinde tüccarların kıymetli mallarını sakladığı mahzenler bulunan kapalı ticaret merkezine ne ad verilirdi?",
+    "choices": [
+      "Külliye",
+      "Bedesten",
+      "Medrese",
+      "İmaret"
+    ],
+    "correct": 1,
+    "explanation": "Bedesten, Osmanlı şehirlerinde değerli ticaret eşyalarının güvenle satıldığı ve korunduğu kapalı çarşı yapısıdır.",
+    "hint": "İpucu: Osmanlı ticaret mimarisinde mücevher ve ipekli kumaş gibi değerli ürünlerin satıldığı kapalı yapı türünü düşününüz."
+  },
+  {
+    "id": "TARIH4-T25-S03",
+    "prompt": "Fatih Sultan Mehmet, Bizans İmparatorluğu’nu yeniden diriltme umutlarını tamamen sonlandırmak amacıyla aşağıdaki bölgelerden hangisini Osmanlı topraklarına katmıştır?",
+    "choices": [
+      "Belgrad",
+      "Mora Yarımadası",
+      "Rodos",
+      "Girit"
+    ],
+    "correct": 1,
+    "explanation": "Fatih Sultan Mehmet, Bizans hanedan üyelerinin hüküm sürdüğü Mora Yarımadası'nı ve ardından Trabzon'u alarak Bizans'ın yeniden diriltilme ihtimalini ortadan kaldırmıştır.",
+    "hint": "İpucu: Yunanistan coğrafyasında yer alan ve Bizans hanedan mensuplarının yönetiminde bulunan bölgeyi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T25-S04",
+    "prompt": "1538 yılında Barbaros Hayrettin Paşa liderliğindeki Osmanlı donanması ile Andrea Doria komutasındaki Haçlı donanması arasında gerçekleşen ve Akdeniz’deki Türk hâkimiyetini pekiştiren deniz zaferi aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnebahtı Deniz Savaşı",
+      "Cerbe Deniz Savaşı",
+      "Preveze Deniz Savaşı",
+      "Çeşme Baskını"
+    ],
+    "correct": 2,
+    "explanation": "1538 Preveze Deniz Savaşı'nın kazanılmasıyla Akdeniz'deki Haçlı üstünlüğü sona ermiş ve Akdeniz bir Türk gölü hâline gelmiştir.",
+    "hint": "İpucu: Barbaros Hayrettin Paşa'nın Haçlı donanmasına karşı kazandığı en büyük deniz zaferini anımsayınız."
+  },
+  {
+    "id": "TARIH4-T25-S05",
+    "prompt": "Osmanlı Devleti'nde padişahın mutlak vekili olan, padişah mührünü taşıyan ve padişah sefere katılmadığı zaman \"Serdar-ı Ekrem\" unvanıyla orduya komuta eden Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Kazasker",
+      "Veziriazam",
+      "Defterdar"
+    ],
+    "correct": 2,
+    "explanation": "Veziriazam (Sadrazam), padişahtan sonraki en yetkili devlet adamı olup padişahın mührünü taşır ve sefere Serdar-ı Ekrem olarak başkanlık eder.",
+    "hint": "İpucu: Padişahın mührünü taşıyan ve divanın başkanlığını üstlenen en yüksek rütbeli devlet adamını düşününüz."
+  },
+  {
+    "id": "TARIH4-T25-S06",
+    "prompt": "Fatih Sultan Mehmet tarafından hazırlanan Kanunnâme-i Âl-i Osman ile meşrulaştırılan ve temel amacı nizam-ı âlem için taht kavgalarını önleyip merkezî otoriteyi korumak olan uygulama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devşirme sistemi",
+      "Kardeş katli usulü",
+      "Beşik ulemalığı",
+      "İltizam usulü"
+    ],
+    "correct": 1,
+    "explanation": "Fatih Sultan Mehmet, Kanunnâme-i Âl-i Osman ile devletin bekası ve merkezî otoritenin güçlendirilmesi adına kardeş katli uygulamasını kanunlaştırmıştır.",
+    "hint": "İpucu: Taht kavgalarını engelleyerek devletin bölünmesini önlemek için yasallaştırılan Osmanlı veraset uygulamasını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T25-S07",
+    "prompt": "Coğrafi Keşifler sonucunda İpek ve Baharat yollarının önemini kaybetmesi üzerine Osmanlı Devleti, Akdeniz ticaretini yeniden canlandırmak amacıyla aşağıdakilerden hangisini uygulamıştır?",
+    "choices": [
+      "Kapitalist sisteme geçiş yapmayı",
+      "Avrupalı devletlere kapitülasyonlar vermeyi",
+      "Sancağa çıkma usulünü kaldırmayı",
+      "Eyalet isyanlarını desteklemeyi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti, Coğrafi Keşifler nedeniyle durgunlaşan Akdeniz limanlarını ve ticaretini tekrar canlandırmak için Fransızlar başta olmak üzere Avrupalı devletlere kapitülasyon (ticari ayrıcalık) vermiştir.",
+    "hint": "İpucu: Osmanlı Devleti'nin yabancı tüccarları Akdeniz limanlarına çekmek için sağladığı ticari ayrıcalıkları düşününüz."
+  },
+  {
+    "id": "TARIH4-T25-S08",
+    "prompt": "Osmanlı Devleti'nde XVII. yüzyılda başkent İstanbul'da çıkan Yeniçeri isyanlarının temel nedenleri arasında aşağıdakilerden hangisi gösterilemez?",
+    "choices": [
+      "Cülus bahşişinin eksik veya geç ödenmesi",
+      "Ayarı düşük akçe ile ulufe dağıtılması",
+      "Celâlî reislerinin Anadolu'da bağımsız hareket etmesi",
+      "Devlet adamlarının askerleri kendi çıkarları için kışkırtması"
+    ],
+    "correct": 2,
+    "explanation": "Celâlî reislerinin faaliyetleri Anadolu isyanlarının nedenlerindendir; başkent İstanbul'daki merkezî Kapıkulu/Yeniçeri isyanlarının doğrudan nedeni değildir.",
+    "hint": "İpucu: İstanbul merkezinde gerçekleşen askerî isyanlar ile Anadolu kırsalında çıkan isyanların farkını dikkate alınız."
+  },
+  {
+    "id": "TARIH4-T25-S09",
+    "prompt": "XVII. yüzyılda yaşamış; \"Cihannüma\" ve \"Keşfü'z-Zünûn\" adlı eserleriyle tanınan, coğrafya, tarih ve bibliyografya alanında önemli çalışmalar yapmış Osmanlı bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kâtip Çelebi",
+      "Evliya Çelebi",
+      "Matrakçı Nasuh",
+      "Lagari Hasan Çelebi"
+    ],
+    "correct": 0,
+    "explanation": "Kâtip Çelebi, Cihannüma ve Keşfü'z-Zünûn gibi önemli eserleri kaleme alan XVII. yüzyıl Osmanlı bilginidir.",
+    "hint": "İpucu: Osmanlı Devleti'nde \"Cihannüma\" adlı ünlü coğrafya eserini kaleme alan bilgini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T25-S10",
+    "prompt": "1606 yılında Osmanlı Devleti ile Avusturya arasında imzalanan Zitvatorok Antlaşması'na göre; Avusturya arşidükü protokol bakımından Osmanlı padişahına denk sayılacak ve Avusturya'nın Osmanlı Devleti'ne ödediği yıllık vergi kaldırılacaktır. Bu hükümlere dayanarak Osmanlı Devleti ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Avusturya karşısındaki siyasi üstünlüğünü kaybettiğine",
+      "Avrupa'daki tüm topraklarından çekilmek zorunda kaldığına",
+      "Haçlı ittifakına karşı Fransa ile müttefik olduğuna",
+      "Batı tarzında askerî ıslahatlara öncelik verdiğine"
+    ],
+    "correct": 0,
+    "explanation": "Zitvatorok Antlaşması ile Avusturya arşidükünün protokolda Osmanlı padişahına eşit sayılması ve yıllık verginin kaldırılması, Osmanlı Devleti'nin 1533 İstanbul Antlaşması'ndan beri Avusturya üzerinde sürdürdüğü siyasi üstünlüğü kaybettiğini gösterir.",
+    "hint": "İpucu: 1533 İstanbul Antlaşması ile elde edilen protokol üstünlüğünün ve yıllık vergi alma hakkının Zitvatorok Antlaşması ile değişmesinin dış politikadaki etkisini göz önüne alınız."
+  },
+  {
+    "id": "TARIH4-T26-S01",
+    "prompt": "Osmanlı Devleti, fethettiği bölgelerdeki gayrimüslim halka dini inanç hürriyeti tanımış, geleneklerine saygı göstererek onları adil ve uzlaştırıcı bir yönetim anlayışıyla devlete bağlamayı amaçlamıştır.\n\nOsmanlı Devleti'nin uyguladığı bu adaletli ve hoşgörülü fetih politikasına ne ad verilir?",
+    "choices": [
+      "İskân politikası",
+      "İstimalet politikası",
+      "İltizam sistemi",
+      "Devşirme sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nin fethedilen bölgelerdeki halkın din ve vicdan özgürlüğünü koruyarak onlara hoşgörülü davranması ve devlete bağlılıklarını sağlaması 'istimalet politikası' olarak adlandırılır.",
+    "hint": "İpucu: Kelime anlamı 'meylettirme, cezbetme, gönül alma' olan bu kavram Osmanlı'nın adaletli ve hoşgörülü yönetim anlayışını ifade eder."
+  },
+  {
+    "id": "TARIH4-T26-S02",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde 1459 yılında fethedilerek Balkanlar'daki Sırp hâkimiyetine son verilen ve Belgrad hariç bütün Sırp topraklarının Osmanlı Devleti'ne katılmasını sağlayan stratejik merkez aşağıdakilerden hangisidir?",
+    "choices": [
+      "Semendire",
+      "Kırım",
+      "Bosna",
+      "Rodos"
+    ],
+    "correct": 0,
+    "explanation": "1459 yılında Semendire'nin fethiyle Sırp Krallığı'na tamamen son verilmiş ve Sırbistan toprakları Osmanlı egemenliğine girmiştir.",
+    "hint": "İpucu: Sırbistan'ın son kalesi konumunda olan ve fethiyle Sırp Krallığı'nın yıkıldığı yerdir."
+  },
+  {
+    "id": "TARIH4-T26-S03",
+    "prompt": "Kanuni Sultan Süleyman Dönemi'nde Portekizlilerin Hint Okyanusu'ndaki baskısını kırmak, bölgedeki Müslüman tüccarların güvenliğini sağlamak ve Kızıldeniz ticaretini yeniden canlandırmak amacıyla düzenlenen askerî harekâtlar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hint Deniz Seferleri",
+      "Preveze Deniz Savaşı",
+      "Haçlı Seferleri",
+      "Kıbrıs Seferi"
+    ],
+    "correct": 0,
+    "explanation": "Kanuni Dönemi'nde Portekiz'in Hint Okyanusu'ndaki sömürgeci faaliyetlerini engellemek ve Gücerat Sultanlığı'na yardım etmek amacıyla Hint Deniz Seferleri düzenlenmiştir.",
+    "hint": "İpucu: Doğrudan Hindistan coğrafyasına ve Portekiz deniz gücüne karşı yapılan seferlerdir."
+  },
+  {
+    "id": "TARIH4-T26-S04",
+    "prompt": "XVII. yüzyıl başlarında I. Ahmet Dönemi'nde veraset sisteminde yapılan değişiklikle, hanedanın en yaşlı ve en olgun üyesinin tahta geçmesi esası kabul edilmiştir.\n\nTaht kavgalarını önlemeyi amaçlayan bu uygulama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devşirme sistemi",
+      "Ekber ve erşed sistemi",
+      "Sancağa çıkma usulü",
+      "Malikâne sistemi"
+    ],
+    "correct": 1,
+    "explanation": "I. Ahmet Dönemi'nde getirilen 'ekber ve erşed' sistemiyle hanedanın en yaşlı (ekber) ve en akıllı/olgun (erşed) üyesinin tahta çıkması kurala bağlanmıştır.",
+    "hint": "İpucu: Arapçada 'en büyük' ve 'en olgun' anlamına gelen kelimelerden oluşan sistemdir."
+  },
+  {
+    "id": "TARIH4-T26-S05",
+    "prompt": "Dîvân-ı Hümâyun'da adalet işlerinden sorumlu olan, kadı ve müderrislerin atama ile azil işlemlerini yürüten, tuttuğu defterlere 'Ruznamçe' adı verilen divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Kazasker",
+      "Defterdar",
+      "Reisülküttap"
+    ],
+    "correct": 1,
+    "explanation": "Kazasker (kadıasker), Divanda adalet ve eğitim işlerine bakar; kadı ve müderrislerin atama ve tayinlerinden sorumlu bulunur.",
+    "hint": "İpucu: Şer'i davalara bakan kadıların ve medreselerde ders veren müderrislerin başı sayılan yargı yetkili yöneticidir."
+  },
+  {
+    "id": "TARIH4-T26-S06",
+    "prompt": "Osmanlı şehirlerinde aynı iş kolunda faaliyet gösteren esnafların toplandığı, üzeri genellikle örtülü olan ve dükkânların karşılıklı veya yan yana sıralandığı çarşı türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Arasta",
+      "Kapan",
+      "İmaret",
+      "Külliye"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı kent mimarisinde aynı meslek grubundan esnafların dükkânlarının bir sokak boyunca karşılıklı dizilmesiyle oluşan ticari yapıya 'arasta' denir.",
+    "hint": "İpucu: Çoğunlukla bir külliye bünyesinde yer alan ve tek bir iş koluna yönelik dükkân sırasından oluşan çarşıdır."
+  },
+  {
+    "id": "TARIH4-T26-S07",
+    "prompt": "1618-1648 yılları arasında Avrupa'da yaşanan Otuz Yıl Savaşları'nı sona erdiren, mezhep özgürlüğünü genişleten ve modern diplomasinin ile ulusal egemenlik ilkesinin temellerini atan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Augsburg Antlaşması",
+      "Westphalia Antlaşması",
+      "Karlofça Antlaşması",
+      "Zitvatorok Antlaşması"
+    ],
+    "correct": 1,
+    "explanation": "1648 Westphalia (Vestfalya) Antlaşması ile Otuz Yıl Savaşları bitmiş, Avrupa'da devletler arası ilişkilerde laikleşme ve ulusal egemenlik esası öne çıkmıştır.",
+    "hint": "İpucu: Kutsal Roma-Germen İmparatorluğu'nun etkisini azaltan ve modern devletler hukukunun başlangıcı kabul edilen 1648 antlaşmasıdır."
+  },
+  {
+    "id": "TARIH4-T26-S08",
+    "prompt": "XVII. yüzyılda Osmanlı Devleti'nde Anadolu'da Celâli İsyanları ve ekonomik bozulmalar nedeniyle köylülerin topraklarını terk ederek güvenli bölgelere veya şehirlere göç etmesi olayına verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çiftbozan",
+      "Büyük Kaçgun",
+      "İskân",
+      "Devşirme"
+    ],
+    "correct": 1,
+    "explanation": "XVII. yüzyılda Celâli İsyanları'nın yarattığı güvensizlik ortamı yüzünden Anadolu köylüsünün toprağını bırakıp şehirlere kaçmasına 'Büyük Kaçgun' denir.",
+    "hint": "İpucu: Halkın kitleler halinde yerini yurdunu terk edip kaçması durumunu ifade eden tarihsel terimdir."
+  },
+  {
+    "id": "TARIH4-T26-S09",
+    "prompt": "II. Bayezid ve Kanuni Sultan Süleyman dönemlerinde görev yapan, dünya haritasını çizen ve denizcilik deneyimlerini 'Kitab-ı Bahriye' adlı eserinde toplayan ünlü Osmanlı denizcisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pîrî Reis",
+      "Seydi Ali Reis",
+      "Barbaros Hayrettin Paşa",
+      "Turgut Reis"
+    ],
+    "correct": 0,
+    "explanation": "Pîrî Reis, eşsiz Akdeniz ve dünya haritalarının yanı sıra denizcilik rehberi niteliğindeki Kitab-ı Bahriye eseriyle tanınan ünlü Osmanlı denizci bilim insanıdır.",
+    "hint": "İpucu: Çizdiği detaylı dünya haritası ve 'Kitab-ı Bahriye' isimli coğrafya-denizcilik eseriyle dünyaca ünlü amiraldir."
+  },
+  {
+    "id": "TARIH4-T26-S10",
+    "prompt": "Osmanlı Devleti’nde merkezî yönetimin ve bürokrasinin aksamadan yürümesi için Dîvân-ı Hümâyun’da farklı sorumluluk alanlarına sahip görevliler yer almıştır. Bu görevlilerden biri; devlete ait nakit kaynakların takibini yapmak, yıllık bütçeyi hazırlamak, gelir ve gider dengesini koruyarak hazineden sorumlu olmakla görevlendirilmiştir.\n\nBu parçada söz edilen Dîvân-ı Hümâyun üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kazasker",
+      "Defterdar",
+      "Nişancı",
+      "Reisülküttab"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde devletin mali işlerinden sorumlu olan, gelir ve gider hesaplarını tutarak bütçeyi hazırlayan ve hazineyi yöneten Dîvân-ı Hümâyun üyesi defterdardır.",
+    "hint": "İpucu: Osmanlı Devleti'nde mali konulardan, bütçeden ve devlet hazinesinin idaresinden sorumlu olan görevliyi düşününüz."
+  },
+  {
+    "id": "TARIH4-T27-S01",
+    "prompt": "Osmanlı Devleti'nin Balkanlar'da uyguladığı istimalet (hoşgörü) politikası sayesinde fethettiği bölgelerdeki gayrimüslim halkın devlete bağlılığı güçlenmiştir.\n\nBuna göre aşağıdakilerden hangisi istimalet politikasının amaçlarından biri değildir?",
+    "choices": [
+      "Fethedilen topraklarda kalıcılığı ve huzuru sağlamak",
+      "Bölge halkının din ve vicdan hürriyetini korumak",
+      "Gayrimüslim ahaliyi zorlayarak İslamiyet'i seçtirmek",
+      "Adil idare anlayışıyla toplumsal barışı tesis etmek"
+    ],
+    "correct": 2,
+    "explanation": "İstimalet politikası fethedilen bölge halkının dinine, diline ve geleneklerine dokunmayarak onların gönlünü kazanmayı amaçlar; kimseyi zorla Müslümanlaştırma gibi bir uygulama yoktur.",
+    "hint": "İpucu: Osmanlı Devleti fethettiği yerlerdeki halkın inanç ve yaşam tarzına saygı göstererek adil bir yönetim sunmuştur."
+  },
+  {
+    "id": "TARIH4-T27-S02",
+    "prompt": "Osmanlı şehir mimarisinde cami merkezde olmak üzere medrese, kütüphane, imaret ve şifahane gibi yapıların bir arada bulunduğu toplumsal kompleksler inşa edilmiştir.\n\nBu yapı topluluğuna verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Külliye",
+      "Bedesten",
+      "Kapan",
+      "Ribat"
+    ],
+    "correct": 0,
+    "explanation": "Cami merkezinde eğitim, sağlık, dinî ve sosyal hizmet veren kurumların bir arada inşa edilmesiyle oluşan mimari yapı topluluğuna külliye denir.",
+    "hint": "İpucu: Birden fazla hayır kurumunun tek bir merkez veya cami etrafında toplandığı mimari yapıyı hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T27-S03",
+    "prompt": "Fatih Sultan Mehmed Dönemi'nde denizlerde yürütülen fetih hareketleriyle Ege Denizi ve Karadeniz'de Türk hâkimiyeti pekiştirilmiştir.\n\nAşağıdaki adalardan hangisi Fatih Sultan Mehmed Dönemi'nde Osmanlı topraklarına katılmıştır?",
+    "choices": [
+      "Girit",
+      "Kıbrıs",
+      "Rodos",
+      "Midilli"
+    ],
+    "correct": 3,
+    "explanation": "Midilli Island (Taşoz, Semadirek, Limni ve Eğriboz ile birlikte) Fatih Sultan Mehmed Dönemi'nde fethedilmiştir. Rodos Kanuni, Kıbrıs II. Selim, Girit ise IV. Mehmed döneminde alınmıştır.",
+    "hint": "İpucu: Rodos, Kıbrıs ve Girit adaları Fatih Sultan Mehmed'den sonraki padişahlar döneminde fethedilmiştir."
+  },
+  {
+    "id": "TARIH4-T27-S04",
+    "prompt": "1533 tarihli İstanbul Antlaşması'na göre Avusturya arşidükü, protokol bakımından Osmanlı sadrazamına denk kabul edilmiştir.\n\nBu hüküm doğrultusunda ulaşılabilecek temel yargı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İki devlet diplomasi alanında eşit konuma gelmiştir.",
+      "Osmanlı Devleti, Avusturya'ya siyasi üstünlük kabul ettirmiştir.",
+      "Avusturya'nın Balkanlar'daki egemenliği sona ermiştir.",
+      "Avrupa'da Hristiyan birliği tamamen parçalanmıştır."
+    ],
+    "correct": 1,
+    "explanation": "Avusturya kralının Osmanlı padişahına değil, onun bir alt makamı olan sadrazama denk sayılması Osmanlı Devleti'nin Avusturya üzerindeki siyasi üstünlüğünü kanıtlar.",
+    "hint": "İpucu: Devlet başkanının diğer devletin sadrazamıyla eşit sayılması üstünlüğün kimde olduğunu gösterir."
+  },
+  {
+    "id": "TARIH4-T27-S05",
+    "prompt": "Osmanlı Devleti'nde şehzadeler tecrübeli devlet adamları olan lalalar eşliğinde sancaklara vali olarak gönderilirdi.\n\nBu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şehzadelere pratik yönetim ve askerlik tecrübesi kazandırmak",
+      "Eyaletlerde merkezî otoritenin gücünü zayıflatmak",
+      "Devşirme sisteminin işleyişini kontrol altında tutmak",
+      "Yeniçeri ocağının asker ihtiyacını doğrudan karşılamak"
+    ],
+    "correct": 0,
+    "explanation": "Sancağa çıkma uygulamasının ana gayesi, geleceğin padişah adayları olan şehzadelerin devlet yönetimi ve idari konularda deneyim kazanmasıdır.",
+    "hint": "İpucu: Şehzadenin tahta geçtiğinde devlet idaresinde bizzat tecrübeli olması hedeflenmiştir."
+  },
+  {
+    "id": "TARIH4-T27-S06",
+    "prompt": "Dîvân-ı Hümâyunda devletin tüm gelir ve gider kayıtlarını tutan, yıllık bütçeyi hazırlayan ve hazine işlerini yürüten görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nişancı",
+      "Defterdar",
+      "Kazasker",
+      "Reisülküttâb"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı devlet teşkilatında mali işlerden, hazineden ve bütçeden sorumlu en üst düzey Divan üyesi Defterdardır.",
+    "hint": "İpucu: Günümüzdeki Hazine ve Maliye Bakanlığı görevini yürüten Divan üyesini düşününüz."
+  },
+  {
+    "id": "TARIH4-T27-S07",
+    "prompt": "Coğrafi Keşifler sonucunda Avrupa'ya kıtalar arası ticaretten bol miktarda altın ve gümüş aktarılmıştır.\n\nBu gelişmenin Avrupa toplumunda yol açtığı doğrudan sonuç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Toprak sahibi derebeylerin siyasi gücünün artması",
+      "Ticaretle uğraşan burjuva sınıfının zenginleşmesi",
+      "İpek ve Baharat yollarının ticari önemini koruması",
+      "Akdeniz limanlarının ticari hacminin yükselmesi"
+    ],
+    "correct": 1,
+    "explanation": "Yeni kıtaların keşfi ve değerli maden akışı, deniz ticaretiyle uğraşan burjuva sınıfının ekonomik ve sosyal olarak güçlenmesini sağlamıştır.",
+    "hint": "İpucu: Ticaretin gelişmesiyle birlikte kentlerde ticaretle meşgul zümrenin serveti artmıştır."
+  },
+  {
+    "id": "TARIH4-T27-S08",
+    "prompt": "XVII. yüzyılda Osmanlı Devleti'nde tarımsal üretimi nedensiz yere terk eden ve toprağını işlemeyen köylülerden alınan tazminat niteliğindeki vergi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çiftbozan",
+      "Cizye",
+      "Öşür",
+      "İltizam"
+    ],
+    "correct": 0,
+    "explanation": "Toprağını üst üste mazeretsiz olarak ekmeyen veya terk eden köylülerden üretimin aksamasını önlemek amacıyla Çiftbozan vergisi alınırdı.",
+    "hint": "İpucu: Toprağını ve çiftini terk edip üretimi bozanlardan alınan verginin adını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T27-S09",
+    "prompt": "Fatih Sultan Mehmed Dönemi'nde İstanbul'a gelerek Ayasofya Medresesi'nde başmüderrislik yapan, matematik ve astronomi alanındaki eserleriyle tanınan bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sabuncuoğlu Şerefeddin",
+      "Takıyyüddin er-Râsıd",
+      "Ali Kuşçu",
+      "Katip Çelebi"
+    ],
+    "correct": 2,
+    "explanation": "Akkoyunlu Elçisi olarak geldiğinde Fatih'in davetiyle İstanbul'da kalan, astronomi ve matematik bilgini Ali Kuşçu Ayasofya Medresesi'ne başmüderris olmuştur.",
+    "hint": "İpucu: Fatih Sultan Mehmed'in davetiyle İstanbul'a gelip medresede matematik dersleri veren astronomu hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T27-S10",
+    "prompt": "Osmanlı toprak sisteminde miri arazilerin gelirleri kullanım amaçlarına göre sınıflara ayrılmıştır.\n\nGeliri doğrudan padişahın annesi, eşleri ve kızlarına ayrılan toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Paşmaklık",
+      "Yurtluk",
+      "Ocaklık",
+      "Mukataa"
+    ],
+    "correct": 0,
+    "explanation": "Miri arazilere ait gelirlerin padişahın annesine, hanımlarına ve kızlarına ayrılan bölümüne Paşmaklık denir.",
+    "hint": "İpucu: Saraydaki hükümdar ailesi kadınlarının kişisel giderleri için tahsis edilen dirlik türüdür."
+  },
+  {
+    "id": "TARIH4-T28-S01",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde 1461 yılında Trabzon Rum İmparatorluğu’na son verilerek bu bölgenin Osmanlı topraklarına katılması, öncelikle aşağıdakilerden hangisini gerçekleştirmeye yöneliktir?",
+    "choices": [
+      "Karadeniz’deki Türk hâkimiyetini pekiştirmek",
+      "Akdeniz ticaretini Venedik’e bırakmak",
+      "İpek Yolu’nu Avrupalı devletlere devretmek",
+      "Baharat Yolu’nun yönünü Okyanusa çevirmek"
+    ],
+    "correct": 0,
+    "explanation": "Trabzon'un fethi, Karadeniz kıyılarındaki Hristiyan hakimiyetine son vererek Karadeniz'deki Türk deniz hakimiyetini güçlendirmeyi amaçlamıştır.",
+    "hint": "İpucu: Trabzon'un coğrafi konumunu ve kuzey denizlerindeki ticaret güvenliğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "TARIH4-T28-S02",
+    "prompt": "Osmanlı Devleti’nde geliri doğrudan padişah hanımlarına, kızlarına ve annelerine ayrılan mirî arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ocaklık",
+      "Yurtluk",
+      "Paşmaklık",
+      "Mukataa"
+    ],
+    "correct": 2,
+    "explanation": "Paşmaklık arazilerinin gelirleri padişahın annesi, eşleri ve kızları gibi hanedan mensubu kadınların şahsi giderleri için tahsis edilirdi.",
+    "hint": "İpucu: Saray kadınlarının ihtiyaçları için ayrılan özel dirlik kategorisini hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T28-S03",
+    "prompt": "Kanuni Sultan Süleyman Dönemi’nde Safeviler ile yapılan ve iki devlet arasındaki ilk resmî barış antlaşması kabul edilen gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kasr-ı Şirin Antlaşması",
+      "Ferhat Paşa Antlaşması",
+      "Nasuh Paşa Antlaşması",
+      "Amasya Antlaşması"
+    ],
+    "correct": 3,
+    "explanation": "1555 tarihli Amasya Antlaşması, Osmanlı Devleti ile Safevi Devleti arasında imzalanan ilk resmi barış antlaşmasıdır.",
+    "hint": "İpucu: 1555 yılında Doğu seferleri sonucunda imzalanan tarihi antlaşmayı düşününüz."
+  },
+  {
+    "id": "TARIH4-T28-S04",
+    "prompt": "XVII. yüzyılda İstanbul’da çıkan Kapıkulu isyanları sonucunda bazı devlet adamları ve padişahlar görevden alınmış veya katledilmiştir.\n\nBu durum Osmanlı Devleti’nde doğrudan aşağıdakilerden hangisine zarar vermiştir?",
+    "choices": [
+      "Merkezî otoritenin gücüne",
+      "Tarımsal üretim miktarına",
+      "Sınır boylarındaki eyalet sayısına",
+      "Gayrimüslimlerin ibadet hakkına"
+    ],
+    "correct": 0,
+    "explanation": "Başkentte ordunun yönetime müdahale etmesi, sadrazam ve padişahların değiştirilmesine yol açarak merkezî otoriteyi doğrudan sarsmıştır.",
+    "hint": "İpucu: Başkentte askerlerin yönetimi baskı altına almasının devlet merkezine etkisini değerlendiriniz."
+  },
+  {
+    "id": "TARIH4-T28-S05",
+    "prompt": "Osmanlı Devleti’nde çarşı ve pazarda satılan malların kalitesini denetleyen ve mallara biçilecek fiyat konusunda uzmanlığına başvurulan lonca yetkilisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yiğitbaşı",
+      "Ehl-i hibre",
+      "Kethüda",
+      "Müneccimbaşı"
+    ],
+    "correct": 1,
+    "explanation": "Ehl-i hibre, mesleğin ehli ve uzmanı olarak üretilen malların niteliğini kontrol eden ve narh tespitinde görüş belirten lonca görevlileridir.",
+    "hint": "İpucu: Bilgisi ve tecrübesiyle ürünün kalitesine karar veren bilirkişileri tanımlayan terimi hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T28-S06",
+    "prompt": "Coğrafi Keşifler sonucunda Atlas Okyanusu kıyısındaki limanların önemi artarken Akdeniz limanları eski ticari canlılığını kaybetmiştir.\n\nBu durumun Osmanlı Devleti üzerindeki en belirgin olumsuz etkisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eyalet sayısının yetersiz kalması",
+      "Gümrük gelirlerinin azalması",
+      "Veraset sisteminin bozulması",
+      "Sancağa çıkma usulünün bitmesi"
+    ],
+    "correct": 1,
+    "explanation": "Akdeniz ticaret yollarının önemini kaybetmesi, Osmanlı Devleti'nin gümrük gelirlerinde ve ticari canlılığında önemli düşüşlere neden olmuştur.",
+    "hint": "İpucu: Ticaret yollarının kaymasının doğrudan devlet ekonomisine ve gümrük vergilerine etkisini dikkate alınız."
+  },
+  {
+    "id": "TARIH4-T28-S07",
+    "prompt": "1515 yılında yapılan Turnadağ Savaşı ile Dulkadiroğulları Beyliği’ne son verilmiştir.\n\nBu gelişmenin Osmanlı Devleti açısından en önemli sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Baharat Yolu’nun tamamen Osmanlı kontrolüne geçmesi",
+      "Karadeniz’in bir Türk gölü hâline gelmesi",
+      "Kutsal emanetlerin İstanbul’a getirilmesi",
+      "Anadolu Türk siyasi birliğinin kesin olarak sağlanması"
+    ],
+    "correct": 3,
+    "explanation": "Dulkadiroğulları Beyliği'nin Osmanlı topraklarına katılmasıyla Anadolu'daki Türk siyasi birliği kesin olarak tamamlanmıştır.",
+    "hint": "İpucu: Anadolu'da Osmanlı egemenliğine giren son beylik ile yurt içindeki birliğin nasıl tamamlandığını hatırlayınız."
+  },
+  {
+    "id": "TARIH4-T28-S08",
+    "prompt": "Osmanlı Devleti, fethettiği Balkan topraklarında yerli halkın dinî inançlarına, adadet anlayışlarına ve geleneklerine müdahale etmemiş; halkın can ve mal güvenliğini teminat altına almıştır. Padişahlar çıkardıkları adaletnâmelerle bölge halkının haksızlığa uğratılmamasını kesin dille emretmiştir.\n\nOsmanlı Devleti'nin fethedilen bölgelerde uyguladığı bu \"gönül kazanma ve adaletli davranma\" politikası aşağıdakilerden hangisidir?",
+    "choices": [
+      "İstimalet politikası",
+      "Devşirme sistemi",
+      "İltizam usulü",
+      "Müsadere uygulaması"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nin fethedilen yerlerdeki halkı hoşgörü, adalet ve koruyucu bir tutumla devlete bağlama politikasına istimalet politikası denir.",
+    "hint": "İpucu: Osmanlı Devleti'nin Balkanlar'da kalıcı olmasını sağlayan hoşgörü ve adalet temelli fetih anlayışını hatırla."
+  },
+  {
+    "id": "TARIH4-T28-S09",
+    "prompt": "Yavuz Sultan Selim Dönemi'nde gerçekleşen Mısır Seferi sonucunda Memlûk Devleti yıkılmış, Doğu Akdeniz ve Suriye-Mısır bölgesi Osmanlı kontrolüne girmiştir.\n\nBu seferin sonucunda denetimi Osmanlı Devleti'ne geçen önemli ticaret yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "İpek Yolu",
+      "Kral Yolu",
+      "Baharat Yolu",
+      "Kürk Yolu"
+    ],
+    "correct": 2,
+    "explanation": "Mısır Seferi ile Mısır ve Kızıldeniz Osmanlı hakimiyetine girmiş, böylece Hindistan'dan başlayıp Mısır üzerinden Akdeniz'e ulaşan Baharat Yolu'nun denetimi Osmanlı Devleti'ne geçmiştir.",
+    "hint": "İpucu: Hindistan ve Uzak Doğu'dan başlayıp Mısır ve Kızıldeniz üzerinden Avrupa'ya taşınan ticaret yolunu hatırla."
+  },
+  {
+    "id": "TARIH4-T28-S10",
+    "prompt": "Osmanlı Devleti’nde toplum; ırk, dil veya soy esas alınarak değil, kişilerin bağlı bulundukları din veya mezhep esasına göre teşkilatlandırılmıştır. Toplumun farklı inanç grupları hâlinde kendi dinî hukukları ve önderleri etrafında örgütlenmesini sağlayan bu yapıya ne ad verilir?",
+    "choices": [
+      "Devşirme sistemi",
+      "Millet sistemi",
+      "İltizam sistemi",
+      "Çifthane sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Osmanlı Devleti'nde toplumsal yapının ırk veya etnik köken yerine din ve mezhep aidiyetine göre düzenlenip yönetilmesine 'millet sistemi' denir.",
+    "hint": "İpucu: Bu sistem halkın soy veya dil yerine, mensup olunan dinî inanç esasına göre kategorize edilmesini anlatır."
+  },
+  {
+    "id": "TARIH4-T29-S01",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde Bizans İmparatorluğu’nu yeniden diriltme umutlarını tamamen ortadan kaldırmak amacıyla 1460 yılında gerçekleştirilen sefer aşağıdakilerden hangisidir?",
+    "choices": [
+      "Belgrad Seferi",
+      "Mora Seferi",
+      "Otlukbeli Seferi",
+      "Eflak Seferi"
+    ],
+    "correct": 1,
+    "explanation": "Mora Despotluğu'nun ortadan kaldırılmasıyla Bizans hanedan üyelerinin yeniden devlet kurma ihtimali engellenmiştir.",
+    "hint": "İpucu: Yunanistan yarımadasında bulunan Bizans hanedan mensuplarına son verilen seferdir."
+  },
+  {
+    "id": "TARIH4-T29-S02",
+    "prompt": "Osmanlı toprak düzeninde geliri doğrudan devlet hazinesine aktarılan ve iltizam sistemiyle açık artırma usulü toplanan mirî arazi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Paşmaklık",
+      "Yurtluk",
+      "Mukataa",
+      "Ocaklık"
+    ],
+    "correct": 2,
+    "explanation": "Gelirleri doğrudan merkezî hazineye nakit olarak aktarılan ve mültezimler vasıtasıyla toplanan mirî arazi mukataadır.",
+    "hint": "İpucu: Peşin para ihtiyacını karşılamak için nakit geliri hazineye aktarılan arazi türüdür."
+  },
+  {
+    "id": "TARIH4-T29-S03",
+    "prompt": "Osmanlı Devleti’nin fethettiği bölgelerdeki halkın inançlarına ve geleneklerine dokunmayarak adaletli bir yönetim sergilemesi \"istimalet politikası\" olarak adlandırılır.\n\nBuna göre istimalet politikasının temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devşirme sistemini tamamen ortadan kaldırmak",
+      "Eyalet sayısını hızla azaltmayı hedeflemek",
+      "Taht kavgalarının son bulmasını sağlamak",
+      "Fethedilen topraklarda kalıcı egemenlik kurmak"
+    ],
+    "correct": 3,
+    "explanation": "İstimalet politikası sayesinde halkın devlete bağlılığı ve güveni sağlanmış, fethedilen kalıcı egemenlik hedeflenmiştir.",
+    "hint": "İpucu: Bölge halkının devlete bağlılığını artırarak hâkimiyeti sürekli kılmayı amaçlar."
+  },
+  {
+    "id": "TARIH4-T29-S04",
+    "prompt": "XVI. yüzyılda Almanya’da Martin Luther’in öncülüğünde başlayan ve Katolik Kilisesi’nin otoritesine karşı çıkarak dinî alanda yeniden yapılanmayı savunan hareket aşağıdakilerden hangisidir?",
+    "choices": [
+      "Reform",
+      "Rönesans",
+      "Hümanizm",
+      "Aydınlanma"
+    ],
+    "correct": 0,
+    "explanation": "Reform, XVI. yüzyılda Hristiyanlığın Katolik mezhebinde yapılan dinî düzenlemeler ve yenileşme hareketidir.",
+    "hint": "İpucu: Kilisenin dinî uygulamalarını eleştiren ve din alanında yenilik sağlayan harekettir."
+  },
+  {
+    "id": "TARIH4-T29-S05",
+    "prompt": "XVII. yüzyılda Anadolu’da çıkan Celâli İsyanları nedeniyle köylülerin güvenlik ve ekonomik sıkıntılardan dolayı topraklarını terk ederek şehirlere göç etmesi olayına verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çifthane",
+      "Büyük Kaçgun",
+      "Müsadere",
+      "İstimalet"
+    ],
+    "correct": 1,
+    "explanation": "Celâli İsyanları'nın yarattığı asayişsizlik sebebiyle halkın köylerini terk edip dağa veya şehirlere kaçmasına Büyük Kaçgun denir.",
+    "hint": "İpucu: Kırsal nüfusun tarlalarını terk ederek güvenli alanlara çekilmesini ifade eden kavramdır."
+  },
+  {
+    "id": "TARIH4-T29-S06",
+    "prompt": "Osmanlı Devleti’nde lonca teşkilatına bağlı esnafların yönetimle olan ilişkilerini düzenleyen ve teşkilatı resmî makamlar önünde temsil eden görevli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yiğitbaşı",
+      "Ehl-i hibre",
+      "Kethüda",
+      "Müneccim"
+    ],
+    "correct": 2,
+    "explanation": "Kethüda (kâhya), lonca esnafı ile devlet arasındaki resmî iletişimi sağlayan yetkilidir.",
+    "hint": "İpucu: Esnaf temsilcisi olarak devlet yöneticileriyle temas kuran lonca yöneticisidir."
+  },
+  {
+    "id": "TARIH4-T29-S07",
+    "prompt": "Osmanlı Devleti’nde Dîvân-ı Hümâyunun asli üyelerinden biri olup devletin gelir ve gider hesaplarını tutmak, yıllık bütçeyi hazırlamak ve hazine ile ilgili işleri yürütmekle görevli divan üyesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Defterdar",
+      "Nişancı",
+      "Kazasker",
+      "Kaptan-ı Derya"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti'nde mali işlerin başı olan, gelir-gider dengesini gözetip bütçeyi hazırlayan Dîvân-ı Hümâyun üyesi defterdardır.",
+    "hint": "İpucu: Bu görevli, Osmanlı Devleti'nde devlet hazinesinin ve mali kayıtların tutulmasından birinci derecede sorumludur."
+  },
+  {
+    "id": "TARIH4-T29-S08",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde kuşatılmasına rağmen alınamayan, Kanuni Sultan Süleyman Dönemi’nde 1521 yılında fethedilerek Osmanlı Devleti’nin Orta Avrupa seferlerinde önemli bir kilit noktası ve askerî üs hâline gelen şehir aşağıdakilerden hangisidir?",
+    "choices": [
+      "Belgrad",
+      "Viyana",
+      "Mora",
+      "Budin"
+    ],
+    "correct": 0,
+    "explanation": "Kanuni Sultan Süleyman 1521'de Belgrad'ı fethederek Batı'ya yönelik seferlerinde ve Orta Avrupa hâkimiyetinde stratejik bir askerî üs elde etmiştir.",
+    "hint": "İpucu: Bu kent, Osmanlı Devleti'nin Macaristan ile Avrupa içlerine yapacağı seferlerde kritik bir kilit noktası işlevi görmüştür."
+  },
+  {
+    "id": "TARIH4-T29-S09",
+    "prompt": "Osmanlı Devleti’nde mirî arazinin yıllık geliri 100 bin akçeden fazla olan, padişah, hanedan üyeleri, veziriazam ve divan üyeleri gibi üst düzey devlet görevlilerine dirlik olarak tahsis edilen toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tımar",
+      "Zeamet",
+      "Has",
+      "Yurtluk"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı dirlik sisteminde yıllık geliri 100 bin akçenin üzerinde olan en yüksek gelirli topraklar 'Has' olarak adlandırılır ve üst düzey idarecilere tahsis edilirdi.",
+    "hint": "İpucu: Gelir düzeyine göre yapılan dirlik sınıflandırmasında en yüksek dereceli ve üst düzey yönetici kesimine ayrılan mirî arazi türüdür."
+  },
+  {
+    "id": "TARIH4-T29-S10",
+    "prompt": "XVII. yüzyılda Avrupa’da yaşanan Otuz Yıl Savaşları’nı (1618-1648) sona erdiren, Kutsal Roma-Germen İmparatorluğu’nun gücünü sınırlandırarak modern diplomasi ve egemen devletler hukukunun temelini atan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Augsburg Antlaşması",
+      "Westphalia Antlaşması",
+      "Karlofça Antlaşması",
+      "Pasarofça Antlaşması"
+    ],
+    "correct": 1,
+    "explanation": "1648 yılında imzalanan Westphalia Antlaşması, Avrupa'daki Otuz Yıl Savaşları'nı sona erdirmiş ve modern uluslararası ilişkiler ile devlet egemenliği anlayışının temelini oluşturmuştur.",
+    "hint": "İpucu: 1648 yılında imzalanan ve laik uluslararası düzenin başlangıcı kabul edilen antlaşmayı düşününüz."
+  },
+  {
+    "id": "TARIH4-T30-S01",
+    "prompt": "Osmanlı Devleti, Balkanlar’da fethettiği topraklara Anadolu’dan getirdiği konar-göçer Türkmen aileleri yerleştirmiştir. Bu ailelerin hem yeni vatanlarında tarımsal üretime katılmaları sağlanmış hem de fethin kalıcı hâle getirilmesi hedeflenmiştir.\n\nOsmanlı Devleti’nin uyguladığı bu sistem aşağıdakilerden hangisidir?",
+    "choices": [
+      "İskân politikası",
+      "İltizam usulü",
+      "Devşirme sistemi",
+      "Müsadere uygulaması"
+    ],
+    "correct": 0,
+    "explanation": "Balkanlar'da fethedilen topraklara Anadolu'dan nüfus nakledilerek bölgenin Türkleşmesini ve fethin kalıcı olmasını sağlayan uygulama iskân politikasıdır.",
+    "hint": "İpucu: Kelime anlamı 'yerleştirme' veya 'yurtlandırma' olan bu politika ile Balkanlar'ın nüfus yapısı dengelenmiştir."
+  },
+  {
+    "id": "TARIH4-T30-S02",
+    "prompt": "Fatih Sultan Mehmed Dönemi’nde;\n• Cenevizlilerin elindeki Amasra alınmış,\n• Candaroğulları Beyliği’ne son verilerek Sinop ve çevresi Osmanlı topraklarına katılmış,\n• Trabzon Rum İmparatorluğu yıkılmıştır.\n\nBu gelişmelerin ortak amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Baharat Yolu’nun kontrolünü tamamen sağlamak",
+      "Karadeniz’de Osmanlı hâkimiyetini güçlendirmek",
+      "Balkanlar’daki Haçlı ittifakını parçalamak",
+      "Kutsal topraklarda Osmanlı denetimini kurmak"
+    ],
+    "correct": 1,
+    "explanation": "Amasra, Sinop ve Trabzon Karadeniz kıyısındaki stratejik liman kentleridir. Bu fetihler Karadeniz hâkimiyetini güçlendirmeyi amaçlamıştır.",
+    "hint": "İpucu: Söz konusu şehirlerin tümü Türkiye'nin kuzey kıyılarında yer alan deniz ticareti merkezleridir."
+  },
+  {
+    "id": "TARIH4-T30-S03",
+    "prompt": "Yavuz Sultan Selim Dönemi’nde 1514 yılında Safevi Devleti ile yapılan ve Osmanlı Devleti’nin zaferiyle sonuçlanarak Doğu Anadolu’nun güvenliğini sağlayan muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mohaç Meydan Muharebesi",
+      "Çaldıran Savaşı",
+      "Otlukbeli Savaşı",
+      "Turnadağ Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "Yavuz Sultan Selim'in 1514'te Şah İsmail idaresindeki Safevi Devleti'ni mağlup ettiği savaş Çaldıran Savaşı'dır.",
+    "hint": "İpucu: Bu savaş sonucunda Doğu Anadolu'daki Şii propagandası ve Safevi tehdidi önemli ölçüde engellenmiştir."
+  },
+  {
+    "id": "TARIH4-T30-S04",
+    "prompt": "1538 yılında Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması ile Andrea Doria yönetimindeki Haçlı donanması arasında gerçekleşen ve Akdeniz’deki Türk üstünlüğünü kesinleştiren deniz savaşı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Preveze Deniz Savaşı",
+      "İnebahtı Deniz Savaşı",
+      "Cerbe Deniz Savaşı",
+      "Navarin Baskını"
+    ],
+    "correct": 0,
+    "explanation": "1538 Preveze Deniz Savaşı kazanılarak Akdeniz bir Türk gölü hâline getirilmiştir.",
+    "hint": "İpucu: Türk Denizcilik Günü olarak da kutlanan bu zafer Kanuni Sultan Süleyman Dönemi'nde gerçekleşmiştir."
+  },
+  {
+    "id": "TARIH4-T30-S05",
+    "prompt": "Osmanlı Devleti’nde devletin siyasi, askerî, mali ve hukuki her türlü ana meselesinin görüşülüp karara bağlandığı, sadrazamın başkanlığında toplanan en yüksek yönetim organı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Lonca Teşkilatı",
+      "Dîvân-ı Hümâyun",
+      "Enderun Mektebi",
+      "Kapıkulu Ocağı"
+    ],
+    "correct": 1,
+    "explanation": "Dîvân-ı Hümâyun, Osmanlı Devleti'nde en yüksek devlet işlerinin görüşülüp karara bağlandığı kuruldur.",
+    "hint": "İpucu: Padişahın veya sadrazamın başkanlığında toplanan bu kurul günümüzdeki Bakanlar Kurulu niteliğindedir."
+  },
+  {
+    "id": "TARIH4-T30-S06",
+    "prompt": "Osmanlı Devleti’nde mülkiyeti devlete ait mirî arazinin gelirlerine göre ayrıldığı dirlik sisteminde, yıllık geliri 20 bin ile 100 bin akçe arasında olan ve orta dereceli devlet memurlarına (kadı, subaşı vb.) tahsis edilen toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Has",
+      "Zeamet",
+      "Tımar",
+      "Mukataa"
+    ],
+    "correct": 1,
+    "explanation": "Dirlik toprakları gelirine göre üç ayrılır: Has (100 bin akçeden fazla), Zeamet (20 bin-100 bin akçe arası), Tımar (20 bin akçeye kadar).",
+    "hint": "İpucu: Yıllık geliri orta düzeyde olan memurlara verilen ve 'has' ile 'tımar' arasında yer alan toprak çeşididir."
+  },
+  {
+    "id": "TARIH4-T30-S07",
+    "prompt": "XV. ve XVI. yüzyıllarda Avrupalı gemicilerin yeni ticaret yolları arayışları sonucunda Coğrafi Keşifler gerçekleşmiştir.\n\nAşağıdakilerden hangisi Coğrafi Keşifler’in dünya tarihi üzerindeki sonuçlarından biri değildir?",
+    "choices": [
+      "Atlas Okyanusu limanlarının önem kazanması",
+      "İpek ve Baharat yollarının ticari canlılığını kaybetmesi",
+      "Avrupa’da sömürge imparatorluklarının kurulması",
+      "Akdeniz limanlarının ticari değerinin hızla artması"
+    ],
+    "correct": 3,
+    "explanation": "Coğrafi Keşifler sonucunda Akdeniz limanları önem kaybetmiş, buna karşılık Atlas Okyanusu kıyısındaki limanlar değer kazanmıştır.",
+    "hint": "İpucu: Keşifler sonucunda yeni okyanus yolları bulunduğu için eski deniz yolları üzerindeki limanlar olumsuz etkilenmiştir."
+  },
+  {
+    "id": "TARIH4-T30-S08",
+    "prompt": "Osmanlı esnaf teşkilatı olan Loncada esnafların kendi aralarındaki dayanışmayı sağlamak, idari makamlarla ilişkileri yürütmek ve loncayı temsil etmekle görevli başkan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kethüda",
+      "Yiğitbaşı",
+      "Ehl-i hibre",
+      "Müderris"
+    ],
+    "correct": 0,
+    "explanation": "Loncada idari işlerden sorumlu olan, esnafı devlet yetkililerine karşı temsil eden kişiye kethüda (kahya) denir.",
+    "hint": "İpucu: Günümüzde esnaf odası başkanı gibi loncayı temsil eden ve hükûmetle temas kuran görevlidir."
+  },
+  {
+    "id": "TARIH4-T30-S09",
+    "prompt": "XVII. yüzyılda İstanbul’da merkez ordusunu oluşturan Kapıkulu askerleri ve Yeniçeriler tarafından çıkarılan isyanların temel sonuçları arasında aşağıdakilerden hangisi yer alır?",
+    "choices": [
+      "Tımar sisteminin üretim kapasitesinin artması",
+      "Ülkedeki tarımsal üretimin tamamen durması",
+      "Padişah veya üst düzey devlet adamlarının görevden alınması",
+      "Eyaletlerdeki asayişin kendiliğinden düzelmesi"
+    ],
+    "correct": 2,
+    "explanation": "İstanbul (Kapıkulu) isyanları sonucunda veziriazamlar, devlet adamları ve hatta zaman zaman padişahlar tahttan indirilmiş veya öldürülmüştür.",
+    "hint": "İpucu: Başkentte çıkan askerî nitelikli isyanlar doğrudan sarayı ve merkezî yönetimi hedef almıştır."
+  },
+  {
+    "id": "TARIH4-T30-S10",
+    "prompt": "Osmanlı Devleti’nde devletin acil nakit para ihtiyacını karşılamak amacıyla doğrudan merkeze bağlı olmayan uzak eyaletlerdeki vergi gelirlerinin ihale usulüyle kişilere kiralandığı sisteme “iltizam” adı verilirdi.\n\nBu sistemde açık artırma ihalesini kazanarak vergiyi devlete peşin ödeyen ve sonrasında mükelleften toplayan kişilere ne ad verilirdi?",
+    "choices": [
+      "Mültezim",
+      "Tımarlı sipahi",
+      "Voyvoda",
+      "Ehl-i hibre"
+    ],
+    "correct": 0,
+    "explanation": "İltizam sisteminde devlet adına vergileri ihale yoluyla peşin ödeyip toplama hakkını elde eden kişilere mültezim denilmektedir.",
+    "hint": "İpucu: Kelime kökeni 'iltizam' kavramı ile aynı kökten türemiştir ve vergi ihalesini alan yükleniciyi ifade eder."
   }
 ]
