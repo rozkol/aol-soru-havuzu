@@ -1818,5 +1818,2085 @@
     "correct": 2,
     "explanation": "Türkiye, I. Dünya Savaşı'ndan sonra dünya barışını korumak için kurulan Milletler Cemiyetine (Cemiyet-i Akvam) üyelik başvurusu yapmamış; cemiyetin özel daveti üzerine 18 Temmuz 1932'de üye olmuştur.",
     "hint": "İpucu: I. Dünya Savaşı sonrasında uluslararası barışı koruma amacıyla kurulan ilk küresel örgütü düşününüz."
+  },
+  {
+    "id": "INKILAP1-T15-S01",
+    "prompt": "I. Dünya Savaşı’nda Mustafa Kemal, Çanakkale Cephesi’nde 19. Tümen Komutanı olarak Arıburnu, Conkbayırı ve Anafartalar’da İtilaf Devletleri’ne karşı büyük başarılar kazanmıştır. Çanakkale’de sergilediği askerî deha, onun hem halk nezdinde tanınmasını sağlamış hem de ileride başlayacak olan bağımsızlık hareketine yön vermesinde belirleyici olmuştur.\n\nBu parçaya göre Çanakkale Savaşları’nın Mustafa Kemal açısından en önemli sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rütbesinin ilk kez generalliğe yükseltilmesi",
+      "Millî Mücadele liderliğine ortam hazırlaması",
+      "Sofya Askerî Ataşeliğine atanmasını sağlaması",
+      "İlk askerî tecrübesini bu cephede kazanması"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal'in Çanakkale Savaşları'ndaki üstün başarıları Türk milleti tarafından tanınmasını sağlamış ve Millî Mücadele'nin önderi olarak benimsenmesinde en önemli etken olmuştur.",
+    "hint": "İpucu: Metnin son cümlesinde Mustafa Kemal'in ileride başlayacak bağımsızlık hareketine yön vermesine yaptığı vurguyu göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T15-S02",
+    "prompt": "Amasya Genelgesi’nde yer alan;\n• “Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.”\n• “Milletin bağımsızlığını, yine milletin azim ve kararı kurtaracaktır.”\nkararları birlikte değerlendirildiğinde aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Millî Mücadele’nin gerekçesi ve yöntemi ortaya konmuştur.",
+      "Millet iradesine dayalı yeni bir yönetimin ilk işaretleri verilmiştir.",
+      "İstanbul Hükûmeti ile tam bir uzlaşma içinde hareket edilmiştir.",
+      "Mücadelenin millete dayanılarak yürütüleceği kararlaştırılmıştır."
+    ],
+    "correct": 2,
+    "explanation": "Amasya Genelgesi, İstanbul Hükûmeti'nin sorumluluklarını yerine getiremediğini belirterek mücadeleyi millete mal etmiştir; dolayısıyla İstanbul Hükûmeti ile uzlaşma değil, bir başkaldırı söz konusudur.",
+    "hint": "İpucu: Genelgenin, İstanbul yönetiminin görevini yapamadığını belirterek milleti harekete geçirmeyi amaçladığını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S03",
+    "prompt": "Millî Mücadele Dönemi’nde TBMM’ye karşı doğrudan İstanbul Hükûmeti tarafından kurulan, İngilizlerin desteğiyle donatılan ve Boğazlar çevresindeki Kuvayımilliye birliklerini etkisiz hâle getirmeyi amaçlayan silahlı oluşum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kuvayıseyyare",
+      "Pontus Çeteleri",
+      "Kuvayıinzibatiye",
+      "Demirci Müfrezesi"
+    ],
+    "correct": 2,
+    "explanation": "Kuvayıinzibatiye (Hilafet Ordusu), doğrudan İstanbul Hükûmeti tarafından kurulan ve İngiliz desteğiyle TBMM'yi yok etmeyi amaçlayan bir isyan gücüdür.",
+    "hint": "İpucu: İstanbul Hükûmeti'nce 'Hilafet Ordusu' olarak da adlandırılan ve saltanat yanlısı güçlerden oluşan birliği düşününüz."
+  },
+  {
+    "id": "INKILAP1-T15-S04",
+    "prompt": "Kurtuluş Savaşı’nda Güney Cephesi’nde Fransız işgal kuvvetlerine karşı Antep halkının direnişini teşkilatlandıran ve “Düşman cesedimi çiğnemeden Antep’e giremez!” diyerek Kilis-Antep yolunda şehit düşen Millî Mücadele kahramanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şahin Bey",
+      "Sütçü İmam",
+      "Yörük Ali Efe",
+      "Gördesli Makbule"
+    ],
+    "correct": 0,
+    "explanation": "Antep savunmasının sembol ismi olan Teğmen Mehmed Sait (Şahin Bey), Fransız kuvvetlerinin Antep'e girmesini engellemek için direnmiş ve şehit düşmüştür.",
+    "hint": "İpucu: Maraş'ta değil, özellikle Antep savunmasında Kilis yolu üzerinde direnişi yöneten kahramanı arayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S05",
+    "prompt": "Batı Cephesi’nde kazanılan II. İnönü Muharebesi’nin ardından Mustafa Kemal Paşa, Batı Cephesi Komutanı İsmet Paşa’ya gönderdiği kutlama telgrafında şu ifadelere yer vermiştir:\n\n“Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.”\n\nMustafa Kemal Paşa bu sözüyle II. İnönü Zaferi’nin özellikle hangi yönünü vurgulamıştır?",
+    "choices": [
+      "Halkın zafere olan inancını ve moralini canlandırmasını",
+      "Kuvayımilliyeden düzenli orduya geçişi başlatmasını",
+      "Sevr Antlaşması’nın bütünüyle yürürlükten kalkmasını",
+      "Millî Mücadele’nin askerî safhasını tamamen bitirmesini"
+    ],
+    "correct": 0,
+    "explanation": "'Makûs talih' (kötü giden kader) ifadesi, Osmanlı'nın uzun yıllardır süren yenilgi sürecinin ve halkın yaşadığı ümitsizliğin bu zaferle kırılarak inanç ve moralin tazelendiğini gösterir.",
+    "hint": "İpucu: 'Makûs talih' kavramının yenilgi psikolojisi ve karamsarlıkla ilgili anlamını göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T15-S06",
+    "prompt": "1 Kasım 1928 tarihinde Yeni Türk Harflerinin kabul edilmesinin ardından, yeni harfleri kısa sürede yetişkin halk kitlelerine öğretmek ve yurt genelinde okuma yazma seferberliği başlatmak amacıyla açılan eğitim kurumları aşağıdakilerden hangisidir?",
+    "choices": [
+      "Millet Mektepleri",
+      "Köy Enstitüleri",
+      "Medreseler",
+      "Darülmuallimin"
+    ],
+    "correct": 0,
+    "explanation": "Yeni Türk harflerinin halka öğretilmesi ve okuma yazma oranının artırılması amacıyla 1928'de Millet Mektepleri açılmıştır.",
+    "hint": "İpucu: Mustafa Kemal Atatürk'ün 'Başöğretmen' unvanını aldığı ve yetişkinlere yönelik açılan okulları düşününüz."
+  },
+  {
+    "id": "INKILAP1-T15-S07",
+    "prompt": "Atatürk Dönemi’nde gerçekleştirilen;\n• Türk Tarih Kurumunun açılması,\n• Türk Dil Kurumunun kurulması,\n• Türk karasularında deniz ticareti hakkını yalnızca Türk gemilerine tanıyan Kabotaj Kanunu’nun kabul edilmesi\ngibi adımlar doğrudan aşağıdaki Atatürk ilkelerinden hangisiyle ilişkilidir?",
+    "choices": [
+      "Milliyetçilik",
+      "Laiklik",
+      "Devletçilik",
+      "Cumhuriyetçilik"
+    ],
+    "correct": 0,
+    "explanation": "Türk tarihinin, Türk dilinin araştırılması ve denizlerdeki millî hakların millileştirilmesi (Kabotaj Kanunu) doğrudan Milliyetçilik ilkesinin gereğidir.",
+    "hint": "İpucu: Uygulamalardaki 'millî benlik', 'öz kaynakları koruma' ve 'Türk kültürünü geliştirme' amacını dikkate alınız."
+  },
+  {
+    "id": "INKILAP1-T15-S08",
+    "prompt": "1930’lu yıllarda İtalya’nın Doğu Akdeniz ve Afrika’daki yayılmacı emelleri karşısında Orta Doğu’da bölgesel barışı ve sınır güvenliğini korumak amacıyla Türkiye, İran, Irak ve Afganistan arasında 1937 yılında imzalanan pakt aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balkan Antantı",
+      "Sadabat Paktı",
+      "Bağdat Paktı",
+      "Ankara Antlaşması"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye, doğu sınırlarının güvenliğini sağlamak amacıyla 1937'de İran, Irak ve Afganistan ile Tahran'daki Sadabat Sarayı'nda Sadabat Paktı'nı imzalamıştır.",
+    "hint": "İpucu: Türkiye'nin doğu ve güney komşularıyla imzaladığı bölgesel güvenlik antlaşmasını arayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S09",
+    "prompt": "1925 yılında Doğu Anadolu’da cumhuriyet rejimine ve inkılaplara karşı ortaya çıkan Şeyh Sait İsyanı’nı bastırmak, ülkede iç asayişi ve kamu düzenini sağlamak amacıyla TBMM tarafından kabul edilen kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takrir-i Sükûn Kanunu",
+      "Hıyanet-i Vataniye Kanunu",
+      "Teşvik-i Sanayi Kanunu",
+      "Kabotaj Kanunu"
+    ],
+    "correct": 0,
+    "explanation": "Şeyh Sait İsyanı sonrası hükûmete geniş yetkiler vererek huzur ve sükûneti sağlamak amacıyla 4 Mart 1925'te Takrir-i Sükûn Kanunu çıkarılmıştır.",
+    "hint": "İpucu: Kelime anlamı 'huzur ve sükûneti sağlama' olan 1925 tarihli kanunu hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S10",
+    "prompt": "Amasya Görüşmeleri’nde (20-22 Ekim 1919) Heyet-i Temsiliye ile İstanbul Hükûmeti arasında Osmanlı Mebusan Meclisinin yeniden açılması konusunda uzlaşmaya varılmıştır. Ancak Mustafa Kemal Paşa, bu meclisin İstanbul dışında, Anadolu’da güvenli bir yerde toplanması gerektiğini ısrarla savunmuştur.\n\nMustafa Kemal Paşa’nın, Mebusan Meclisinin İstanbul’da toplanmasına karşı çıkmasının temel nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Meclis üyelerinin doğrudan padişah tarafından atanacak olması",
+      "İstanbul’un İtilaf Devletleri’nin fiilî baskı ve denetimi altında bulunması",
+      "Heyet-i Temsiliyenin yetkilerinin meclise devredilmek istenmemesi",
+      "Anadolu’da meclis çalışmalarına uygun bir idari merkezin seçilememesi"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal Paşa, İtilaf Devletleri'nin işgal ve denetimi altında bulunan İstanbul'da toplanacak bir meclisin özgürce karar alamayacağını, işgalcilerin milletvekilleri üzerinde baskı kuracağını bildiği için meclisin Anadolu'da güvenli bir yerde açılmasını istemiştir.",
+    "hint": "İpucu: İtilaf Devletleri donanmasının başkentteki varlığını ve milletvekillerinin bağımsız karar almasını engelleyecek baskı ortamını göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T16-S01",
+    "prompt": "Mustafa Kemal, 1905 yılında kurmay yüzbaşı rütbesiyle ilk görev yeri olan Şam’daki 5. Orduya atanmıştır. Şam’da bulunduğu sırada memleket meseleleriyle yakından ilgilenmiş ve yakın arkadaşlarıyla birlikte gizli bir cemiyet kurmuştur.\n\nMustafa Kemal’in Şam’da kurduğu bu cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vatan ve Hürriyet Cemiyeti",
+      "İttihat ve Terakki Fırkası",
+      "Karakol Cemiyeti",
+      "Millî Kongre Cemiyeti"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal, Şam'daki ilk askerî görevinde memleketin kurtuluşu ve hürriyet fikirleri doğrultusunda Vatan ve Hürriyet Cemiyetini kurmuştur.",
+    "hint": "İpucu: Mustafa Kemal'in ilk görev yeri olan Şam'da vatan sevgisi ve hürriyet anlayışıyla kurduğu teşkilatı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T16-S02",
+    "prompt": "Mondros Mütarekesi’nden sonra Adana, Mersin ve Çukurova bölgesinin Fransızlar ve iş birlikçi Ermeni çeteleri tarafından işgal edilmesini engellemek amacıyla İstanbul’da kurulan millî cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Trakya-Paşaeli Cemiyeti",
+      "Trabzon Muhafaza-i Hukuk Cemiyeti",
+      "Kilikyalılar Cemiyeti",
+      "Redd-i İlhak Cemiyeti"
+    ],
+    "correct": 2,
+    "explanation": "Kilikyalılar Cemiyeti, ismini Çukurova bölgesinin eski adından almış olup Adana ve çevresini işgallere karşı savunmak amacıyla kurulmuştur.",
+    "hint": "İpucu: Çukurova bölgesinin antik çağlardaki adını taşıyan ve zararlı zannedilse de yararlı olan direniş cemiyetini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T16-S03",
+    "prompt": "Mustafa Kemal Paşa, 28 Mayıs 1919’da yayımladığı Havza Genelgesi’nde askerî ve mülki amirlerden; işgallerin protesto edilmesini, mitingler düzenlenmesini ve İtilaf Devletleri temsilciliklerine telgraflar çekilmesini istemiştir.\n\nMustafa Kemal Paşa’nın Havza Genelgesi’nde bu kararları almasındaki temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Halkta millî bilinci uyandırmak",
+      "Düzenli ordu kurma çalışmalarını tamamlamak",
+      "Temsil Heyetinin üye sayısını artırmak",
+      "Mebusan Meclisinin toplanmasını sağlamak"
+    ],
+    "correct": 0,
+    "explanation": "Havza Genelgesi ile Anadolu halkının işgallere karşı tepki göstermesi ve Türk milletinde millî bilincin uyandırılması amaçlanmıştır.",
+    "hint": "İpucu: İşgallere karşı halkı harekete geçirmek ve farkındalık oluşturmak için yapılan ilk genelgeyi göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T16-S04",
+    "prompt": "23 Nisan 1920’de açılan I. Türkiye Büyük Millet Meclisi; yasama, yürütme ve yargı yetkilerini doğrudan kendi bünyesinde toplamıştır.\n\nI. TBMM’nin güçler birliği ilkesini benimsemesinin en önemli nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çok partili siyasi hayata zemin hazırlamak",
+      "Kararların hızlı alınıp uygulanmasını sağlamak",
+      "Kabine hükûmeti sistemine geçişi kolaylaştırmak",
+      "Saltanat ve hilafet makamını korumak"
+    ],
+    "correct": 1,
+    "explanation": "Savaş ortamında olağanüstü koşulların gereği olarak kararların ivedilikle alınıp uygulanabilmesi için I. TBMM güçler birliği ilkesini uygulamıştır.",
+    "hint": "İpucu: Millî Mücadele gibi olağanüstü bir savaş döneminde zaman kaybını önleme ve acil kararlar alma zorunluluğunu düşününüz."
+  },
+  {
+    "id": "INKILAP1-T16-S05",
+    "prompt": "Kütahya-Eskişehir Muharebeleri’nin ardından ordunun taşıt, giyecek, yiyecek, silah ve cephane gibi acil gereksinimlerini karşılamak amacıyla Mustafa Kemal Paşa tarafından yayımlanan kararlar bütünü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hıyanet-i Vataniye Kanunu",
+      "Tekâlif-i Milliye Emirleri",
+      "Firariler Kanunu",
+      "Teşkilât-ı Esasiye Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal Paşa, Sakarya Meydan Muharebesi öncesinde ordunun lojistik ihtiyaçlarını halkın katkısıyla karşılamak için Tekâlif-i Milliye Emirleri'ni yayımlamıştır.",
+    "hint": "İpucu: Sakarya Savaşı öncesinde Başkomutan sıfatıyla yayımlanan ve millî yükümlülükleri içeren emirleri hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T16-S06",
+    "prompt": "Kurtuluş Savaşı’nın askerî safhasını sona erdiren ve Doğu Trakya, Boğazlar ile İstanbul’un tek bir kurşun sıkılmadan diplomatik yolla kurtarılmasını sağlayan belge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gümrü Antlaşması",
+      "Moskova Antlaşması",
+      "Mudanya Ateşkes Antlaşması",
+      "Kars Antlaşması"
+    ],
+    "correct": 2,
+    "explanation": "Büyük Taarruz'un kazanılmasının ardından imzalanan Mudanya Ateşkes Antlaşması ile Doğu Trakya ve İstanbul savaş yapılmadan teslim alınmıştır.",
+    "hint": "İpucu: Büyük Taarruz sonrasında İsmet Paşa'nın TBMM adına imzaladığı ve askerî mücadeleyi sonlandıran ateşkes belgesini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T16-S07",
+    "prompt": "Cumhuriyet Dönemi’nde; toplumda hiçbir zümreye, aileye veya sınıfa ayrıcalık tanınmaması, herkesin kanun önünde eşit sayılması ve devlet imkânlarından eşit şekilde faydalanması ilkesi benimsenmiştir.\n\nBuna göre, aşağıdaki inkılaplardan hangisi doğrudan halkçılık ilkesi doğrultusunda gerçekleştirilmiştir?",
+    "choices": [
+      "Ayrıcalık belirten unvan ve lakapların kaldırılması",
+      "Çok partili hayata geçiş denemelerinin yapılması",
+      "Birinci Beş Yıllık Sanayi Planı’nın uygulanması",
+      "Saltanatın kaldırılması"
+    ],
+    "correct": 0,
+    "explanation": "Toplumsal ayrıcalık ifade eden 'hacı, hoca, bey, paşa' gibi unvan ve lakapların kaldırılması, kanun önünde eşitliği sağladığı için halkçılık ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: Sınıfsız, ayrıcalıksız ve eşit bir toplum oluşturmayı hedefleyen uygulamayı göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T16-S08",
+    "prompt": "3 Mart 1924 tarihinde kabul edilen bir kanunla, ordunun siyasetten tamamen ayrılması ve askerlerin görevlerini siyasi çekişmelerden uzak yürütmeleri hedeflenmiştir.\n\nBu amaçla gerçekleştirilen yasal düzenleme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şer’iye ve Evkaf Vekâletinin kaldırılması",
+      "Erkân-ı Harbiye-i Umûmiye Vekâletinin kaldırılması",
+      "Teşkilât-ı Esasiye Kanunu’nun kabul edilmesi",
+      "Takrir-i Sükûn Kanunu’nun çıkarılması"
+    ],
+    "correct": 1,
+    "explanation": "Erkân-ı Harbiye Vekâletinin kaldırılarak yerine doğrudan hükûmete bağlı olmayan Genelkurmay Başkanlığının kurulmasıyla ordu siyasetten ayrılmıştır.",
+    "hint": "İpucu: Savaş bakanlığı konumundaki askerî vekâletin kaldırılarak Genelkurmay Başkanlığına dönüştürülmesini hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T16-S09",
+    "prompt": "Millî Mücadele’nin gerekçesi, amacı ve yöntemi ilk kez Amasya Genelgesi’nde yer almıştır.\n\nBuna göre Amasya Genelgesi’nin aşağıdaki maddelerinden hangisinde Millî Mücadele’nin \"amacı ve yöntemi\" birlikte belirtilmiştir?",
+    "choices": [
+      "Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.",
+      "İstanbul Hükûmeti, üzerine düşen görevi yerine getirememektedir.",
+      "Milletin bağımsızlığını, yine milletin azim ve kararı kurtaracaktır.",
+      "Askerî ve millî örgütlerin hiçbir şekilde dağıtılmaması gerekmektedir."
+    ],
+    "correct": 2,
+    "explanation": "Amasya Genelgesi’nin \"Milletin bağımsızlığını, yine milletin azim ve kararı kurtaracaktır.\" maddesinde; 'milletin bağımsızlığı' kurtuluş mücadelesinin amacını, 'milletin azim ve kararı' ise bu hedefe ulaşmadaki yöntemi ifade eder.",
+    "hint": "İpucu: Kurtuluşun hangi hedefe yönelik olduğunu ve bu hedefin kimin gayreti ve iradesiyle gerçekleştirileceğini belirten kararı aramalısınız."
+  },
+  {
+    "id": "INKILAP1-T16-S10",
+    "prompt": "Lozan Barış Antlaşması’nda Boğazlar, başkanı Türk olan uluslararası bir komisyona bırakılmış ve Boğazların her iki yakasının silahsızlandırılması kabul edilmişti. 1930’lu yıllarda dünyada baş gösteren silahlanma yarışını ve güvenlik tehditlerini dikkate alan Türkiye, ilgili devletlere başvurarak bu statünün değiştirilmesini sağlamıştır.\n\nBoğazlar Komisyonunun kaldırılarak Boğazların savunmasının ve tam egemenliğinin Türkiye’ye geçtiği antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Montrö Boğazlar Sözleşmesi",
+      "Mudanya Ateşkes Antlaşması",
+      "Londra Barış Antlaşması",
+      "Ankara Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1936 yılında imzalanan Montrö Boğazlar Sözleşmesi ile uluslararası Boğazlar Komisyonu kaldırılmış, Boğazların askeri kontrolü ve tüm egemenlik hakları Türkiye Cumhuriyeti'ne devredilmiştir.",
+    "hint": "İpucu: 1936 yılında İsviçre'de imzalanan ve Boğazlar üzerindeki kısıtlamaları sona erdirerek Türkiye'nin egemenliğini pekiştiren sözleşmeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T17-S01",
+    "prompt": "Mustafa Kemal, Trablusgarp Savaşı’nda Enver Bey ve diğer gönüllü subaylarla birlikte kılık değiştirerek gizlice Trablusgarp’a gitmiştir. Burada dağınık hâldeki yerel halkı bir araya getirerek Derne ve Tobruk’ta İtalyan kuvvetlerine karşı başarılı savunma savaşları yürütmüştür.\n\nBu durum Mustafa Kemal’in aşağıdaki kişilik özelliklerinden hangisini daha çok yansıtmaktadır?",
+    "choices": [
+      "İnkılapçılık ve çağdaşlık",
+      "Teşkilatçılık ve liderlik",
+      "Sanatseverlik ve duygusallık",
+      "Açık sözlülük ve tarafsızlık"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal'in yerel halkı organize edip yabancı işgaline karşı bir araya getirmesi onun teşkilatçı ve liderlik yönünü göstermektedir.",
+    "hint": "İpucu: Dağınık güçleri organize etme ve onları bir hedef etrafında toplama yeteneğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T17-S02",
+    "prompt": "Osmanlı Devleti’nin I. Dünya Savaşı’nda açtığı; Mısır’ı İngilizlerden geri almak ve İngiltere’nin sömürgeleriyle olan bağlantısını kesmek amacıyla taarruz harekâtı düzenlediği cephe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çanakkale Cephesi",
+      "Irak Cephesi",
+      "Kanal Cephesi",
+      "Hicaz-Yemen Cephesi"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti, Almanların isteği doğrultusunda Süveyş Kanalı'nı ele geçirip İngiltere'nin Hindistan sömürge yolunu kesmek için Kanal Cephesi'ni açmıştır.",
+    "hint": "İpucu: Süveyş bölgesinde Mısır'ı hedef alan taarruz cephesini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T17-S03",
+    "prompt": "Mondros Ateşkes Antlaşması’nın 24. maddesinde yer alan “Vilâyat-ı Sitte’de (altı doğu ilinde) bir karışıklık çıkarsa İtilaf Devletleri bu illerin herhangi bir kısmını işgal hakkına sahip olacaktır.” hükmüyle İtilaf Devletleri aşağıdakilerden hangisini amaçlamıştır?",
+    "choices": [
+      "Boğazların güvenliğini ve serbest geçişini sağlamayı",
+      "Rusya’ya Kafkaslar üzerinden askerî yardım ulaştırmayı",
+      "Bölgedeki petrol kaynaklarını doğrudan denetim altına almayı",
+      "Doğu Anadolu’da bağımsız bir Ermeni devleti kurmayı"
+    ],
+    "correct": 3,
+    "explanation": "Mondros'un 24. maddesindeki asıl amaç Doğu Anadolu'daki 6 ilde (Vilâyat-ı Sitte) karışıklık çıkararak bağımsız bir Ermeni devleti kurulmasına zemin hazırlamaktı.",
+    "hint": "İpucu: Doğu Anadolu illerinde oluşturulmak istenen azınlık devletini hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T17-S04",
+    "prompt": "Mondros Mütarekesi’nden sonra Dr. Esat Işık öncülüğünde kurulan; silahlı çatışmadan ziyade Türk milletinin haklı davasını gazete, dergi ve basın-yayın yoluyla dünya kamuoyuna duyurmayı ilke edinen cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Millî Kongre Cemiyeti",
+      "Trakya-Paşaeli Müdafaa-i Hukuk Cemiyeti",
+      "Şark Vilayetleri Müdafaa-i Hukuk Cemiyeti",
+      "Trabzon Muhafaza-i Hukuk-ı Milliye Cemiyeti"
+    ],
+    "correct": 0,
+    "explanation": "Millî Kongre Cemiyeti, mücadelesini basın-yayın yoluyla dünya kamuoyuna duyurmayı amaçlayan ve Kuvayımilliye tabirini ilk kez kullanan cemiyettir.",
+    "hint": "İpucu: Ulusal düzeyde basın ve propaganda faaliyetleri yürüten cemiyeti hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T17-S05",
+    "prompt": "Sivas Kongresi’nde Millî Mücadele’nin amaçlarını, kararlarını halka ve dünyaya doğru bir şekilde aktarmak ve kamuoyu oluşturmak amacıyla çıkarılması kararlaştırılan gazete aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tercümân-ı Hakîkat",
+      "İrâde-i Milliye",
+      "İkdam",
+      "Tasvîr-i Efkâr"
+    ],
+    "correct": 1,
+    "explanation": "Sivas Kongresi'nde Heyet-i Temsiliyenin ve Millî Mücadele'nin yayın organı olarak İrâde-i Milliye gazetesinin çıkarılmasına karar verilmiştir.",
+    "hint": "İpucu: Adında millet iradesini barındıran ve Sivas'ta yayımlanmaya başlayan gazeteyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T17-S06",
+    "prompt": "Millî Mücadele Dönemi’nde TBMM Hükûmetine karşı çıkarılan aşağıdaki ayaklanmalardan hangisi, doğrudan İstanbul Hükûmeti tarafından kurulan ve “Hilafet Ordusu” olarak da adlandırılan askerî güçler tarafından çıkarılmıştır?",
+    "choices": [
+      "Demirci Mehmet Efe Ayaklanması",
+      "Çerkez Ethem Ayaklanması",
+      "Kuvay-ı İnzibatiye Ayaklanması",
+      "Delibaş Mehmet Ayaklanması"
+    ],
+    "correct": 2,
+    "explanation": "Kuvay-ı İnzibatiye (Hilafet Ordusu), doğrudan İstanbul Hükûmeti tarafından İngilizlerin desteğiyle Millî Mücadele'yi engellemek amacıyla kurulup sevk edilen güçtür.",
+    "hint": "İpucu: İstanbul Hükûmeti'nin doğrudan finanse edip donattığı 'Hilafet Ordusu' teşkilatını anımsayınız."
+  },
+  {
+    "id": "INKILAP1-T17-S07",
+    "prompt": "Millî Mücadele Dönemi’nde Doğu Cephesi’nde Kâzım Karabekir komutasındaki ordunun Ermenilere karşı kazandığı zaferin ardından imzalanan ve TBMM’nin uluslararası alandaki ilk siyasi başarısı sayılan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ankara Antlaşması",
+      "Kars Antlaşması",
+      "Moskova Antlaşması",
+      "Gümrü Antlaşması"
+    ],
+    "correct": 3,
+    "explanation": "3 Aralık 1920'de Ermenistan ile imzalanan Gümrü Antlaşması, TBMM Hükûmetinin uluslararası alanda imzaladığı ilk antlaşma ve ilk siyasi zaferidir.",
+    "hint": "İpucu: Doğu Cephesi'ni kapatan ve Sevr'deki haklarından ilk vazgeçen devleti kapsayan antlaşmayı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T17-S08",
+    "prompt": "Atatürk’ün “Din bir vicdan meselesidir. Herkes vicdanının emrine uymakta serbesttir. Biz dine saygı gösteririz. Düşünüşe ve inanca karşı değiliz.” sözü doğrudan aşağıdaki Atatürk ilkelerinden hangisiyle ilişkilidir?",
+    "choices": [
+      "Laiklik",
+      "Devletçilik",
+      "Milliyetçilik",
+      "İnkılapçılık"
+    ],
+    "correct": 0,
+    "explanation": "Din ve vicdan özgürlüğünün güvence altına alınması, din ile devlet işlerinin ayrılması doğrudan Laiklik ilkesinin gereğidir.",
+    "hint": "İpucu: Din, inanç ve vicdan hürriyeti kavramlarını temel alan ilkeye odaklanınız."
+  },
+  {
+    "id": "INKILAP1-T17-S09",
+    "prompt": "17 Şubat 1926 tarihinde kabul edilen Türk Medeni Kanunu ile;\n• Tek eşle evlilik zorunlu hâle getirilmiştir.\n• Mirasta ve mahkeme şahitliğinde kadın-erkek eşitliği sağlanmıştır.\n• Kadınlara istedikleri mesleğe serbestçe girebilme hakkı tanınmıştır.\n\nBuna göre Türk Medeni Kanunu ile ilgili olarak aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Toplumsal alanda cinsiyet eşitliğini sağlamayı hedeflediği",
+      "Kadınlara siyasi alanda seçme ve seçilme hakkı tanıdığı",
+      "Aile yapısının çağdaş ve hukuki kurallara bağlandığı",
+      "Hukuksal alandaki kadın haklarının genişletildiği"
+    ],
+    "correct": 1,
+    "explanation": "Türk Medeni Kanunu kadınlara toplumsal ve ekonomik haklar sağlamış, ancak siyasi haklar (seçme ve seçilme) 1930, 1933 ve 1934 yıllarında yapılan anayasa değişiklikleriyle tanınmıştır.",
+    "hint": "İpucu: Kadınların belediye, muhtarlık ve milletvekilliği gibi siyasi haklarının Medeni Kanun kapsamında olup olmadığını değerlendiriniz."
+  },
+  {
+    "id": "INKILAP1-T17-S10",
+    "prompt": "Lozan Barış Antlaşması’ndan sonra Türkiye ile Yunanistan arasında “etabli” (yerleşik) kavramının yorumlanması sebebiyle uzun süre gerginliğe yol açan ve 1930 yılında imzalanan antlaşmayla çözüme kavuşturulan sorun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dış borçlar meselesi",
+      "Musul sorunu",
+      "Nüfus mübadelesi",
+      "Hatay’ın anavatana katılması"
+    ],
+    "correct": 2,
+    "explanation": "Türkiye ve Yunanistan arasında İstanbul'daki Rumlar ve Batı Trakya'daki Türklerin 'etabli' (yerleşik) sayılıp sayılmayacağı konusunda yaşanan nüfus mübadelesi sorunu 1930'da çözülmüştür.",
+    "hint": "İpucu: İki ülke arasında halkların karşılıklı olarak yer değiştirmesi konusundaki uyuşmazlığı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T18-S01",
+    "prompt": "Mustafa Kemal, Harp Akademisinden kurmay yüzbaşı rütbesiyle mezun olduktan sonra 1905 yılında ilk görev yeri olan Şam'a atanmıştır. Burada memleket meselelerini yakından takip etmiş ve yakın arkadaşlarıyla birlikte gizli bir teşkilat oluşturmuştur.\n\nMustafa Kemal'in Şam'da kurduğu bu cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vatan ve Hürriyet Cemiyeti",
+      "İttihat ve Terakki Fırkası",
+      "Karakol Cemiyeti",
+      "Müdafaa-i Hukuk Cemiyeti"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal, 1905 yılında ilk görev yeri olan Şam'da arkadaşlarıyla birlikte Vatan ve Hürriyet Cemiyetini kurarak liderlik ve teşkilatçılık özelliklerini ortaya koymuştur.",
+    "hint": "İpucu: Bu cemiyet, Mustafa Kemal'in hürriyet ve vatan sevgisi fikriyle kurduğu ilk siyasi örgütlenmedir."
+  },
+  {
+    "id": "INKILAP1-T18-S02",
+    "prompt": "Millî Mücadele Dönemi'nde Karadeniz kıyılarında ve Doğu Karadeniz bölgesinde bağımsız bir Hristiyan devleti kurmayı hedefleyen ve yöredeki Türk halkına yönelik silahlı baskılar uygulayan azınlık cemiyeti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Taşnak ve Hınçak Cemiyeti",
+      "Hürriyet ve İtilaf Fırkası",
+      "Pontus Rum Cemiyeti",
+      "Kilikyalılar Cemiyeti"
+    ],
+    "correct": 2,
+    "explanation": "Karadeniz bölgesinde ve özellikle Trabzon merkezli tarihi Pontus İmparatorluğu'nu yeniden canlandırmayı amaçlayan azınlık cemiyeti Pontus Rum Cemiyetidir.",
+    "hint": "İpucu: Karadeniz kıyılarında eski bir krallığın adını taşıyan Rum yapılanmasıdır."
+  },
+  {
+    "id": "INKILAP1-T18-S03",
+    "prompt": "Mustafa Kemal Paşa, 19 Mayıs 1919'da Samsun'a çıktıktan sonra Anadolu'daki komutanlara ve mülki amirlere bir genelge göndermiştir. Bu genelgede işgallerin miting ve gösterilerle protesto edilmesini, İtilaf Devletleri temsilciliklerine ve İstanbul Hükûmetine telgraflar çekilmesini fakat gösteriler sırasında Hristiyan halka zarar verilmemesini istemiştir.\n\nMustafa Kemal'in millî bilinci uyandırmak amacıyla yayımladığı bu ilk genelge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Havza Genelgesi",
+      "Amasya Genelgesi",
+      "Tamim-i Resmî",
+      "Pozantı Kongresi Bildirisi"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal Paşa'nın 28-29 Mayıs 1919'da yayımladığı Havza Genelgesi, halkın işgallere karşı mitingler düzenleyerek ulusal bilinci ilk kez eyleme dökmesini amaçlamıştır.",
+    "hint": "İpucu: Samsun'dan sonra geçilen ilk ilçede yayımlanan ve halkı ilk kez işgallere karşı açık tepki vermeye çağıran belgedir."
+  },
+  {
+    "id": "INKILAP1-T18-S04",
+    "prompt": "1921 Anayasası'nda (Teşkilât-ı Esasiye Kanunu) yer alan;\n• \"Hâkimiyet bilâkayduşart milletindir.\"\n• \"Yürütme kudreti ve yasama salahiyeti milletin yegâne ve gerçek temsilcisi olan Büyük Millet Meclisinde belirir ve toplanır.\"\nmaddeleri aşağıdaki yönetim anlayışlarından hangisinin benimsendiğini kanıtlar?",
+    "choices": [
+      "Kuvvetler ayrılığı",
+      "Güçler birliği",
+      "Çift dereceli seçim",
+      "Mutlak monarşi"
+    ],
+    "correct": 1,
+    "explanation": "Yasama ve yürütme yetkilerinin doğrudan mecliste toplanması ve meclis tarafından yürütülmesi 'güçler birliği' (kuvvetler birliği) ilkesinin uygulandığını gösterir.",
+    "hint": "İpucu: Yasama ve yürütme erklerinin tek bir organda birleşmesini ifade eden kavramdır."
+  },
+  {
+    "id": "INKILAP1-T18-S05",
+    "prompt": "Kütahya-Eskişehir Muharebeleri sonrasında ordunun askerî teçhizat, giyecek, yiyecek, taşıt ve cephane ihtiyaçlarını karşılamak üzere Başkomutan Mustafa Kemal Paşa tarafından yayımlanan ve halkın elindeki olanakların belirli bir kısmını orduya vermesini zorunlu kılan emirler aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hıyanet-i Vataniye",
+      "Misak-ı Maarif",
+      "Tekâlif-i Milliye",
+      "Teşkilât-ı Mahsusa"
+    ],
+    "correct": 2,
+    "explanation": "Mustafa Kemal Paşa, Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını gidermek için 7-8 Ağustos 1921'de Tekâlif-i Milliye (Millî Yükümlülük) Emirleri'ni yayımlamıştır.",
+    "hint": "İpucu: 'Millî yükümlülükler' anlamına gelen ve topyekûn seferberlik sağlayan emirlerdir."
+  },
+  {
+    "id": "INKILAP1-T18-S06",
+    "prompt": "1 Temmuz 1926 tarihinde yürürlüğe giren Kabotaj Kanunu ile Türkiye karasularında ve limanlarında yük ve yolcu taşıma hakkı yalnızca Türk gemilerine ve Türk vatandaşlarına tanınmıştır.\n\nBu uygulama Atatürk'ün aşağıdaki ilkelerinden en çok hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Milliyetçilik",
+      "Laiklik",
+      "Cumhuriyetçilik",
+      "Halkçılık"
+    ],
+    "correct": 0,
+    "explanation": "Karasularımızdaki deniz ticaretinin millîleştirilmesi ve bağımsız hâle getirilmesi doğrudan Türk milletinin haklarını koruduğu için 'Milliyetçilik' ilkesiyle ilgilidir.",
+    "hint": "İpucu: Yabancıların elindeki hakların Türk gemicilerine ve millî sermayeye devredilmesi ulusal bağımsızlıkla örtüşür."
+  },
+  {
+    "id": "INKILAP1-T18-S07",
+    "prompt": "Cumhuriyet Dönemi'nde 1925 yılında alınan bir kararla, tarımsal üretim yapan köylünün ürün üzerinden devlete verdiği geleneksel bir vergi kaldırılmıştır. Bu kararla köylünün ekonomik yükü hafifletilmiş ve tarımsal üretimin artması teşvik edilmiştir.\n\n1925 yılında kaldırılan bu vergi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cizye vergisi",
+      "Aşar vergisi",
+      "Ağıl vergisi",
+      "Haraç vergisi"
+    ],
+    "correct": 1,
+    "explanation": "17 Şubat 1925'te kaldırılan Aşar (öşür) vergisi köylü üzerindeki ağır bir yükü ortadan kaldırarak hem halkçılık ilkesini pekiştirmiş hem de tarımı desteklemiştir.",
+    "hint": "İpucu: Osmanlı Devleti'nden devralınan ve Müslüman köylünün ürettiği tarım ürününden alınan onda birlik vergi türüdür."
+  },
+  {
+    "id": "INKILAP1-T18-S08",
+    "prompt": "3 Mart 1924 tarihinde Şeriye ve Evkaf Vekâletinin kaldırılmasıyla din işlerinin siyasi tartışmaların dışında tutulması hedeflenmiştir.\n\nBu vekâletin yerine dinî inanç ve ibadet işlerini yönetmek amacıyla kurulan kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vakıflar Genel Müdürlüğü",
+      "Diyanet İşleri Başkanlığı",
+      "Türk Hukuk Kurumu",
+      "Millet Mektepleri İdaresi"
+    ],
+    "correct": 1,
+    "explanation": "3 Mart 1924'te Şeriye ve Evkaf Vekâleti kaldırılarak din hizmetlerini yürütmek üzere Diyanet İşleri Başkanlığı kurulmuştur.",
+    "hint": "İpucu: Günümüzde de Türkiye Cumhuriyeti'nde dinî hizmetleri ve ibadethaneleri koordine eden resmî kurumdur."
+  },
+  {
+    "id": "INKILAP1-T18-S09",
+    "prompt": "1930'lu yıllarda İtalya'nın Doğu Akdeniz ve Habeşistan'daki yayılmacı ve saldırgan tutumu Orta Doğu ülkelerini endişelendirmiştir. Bu tehdide karşı sınır güvenliğini sağlamak amacıyla 8 Temmuz 1937'de Türkiye, İran, Irak ve Afganistan arasında Tahran'da imzalanan dostluk ve güvenlik antlaşması aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balkan Antantı",
+      "Montrö Boğazlar Sözleşmesi",
+      "Sadâbat Paktı",
+      "Haliç Konferansı"
+    ],
+    "correct": 2,
+    "explanation": "8 Temmuz 1937'de Tahran'daki Sadâbat Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında Doğu sınırlarının güvenliğini sağlamak amacıyla Sadâbat Paktı imzalanmıştır.",
+    "hint": "İpucu: Türkiye'nin doğu sınırlarının güvenliğini teminat altına almak için komşularıyla imzaladığı paktır."
+  },
+  {
+    "id": "INKILAP1-T18-S10",
+    "prompt": "16 Mart 1920’de İtilaf Devletleri \ntarafından İstanbul’un resmen işgal \nedilmesi ve Mebusan Meclisinin \ndağıtılması, Millî Mücadele sürecinde \naşağıdaki gelişmelerden hangisinin \nyaşanmasını hızlandırmıştır?",
+    "choices": [
+      "Ankara’da Büyük Millet Meclisinin açılmasını",
+      "Mudanya Ateşkes Antlaşması’nın imzalanmasını",
+      "Erzurum Kongresi’nin toplanmasını",
+      "Amasya Genelgesi’nin ilan edilmesini"
+    ],
+    "correct": 0,
+    "explanation": "İtilaf Devletleri’nin 16 Mart 1920’de İstanbul’u resmen işgal ederek Mebusan Meclisini kapatması, millî iradeyi temsil edecek yeni bir meclisin kurulmasını zorunlu kılmış ve 23 Nisan 1920’de Ankara’da Büyük Millet Meclisinin açılmasına zemin hazırlamıştır.",
+    "hint": "İpucu: Başkentin işgali ve meclisin dağıtılması, millet egemenliğini temsil edecek yeni bir yasama organının Anadolu'da faaliyete geçirilmesini zorunlu kılmıştır."
+  },
+  {
+    "id": "INKILAP1-T19-S01",
+    "prompt": "Mustafa Kemal’in Trablusgarp Savaşı sırasında yerel halkı İtalyan işgaline karşı bir araya getirerek Derne ve Tobruk’ta başarılı bir savunma hattı oluşturması, onun öncelikle hangi kişilik özelliğini yansıtmaktadır?",
+    "choices": [
+      "Açık sözlülüğünü",
+      "Teşkilatçılığını",
+      "Sanatseverliğini",
+      "Çok yönlülüğünü"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal'in Trablusgarp'ta dağınık hâldeki yerel halkı örgütleyerek İtalyanlara karşı organize bir direniş gücü oluşturması onun teşkilatçılık ve liderlik yeteneğini gösterir.",
+    "hint": "İpucu: Dağınık insanları ortak bir amaç etrafında toplayıp organize etme becerisini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T19-S02",
+    "prompt": "I. Dünya Savaşı başladığında tarafsızlığını ilan eden ve Boğazları ulaşıma kapatan Osmanlı Devleti’nin fiilen savaşa girmesine yol açan gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "İngiltere’nin Mısır’ı resmen ilhak ettiğini duyurması",
+      "İtalya’nın İttifak grubundan ayrılarak İtilaf safına geçmesi",
+      "Rusya’nın Kafkasya sınırını aşarak saldırı başlatması",
+      "Yavuz ve Midilli gemilerinin Rus limanlarını bombalaması"
+    ],
+    "correct": 3,
+    "explanation": "Almanya'dan kaçarak Osmanlı'ya sığınan ve Yavuz ile Midilli adını alan gemilerin Karadeniz'e açılarak Rus limanlarını bombalamasıyla Osmanlı Devleti fiilen savaşa girmiştir.",
+    "hint": "İpucu: Alman donanmasından Osmanlı'ya sığınan ve isimleri değiştirilen iki zırhlının Karadeniz'deki eylemini hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T19-S03",
+    "prompt": "Millî Mücadele Dönemi’nde diğer cemiyetlerden farklı olarak bölgesel değil, ulusal çapta teşkilatlanan ve dünya kamuoyunu basın-yayın yoluyla bilgilendirmeyi amaçlayan cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kilikyalılar Cemiyeti",
+      "Millî Kongre Cemiyeti",
+      "Trakya-Paşaeli Cemiyeti",
+      "Redd-i İlhak Cemiyeti"
+    ],
+    "correct": 1,
+    "explanation": "Dr. Esat Işık öncülüğünde kurulan Millî Kongre Cemiyeti, işgallerin haksızlığını dünya kamuoyuna basın, yayın ve propaganda yoluyla duyurmayı hedefleyen ulusal bir cemiyettir.",
+    "hint": "İpucu: Silahlı direnişten ziyade gazete, bildiri ve yayın yoluyla haklı davayı savunmayı ilke edinen cemiyeti düşününüz."
+  },
+  {
+    "id": "INKILAP1-T19-S04",
+    "prompt": "Osmanlı Anayasası olan Kanun-ı Esasi’ye göre bir barış antlaşmasının yürürlüğe girebilmesi için meclis onayından geçmesi şarttı.\nBuna göre Sevr Antlaşması’nın hukuken geçersiz sayılmasının temel gerekçesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mebusan Meclisinin onayından geçmemiş olması",
+      "İtilaf Devletleri arasında anlaşmazlık çıkması",
+      "Antlaşma metninin padişah tarafından imzalanmaması",
+      "Mustafa Kemal’in görüşmelerde yer almaması"
+    ],
+    "correct": 0,
+    "explanation": "İstanbul işgal edilip Mebusan Meclisi dağıtıldığı için Sevr Antlaşması meclis onayından geçememiş, bu nedenle hukuki geçerlilik kazanamamış ölü doğmuş bir antlaşma olmuştur.",
+    "hint": "İpucu: Anayasaya göre uluslararası anlaşmaları onaylama yetkisine sahip yasama organının durumunu düşününüz."
+  },
+  {
+    "id": "INKILAP1-T19-S05",
+    "prompt": "Atatürk’ün “Millî egemenlik öyle bir nurdur ki onun karşısında zincirler erir, taç ve tahtlar yanar, yok olur. Milletlerin esareti üzerine kurulmuş müesseseler her tarafta yıkılmaya mahkûmdurlar.” sözü doğrudan aşağıdaki ilkelerden hangisiyle ilişkilidir?",
+    "choices": [
+      "Devletçilik",
+      "Cumhuriyetçilik",
+      "İnkılapçılık",
+      "Laiklik"
+    ],
+    "correct": 1,
+    "explanation": "Millî egemenlik, halk iradesi ve milletin kendi geleceğine karar vermesi doğrudan Cumhuriyetçilik ilkesinin temelini oluşturur.",
+    "hint": "İpucu: 'Millî egemenlik', 'halkın yönetimi' ve 'taç-taht sisteminin reddi' kavramlarının işaret ettiği ilkeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T19-S06",
+    "prompt": "1 Kasım 1928 tarihinde kabul edilen Yeni Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun ile Latin esaslı yeni Türk alfabesine geçilmiştir.\nAşağıdakilerden hangisi bu inkılabın temel amaçları arasında yer alır?",
+    "choices": [
+      "Okuma yazmayı kolaylaştırmak ve eğitim seviyesini yükseltmek",
+      "Batı dillerinin Türkiye'de ana dil olarak kullanımını sağlamak",
+      "Osmanlı Dönemi'nde yazılmış eserlerin basımını yasaklamak",
+      "Yabancı özel okulların faaliyetlerine tamamen son vermek"
+    ],
+    "correct": 0,
+    "explanation": "Harf İnkılabı'nın temel amacı Türkçe ses yapısına uygun bir alfabe ile okuma yazma öğrenimini kolaylaştırmak ve toplumun kültür ve eğitim seviyesini hızla yükseltmektir.",
+    "hint": "İpucu: Bir toplumda alfabe değişiminin halkın eğitimine ve okuryazarlık düzeyine yapacağı katkıyı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T19-S07",
+    "prompt": "Millî Mücadele’nin önemli komutanlarından Kâzım Karabekir, Rauf Orbay, Ali Fuat Cebesoy ve Refet Bele tarafından kurulan Türkiye Cumhuriyeti’nin ilk muhalefet partisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Serbest Cumhuriyet Fırkası",
+      "Demokrat Parti",
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Ahali Cumhuriyet Fırkası"
+    ],
+    "correct": 2,
+    "explanation": "1924 yılında Kâzım Karabekir ve arkadaşları tarafından kurulan Terakkiperver Cumhuriyet Fırkası, Türkiye Cumhuriyeti'nin ilk muhalefet partisidir.",
+    "hint": "İpucu: 1924 yılında kurulan ve programında 'Parti, dinî inanç ve fikirlere saygılıdır' maddesine yer veren partiyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T19-S08",
+    "prompt": "Lozan Barış Antlaşması’nda Boğazların yönetimi uluslararası bir komisyona bırakılmış ve bölge askersizleştirilmişti.\n1936 yılında imzalanan Montrö Boğazlar Sözleşmesi ile Türkiye’nin elde ettiği en önemli kazanım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Boğazlar Komisyonunun üye sayısının artırılması",
+      "Boğazlar üzerinde Türk egemenliğinin tam olarak sağlanması",
+      "Yabancı ticaret gemilerinin Boğazlardan geçişinin durdurulması",
+      "Karadeniz'e kıyısı olan ülkelerle askeri ittifak kurulması"
+    ],
+    "correct": 1,
+    "explanation": "Montrö Boğazlar Sözleşmesi ile uluslararası komisyon kaldırılmış, Türkiye Boğazlarda asker bulundurma hakkı elde etmiş ve Boğazlar üzerinde tam egemenlik sağlanmıştır.",
+    "hint": "İpucu: Uluslararası komisyonun kaldırılması ve Türkiye'nin bölgeye asker yerleştirebilmesi durumunu göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T19-S09",
+    "prompt": "Millî Mücadele Dönemi'nde yayımlanan Amasya Genelgesi'nin aşağıdaki maddelerinden hangisi, yürütülen mücadelenin hem amacını hem de yöntemini açıkça ortaya koymaktadır?",
+    "choices": [
+      "Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.",
+      "İstanbul Hükûmeti üzerine aldığı sorumluluğu yerine getirememektedir.",
+      "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.",
+      "Her ilden milletin güvenini kazanmış üç delege Sivas'a gönderilecektir."
+    ],
+    "correct": 2,
+    "explanation": "Amasya Genelgesi'nde yer alan 'Milletin bağımsızlığını (amaç) yine milletin azim ve kararı (yöntem) kurtaracaktır.' maddesi Millî Mücadele'nin hem amacını hem de yöntemini belirten temel maddedir.",
+    "hint": "İpucu: Kurtuluşun kimin iradesi ve çabasıyla sağlanacağını belirten ifadeyi aramalısınız."
+  },
+  {
+    "id": "INKILAP1-T19-S10",
+    "prompt": "Millî Mücadele Dönemi'nde Doğu Cephesi'nde kazanılan askerî zaferin ardından Ermenistan ile imzalanan ve TBMM Hükûmetinin uluslararası alandaki ilk siyasi başarısı sayılan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gümrü Antlaşması",
+      "Moskova Antlaşması",
+      "Kars Antlaşması",
+      "Ankara Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "3 Aralık 1920'de imzalanan Gümrü Antlaşması, TBMM Hükûmetinin uluslararası alanda kazandığı ilk siyasi ve askerî başarıdır; Ermenistan bu antlaşmayla Misak-ı Millî'yi ve TBMM'yi tanıyan ilk devlet olmuştur.",
+    "hint": "İpucu: Kâzım Karabekir komutasındaki ordunun Doğu Cephesi'nde elde ettiği zafer sonrasında imzalanan ilk barış belgesini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T20-S01",
+    "prompt": "I. Dünya Savaşı sırasında Osmanlı Devleti’nin Çanakkale Cephesi’nde kazandığı askerî zafer, dünya tarihindeki dengeleri derinden etkilemiştir.\n\nAşağıdakilerden hangisi Çanakkale Zaferi’nin uluslararası sonuçlarından biridir?",
+    "choices": [
+      "İtilaf Devletleri'nden yardım alamayan Rusya'da çarlık rejiminin yıkılması",
+      "Osmanlı Devleti'nin savaştan ilk çekilen ittifak devleti olması",
+      "İngiltere'nin Mısır ve Süveyş Kanalı üzerindeki egemenliğinin sona ermesi",
+      "İtalya'nın İttifak Devletleri safına geçerek savaşa katılması"
+    ],
+    "correct": 0,
+    "explanation": "Çanakkale Boğazı'nın geçilememesi nedeniyle İtilaf Devletleri Rusya'ya askerî ve ekonomik yardım ulaştıramamış, bu durum Çarlık Rusyası'nda Bolşevik İhtilali'nin çıkmasında ve Rusya'nın savaştan çekilmesinde etkili olmuştur.",
+    "hint": "İpucu: İtilaf donanmasının boğazları geçememesi Doğu Cephesi'ndeki en büyük müttefiklerini yardımsız bırakmıştır."
+  },
+  {
+    "id": "INKILAP1-T20-S02",
+    "prompt": "İzmir’in Yunan ordusu tarafından işgal edilmesinden sonra Batı Anadolu’da yaşanan katliamları ve olayları yerinde incelemek üzere bölgeye uluslararası bir tahkikat heyeti gönderilmiştir. Heyetin hazırladığı raporda, bölgedeki nüfusun çoğunluğunun Türk olduğu ve yaşanan çatışmalardan Rumların sorumlu olduğu açıkça belirtilmiştir.\n\nMillî Mücadele’nin haklılığını uluslararası alanda ortaya koyan bu ilk belge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Harbord Raporu",
+      "Amiral Bristol Raporu",
+      "Milne Hattı Raporu",
+      "Sandler Raporu"
+    ],
+    "correct": 1,
+    "explanation": "Batı Anadolu'daki Yunan işgalinin haksızlığını ve Türklerin çoğunlukta olduğunu belirten ilk uluslararası resmî belge Amiral Bristol Raporu'dur.",
+    "hint": "İpucu: Batı Anadolu ve İzmir çevresinde incelemelerde bulunan Amerikalı bir amiralin adını taşımaktadır."
+  },
+  {
+    "id": "INKILAP1-T20-S03",
+    "prompt": "Mustafa Kemal Paşa, 19 Mayıs 1919’da Samsun’a çıktıktan sonra yayımladığı bir genelge ile Türk halkından işgalleri protesto eden mitingler düzenlenmesini, İtilaf Devletleri temsilciliklerine ve İstanbul Hükûmetine uyarı telgrafları çekilmesini istemiştir.\n\nMustafa Kemal Paşa’nın millî bilinci uyandırmak amacıyla yayımladığı bu ilk genelge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Havza Genelgesi",
+      "Amasya Genelgesi",
+      "Tamim-i Zafer",
+      "Tekalif-i Milliye Emirleri"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal Paşa, Samsun'dan sonra geçtiği Havza'da yayımladığı genelgeyle işgallere karşı mitingler yapılmasını ve telgraflar çekilmesini isteyerek millî bilinci ilk kez harekete geçirmiştir.",
+    "hint": "İpucu: Samsun'dan sonra Mustafa Kemal'in karargâhını taşıdığı ve ilk genelgeyi yayımladığı ilçenin adıdır."
+  },
+  {
+    "id": "INKILAP1-T20-S04",
+    "prompt": "Büyük Millet Meclisinin açılmasından sonra Anadolu'da meclisin otoritesini sarsmak ve Millî Mücadele hareketini boğmak amacıyla doğrudan İstanbul Hükûmeti tarafından İngilizlerin desteğiyle organize edilen ayaklanma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kuvâ-yı İnzibatiye (Hilafet Ordusu)",
+      "Demirci Mehmet Efe Ayaklanması",
+      "Çerkez Ethem Ayaklanması",
+      "Delibaş Mehmet Ayaklanması"
+    ],
+    "correct": 0,
+    "explanation": "Doğrudan İstanbul Hükûmeti tarafından Millî Mücadele'yi engellemek ve Boğazlar çevresindeki direnişi kırmak için kurulan askerî birlik Kuvâ-yı İnzibatiye'dir (Hilafet Ordusu).",
+    "hint": "İpucu: İstanbul Hükûmeti tarafından saltanat ve hilafet makamını koruma gerekçesiyle teşkil edilen orduyu düşününüz."
+  },
+  {
+    "id": "INKILAP1-T20-S05",
+    "prompt": "Mustafa Kemal Paşa, Batı Cephesi Komutanı İsmet Paşa’ya çektiği kutlama telgrafında “Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.” ifadelerine yer vermiştir.\n\nMustafa Kemal Paşa bu telgrafı aşağıdaki askerî başarıların hangisinden sonra çekmiştir?",
+    "choices": [
+      "I. İnönü Muharebesi",
+      "II. İnönü Muharebesi",
+      "Sakarya Meydan Muharebesi",
+      "Büyük Taarruz"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal Paşa, 'milletin makûs (kötü giden) talihini de yendiniz' sözünü II. İnönü Muharebesi zaferinden sonra İsmet Paşa'ya çektiği telgrafta söylemiştir.",
+    "hint": "İpucu: Yunan taarruzunun İnönü mevzilerinde ikinci defa püskürtüldüğü muharebedir."
+  },
+  {
+    "id": "INKILAP1-T20-S06",
+    "prompt": "Atatürk’ün benimsediği bu anlayış; toplumda hiçbir aileye, zümreye veya sınıfa imtiyaz tanınmamasını, bütün vatandaşların kanun önünde eşit olmasını ve devlet hizmetlerinden farksız biçimde yararlanmasını esas alır.\n\nBu açıklamada Atatürk ilkelerinden hangisi tanımlanmaktadır?",
+    "choices": [
+      "Devletçilik",
+      "Laiklik",
+      "Cumhuriyetçilik",
+      "Halkçılık"
+    ],
+    "correct": 3,
+    "explanation": "Toplumda sınıf ve ayrıcalıkların reddedilmesi, adalet, kanun önünde eşitlik ve sosyal adalet anlayışı Halkçılık ilkesinin temelini oluşturur.",
+    "hint": "İpucu: Kanun önünde eşitliği ve sınıfsız, ayrıcalıksız bir toplumu hedefleyen temel ilkedir."
+  },
+  {
+    "id": "INKILAP1-T20-S07",
+    "prompt": "Lozan Barış Antlaşması’ndan sonra Türkiye, kendi sınırları içerisindeki yabancı ve azınlık okullarının Millî Eğitim Bakanlığının belirlediği kurallara uymasını zorunlu kılmıştır. Bu durum özellikle Fransa ile sorun yaşanmasına yol açmış ancak Türkiye konuyu kendi egemenlik hakkı ve bir iç meselesi sayarak uluslararası alanda tartışılmasına izin vermemiştir.\n\nBu bilgi aşağıdaki konulardan hangisiyle ilgilidir?",
+    "choices": [
+      "Yabancı okullar sorunu",
+      "Nüfus mübadelesi sorunu",
+      "Musul meselesi",
+      "Boğazlar komisyonu"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye, Lozan'dan sonra yabancı okulların Türk kanunlarına uymasını istemiş, Fransa ve Papalık konuyu uluslararası alana taşımak istese de Türkiye bunu iç mesele sayarak reddetmiştir.",
+    "hint": "İpucu: Eğitim kurumlarının Türk kanunlarına bağlanması sürecinde ortaya çıkan gelişmeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T20-S08",
+    "prompt": "Türkiye Cumhuriyeti, Atatürk Dönemi'nde dünya barışına katkıda bulunmak ve dış politikasını \"Yurtta sulh, cihanda sulh\" ilkesi doğrultusunda yürütmek amacıyla 1932 yılında aşağıdaki uluslararası örgütlerden hangisine üye olmuştur?",
+    "choices": [
+      "Birleşmiş Milletler",
+      "Milletler Cemiyeti",
+      "Kuzey Atlantik Paktı",
+      "Avrupa Konseyi"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye, uluslararası barışın korunmasında aktif rol almak amacıyla İspanya'nın teklifi ve Yunanistan'ın desteği ile davet üzerine 18 Temmuz 1932'de Milletler Cemiyeti'ne (Cemiyet-i Akvam) üye olmuştur.",
+    "hint": "İpucu: I. Dünya Savaşı'ndan sonra dünya barışını korumak için Cenevre merkezli kurulan ilk evrensel teşkilattır."
+  },
+  {
+    "id": "INKILAP1-T20-S09",
+    "prompt": "Kurtuluş Savaşı’nın en çetin dönemlerinden olan Kütahya-Eskişehir Muharebeleri devam ederken, 16-21 Temmuz 1921 tarihleri arasında Mustafa Kemal Paşa’nın isteğiyle Ankara’da bir kongre toplanmıştır. Mustafa Kemal Paşa, cephedeki kritik duruma rağmen bu kongrenin ertelenmesine karşı çıkmış ve kongrenin açış konuşmasını bizzat yapmıştır.\n\nMustafa Kemal Paşa’nın bu tutumu, Millî Mücadele Dönemi’nde aşağıdakilerden hangisine verilen önemi doğrudan göstermektedir?",
+    "choices": [
+      "Askerî sanayiye",
+      "Millî eğitime",
+      "Dış ticarete",
+      "Hukuk birliğine"
+    ],
+    "correct": 1,
+    "explanation": "Kütahya-Eskişehir Muharebeleri sürerken Maarif Kongresi'nin ertelenmeden toplanması ve Mustafa Kemal'in cepheden gelerek açış konuşması yapması, eğitime verilen büyük önemi ortaya koymaktadır.",
+    "hint": "İpucu: Savaş şartlarına rağmen öğretmenlerin bir araya geldiği Maarif Kongresi'nin temel amacını ve faaliyet alanını düşününüz."
+  },
+  {
+    "id": "INKILAP1-T20-S10",
+    "prompt": "Mudanya Ateşkes Antlaşması’nda yer alan “İstanbul ve Boğazlar, TBMM Hükûmetinin yönetimine bırakılacaktır.” maddesiyle İtilaf Devletleri aşağıdakilerden hangisini hukuken yok saymıştır?",
+    "choices": [
+      "Kuvayımilliye hareketini",
+      "Osmanlı Devleti’ni",
+      "Sovyet Rusya’yı",
+      "Mebusan Meclisini"
+    ],
+    "correct": 1,
+    "explanation": "İtilaf Devletleri'nin Osmanlı Devleti'nin başkenti olan İstanbul'un yönetimini TBMM Hükûmetine devretmeyi kabul etmesi, Osmanlı Devleti'nin hukuken sona erdiğinin bir göstergesidir.",
+    "hint": "İpucu: Başkentinin idaresi yeni kurulan Ankara hükûmetine devredilen mevcut tarihî imparatorluğu düşününüz."
+  },
+  {
+    "id": "INKILAP1-T21-S01",
+    "prompt": "Osmanlı Devleti, Trablusgarp Savaşı devam ederken patlak veren I. Balkan Savaşı sebebiyle İtalya ile 1912 yılında Uşi Antlaşması'nı imzalamak zorunda kalmıştır. Bu antlaşmayla Trablusgarp ve Bingazi İtalya'ya bırakılırken Rodos ve On İki Ada, Balkan Savaşı'nın sonuna kadar geçici olarak İtalya'nın denetimine verilmiştir. Osmanlı Devleti'nin Rodos ve On İki Ada'yı geçici olarak İtalya'ya bırakmasının temel sebebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Adaların Yunanistan tarafından işgal edilmesini engellemek",
+      "İtalya ile kalıcı bir askerî ve siyasi ittifak kurmak",
+      "Adalardaki Türk nüfusun tamamını Anadolu'ya taşımak",
+      "Trablusgarp'ın daha sonra geri alınmasını garantiye bağlamak"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti, donanması yetersiz olduğu için Balkan Savaşları sırasında Rodos ve On İki Ada'yı Yunan işgaline karşı koruyamayacağını düşünmüş ve adaları geçici olarak İtalya'ya bırakmıştır.",
+    "hint": "İpucu: Osmanlı Devleti'nin Ege adalarını güçlü bir deniz gücüne sahip olan komşu Balkan devletine karşı koruma zorluğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T21-S02",
+    "prompt": "Mondros Ateşkes Antlaşması'nın \"Vilayet-i Sitte'de (Erzurum, Van, Elâzığ, Diyarbakır, Sivas, Bitlis) herhangi bir karışıklık çıkarsa İtilaf Devletleri bu illerin herhangi bir kısmını işgal edebilecektir.\" şeklindeki 24. maddesiyle İtilaf Devletlerinin asıl hedefi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bölgedeki petrol kaynaklarını doğrudan denetim altına almak",
+      "Doğu Anadolu'da bağımsız bir Ermeni devleti kurulmasına zemin hazırlamak",
+      "Boğazların güvenliğini sağlayacak uluslararası bir hat oluşturmak",
+      "Osmanlı ordusunun elindeki tüm silah ve mühimmatı toplamak"
+    ],
+    "correct": 1,
+    "explanation": "Mondros Ateşkes Antlaşması'nın 24. maddesinin asıl amacı, Doğu Anadolu'daki altı vilayette karışıklık çıkararak bölgede bağımsız bir Ermeni devletinin kurulmasını sağlamaktı.",
+    "hint": "İpucu: Metinde geçen altı Doğu vilayetinde uluslararası güçlerce desteklenen ayrılıkçı devlet projesini hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T21-S03",
+    "prompt": "Millî Mücadele Dönemi'nde, adını bölgenin eski tarihî isminden alan; Fransız işgalciler ile onlarla iş birliği yapan Ermeni çetelerinin Adana, Mersin ve Çukurova bölgesindeki faaliyetlerini durdurmak amacıyla kurulan millî cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Redd-i İlhak Cemiyeti",
+      "Trabzon Muhafaza-i Hukuk Cemiyeti",
+      "Trakya-Paşaeli Müdafaa-i Hukuk Cemiyeti",
+      "Kilikyalılar Cemiyeti"
+    ],
+    "correct": 3,
+    "explanation": "Kilikyalılar Cemiyeti, Adana ve Çukurova bölgesinin Fransızlar ve Ermeniler tarafından işgalini engellemek amacıyla kurulan yararlı bir millî cemiyettir.",
+    "hint": "İpucu: Çukurova bölgesinin ilk çağlardaki adı ile anılan millî cemiyeti hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T21-S04",
+    "prompt": "Erzurum Kongresi'nde alınan \"Kuvayımilliyeyi tek kuvvet olarak tanımak ve millî iradeyi hâkim kılmak esastır.\" kararıyla doğrudan aşağıdakilerden hangisi amaçlanmıştır?",
+    "choices": [
+      "Mebusan Meclisinin yetkilerini padişaha devretmek",
+      "Ulusal bağımsızlığı ve millet egemenliğini gerçekleştirmek",
+      "Yabancı bir devletin manda ve himayesi altına girmek",
+      "İstanbul Hükûmeti'nin mevcut politikalarına destek vermek"
+    ],
+    "correct": 1,
+    "explanation": "Kuvayımilliyeyi amil kılmak ulusal bağımsızlığı düşmana karşı sağlamayı, millî iradeyi hâkim kılmak ise yönetimde halkın iradesini yani millî egemenliği geçerli kılmayı ifade eder.",
+    "hint": "İpucu: 'Kuvayımilliye' kavramının bağımsızlıkla, 'millî irade' kavramının ise halk yönetimiyle olan ilişkisini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T21-S05",
+    "prompt": "26 Ağustos 1922'de Türk ordusunun taarruzuyla başlayan ve 30 Ağustos'ta Dumlupınar'da Yunan ordusunun kuşatılarak imha edilmesiyle sonuçlanan, Mustafa Kemal Paşa'nın bizzat yönettiği muharebe aşağıdakilerden hangisidir?",
+    "choices": [
+      "I. İnönü Muharebesi",
+      "Sakarya Meydan Muharebesi",
+      "Başkomutanlık Meydan Muharebesi",
+      "Aslıhanlar Muharebesi"
+    ],
+    "correct": 2,
+    "explanation": "Büyük Taarruz sırasında 30 Ağustos 1922'de Dumlupınar'da Mustafa Kemal Paşa'nın bizzat idare ettiği ve zaferle sonuçlanan muharebe Başkomutanlık Meydan Muharebesi'dir.",
+    "hint": "İpucu: 30 Ağustos Zafer Bayramı olarak kutlanan ve doğrudan Mustafa Kemal'in başkomutan olarak yönettiği savaşı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T21-S06",
+    "prompt": "3 Mart 1924 tarihinde kabul edilen kanunla halifeliğin kaldırılmasının Türkiye Cumhuriyeti'nde aşağıdakilerden hangisine ortam hazırladığı söylenemez?",
+    "choices": [
+      "Meclis hükûmeti sisteminin ilk kez uygulanmaya başlanmasına",
+      "Laik devlet ve hukuk düzenine geçiş sürecinin hızlanmasına",
+      "Yapılacak inkılapların önündeki önemli bir engelin aşılmasına",
+      "Millî egemenlik ve cumhuriyet rejiminin güç kazanmasına"
+    ],
+    "correct": 0,
+    "explanation": "Meclis hükûmeti sistemi 1920'de TBMM'nin açılmasıyla uygulanmış, 29 Ekim 1923'te cumhuriyetin ilanıyla kabine sistemine geçilmiştir; dolayısıyla halifeliğin kaldırılması meclis hükûmeti sistemine geçişe neden olmamıştır.",
+    "hint": "İpucu: Meclis hükûmeti sisteminden kabine sistemine geçişin hangi siyasi inkılapla gerçekleştiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T21-S07",
+    "prompt": "1 Temmuz 1926 tarihinde yürürlüğe giren ve Türkiye limanları arasında yük ve yolcu taşıma hakkını yalnızca Türk gemilerine ve Türk bayrağı taşıyan denizcilere veren kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşvik-i Sanayi Kanunu",
+      "Kabotaj Kanunu",
+      "Aşar Vergisinin Kaldırılması",
+      "Men-i İsrafat Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "Kabotaj Kanunu ile Türk karasularında ve limanlarında deniz taşımacılığı yapma ayrıcalığı Türk denizcilerine verilerek millî denizcilik ve ekonomik bağımsızlık sağlanmıştır.",
+    "hint": "İpucu: Deniz ticareti ve karasularımızdaki egemenlik haklarımızla doğrudan ilgili olan kanunu düşününüz."
+  },
+  {
+    "id": "INKILAP1-T21-S08",
+    "prompt": "1930'lu yıllarda İtalya'nın Doğu Akdeniz ve Orta Doğu'daki saldırgan politikalarına karşı, Türkiye'nin öncülüğünde doğu sınırlarının güvenliğini korumak amacıyla İran, Irak ve Afganistan'ın katılımıyla 1937'de imzalanan bölgesel antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Briand-Kellogg Paktı",
+      "Balkan Antantı",
+      "Bağdat Paktı",
+      "Sadabat Paktı"
+    ],
+    "correct": 3,
+    "explanation": "Sadabat Paktı, 1937'de Tahran'daki Sadabat Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında doğu sınırlarının güvenliğini sağlamak için imzalanmıştır.",
+    "hint": "İpucu: Türkiye'nin doğu ve güneydoğu komşularıyla sınır güvenliği sağlamak amacıyla Tahran'da imzaladığı paktı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T21-S09",
+    "prompt": "Millî Mücadele Dönemi’nde TBMM Hükûmeti ile Ermenistan arasında imzalanan, TBMM’nin varlığının yabancı bir devlet tarafından ilk kez tanındığı ve uluslararası alandaki ilk siyasi başarısı kabul edilen antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kars",
+      "Gümrü",
+      "Moskova",
+      "Mudanya"
+    ],
+    "correct": 1,
+    "explanation": "3 Aralık 1920'de imzalanan Gümrü Antlaşması ile TBMM Hükûmeti uluslararası alandaki ilk siyasi ve askerî başarısını elde etmiş, TBMM'yi tanıyan ilk yabancı devlet Ermenistan olmuştur.",
+    "hint": "İpucu: Doğu Cephesi'nde Kâzım Karabekir komutasındaki birliklerin kazandığı askerî zaferin ardından 1920 yılı sonunda imzalanan antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T21-S10",
+    "prompt": "Lozan Barış Antlaşması’nda yer alan 'Boğazlar, başkanı Türk olan uluslararası bir komisyon tarafından yönetilecektir.' kararı, 1936 yılında imzalanan aşağıdaki antlaşmalardan hangisiyle kaldırılarak Boğazların savunması ve yönetimi tamamen Türkiye’ye bırakılmıştır?",
+    "choices": [
+      "Sadabat Paktı",
+      "Balkan Antantı",
+      "Montrö Boğazlar Sözleşmesi",
+      "Ankara Antlaşması"
+    ],
+    "correct": 2,
+    "explanation": "20 Temmuz 1936'da imzalanan Montrö Boğazlar Sözleşmesi ile Boğazlar Komisyonu lağvedilmiş, komisyonun tüm yetkileri Türkiye'ye devredilerek Türkiye'nin Boğazlar üzerindeki tam egemenliği sağlanmıştır.",
+    "hint": "İpucu: İkinci Dünya Savaşı öncesinde artan uluslararası güvenlik tehditleri üzerine İsviçre'de toplanan konferans sonucunda imzalanan sözleşmeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T22-S01",
+    "prompt": "1909 yılında Meşrutiyet yönetimine karşı çıkan 31 Mart Vakası'nı bastırmak amacıyla Selanik'ten İstanbul'a gelen ve kurmay başkanlığını Mustafa Kemal'in yaptığı askerî birlik aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yıldırım Orduları",
+      "Hareket Ordusu",
+      "Kafkas İslam Ordusu",
+      "Hamidiye Alayları"
+    ],
+    "correct": 1,
+    "explanation": "31 Mart Ayaklanması, Selanik'te hazırlanan ve Mahmut Şevket Paşa komutasında, kurmay başkanlığını Mustafa Kemal'in üstlendiği Hareket Ordusu tarafından bastırılmıştır.",
+    "hint": "İpucu: Meşrutiyeti korumak için Selanik'ten İstanbul'a intikal eden ordunun adını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T22-S02",
+    "prompt": "Millî Mücadele Dönemi'nde Güney Cephesi'nde Fransız işgaline ve Ermeni intikam alaylarına karşı düzenli ordu yerine yalnızca sivil halkın oluşturduğu yerel direniş birlikleri mücadele etmiştir.\n\nBu metne göre Güney Cephesi'ndeki savunma mücadelesi aşağıdakilerden hangisiyle yürütülmüştür?",
+    "choices": [
+      "Teşkilat-ı Mahsusa",
+      "Felâh-ı Vatan",
+      "Muhafız Alayı",
+      "Kuvayımilliye"
+    ],
+    "correct": 3,
+    "explanation": "Güney Cephesi'nde (Maraş, Antep, Urfa) düzenli birlikler yerine doğrudan halkın oluşturduğu Kuvayımilliye birlikleri direniş göstermiştir.",
+    "hint": "İpucu: İşgallere karşı halkın gönüllü olarak kurduğu yerel direniş güçlerini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T22-S03",
+    "prompt": "I. İnönü Zaferi'nin ardından TBMM Hükûmeti ile Sovyet Rusya arasında imzalanan Moskova Antlaşması'nın \"Taraflardan birinin tanımadığı uluslararası bir antlaşmayı diğeri de tanımayacaktır.\" maddesiyle Sovyet Rusya aşağıdakilerden hangisini reddetmiştir?",
+    "choices": [
+      "Mondros Mütarekesi'ni",
+      "Mudanya Ateşkesi'ni",
+      "Sevr Antlaşması'nı",
+      "Lozan Antlaşması'nı"
+    ],
+    "correct": 2,
+    "explanation": "TBMM'nin tanımadığı antlaşma Sevr Antlaşması olduğu için Sovyet Rusya da Sevr Antlaşması'nı geçersiz kabul etmiştir.",
+    "hint": "İpucu: TBMM Hükûmetinin kesinlikle tanımadığı ve Türk milletine zorla dayatılan antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T22-S04",
+    "prompt": "Din ve devlet işlerinin birbirinden ayrılmasını, vicdan hürriyetinin korunmasını ve devlet yönetiminde aklın ile bilimin rehber edinilmesini temel alan Atatürk ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Laiklik",
+      "Devletçilik",
+      "Cumhuriyetçilik",
+      "Milliyetçilik"
+    ],
+    "correct": 0,
+    "explanation": "Din ve devlet işlerinin ayrılması, din ve vicdan özgürlüğünün sağlanması ve akılcılık Atatürk'ün laiklik ilkesinin temel esaslarıdır.",
+    "hint": "İpucu: Akılcılık, bilim ve inanç özgürlüğünü temel alan Atatürk ilkesini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T22-S05",
+    "prompt": "17 Şubat 1926 tarihinde kabul edilen Türk Medeni Kanunu ile;\n• Tek eşle evlilik esası getirildi.\n• Resmî nikâh zorunlu kılındı.\n• Miras ve mahkemede tanıklıkta kadın ve erkek eşitliği sağlandı.\n\nBu yenilikler doğrudan hangi alandaki kadın-erkek eşitliğini sağlamaya yöneliktir?",
+    "choices": [
+      "Siyasi ve askerî",
+      "Sosyal ve hukuki",
+      "Uluslararası ticaret",
+      "Diplomatik temsil"
+    ],
+    "correct": 1,
+    "explanation": "Türk Medeni Kanunu aile, evlilik, miras ve mahkeme süreçlerini düzenleyerek sosyal ve hukuki alanda eşitlik sağlamıştır.",
+    "hint": "İpucu: Aile hayatı, miras paylaşımı ve mahkeme tanıklığının toplumdaki düzen ve kanunlarla olan ilişkisini göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T22-S06",
+    "prompt": "Lozan Barış Antlaşması'nda Boğazlar'ın her iki yakasının askersizleştirilmesi ve yönetiminin uluslararası bir komisyona bırakılması Türkiye'nin egemenlik haklarını sınırlandırmaktaydı.\n\nTürkiye'nin Boğazlar üzerinde tam egemenlik kurmasını ve uluslararası komisyonun kaldırılmasını sağlayan belge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ankara Antlaşması",
+      "Sadabat Paktı",
+      "Balkan Antantı",
+      "Montrö Boğazlar Sözleşmesi"
+    ],
+    "correct": 3,
+    "explanation": "1936 yılında imzalanan Montrö Boğazlar Sözleşmesi ile Boğazlar Komisyonu kaldırılmış ve Boğazların egemenliği bütünüyle Türkiye'ye geçmiştir.",
+    "hint": "İpucu: 1936 yılında İsviçre'de imzalanarak komisyonu kaldıran sözleşmeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T22-S07",
+    "prompt": "Türkiye Cumhuriyeti, barışçı dış politikası ve uluslararası alanda kazandığı saygınlık neticesinde diğer devletlerin davetiyle 1932 yılında aşağıdaki uluslararası kuruluşlardan hangisine üye olmuştur?",
+    "choices": [
+      "Birleşmiş Milletler",
+      "Milletler Cemiyeti",
+      "Kuzey Atlantik Paktı",
+      "Avrupa Konseyi"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye, uluslararası barışa katkı sağlamak amacıyla 1932 yılında Milletler Cemiyeti'ne (Cemiyet-i Akvam) üye olmuştur.",
+    "hint": "İpucu: I. Dünya Savaşı'ndan sonra dünya barışını korumak için kurulan ve 1932'de Türkiye'nin katıldığı cemiyeti düşününüz."
+  },
+  {
+    "id": "INKILAP1-T22-S08",
+    "prompt": "Millî Mücadele Dönemi’nde yayımlanan Amasya Genelgesi’nde yer alan aşağıdaki maddelerden hangisi Millî Mücadele’nin gerekçesini belirtmektedir?",
+    "choices": [
+      "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.",
+      "Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.",
+      "Her ilden milletin güvenini kazanmış delegeler Sivas’a gönderilmelidir.",
+      "Askerî ve millî örgütler hiçbir şekilde lağvedilmeyecektir."
+    ],
+    "correct": 1,
+    "explanation": "Amasya Genelgesi'nde yer alan 'Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.' maddesi, Millî Mücadele'nin başlatılmasının temel gerekçesini (nedenini) ortaya koymaktadır.",
+    "hint": "İpucu: Bir mücadelenin 'neden' yapıldığını ve hangi tehlikeye karşı başlatıldığını açıklayan ifadeyi aramalısın."
+  },
+  {
+    "id": "INKILAP1-T22-S09",
+    "prompt": "Birinci Dünya Savaşı’nda Medine’yi İngiliz destekli isyancı güçlere karşı büyük bir fedakârlık ve kararlılıkla savunarak tarihe 'Medine Müdafii' ve 'Çöl Kaplanı' olarak geçen Osmanlı komutanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fahrettin (Türkkan) Paşa",
+      "Enver Paşa",
+      "Cevat (Çobanlı) Paşa",
+      "Ali Fuat (Cebesoy) Paşa"
+    ],
+    "correct": 0,
+    "explanation": "Hicaz-Yemen Cephesi'nde Medine'yi kutsal emanetlerle birlikte İngilizlere ve isyancılara karşı aylarca savunan komutan Fahrettin (Türkkan) Paşa'dır.",
+    "hint": "İpucu: Hicaz Cephesi'nde sergilediği kahramanca direniş sayesinde kendisine 'Çöl Kaplanı' unvanı verilen komutanı hatırlamalısın."
+  },
+  {
+    "id": "INKILAP1-T22-S10",
+    "prompt": "Kütahya-Eskişehir Muharebeleri’nin ardından Türk ordusunun silah, cephane, giyecek ve yiyecek gibi acil ihtiyaçlarını halkın desteğiyle karşılamak amacıyla Başkomutan Mustafa Kemal Paşa tarafından yayımlanan emirler aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takrir-i Sükûn Emirleri",
+      "Tekâlif-i Milliye Emirleri",
+      "Teşvîk-i Sanayi Kararları",
+      "Misak-ı İktisadi Esasları"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal Paşa, Kütahya-Eskişehir Muharebeleri sonrasında Başkomutanlık yetkisini kullanarak Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını karşılamak üzere 7-8 Ağustos 1921'de Tekâlif-i Milliye (Millî Yükümlülük) Emirleri'ni yayımlamıştır.",
+    "hint": "İpucu: 'Millî yükümlülükler' anlamına gelen ve topyekûn seferberlik ruhuyla orduyu Sakarya Meydan Muharebesi'ne hazırlayan bu düzenlemeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T23-S01",
+    "prompt": "Mustafa Kemal ve bir grup genç Osmanlı subayı, Trablusgarp’ın İtalyanlar tarafından işgali üzerine kılık değiştirerek ve gizlice bölgeye gitmiş, yerel halkı İtalyan işgaline karşı bir araya getirerek Derne ve Tobruk’ta önemli başarılar elde etmiştir.\n\nBu durum Mustafa Kemal’in aşağıdaki kişilik özelliklerinden hangisini doğrudan yansıtmaktadır?",
+    "choices": [
+      "Açık sözlülüğünü",
+      "Teşkilatçılığını",
+      "İnkılapçılığını",
+      "Sanatseverliğini"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal'in Trablusgarp'ta dağınık hâldeki yerel kuvvetleri ve aşiretleri bir araya getirip örgütleyerek İtalyanlara karşı direniş hattı oluşturması, onun teşkilatçılık (örgütleyicilik) yeteneğini göstermektedir.",
+    "hint": "İpucu: Dağınık unsurları bir amaç etrafında toparlama, düzenleme ve örgütleme becerisini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T23-S02",
+    "prompt": "Millî Mücadele Dönemi’nde kurulan aşağıdaki cemiyetlerden hangisi, bölgesel bir kurtuluşu amaçlamak yerine basın ve yayın yoluyla Türk milletinin haklı davasını dünya kamuoyuna duyurmayı amaçlamış ve “Kuvayımilliye” tabirini ilk kez kullanmıştır?",
+    "choices": [
+      "Millî Kongre Cemiyeti",
+      "Kilikyalılar Cemiyeti",
+      "İngiliz Muhipleri Cemiyeti",
+      "Wilson Prensipleri Cemiyeti"
+    ],
+    "correct": 0,
+    "explanation": "Dr. Esat Işık öncülüğünde İstanbul'da kurulan Millî Kongre Cemiyeti, diğer bölgesel direniş cemiyetlerinden farklı olarak ulusal çapta basın-yayın yoluyla mücadeleyi benimsemiş ve Kuvayımilliye ifadesini ilk kez resmî raporunda kullanmıştır.",
+    "hint": "İpucu: Doktor Esat Işık tarafından kurulan ve mücadele yöntemi olarak gazete, broşür ve basın yayın organlarını esas alan ulusal cemiyeti düşününüz."
+  },
+  {
+    "id": "INKILAP1-T23-S03",
+    "prompt": "Millî Mücadele Dönemi’nde parçalanmış hâldeki bölgesel direniş cemiyetlerini tek bir merkezden yöneterek birlik ve beraberliği sağlamak amacıyla tüm cemiyetler aşağıdakilerin hangisinde “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” adı altında birleştirilmiştir?",
+    "choices": [
+      "Amasya Genelgesi’nde",
+      "Havza Genelgesi’nde",
+      "Sivas Kongresi’nde",
+      "Amasya Görüşmeleri’nde"
+    ],
+    "correct": 2,
+    "explanation": "Sivas Kongresi'nde alınan kararla yurdun farklı bölgelerinde kurulmuş olan tüm millî cemiyetler 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' adı altında birleştirilmiş ve Millî Mücadele tek elden yürütülmeye başlanmıştır.",
+    "hint": "İpucu: Yurdun dört bir yanından gelen delegelerin katılımıyla toplanan, her yönüyle ulusal nitelikteki kongreyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T23-S04",
+    "prompt": "Son Osmanlı Mebusan Meclisinde kabul edilen Misak-ı Millî’de yer alan;\n\n“Siyasi, adli ve mali gelişmemizi engelleyen sınırlamalar kaldırılmalıdır.”\n\nkararı ile doğrudan aşağıdakilerden hangisi hedeflenmiştir?",
+    "choices": [
+      "Tam bağımsızlığın sağlanması",
+      "Azınlıklara yeni ayrıcalıklar verilmesi",
+      "Padişahın yetkilerinin artırılması",
+      "Çok partili sisteme geçilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Misak-ı Millî'de yer alan siyasi, adli ve mali sınırlamaların (kapitülasyonların) kaldırılması kararı, devletin egemenlik haklarını kısıtlayan engelleri reddederek tam bağımsızlığı gerçekleştirmeyi amaçlar.",
+    "hint": "İpucu: Kapitülasyonların kaldırılması talebinin devletin egemenlik hakları ve hiçbir dış güce bağımlı olmamasıyla ilişkisini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T23-S05",
+    "prompt": "Toplumda hiçbir sınıfa, zümreye veya kişiye ayrıcalık tanınmamasını, bütün vatandaşların kanun önünde eşit olmasını ve devlet imkânlarından farksız şekilde yararlanmasını esas alan Atatürk ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devletçilik",
+      "Halkçılık",
+      "Cumhuriyetçilik",
+      "Milliyetçilik"
+    ],
+    "correct": 1,
+    "explanation": "Halkçılık ilkesi; kanun önünde eşitliği, sınıf ayrımının reddedilmesini ve toplumun refahı için sosyal adaleti sağlamayı amaçlar.",
+    "hint": "İpucu: Toplumsal eşitlik, sınıf ayrımının olmaması ve ayrıcalıkların reddedilmesi anahtar kavramlarıdır."
+  },
+  {
+    "id": "INKILAP1-T23-S06",
+    "prompt": "1 Kasım 1928 tarihinde Yeni Türk Harflerinin kabul edilmesinin ardından, bu alfabeyi yetişkin halka öğretmek ve okuma yazma seferberliği başlatmak amacıyla açılan yaygın eğitim kurumları aşağıdakilerden hangisidir?",
+    "choices": [
+      "Köy Enstitüleri",
+      "Millet Mektepleri",
+      "Darülmuallimin",
+      "Darülfünun"
+    ],
+    "correct": 1,
+    "explanation": "Yeni Türk harflerinin kabulünden hemen sonra, 16-45 yaş arası vatandaşlara okuma yazma öğretmek amacıyla 24 Kasım 1928'de Millet Mektepleri Talimatnamesi yürürlüğe girmiş ve Millet Mektepleri açılmıştır.",
+    "hint": "İpucu: Mustafa Kemal'e 'Başöğretmen' unvanının verilmesine zemin hazırlayan yaygın eğitim teşkilatını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T23-S07",
+    "prompt": "Kâzım Karabekir, Rauf Bey ve Ali Fuat Paşa gibi Millî Mücadele’nin önde gelen komutan ve siyasetçileri tarafından 1924 yılında kurulan, Türkiye Cumhuriyeti’nin ilk muhalefet partisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Serbest Cumhuriyet Fırkası",
+      "Demokrat Parti",
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Ahali Cumhuriyet Fırkası"
+    ],
+    "correct": 2,
+    "explanation": "17 Kasım 1924'te kurulan Terakkiperver Cumhuriyet Fırkası, Cumhuriyet Halk Fırkasından ayrılan milletvekillerince kurulmuş ve Türkiye Cumhuriyeti'nin ilk muhalefet partisi olmuştur.",
+    "hint": "İpucu: Genel başkanlığını Kâzım Karabekir'in yaptığı ve ekonomide liberalizmi savunan ilk muhalefet partisini anımsayınız."
+  },
+  {
+    "id": "INKILAP1-T23-S08",
+    "prompt": "Lozan Barış Antlaşması’ndan sonra Fransa ve Papalık gibi tarafların görüşme taleplerine karşılık Türkiye, yabancı okullar meselesini kendi iç meselesi saymış ve bu konuda yabancı devletlerle müzakere yapmayı kesinlikle reddetmiştir.\n\nTürkiye’nin bu kararlı tutumu aşağıdakilerden hangisine verdiği önemi doğrudan göstermektedir?",
+    "choices": [
+      "Ulusal bağımsızlık ve devlet egemenliğine",
+      "Batılı devletlerle askerî ittifak kurmaya",
+      "Bölgesel sınırları genişletme politikasına",
+      "Dış borç ödemelerini erteleme arayışına"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye'nin kendi sınırları içindeki eğitim kurumlarıyla ilgili düzenlemeleri iç mesele sayması ve yabancı devletlerin müdahalesine izin vermemesi, tam bağımsızlık ve devlet egemenliği anlayışının bir sonucudur.",
+    "hint": "İpucu: Bir devletin kendi iç işlerine başka devletlerin karışmasına izin vermemesi egemenlik hakkıyla ilgilidir."
+  },
+  {
+    "id": "INKILAP1-T23-S09",
+    "prompt": "Millî Mücadele Dönemi’nde I. İnönü Muharebesi’nin kazanılması üzerine İtilaf Devletleri, Sevr Antlaşması’nı Türk tarafına bazı küçük değişikliklerle kabul ettirebilmek amacıyla aşağıdakilerden hangisini toplamıştır?",
+    "choices": [
+      "Paris Barış Konferansı’nı",
+      "Londra Konferansı’nı",
+      "Haliç Konferansı’nı",
+      "San Remo Konferansı’nı"
+    ],
+    "correct": 1,
+    "explanation": "I. İnönü Zaferi'nin ardından İtilaf Devletleri, Sevr Antlaşması'nı gözden geçirip yumuşatarak kabul ettirmek amacıyla Londra Konferansı'nı toplamıştır. Bu toplantı ile İtilaf Devletleri TBMM Hükûmetini hukuken ilk kez tanımıştır.",
+    "hint": "İpucu: İtilaf Devletleri'nin TBMM Hükûmetini de temsilci göndermeye mecbur kalarak resmen tanıdığı bu uluslararası toplantı İngiltere'nin başkentinde gerçekleşmiştir."
+  },
+  {
+    "id": "INKILAP1-T23-S10",
+    "prompt": "1930’lu yıllarda İtalya’nın Habeşistan’ı işgali ve Doğu Akdeniz’deki yayılmacı politikası karşısında doğu sınırlarını güvenceye almak isteyen Türkiye; İran, Irak ve Afganistan ile bir araya gelerek 1937 yılında aşağıdaki paktlardan hangisini imzalamıştır?",
+    "choices": [
+      "Sadabat Paktı",
+      "Balkan Antantı",
+      "Bağdat Paktı",
+      "Varşova Paktı"
+    ],
+    "correct": 0,
+    "explanation": "İtalya'nın yayılmacı emellerine karşı Türkiye, İran, Irak ve Afganistan arasında sınır güvenliğini korumak amacıyla 1937 yılında Sadabat Paktı imzalanmıştır.",
+    "hint": "İpucu: Türkiye'nin doğu komşularıyla güvenliği pekiştirmek amacıyla Tahran'daki sarayda imzalanan paktı göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T24-S01",
+    "prompt": "1909 yılında Meşrutiyet rejimine ve Kanun-ı Esasi'ye karşı İstanbul'da çıkan 31 Mart İsyanı'nı bastırmak amacıyla Selanik'ten hareket eden ve kurmay başkanlığını Mustafa Kemal'in yaptığı askerî birlik aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kuvayımilliye",
+      "Hareket Ordusu",
+      "Kafkas İslam Ordusu",
+      "Hamidiye Alayları"
+    ],
+    "correct": 1,
+    "explanation": "31 Mart İsyanı'nı bastırmak için Selanik'te Mahmut Şevket Paşa komutasında hazırlanan ve kurmay başkanlığını Mustafa Kemal'in yürüttüğü orduya 'Hareket Ordusu' adı verilmiştir.",
+    "hint": "İpucu: İsyanı bastırmak ve Meşrutiyet düzenini korumak için Selanik'ten yola çıkan bu birliğin adında 'hareket' sözcüğü geçer."
+  },
+  {
+    "id": "INKILAP1-T24-S02",
+    "prompt": "I. Dünya Savaşı'nda Irak Cephesi'nde Osmanlı ordusunun Halil (Kut) Paşa komutasında İngiliz birliklerini kuşatarak General Townshend dahil binlerce İngiliz askerini esir aldığı askerî zafer aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kut'ül Amâre Zaferi",
+      "Çanakkale Deniz Zaferi",
+      "Kanal Harekâtı",
+      "Sarıkamış Harekâtı"
+    ],
+    "correct": 0,
+    "explanation": "Irak Cephesi'nde Halil Paşa komutasındaki Osmanlı kuvvetleri Kut'ül Amâre'de İngiliz tümenini kuşatıp teslim alarak büyük bir zafer elde etmiştir.",
+    "hint": "İpucu: Irak Cephesi'nde İngiliz ordusunun kuşatılıp teslim alındığı yerin adıyla anılan büyük askerî başarıyı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T24-S03",
+    "prompt": "15 Mayıs 1919'da İzmir'in Yunan askerleri tarafından işgali sırasında kordon boyunda işgal kuvvetlerine karşı ilk kurşunu sıkarak Millî Mücadele'nin sembol isimlerinden biri hâline gelen şehit gazeteci aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ali Kemal",
+      "Hasan Tahsin",
+      "Refik Halit",
+      "Yunus Nadi"
+    ],
+    "correct": 1,
+    "explanation": "İzmir'in işgali sırasında Hukuk-ı Beşer gazetesi başyazarı Hasan Tahsin (Osman Nevres), işgalci Yunan askerlerine ilk kurşunu atarak direnişin simgesi olmuştur.",
+    "hint": "İpucu: Hukuk-ı Beşer gazetesinde başyazarlık yapan ve İzmir'deki işgale canı pahasına ilk kurşunla direnen vatansever gazeteciyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T24-S04",
+    "prompt": "23 Nisan 1920'de Ankara'da açılan I. Türkiye Büyük Millet Meclisi; yasama ve yürütme yetkilerini doğrudan kendi bünyesinde toplamıştır.\n\nMeclisin bu uygulaması aşağıdaki ilkelerden hangisine dayandığını göstermektedir?",
+    "choices": [
+      "Güçler ayrılığı",
+      "Kuvvetler birliği",
+      "Tek dereceli seçim",
+      "Çok partili düzen"
+    ],
+    "correct": 1,
+    "explanation": "Savaş şartlarında hızlı karar alıp uygulayabilmek amacıyla yasama ve yürütme yetkilerinin tek mecliste toplanması 'kuvvetler birliği' (güçler birliği) ilkesidir.",
+    "hint": "İpucu: Yasama, yürütme ve yargı gibi devlet erklerinin tek bir organda birleştirilmesi anlamına gelen ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T24-S05",
+    "prompt": "Millî Mücadele Dönemi'nde TBMM Hükûmetinin uluslararası alanda kazandığı ilk askerî ve siyasi zafer sonucunda Doğu Cephesi'nde Ermenistan ile imzaladığı antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gümrü Antlaşması",
+      "Ankara Antlaşması",
+      "Moskova Antlaşması",
+      "Kars Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "Kâzım Karabekir Paşa komutasındaki 15. Kolordu'nun başarısıyla Ermeniler mağlup edilmiş ve 3 Aralık 1920'de imzalanan Gümrü Antlaşması ile TBMM uluslararası alandaki ilk siyasi başarısını elde etmiştir.",
+    "hint": "İpucu: 1920 yılı sonunda doğuda Ermenilerle yapılan ve TBMM'yi tanıyan ilk antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T24-S06",
+    "prompt": "26 Ağustos 1922'de başlatılan taarruz sonucunda, 30 Ağustos'ta Dumlupınar'da Mustafa Kemal Paşa'nın bizzat sevk ve idare ettiği ve işgalci ordunun kesin bir yenilgiye uğratıldığı askerî harekât aşağıdakilerden hangisidir?",
+    "choices": [
+      "I. İnönü Muharebesi",
+      "Sakarya Meydan Muharebesi",
+      "Başkomutanlık Meydan Muharebesi",
+      "II. İnönü Muharebesi"
+    ],
+    "correct": 2,
+    "explanation": "30 Ağustos 1922'de Başkomutan Mustafa Kemal Paşa'nın Dumlupınar'da bizzat yönettiği ve işgalci Yunan ordusunun bozguna uğratıldığı çatışmaya Başkomutanlık Meydan Muharebesi denir.",
+    "hint": "İpucu: 30 Ağustos Zafer Bayramı olarak kutlanan ve doğrudan başkomutan tarafından idare edilen muharebeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T24-S07",
+    "prompt": "3 Mart 1924 tarihinde kabul edilen kanunla halifeliğin kaldırılmasının temel gerekçesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aşar vergisini yeniden düzenlemek",
+      "Laik ve çağdaş devlet düzenini pekiştirmek",
+      "Ekonomik kapitülasyonları sonlandırmak",
+      "Orduyu siyasetten tamamen uzak tutmak"
+    ],
+    "correct": 1,
+    "explanation": "Halifeliğin kaldırılması, cumhuriyetin niteliklerini güçlendirmek, din ile devlet işlerini ayırmak ve laik, çağdaş bir toplum düzeni oluşturmak amacıyla gerçekleştirilmiştir.",
+    "hint": "İpucu: Devlet yönetiminde akılcı, modern ve din işlerinden bağımsız bir yapı kurma hedefini göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T24-S08",
+    "prompt": "Devlet yönetiminde ve toplumsal yaşamda din kurallarının değil; aklın, bilimin ve pozitif hukukun esas alınmasını öngören, din ve vicdan özgürlüğünü devlet teminatına bağlayan Atatürk ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devletçilik",
+      "Milliyetçilik",
+      "Cumhuriyetçilik",
+      "Laiklik"
+    ],
+    "correct": 3,
+    "explanation": "Din ve vicdan özgürlüğünün korunması, devlet işleri ile din işlerinin ayrılması ve aklın ve bilimin rehber edinilmesi Atatürk'ün Laiklik ilkesinin temelidir.",
+    "hint": "İpucu: Akılcılık, bilimsellik ve din ile devlet işlerinin ayrılması prensibini simgeleyen temel ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T24-S09",
+    "prompt": "20 Temmuz 1936'da imzalanan Montrö Boğazlar Sözleşmesi ile uluslararası Boğazlar Komisyonunun varlığı sona erdirilmiş, Boğazların savunması ve tüm denetimi Türkiye'ye devredilmiştir.\n\nBu durumun Türkiye açısından sağladığı en önemli kazanım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Misak-ı Millî doğrultusunda Boğazlarda tam egemenliğin sağlanması",
+      "Yabancı sermayenin Boğazlar ticaretinden tamamen menedilmesi",
+      "Türkiye'nin Milletler Cemiyetine ilk defa üye kabul edilmesi",
+      "Balkan Antantı'nın süresiz olarak uzatılması"
+    ],
+    "correct": 0,
+    "explanation": "Montrö Boğazlar Sözleşmesi sayesinde uluslararası komisyon kaldırılmış ve Boğazlarda Türk askerinin konuşlandırılması sağlanarak Türkiye'nin tam egemenliği ve bağımsızlığı güvence altına alınmıştır.",
+    "hint": "İpucu: Boğazlar üzerindeki yabancı kısıtlamaların kalkması ve Türk ordusunun buralara yerleşmesinin devletin hükümranlığına etkisini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T24-S10",
+    "prompt": "Millî Mücadele Dönemi’nde Kütahya-Eskişehir Muharebeleri’nin ardından ordunun yiyecek, giyecek, cephane ve taşıt gibi acil ihtiyaçlarını halkın desteğiyle temin etmek amacıyla Başkomutan Mustafa Kemal Paşa tarafından yayımlanan düzenleme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşkilât-ı Esasiye Kanunu",
+      "Tekâlif-i Millîye Emirleri",
+      "Hıyanet-i Vataniye Kanunu",
+      "Takrir-i Sükûn Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "Kütahya-Eskişehir Muharebeleri'nden sonra Sakarya Meydan Muharebesi'ne hazırlık sürecinde ordunun ihtiyaçlarını halkın topyekûn katkısıyla karşılamak için Başkomutan Mustafa Kemal Paşa tarafından 7-8 Ağustos 1921'de Tekâlif-i Millîye Emirleri yayımlanmıştır.",
+    "hint": "İpucu: Sakarya Savaşı öncesinde Türk milletinin orduya lojistik ve maddi destek sağlamasını öngören 'millî yükümlülükler'i hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T25-S01",
+    "prompt": "Mustafa Kemal Paşa, 1911 yılında başlayan Trablusgarp Savaşı’na sivil kıyafetler ve takma bir isimle gizlice katılmış; Derne ve Tobruk bölgelerinde yerel halkı İtalyan işgaline karşı bir araya getirerek başarılı direniş birlikleri oluşturmuştur.\n\nMustafa Kemal’in bölge halkını organize ederek ortak bir amaç doğrultusunda harekete geçirmesi, onun öncelikle hangi kişilik özelliğini yansıtmaktadır?",
+    "choices": [
+      "Teşkilatçılığını",
+      "Açık sözlülüğünü",
+      "İnkılapçılığını",
+      "Çok yönlülüğünü"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal'in Trablusgarp'ta dağınık yerel kuvvetleri ve halkı bir araya getirerek düzenli direniş hatları kurması, onun üstün örgütleme ve teşkilatçılık kabiliyetini gösterir.",
+    "hint": "İpucu: Dağınık unsurları ortak bir hedef çevresinde planlı ve düzenli bir güce dönüştürme yeteneğini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T25-S02",
+    "prompt": "Çanakkale Savaşları’nda Türk ordusunun kazandığı büyük zafer, I. Dünya Savaşı’nın seyrini önemli ölçüde değiştirmiştir. İtilaf Devletleri’nden deniz yoluyla gerekli askerî ve ekonomik yardımı alamayan Çarlık Rusyası derin bir krize sürüklenmiş ve ülkede çıkan Bolşevik İhtilali sonucunda Rusya savaştan çekilmek zorunda kalmıştır.\n\nBu durum, Çanakkale Zaferi’nin aşağıdaki alanların hangisindeki uluslararası etkisini ortaya koymaktadır?",
+    "choices": [
+      "Siyasi",
+      "Kültürel",
+      "Hukuki",
+      "Dinî"
+    ],
+    "correct": 0,
+    "explanation": "Bir devletin rejiminin değişmesi, iç karışıklık yaşayarak savaştan çekilmesi ve uluslararası ittifak dengelerinin sarsılması siyasi alandaki bir etkidir.",
+    "hint": "İpucu: Bir ülkedeki rejim değişikliğini ve devletler arasındaki dengelerin değişmesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T25-S03",
+    "prompt": "Amasya Genelgesi’nde yer alan “Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.” kararı, Millî Mücadele’nin seyrinde tarihi bir dönüm noktası oluşturmuştur.\n\nBu karar Millî Mücadele’nin aşağıdakilerden hangisini belirtmesi bakımından temel ilke kabul edilmiştir?",
+    "choices": [
+      "Dış destek arayışını",
+      "Amaç ve yöntemini",
+      "Askerî savunma planını",
+      "Ekonomik kaynaklarını"
+    ],
+    "correct": 1,
+    "explanation": "Bu maddede 'milletin bağımsızlığı' ifadesi Millî Mücadele'nin amacını, 'milletin azim ve kararı' ifadesi ise bu amaca ulaşmak için izlenecek yöntemi ortaya koymuştur.",
+    "hint": "İpucu: Ulaşılmak istenen nihai hedef ile bu hedefe hangi yolla ve kimin gücüyle varılacağını gösteren iki kavramı arayınız."
+  },
+  {
+    "id": "INKILAP1-T25-S04",
+    "prompt": "16 Mart 1920’de İtilaf Devletleri’nin İstanbul’u resmen işgal etmesi ve Mebusan Meclisini basarak bazı milletvekillerini tutuklaması üzerine Millî Mücadele Hareketi hızla yeni tedbirler almıştır.\n\nİstanbul’un işgali ve Osmanlı parlamentosunun dağıtılması, Anadolu’da doğrudan aşağıdakilerden hangisinin gerçekleşmesine zemin hazırlamıştır?",
+    "choices": [
+      "Büyük Millet Meclisinin açılmasına",
+      "Havza Genelgesi’nin yayımlanmasına",
+      "Erzurum Kongresi’nin toplanmasına",
+      "Amasya Görüşmeleri’nin yapılmasına"
+    ],
+    "correct": 0,
+    "explanation": "İstanbul işgal edilip Mebusan Meclisi kapatılınca Mustafa Kemal Ankara'da olağanüstü yetkilere sahip bir meclisin toplanması çağrısında bulunmuş ve 23 Nisan 1920'de TBMM açılmıştır.",
+    "hint": "İpucu: Başkentteki meclis dağıtılınca millî iradenin Ankara'da temsil edilmesini sağlayan gelişmeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T25-S05",
+    "prompt": "Kurtuluş Savaşı sürecinde imzalanan Mudanya Ateşkes Antlaşması sayesinde Doğu Trakya, İstanbul ve Boğazlar bölgesi herhangi bir silahlı çatışmaya girilmeden Türk yönetimine bırakılmıştır.\n\nBu bilgiye dayanarak Mudanya Ateşkes Antlaşması ile ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Millî Mücadele’nin askerî safhasını tamamlamıştır.",
+      "TBMM yabancı devletlerce ilk defa resmen tanınmıştır.",
+      "Misak-ı Millî hedeflerinden tamamen vazgeçilmiştir.",
+      "Anadolu’daki tüm işgaller derhal son bulmuştur."
+    ],
+    "correct": 0,
+    "explanation": "Mudanya Ateşkes Antlaşması ile Türk-Yunan silahlı çatışması sona ermiş, Millî Mücadele'nin askerî safhası tamamlanarak diplomasi safhasına geçilmiştir.",
+    "hint": "İpucu: Sıcak çatışmaların sona erip barış görüşmelerinin önünün açıldığını göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T25-S06",
+    "prompt": "Lozan Barış Antlaşması’nda alınan “Kapitülasyonlar bütün sonuçlarıyla birlikte tamamen kaldırılacaktır.” kararı, yeni Türk devletinin gelişimi açısından dönüm noktası olmuştur.\n\nBu kararla Türkiye’nin öncelikle aşağıdaki alanların hangisinde tam bağımsızlığa ulaşması sağlanmıştır?",
+    "choices": [
+      "Ekonomi",
+      "Askerî",
+      "Eğitim",
+      "Din"
+    ],
+    "correct": 0,
+    "explanation": "Kapitülasyonlar yabancı devletlere tanınan ticari, mali ve adli ayrıcalıklardır. Bunların kaldırılması Türkiye'nin ekonomik bağımsızlığını sağlamıştır.",
+    "hint": "İpucu: Kapitülasyonların devlete vurduğu ticari ve mali sınırlamaları göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T25-S07",
+    "prompt": "Cumhuriyet Dönemi’nde köylünün üzerindeki ağır bir vergi yükü olan Aşar vergisinin kaldırılması ve kanun önünde bütün vatandaşların eşit kabul edilerek hiçbir zümreye ayrıcalık tanınmaması sağlanmıştır.\n\nBu inkılap ve uygulamalar doğrudan Atatürk’ün aşağıdaki ilkelerinden hangisiyle ilişkilidir?",
+    "choices": [
+      "Halkçılık",
+      "Devletçilik",
+      "Laiklik",
+      "Cumhuriyetçilik"
+    ],
+    "correct": 0,
+    "explanation": "Halkçılık ilkesi; toplumda eşitliği, ayrıcalıksız bir kaynaşmayı ve halkın yararına olan sosyal/ekonomik tedbirleri (Aşar vergisinin kaldırılması gibi) savunur.",
+    "hint": "İpucu: Kanun önünde eşitliği, sınıf ayrımının reddini ve halk yararına uygulamaları savunan ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T25-S08",
+    "prompt": "Atatürk Dönemi’nde 1932 yılında Türk Dili Tetkik Cemiyeti (Türk Dil Kurumu) kurularak Türkçenin zenginliğinin ortaya çıkarılması, yabancı dillerin baskısından arındırılması ve bir bilim dili hâline getirilmesi amaçlanmıştır.\n\nBu doğrultuda yürütülen çalışmalar Atatürk’ün en çok hangi ilkesiyle doğrudan bağlantılıdır?",
+    "choices": [
+      "Milliyetçilik",
+      "Devletçilik",
+      "Halkçılık",
+      "Laiklik"
+    ],
+    "correct": 0,
+    "explanation": "Millî dili korumak, geliştirmek ve ulusal benliği güçlendirmek amacıyla yapılan çalışmalar doğrudan Milliyetçilik ilkesinin bir gereğidir.",
+    "hint": "İpucu: Ulusal kültürü, dili ve millî benliği koruma gayesini yansıtan ilkeyi göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T25-S09",
+    "prompt": "Türkiye Cumhuriyeti, Mustafa Kemal Atatürk’ün “Yurtta sulh, cihanda sulh” anlayışı doğrultusunda uluslararası alanda barış yanlısı politikalar izlemiş ve bu yaklaşımı sayesinde 1932 yılında üye devletlerin daveti üzerine aşağıdaki kuruluşlardan hangisine katılmıştır?",
+    "choices": [
+      "Milletler Cemiyeti",
+      "Birleşmiş Milletler",
+      "Kuzey Atlantik Paktı",
+      "Avrupa Konseyi"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye, barışçı dış politikası ve uluslararası sorunları diplomatik yollarla çözme anlayışı neticesinde 1932 yılında özel bir davetle Milletler Cemiyeti'ne (Cemiyet-i Akvam) üye olmuştur.",
+    "hint": "İpucu: I. Dünya Savaşı'ndan sonra dünya barışını korumak için Cenevre merkezli kurulan ilk evrensel teşkilatı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T25-S10",
+    "prompt": "I. İnönü Muharebesi’nin kazanılmasının ardından İtilaf Devletleri, Sevr Antlaşması’nda bazı değişiklikler yaparak Türk tarafına kabul ettirmek amacıyla 1921 yılında Londra Konferansı’nı düzenlemişlerdir. Bu konferansa hem İstanbul Hükûmeti hem de TBMM Hükûmeti birlikte davet edilmiştir.\n\nİtilaf Devletleri’nin her iki hükûmeti aynı anda konferansa çağırmakla ulaşmak istediği temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "İki taraf arasındaki görüş ayrılıklarından faydalanmak",
+      "TBMM Hükûmetinin otoritesini resmen kabullenmek",
+      "Boğazlar bölgesinin yönetimini Türklere bırakmak",
+      "Türk ordusunun Doğu Cephesi’ndeki taarruzunu durdurmak"
+    ],
+    "correct": 0,
+    "explanation": "İtilaf Devletleri, Londra Konferansı'na hem İstanbul Hükûmetini hem de TBMM Hükûmetini çağırarak iki heyet arasında ikilik ve anlaşmazlık çıkarmayı, bu görüş ayrılıklarından yararlanarak Sevr Antlaşması'nı Türk milletine kabul ettirmeyi amaçlamıştır.",
+    "hint": "İpucu: İtilaf Devletleri, aynı milleti temsil eden iki farklı yönetim arasında çıkabilecek anlaşmazlığı kendi çıkarları doğrultusunda kullanmayı hedeflemiştir."
+  },
+  {
+    "id": "INKILAP1-T26-S01",
+    "prompt": "I. Dünya Savaşı sırasında Osmanlı padişahı ve halifesinin ilan ettiği \"Cihad-ı Ekber\" çağrısına rağmen bazı Arap liderlerin İngilizlerle iş birliği yaparak Hicaz-Yemen Cephesi'nde Osmanlı ordusuna karşı mücadeleye girişmesi, aşağıdaki fikir akımlarından hangisinin etkisini kaybettiğini açıkça göstermiştir?",
+    "choices": [
+      "Batıcılık",
+      "Osmanlıcılık",
+      "İslamcılık",
+      "Türkçülük"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nin cihat çağrısına rağmen Müslüman Arapların İngilizlerle birlikte hareket etmesi, İslamcılık (Ümmetçilik) fikrinin geçerliliğini yitirdiğinin en somut kanıtıdır.",
+    "hint": "İpucu: Müslümanların halifenin etrafında birleşerek tek bir çatı altında hareket etmesini savunan ümmetçi düşünceyi göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T26-S02",
+    "prompt": "Mustafa Kemal Paşa’nın 1905 yılında Harp Akademisinden kurmay yüzbaşı olarak mezun olduktan sonra atandığı ilk görev yeri olan Şam’da, yakın arkadaşlarıyla birlikte kurduğu gizli cemiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "İttihat ve Terakki Cemiyeti",
+      "Vatan ve Hürriyet Cemiyeti",
+      "Karakol Cemiyeti",
+      "Hürriyet ve İtilaf Fırkası"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal, ilk görev yeri olan Şam'da 1905 yılında memleketin kurtuluşu amacıyla arkadaşlarıyla birlikte \"Vatan ve Hürriyet Cemiyeti\"ni kurmuştur.",
+    "hint": "İpucu: Mustafa Kemal'in memleket meselelerini çözmek ve meşrutiyeti yeniden canlandırmak amacıyla Şam'daki 5. Ordu görevi sırasında kurduğu teşkilatlanmayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T26-S03",
+    "prompt": "I. Dünya Savaşı sonrasında toplanan Paris Barış Konferansı’nda, daha önce gizli antlaşmalarla İtalya’ya vadedilen İzmir ve çevresinin İngiltere’nin desteğiyle Yunanistan’a verilmesinin temel sebebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "İtalya’nın Doğu Akdeniz’de güçlü bir devlet olmasını engellemek",
+      "Wilson İlkeleri’nin şartlarını eksiksiz uygulamak",
+      "Osmanlı Devleti’nin toprak bütünlüğünü güvence altına almak",
+      "İzmir ve çevresinde yaşayan Türk nüfusunu korumak"
+    ],
+    "correct": 0,
+    "explanation": "İngiltere, Doğu Akdeniz ve Boğazlar civarında güçlü bir İtalya görmek istemediği için sahte nüfus raporlarına dayanarak İzmir ve çevresini kendi güdümündeki Yunanistan'a bırakmıştır.",
+    "hint": "İpucu: İngiltere'nin Akdeniz'deki sömürge yolları üzerinde güçlü bir İtalya yerine zayıf ve yönlendirebileceği bir devleti tercih etmesini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T26-S04",
+    "prompt": "Mustafa Kemal Paşa, 28 Mayıs 1919’da yayımladığı Havza Genelgesi’nde; işgallerin mitinglerle protesto edilmesini, İtilaf Devletleri temsilcilerine ve İstanbul Hükûmetine telgraflar çekilmesini fakat bu sırada azınlıklara kötü muamele yapılmamasını istemiştir.\nMustafa Kemal Paşa’nın bu genelgeyle öncelikli amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Düzenli ordunun kurulmasını sağlamak",
+      "Halkta millî bilincin uyanmasını sağlamak",
+      "İstanbul Hükûmeti ile uzlaşmaya varmak",
+      "Aşar vergisinin toplanmasını durdurmak"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal Havza Genelgesi ile halkı işgallere karşı harekete geçirerek millî bilinci uyandırmayı hedeflemiştir.",
+    "hint": "İpucu: Mitinglerin düzenlenmesi ve telgraflar çekilmesinin halkın işgallere karşı duyarlılığını artırmadaki rolünü değerlendiriniz."
+  },
+  {
+    "id": "INKILAP1-T26-S05",
+    "prompt": "23 Nisan 1920’de açılan I. TBMM; yasama ve yürütme yetkilerini kendisinde toplamış, meclis başkanının aynı zamanda hükûmetin de başkanı olduğu meclis hükûmeti sistemini uygulamıştır.\nBuna göre I. TBMM ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Güçler birliği ilkesi doğrultusunda hareket etmiştir.",
+      "Olağanüstü koşullarda yetkilerini birleştirmiştir.",
+      "Yönetimde kabine sistemini uygulamıştır.",
+      "Kanun yapma ve uygulama yetkisine sahip olmuştur."
+    ],
+    "correct": 2,
+    "explanation": "I. TBMM meclis hükûmeti sistemini benimsemiştir. Kabine sistemine ise 29 Ekim 1923'te Cumhuriyet'in ilanı ile geçilmiştir.",
+    "hint": "İpucu: Kabine sistemine Cumhuriyet'in ilanından sonra geçildiğini ve I. Meclis'te bakanların meclis içerisinden tek tek oylanarak seçildiğini hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T26-S06",
+    "prompt": "Millî Mücadele Dönemi’nde Doğu Cephesi’nde Kâzım Karabekir komutasındaki Türk ordusunun kazandığı askerî zafer sonrasında TBMM ile Ermenistan arasında 3 Aralık 1920’de Gümrü Antlaşması imzalanmıştır.\nBu antlaşmanın TBMM açısından en önemli siyasi sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Uluslararası alanda imzaladığı ilk askerî ve siyasi antlaşma olması",
+      "Fransa’nın Güney Cephesi’nden çekilmesini sağlaması",
+      "Boğazlar üzerinde kesin Türk egemenliğini kurması",
+      "Manda ve himaye fikrinin ilk kez gündeme getirilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Gümrü Antlaşması, TBMM Hükûmetinin uluslararası alanda kazandığı ilk askerî ve siyasi zafer olup Ermenistan TBMM'yi tanıyan ilk yabancı devlet olmuştur.",
+    "hint": "İpucu: Yeni kurulan TBMM'nin varlığını yabancı bir devlete ilk kez resmen kabul ettirdiği belgeyi göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T26-S07",
+    "prompt": "Mustafa Kemal Atatürk’ün “Bizim nazarımızda çiftçi, çoban, işçi, tüccar, sanatkâr, asker, doktor kısacası herhangi bir sosyal müessesede çalışan bir vatandaşın hak, menfaat ve hürriyeti eşittir.” sözü doğrudan aşağıdaki ilkelerden hangisiyle ilişkilidir?",
+    "choices": [
+      "Devletçilik",
+      "Laiklik",
+      "Halkçılık",
+      "İnkılapçılık"
+    ],
+    "correct": 2,
+    "explanation": "Halkçılık ilkesi; toplumda sınıf ve zümre ayrımını reddeder, sosyal adaleti ve kanun önünde eşitliği esas alır.",
+    "hint": "İpucu: Toplumda hiçbir sınıfa ayrıcalık tanınmamasını ve bütün vatandaşların kanun önünde eşitliğini savunan ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T26-S08",
+    "prompt": "17 Şubat 1926 tarihinde kabul edilen Türk Medeni Kanunu ile toplumsal ve ekonomik alanda kadın-erkek eşitliği sağlanmıştır.\nAşağıdakilerden hangisi Türk Medeni Kanunu ile kadınlara sağlanan haklar arasında yer almaz?",
+    "choices": [
+      "Miras paylaşımında eşit haklara sahip olma",
+      "İstediği mesleğe serbestçe girebilme",
+      "Mahkemelerde şahitlikte erkeklerle eşit sayılma",
+      "Milletvekili seçme ve seçilme hakkını kullanma"
+    ],
+    "correct": 3,
+    "explanation": "Türk Medeni Kanunu toplumsal, hukuki ve ekonomik haklar getirmiştir. Siyasi haklar (milletvekili seçme ve seçilme) ise 1934 yılında yapılan anayasa değişikliğiyle tanınmıştır.",
+    "hint": "İpucu: Kadınların siyasal haklarını (seçme ve seçilme) 1930'lu yıllarda anayasa değişiklikleriyle kazandığını dikkate alınız."
+  },
+  {
+    "id": "INKILAP1-T26-S09",
+    "prompt": "1 Temmuz 1926 tarihinde yürürlüğe giren Kabotaj Kanunu ile Türkiye limanları arasında deniz yoluyla yük ve yolcu taşıma hakkı yabancı devletlerden alınarak yalnızca Türk bayraklı gemilere tanınmıştır.\nBu kanunun çıkarılmasının temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deniz ticaretinde ulusal egemenliği ve bağımsızlığı sağlamak",
+      "Yabancı sermayenin sanayi yatırımlarını artırmak",
+      "Köylünün tarımsal kredi ihtiyacını karşılamak",
+      "Eğitim ve kültür kurumlarını devlet denetimine almak"
+    ],
+    "correct": 0,
+    "explanation": "Kabotaj Kanunu ile Osmanlı'dan kalan kapitülasyonların denizlerdeki son izleri silinmiş, Türk karasularında millî bağımsızlık ve egemenlik sağlanmıştır.",
+    "hint": "İpucu: Türk karasularındaki ticari ayrıcalıkların ve millî denizcilik haklarının elde edilmesini göz önünde bulundurunuz."
+  },
+  {
+    "id": "INKILAP1-T26-S10",
+    "prompt": "1930’lu yıllarda İtalya’nın Doğu Akdeniz’e yönelmesi ve Habeşistan’ı işgal etmesi üzerine sınır güvenliklerini sağlamak isteyen Türkiye, İran, Irak ve Afganistan arasında 1937 yılında imzalanan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balkan Antantı",
+      "Sadabat Paktı",
+      "Briand-Kellogg Paktı",
+      "Akdeniz Paktı"
+    ],
+    "correct": 1,
+    "explanation": "1937'de Türkiye, İran, Irak ve Afganistan arasında imzalanan Sadabat Paktı ile Orta Doğu'daki sınırların dokunulmazlığı ve barış hedeflenmiştir.",
+    "hint": "İpucu: Türkiye'nin doğu sınırlarının güvenliğini sağlamak için Orta Doğu devletleriyle kurduğu ittifakı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T27-S01",
+    "prompt": "Mustafa Kemal, 1911 yılında Trablusgarp Savaşı patlak verdiğinde bir grup arkadaşıyla birlikte kılık değiştirerek gizlice Trablusgarp'a gitmiş, burada dağınık hâldeki yerel halkı bir araya getirerek İtalyan işgaline karşı Derne ve Tobruk'ta başarılı direnişler örgütlemiştir. Bu durum, Mustafa Kemal'in aşağıdaki kişilik özelliklerinden hangisini doğrudan yansıtmaktadır?",
+    "choices": [
+      "Teşkilatçılığını",
+      "Açık sözlülüğünü",
+      "Sanatseverliğini",
+      "Batı yanlısı tutumunu"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal'in yerel halkı İtalyanlara karşı bir araya getirip örgütlemesi ve düzenli bir savunma oluşturması onun teşkilatçılık (örgütleyicilik) yeteneğini gösterir.",
+    "hint": "İpucu: Dağınık unsurları bir araya getirip düzenleme ve organize etme yeteneğine odaklanmalısınız."
+  },
+  {
+    "id": "INKILAP1-T27-S02",
+    "prompt": "Sakarya Meydan Muharebesi öncesinde Türk ordusunun yiyecek, giyecek, silah ve cephane gibi ihtiyaçlarını halkın desteğiyle karşılamak amacıyla Mustafa Kemal Paşa tarafından yayımlanan emirler aşağıdakilerden hangisidir?",
+    "choices": [
+      "Misak-ı İktisadi İlkeleri",
+      "Kanun-ı Esasi Maddeleri",
+      "Tekâlif-i Milliye Emirleri",
+      "Teşkilât-ı Esasiye Kanunu"
+    ],
+    "correct": 2,
+    "explanation": "Mustafa Kemal Paşa, Kütahya-Eskişehir Muharebeleri sonrası ordunun acil gereksinimlerini karşılamak için başkomutanlık yetkisine dayanarak Tekâlif-i Milliye (Millî Yükümlülük) Emirleri'ni yayımlamıştır.",
+    "hint": "İpucu: Sakarya Savaşı öncesi halktan ordu için toplanan millî yükümlülükleri düşününüz."
+  },
+  {
+    "id": "INKILAP1-T27-S03",
+    "prompt": "Kurtuluş Savaşı sürecinde Doğu Trakya, İstanbul ve Boğazların savaş yapılmadan, diplomatik yolla İtilaf Devletleri'nden geri alınmasını sağlayan gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mudanya Ateşkes Antlaşması",
+      "Gümrü Antlaşması",
+      "Moskova Antlaşması",
+      "Kars Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "Büyük Taarruz'un zaferle sonuçlanmasının ardından imzalanan Mudanya Ateşkes Antlaşması sayesinde Doğu Trakya, İstanbul ve Boğazlar çatışma olmadan diplomatik başarıyla kurtarılmıştır.",
+    "hint": "İpucu: Batı Cephesi'ndeki büyük askerî zaferden sonra imzalanan ateşkes antlaşmasını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T27-S04",
+    "prompt": "3 Mart 1924 tarihinde Halifeliğin kaldırılmasının yanı sıra Şeriye ve Evkaf Vekâleti de kaldırılarak yerine Diyanet İşleri Başkanlığı ile Vakıflar Genel Müdürlüğü kurulmuştur. Bu inkılaplar doğrudan aşağıdaki Atatürk ilkelerinden hangisi ile ilişkilidir?",
+    "choices": [
+      "Devletçilik",
+      "Laiklik",
+      "Milliyetçilik",
+      "Halkçılık"
+    ],
+    "correct": 1,
+    "explanation": "Din ve devlet işlerinin birbirinden ayrılması, dini kurumların siyaset dışı tutulması doğrudan Laiklik ilkesinin gereğidir.",
+    "hint": "İpucu: Dinî ve dünyevi yetkilerin birbirinden ayrılmasını esas alan ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T27-S05",
+    "prompt": "1936 yılında imzalanan Montrö Boğazlar Sözleşmesi ile uluslararası Boğazlar Komisyonu kaldırılmış ve Boğazların her iki yakasında Türkiye'nin asker bulundurmasına izin verilmiştir. Bu durum Türkiye açısından aşağıdakilerden hangisini sağlamıştır?",
+    "choices": [
+      "Boğazlar üzerinde tam egemenlik kurulmasını",
+      "Ege adalarının tamamının Türkiye'ye devredilmesini",
+      "Hatay'ın Türkiye'ye bağlanmasının kesinleşmesini",
+      "Türkiye'nin Milletler Cemiyetine ilk kez üye olmasını"
+    ],
+    "correct": 0,
+    "explanation": "Lozan'daki kısıtlamaların kalkması, komisyonun kaldırılması ve Türkiye'nin Boğazlara asker konuşlandırabilmesi Boğazlar üzerindeki Türk egemenliğini tam hâle getirmiştir.",
+    "hint": "İpucu: Uluslararası komisyonun kaldırılıp yetkilerin tamamen Türkiye'ye verilmesinin egemenlik bağına etkisini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T27-S06",
+    "prompt": "Mustafa Kemal Atatürk'ün 'Yaptığımız ve yapmakta olduğumuz inkılapların gayesi, Türkiye Cumhuriyeti halkını tamamen çağdaş ve bütün anlam ve biçimiyle medeni bir toplum hâline getirmektir.' sözü, doğrudan aşağıdaki ilkelerden hangisinin dinamik yapısını yansıtmaktadır?",
+    "choices": [
+      "İnkılapçılık",
+      "Devletçilik",
+      "Cumhuriyetçilik",
+      "Halkçılık"
+    ],
+    "correct": 0,
+    "explanation": "Sürekli çağdaşlaşmayı, gelişmeyi, çağa ayak uydurmayı ve yenilikleri amaçlayan dinamik ilke İnkılapçılıktır.",
+    "hint": "İpucu: Çağdaş uygarlık düzeyine ulaşmak için durmaksızın yenilenmeyi savunan ilkeyi arayınız."
+  },
+  {
+    "id": "INKILAP1-T27-S07",
+    "prompt": "Amasya Genelgesi’nde yer alan;\n• Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.\n• İstanbul Hükûmeti, üzerine aldığı sorumluluğu yerine getirememektedir.\nmaddeleriyle Millî Mücadele’nin aşağıdakilerden hangisi ortaya konmuştur?",
+    "choices": [
+      "Uluslararası desteği",
+      "Gerekçesi",
+      "Askerî stratejisi",
+      "Yöntemi"
+    ],
+    "correct": 1,
+    "explanation": "Amasya Genelgesi'nde vatanın tehlikede olduğu ve İstanbul Hükûmeti'nin görevini yapamadığı belirtilerek Millî Mücadele'nin gerekçesi (nedeni) açıklanmıştır.",
+    "hint": "İpucu: Bir mücadelenin hangi haklı sebep ve zorunluluklardan ötürü başlatıldığını belirten kavrama odaklanınız."
+  },
+  {
+    "id": "INKILAP1-T27-S08",
+    "prompt": "Sakarya Meydan Muharebesi’nin kazanılmasından sonra, TBMM Hükûmeti ile Sovyet kontrolündeki Kafkas Cumhuriyetleri arasında imzalanan ve Türkiye’nin doğu sınırına kesin şeklini veren antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kars Antlaşması",
+      "Moskova Antlaşması",
+      "Gümrü Antlaşması",
+      "Ankara Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "13 Ekim 1921 tarihinde Azerbaycan, Ermenistan ve Gürcistan ile imzalanan Kars Antlaşması ile Türkiye'nin doğu sınırı kesinleşmiştir.",
+    "hint": "İpucu: Sakarya Zaferi'nin ardından doğu sınırımızın son ve nihai halini almasını sağlayan antlaşmayı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T27-S09",
+    "prompt": "I. İnönü Muharebesi’nin ardından İtilaf Devletleri, Sevr Antlaşması şartlarını hafifleterek Türk tarafına kabul ettirmek amacıyla Londra’da bir barış konferansı toplamışlardır. Bu konferansa hem İstanbul Hükûmetini hem de TBMM Hükûmetini davet etmişlerdir.\n\nİtilaf Devletleri’nin her iki hükûmeti birden konferansa davet etmelerinin temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Türk tarafı arasındaki görüş ayrılıklarından yararlanmak",
+      "Meclis hükûmeti sisteminin korunmasına destek vermek",
+      "Osmanlı Mebusan Meclisinin toplanmasını hızlandırmak",
+      "Sovyet Rusya ile TBMM arasındaki ilişkileri güçlendirmek"
+    ],
+    "correct": 0,
+    "explanation": "İtilaf Devletleri Londra Konferansı'na hem İstanbul Hükûmeti'ni hem de TBMM Hükûmeti'ni davet ederek iki yönetim arasında çıkacak anlaşmazlık ve ikilikten faydalanıp Sevr Antlaşması'nı kabul ettirmeyi amaçlamışlardır.",
+    "hint": "İpucu: İtilaf Devletleri, aynı milletin iki farklı temsilcisini karşı karşıya getirerek ortaya çıkacak bölünmüşlüğü kendi lehlerine kullanmak istemiştir."
+  },
+  {
+    "id": "INKILAP1-T27-S10",
+    "prompt": "1 Kasım 1928 tarihinde yeni Türk harflerinin kabul edilmesinden sonra, yurdun her tarafında halka yeni harflerle okuma yazma öğretmek amacıyla geniş kapsamlı bir eğitim seferberliği başlatılmıştır.\n\nBu amaç doğrultusunda açılan ve yetişkin nüfusa temel okuma yazma eğitimi vermeyi hedefleyen yaygın eğitim kurumu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Millet Mektepleri",
+      "Köy Enstitüleri",
+      "Darülfünun",
+      "Türk Ocakları"
+    ],
+    "correct": 0,
+    "explanation": "Harf İnkılabı'nın ardından halka yeni harfleri kısa sürede öğretmek ve okuryazarlık oranını artırmak amacıyla 1928 yılında Millet Mektepleri açılmıştır. Mustafa Kemal Atatürk de bu mekteplerin Başöğretmeni unvanını almıştır.",
+    "hint": "İpucu: Harf İnkılabı sonrasında 16-45 yaş arasındaki vatandaşların yeni alfabeyi öğrenmesi için kurulan ve Atatürk'ün Başöğretmenlik unvanını kabul ettiği okulları düşününüz."
+  },
+  {
+    "id": "INKILAP1-T28-S01",
+    "prompt": "19. yüzyılın sonlarında Osmanlı Devleti’ni dağılmaktan kurtarmak amacıyla ortaya atılan; halifenin etrafında bütün Müslümanları bir araya getirmeyi savunan ancak I. Dünya Savaşı sırasında bazı Arap liderlerin İngilizlerle iş birliği yapmasıyla geçerliliğini yitiren fikir akımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Osmanlıcılık",
+      "Türkçülük",
+      "İslamcılık",
+      "Batıcılık"
+    ],
+    "correct": 2,
+    "explanation": "İslamcılık (Ümmetçilik), halifelik makamı etrafında tüm Müslümanları birleştirmeyi hedeflemiştir. Ancak I. Dünya Savaşı'nda Şerif Hüseyin gibi bazı Arap liderlerin İngilizlerle anlaşması bu akımın etkisini yitirmesine neden olmuştur.",
+    "hint": "İpucu: Padişahın halifelik makamını kullanarak tüm dünya Müslümanlarını birleştirmeyi amaçlayan fikir akımını düşününüz."
+  },
+  {
+    "id": "INKILAP1-T28-S02",
+    "prompt": "I. Dünya Savaşı’nda Osmanlı Devleti’nin, Mısır’ı İngiltere’den geri almak ve İngiltere’nin sömürgeleriyle olan deniz bağlantısını kesmek amacıyla taarruz harekâtı başlattığı cephe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kanal",
+      "Irak",
+      "Çanakkale",
+      "Suriye-Filistin"
+    ],
+    "correct": 0,
+    "explanation": "Osmanlı Devleti I. Dünya Savaşı'nda Kafkas ve Kanal cephelerinde taarruzda bulunmuştur. Kanal Cephesi, Süveyş Kanalı'nı ve Mısır'ı ele geçirerek İngiltere'nin Hindistan sömürge yolunu kesmek için açılmıştır.",
+    "hint": "İpucu: Osmanlı Devleti'nin Almanya'nın isteğiyle Süveyş Kanalı üzerinden Mısır'a düzenlediği taarruz harekâtını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T28-S03",
+    "prompt": "Mustafa Kemal Paşa’nın Samsun’a çıktıktan sonra yayımladığı, halkta millî bilinci uyandırmak amacıyla işgallere karşı protesto mitingleri düzenlenmesini istediği ilk genelge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Havza Genelgesi",
+      "Amasya Genelgesi",
+      "Erzurum Kongresi Bildirisi",
+      "Sivas Kongresi Bildirisi"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal Paşa, 28 Mayıs 1919'da yayımladığı Havza Genelgesi ile Anadolu halkının işgallere karşı mitingler düzenleyerek millî bilinci harekete geçirmesini amaçlamıştır.",
+    "hint": "İpucu: Mustafa Kemal'in Samsun'dan sonra geçtiği ilk karargâhta yayımladığı ve işgallere karşı protestolar istediği belgeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T28-S04",
+    "prompt": "23 Nisan 1920’de açılan Birinci Büyük Millet Meclisinde “Meclis başkanı aynı zamanda hükûmetin de başkanıdır.” kararı kabul edilmiştir.\n\nBu karar, aşağıdaki yönetim sistemlerinden hangisinin benimsendiğini göstermektedir?",
+    "choices": [
+      "Kabine sistemi",
+      "Çift meclisli sistem",
+      "Meclis hükûmeti sistemi",
+      "Başkanlık sistemi"
+    ],
+    "correct": 2,
+    "explanation": "Meclis hükûmeti sisteminde meclis başkanı aynı zamanda bakanlar kurulunun (hükûmetin) da başkanıdır ve bakanlar doğrudan meclis içerisinden tek tek oylanarak seçilir.",
+    "hint": "İpucu: Bakanlar kurulunun meclis içinden seçildiği ve meclis başkanının hükûmete de başkanlık ettiği modeli düşününüz."
+  },
+  {
+    "id": "INKILAP1-T28-S05",
+    "prompt": "Mustafa Kemal Paşa, kazandığı askerî başarıdan dolayı Batı Cephesi Komutanı İsmet Paşa’ya çektiği kutlama telgrafında “Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.” ifadesini kullanmıştır.\n\nMustafa Kemal Paşa’nın bu sözü söylediği zafer aşağıdakilerden hangisidir?",
+    "choices": [
+      "I. İnönü Muharebesi",
+      "II. İnönü Muharebesi",
+      "Eskişehir-Kütahya Muharebesi",
+      "Büyük Taarruz"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal Paşa, Yunan ordusunun geri çekilmek zorunda kaldığı II. İnönü Muharebesi'nin kazanılması üzerine İsmet Paşa'ya bu ünlü telgrafı çekmiştir.",
+    "hint": "İpucu: Türk milletinin kötü giden talihini tersine çeviren ve I. İnönü Zaferi'nden kısa bir süre sonra kazanılan savunma savaşını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T28-S06",
+    "prompt": "Mustafa Kemal Atatürk’ün “Türk milleti, diliyle ve tarihiyle bölünmez bir bütündür. Millî benliğini bulamayan milletler, başka milletlerin avı olurlar.” sözü doğrudan aşağıdaki Atatürk ilkelerinden hangisiyle ilişkilidir?",
+    "choices": [
+      "Devletçilik",
+      "Laiklik",
+      "İnkılapçılık",
+      "Milliyetçilik"
+    ],
+    "correct": 3,
+    "explanation": "Atatürk'ün Türk dili, Türk tarihi, millî benlik ve birlik vurgusu taşıyan bu sözü doğrudan Milliyetçilik ilkesinin temel esaslarını yansıtır.",
+    "hint": "İpucu: Türk dili, millî kültür ve ulusal bağımsızlık kavramlarıyla doğrudan örtüşen ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T28-S07",
+    "prompt": "Lozan Barış Antlaşması’nın ardından yeni Türk devletinin yönetim merkezinin belirlenmesi amacıyla TBMM’de kabul edilen kanunla 13 Ekim 1923’te başkent ilan edilen şehir aşağıdakilerden hangisidir?",
+    "choices": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Bursa"
+    ],
+    "correct": 1,
+    "explanation": "Millî Mücadele'nin karargâhı olan Ankara, stratejik konumu ve güvenliği göz önünde bulundurularak 13 Ekim 1923'te çıkarılan kanunla resmen Türkiye'nin başkenti yapılmıştır.",
+    "hint": "İpucu: Millî Mücadele'nin askerî ve siyasi merkezi olmuş, coğrafi konumuyla Anadolu'nun kalbinde yer alan şehri hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T28-S08",
+    "prompt": "Türkiye Cumhuriyeti’nin ilk muhalefet partisi olan, Kâzım Karabekir başkanlığında kurulan ve ekonomide liberalizmi benimseyen siyasi parti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Serbest Cumhuriyet Fırkası",
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Cumhuriyet Halk Fırkası",
+      "Ahali Cumhuriyet Fırkası"
+    ],
+    "correct": 1,
+    "explanation": "17 Kasım 1924'te Kâzım Karabekir, Rauf Orbay, Ali Fuat Cebesoy gibi Millî Mücadele liderleri tarafından kurulan Terakkiperver Cumhuriyet Fırkası, Türkiye Cumhuriyeti'nin ilk muhalefet partisidir.",
+    "hint": "İpucu: 1924 yılında kurulan ve tüzüğünde 'Parti, dinî düşünce ve inançlara saygılıdır.' maddesi yer alan ilk muhalefet partisini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T28-S09",
+    "prompt": "Türkiye, uluslararası barışa katkı sağlamak amacıyla İspanya’nın teklifi ve Yunanistan’ın desteğiyle davet edilerek 1932 yılında aşağıdaki kuruluşlardan hangisine üye olmuştur?",
+    "choices": [
+      "Balkan Antantı",
+      "Sadabat Paktı",
+      "Varşova Paktı",
+      "Milletler Cemiyeti"
+    ],
+    "correct": 3,
+    "explanation": "Türkiye, dünya barışına katkıda bulunmak ve dış politikasını barışçıl temellerde yürütmek amacıyla 18 Temmuz 1932'de Milletler Cemiyetine (Cemiyet-i Akvam) üye olmuştur.",
+    "hint": "İpucu: I. Dünya Savaşı'ndan sonra dünya barışını korumak için kurulan ve Cemiyet-i Akvam adıyla da bilinen uluslararası örgütü hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T28-S10",
+    "prompt": "Kurtuluş Savaşı’nın devam ettiği ve Kütahya-Eskişehir Muharebeleri’nin en buhranlı günlerinin yaşandığı bir dönemde, Mustafa Kemal Paşa’nın cepheden Ankara’ya gelerek açılış konuşmasını yaptığı ve geleceğin eğitim politikalarının belirlenmesini amaçlayan kongre aşağıdakilerden hangisidir?",
+    "choices": [
+      "İzmir İktisat Kongresi",
+      "Maarif Kongresi",
+      "Pozantı Kongresi",
+      "Balıkesir Kongresi"
+    ],
+    "correct": 1,
+    "explanation": "Kütahya-Eskişehir Muharebeleri’nin en şiddetli günlerinde (16-21 Temmuz 1921) Ankara’da toplanan Maarif Kongresi, savaş ortamına rağmen eğitime verilen büyük önemi ortaya koymaktadır.",
+    "hint": "İpucu: Osmanlı Türkçesinde eğitim ve öğretim işlerini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T29-S01",
+    "prompt": "Osmanlı Devleti’nin 1912 yılında İtalya ile imzaladığı Uşi Antlaşması’yla Trablusgarp ve Bingazi’yi İtalya’ya bırakması, Osmanlı Devleti açısından aşağıdakilerden hangisine yol açmıştır?\n\nİtalya’nın Ege adalarını tamamen boşaltmasına\nKuzey Afrika’daki son toprak parçasının kaybedilmesine\nBalkan Savaşları’nın başarıyla sonuçlanmasına\nI. Dünya Savaşı’nın sona ermesine",
+    "choices": [
+      "İtalya’nın Ege adalarını tamamen boşaltmasına",
+      "Kuzey Afrika’daki son toprak parçasının kaybedilmesine",
+      "Balkan Savaşları’nın başarıyla sonuçlanmasına",
+      "I. Dünya Savaşı’nın sona ermesine"
+    ],
+    "correct": 1,
+    "explanation": "Trablusgarp Savaşı sonucunda imzalanan Uşi Antlaşması ile Osmanlı Devleti, Kuzey Afrika'daki son toprak parçasını kaybetmiştir.",
+    "hint": "İpucu: Trablusgarp ve Bingazi bölgelerinin coğrafi konumunu düşününüz."
+  },
+  {
+    "id": "INKILAP1-T29-S02",
+    "prompt": "Erzurum Kongresi’nde kabul edilen “Manda ve himaye kabul edilemez.” kararı, Millî Mücadele’nin aşağıdaki ilkelerinden hangisi doğrultusunda yürütüleceğini açıkça göstermiştir?\n\nTam bağımsızlık\nBatıcılık\nDevletçilik\nSosyal adalet",
+    "choices": [
+      "Tam bağımsızlık",
+      "Batıcılık",
+      "Devletçilik",
+      "Sosyal adalet"
+    ],
+    "correct": 0,
+    "explanation": "Başka bir devletin mandasını ve koruyuculuğunu (himayesini) reddetmek, milletin koşulsuz tam bağımsızlığını amaçladığını gösterir.",
+    "hint": "İpucu: Bir milletin egemenliğini başka bir devlete devretmeyi reddetmesi hangi kavramla açıklanır?"
+  },
+  {
+    "id": "INKILAP1-T29-S03",
+    "prompt": "İlk TBMM Dönemi’nde milletvekillerinden oluşan İstiklal Mahkemelerinin kurulması ve üyelerinin meclis içinden seçilmesi, TBMM’nin aşağıdaki yetkilerden hangisini doğrudan kullandığını gösterir?\n\nYargı\nYürütme\nYasama\nDiplomasi",
+    "choices": [
+      "Yargı",
+      "Yürütme",
+      "Yasama",
+      "Diplomasi"
+    ],
+    "correct": 0,
+    "explanation": "İstiklal Mahkemeleri mahkeme işlevi gördüğü için yargı yetkisini icra eder. Üyelerinin meclis içinden olması TBMM'nin güçler birliği ilkesi gereği yargı yetkisini kullandığını kanıtlar.",
+    "hint": "İpucu: Mahkemeler devletin hangi temel gücünü ve yetkisini temsil eder?"
+  },
+  {
+    "id": "INKILAP1-T29-S04",
+    "prompt": "Millî Mücadele Dönemi’nde TBMM Hükûmetinin uluslararası alanda imzaladığı ilk askerî ve siyasi zafer belgesi olan, Doğu Cephesi’ndeki çatışmaları büyük ölçüde sona erdiren antlaşma aşağıdakilerden hangisidir?\n\nGümrü Antlaşması\nUşi Antlaşması\nBükreş Antlaşması\nMudanya Mütarekesi",
+    "choices": [
+      "Gümrü Antlaşması",
+      "Uşi Antlaşması",
+      "Bükreş Antlaşması",
+      "Mudanya Mütarekesi"
+    ],
+    "correct": 0,
+    "explanation": "Kâzım Karabekir komutasındaki birliklerin başarısı sonucu Ermenistan ile imzalanan 1920 Gümrü Antlaşması, TBMM'nin ilk siyasi ve askerî başarısıdır.",
+    "hint": "İpucu: Ermenistan ile imzalanan ve Sevr'deki Doğu Anadolu iddialarından vazgeçilmesini sağlayan antlaşmayı düşününüz."
+  },
+  {
+    "id": "INKILAP1-T29-S05",
+    "prompt": "17 Şubat 1926 tarihinde kabul edilen Türk Medeni Kanunu ile Türk kadınına aşağıdaki alanlardan hangisinde yeni bir hak tanınmamıştır?\n\nGenel seçimlerde oy kullanma\nMiras paylaşımında erkekle eşit olma\nMahkemelerde şahitlikte eşit kabul edilme\nİstediği mesleğe serbestçe girebilme",
+    "choices": [
+      "Genel seçimlerde oy kullanma",
+      "Miras paylaşımında erkekle eşit olma",
+      "Mahkemelerde şahitlikte eşit kabul edilme",
+      "İstediği mesleğe serbestçe girebilme"
+    ],
+    "correct": 0,
+    "explanation": "1926 Medeni Kanunu toplumsal, hukuki ve ekonomik haklar sağlamış; kadınlara seçme ve seçilme gibi siyasi haklar ise 1930, 1933 ve 1934 yıllarında tanınmıştır.",
+    "hint": "İpucu: Medeni Kanun siyasi hakları değil, aile ve toplum düzenine dair hakları kapsar."
+  },
+  {
+    "id": "INKILAP1-T29-S06",
+    "prompt": "1925 yılında Doğu Anadolu’da patlak veren Şeyh Sait İsyanı’nı bastırmak ve ülkede kamu düzenini yeniden sağlamak amacıyla çıkarılan kanun aşağıdakilerden hangisidir?\n\nTakrir-i Sükûn Kanunu\nTeşkilât-ı Esasiye Kanunu\nTekâlif-i Milliye Emirleri\nKabotaj Kanunu",
+    "choices": [
+      "Takrir-i Sükûn Kanunu",
+      "Teşkilât-ı Esasiye Kanunu",
+      "Tekâlif-i Milliye Emirleri",
+      "Kabotaj Kanunu"
+    ],
+    "correct": 0,
+    "explanation": "İsmet İnönü Hükûmeti döneminde asayiş ve sükûneti temin etmek için 4 Mart 1925'te Takrir-i Sükûn Kanunu kabul edilmiştir.",
+    "hint": "İpucu: İsmi 'huzur ve güvenliği sağlama' anlamına gelen kanunu hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T29-S07",
+    "prompt": "Türkiye, 1936 yılında imzalanan Montrö Boğazlar Sözleşmesi ile aşağıdakilerden hangisini sağlayarak Boğazlar üzerindeki egemenliğini tam hâle getirmiştir?\n\nUluslararası Boğazlar Komisyonunun kaldırılmasını\nBoğazların tüm yabancı ticaret gemilerine kapatılmasını\nİngiltere’ye Boğazlar çevresinde üs verilmesini\nBoğazlar bölgesinin tamamen askersizleştirilmesini",
+    "choices": [
+      "Uluslararası Boğazlar Komisyonunun kaldırılmasını",
+      "Boğazların tüm yabancı ticaret gemilerine kapatılmasını",
+      "İngiltere’ye Boğazlar çevresinde üs verilmesini",
+      "Boğazlar bölgesinin tamamen askersizleştirilmesini"
+    ],
+    "correct": 0,
+    "explanation": "Montrö Boğazlar Sözleşmesi ile Lozan'da kurulan uluslararası komisyon kaldırılmış ve Boğazların güvenliği ile idaresi tamamen Türk ordusu ve devletine bırakılmıştır.",
+    "hint": "İpucu: Lozan'da bağımsızlığımızı zedeleyen yabancı heyet/kurul uygulamasının akıbetini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T29-S08",
+    "prompt": "Amasya Genelgesi’nde yer alan;\n• Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.\n• Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\n\nkararlarıyla Millî Mücadele’nin sırasıyla aşağıdakilerden hangileri ortaya konulmuştur?",
+    "choices": [
+      "Amacı ve sınırları",
+      "Gerekçesi ve yöntemi",
+      "Lideri ve yönetim merkezi",
+      "Hukuki dayanağı ve dış politikası"
+    ],
+    "correct": 1,
+    "explanation": "Amasya Genelgesi'nde vatanın bütünlüğünün tehlikede olduğu belirtilerek Millî Mücadele'nin gerekçesi; milletin bağımsızlığının milletin azim ve kararıyla kurtarılacağı belirtilerek de uygulanacak yöntem açıkça ifade edilmiştir.",
+    "hint": "İpucu: İlk madde bağımsızlık mücadelesine neden ihtiyaç duyulduğunu, ikinci madde ise bu mücadelenin hangi güç ve usulle yürütüleceğini ifade eder."
+  },
+  {
+    "id": "INKILAP1-T29-S09",
+    "prompt": "Kurtuluş Savaşı’nın askerî safhasını sona erdiren Mudanya Ateşkes Antlaşması’nda “İstanbul ve Boğazlar, TBMM Hükûmetinin yönetimine bırakılacaktır.” kararı yer almıştır.\n\nBu kararla İtilaf Devletleri, aşağıdakilerden hangisinin hukuken sona erdiğini kabul etmiştir?",
+    "choices": [
+      "Osmanlı Hükûmetinin",
+      "Heyet-i Temsiliyenin",
+      "Kuvayımilliye birliklerinin",
+      "Sevr Antlaşması komisyonunun"
+    ],
+    "correct": 0,
+    "explanation": "Mudanya Ateşkes Antlaşması'nda başkent İstanbul'un idaresinin TBMM Hükûmetine devredilmesi, İtilaf Devletleri'nin Osmanlı Hükûmetini artık hukuken tanımadığını ve yok saydığını gösterir.",
+    "hint": "İpucu: Başkentinin yönetimi doğrudan TBMM'ye devredilen ve masaya davet edilmeyen tarihî yönetimi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T29-S10",
+    "prompt": "1930’lu yıllarda İtalya’nın Doğu Akdeniz ve Orta Doğu’ya yönelik yayılmacı politikalarına karşı Türkiye, İran, Irak ve Afganistan arasında sınır güvenliğini sağlamak amacıyla 1937 yılında imzalanan antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balkan Antantı",
+      "Bağdat Paktı",
+      "Sadabat Paktı",
+      "Briand-Kellogg Paktı"
+    ],
+    "correct": 2,
+    "explanation": "Türkiye, doğu sınırlarının güvenliğini sağlamak ve İtalya'nın yayılmacı politikalarına karşı tedbir almak amacıyla 1937'de İran, Irak ve Afganistan ile Sadabat Paktı'nı imzalamıştır.",
+    "hint": "İpucu: Türkiye'nin doğu sınırlarını güvence altına almak için Tahran'da imzaladığı bölgesel ittifaktır."
+  },
+  {
+    "id": "INKILAP1-T30-S01",
+    "prompt": "Mustafa Kemal, Trablusgarp Savaşı’nda Derne ve Tobruk’ta yerel halkı İtalyan işgaline karşı gizlice bir araya getirmiş, onları teşkilatlandırarak başarılı direnişler gerçekleştirmiştir.\n\nBu durum, Mustafa Kemal’in aşağıdaki kişilik özelliklerinden hangisini doğrudan yansıtmaktadır?",
+    "choices": [
+      "Teşkilatçılığını ve liderliğini",
+      "Açık sözlü ve tavizsiz oluşunu",
+      "Sanata ve edebiyata ilgisini",
+      "Eğitim alanındaki çalışmalarını"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal'in bölgedeki halkı bir araya getirip örgütlemesi ve yönlendirmesi, onun teşkilatçılık ve liderlik yeteneğini kanıtlar.",
+    "hint": "İpucu: Dağınık insan gruplarını ortak bir amaç etrafında toplayıp organize etme kabiliyetini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T30-S02",
+    "prompt": "I. Balkan Savaşı’nda Osmanlı Devleti’nin ağır bir mağlubiyet alarak Edirne’yi kaybetmesini gerekçe gösteren İttihat ve Terakki Cemiyeti mensupları, hükûmet merkezini basarak yönetimi fiilen ele geçirmişlerdir.\n\nOsmanlı siyasi tarihinde hükûmet darbesi niteliği taşıyan bu gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "31 Mart Vakası",
+      "Bâbıâli Baskını",
+      "Çırağan Vakası",
+      "Kuleli Olayı"
+    ],
+    "correct": 1,
+    "explanation": "1913 yılında I. Balkan Savaşı'ndaki yenilgi sonrası İttihatçıların Sadrazam Kâmil Paşa hükûmetini zorla istifa ettirdiği hükûmet darbesi Bâbıâli Baskını'dır.",
+    "hint": "İpucu: Sadrazamlık binasının basılarak iktidarın zorla değiştirildiği 1913 yılındaki tarihî olayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T30-S03",
+    "prompt": "Birinci Dünya Savaşı’nda Osmanlı Devleti’nin İngiltere’nin kontrolündeki Mısır’ı geri almak ve İngiltere’nin sömürgeleriyle olan bağlantısını kesmek amacıyla taarruz ettiği cephe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çanakkale Cephesi",
+      "Hicaz-Yemen Cephesi",
+      "Kanal Cephesi",
+      "Irak Cephesi"
+    ],
+    "correct": 2,
+    "explanation": "Osmanlı Devleti'nin Süveyş Kanalı üzerinden İngiltere'nin Hindistan ve uzak doğu sömürge bağlantısını kesmek amacıyla açtığı taarruz cephesi Kanal Cephesi'dir.",
+    "hint": "İpucu: Süveyş bölgesine yönelik gerçekleştirilen taarruz cephesini aklınıza getiriniz."
+  },
+  {
+    "id": "INKILAP1-T30-S04",
+    "prompt": "Millî Mücadele Dönemi’nde bölgesel kurtuluşu hedefleyen tüm millî direniş cemiyetleri, güçlerin tek bir elden yönetilmesini sağlamak amacıyla aşağıdakilerin hangisinde “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” adı altında birleştirilmiştir?",
+    "choices": [
+      "Amasya Genelgesi",
+      "Erzurum Kongresi",
+      "Sivas Kongresi",
+      "Havza Genelgesi"
+    ],
+    "correct": 2,
+    "explanation": "Sivas Kongresi'nde millî birlik ve beraberliği sağlamak amacıyla tüm yararlı cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirilmiştir.",
+    "hint": "İpucu: Tüm yurdu temsil eden kararların alındığı ve Heyet-i Temsiliyenin yetkisinin tüm vatanı kapsayacak şekilde genişletildiği kongreyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T30-S05",
+    "prompt": "Batı Cephesi’nde kazanılan II. İnönü Muharebesi’nin ardından Mustafa Kemal Paşa, İsmet Paşa’ya çektiği tebrik telgrafında “Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.” demiştir.\n\nBu zaferin Türk dış politikasına doğrudan yansıması aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sovyetler Birliği ile Moskova Antlaşması’nın yapılması",
+      "İtalya’nın işgal ettiği Anadolu topraklarını boşaltmaya başlaması",
+      "Ermenistan ile Gümrü Barış Antlaşması’nın imzalanması",
+      "Fransa ile Ankara Antlaşması’nın imzalanarak sınırın çizilmesi"
+    ],
+    "correct": 1,
+    "explanation": "II. İnönü Zaferi sonrasında İtilaf Devletleri arasındaki görüş ayrılıkları derinleşmiş ve İtalya Anadolu'da işgal ettiği yerlerden çekilmeye başlamıştır.",
+    "hint": "İpucu: II. İnönü Muharebesi sonrasında işgal bölgesini boşaltma kararı alan Akdeniz kıyılarındaki İtilaf devletini düşününüz."
+  },
+  {
+    "id": "INKILAP1-T30-S06",
+    "prompt": "Sakarya Meydan Muharebesi öncesinde ordunun yiyecek, giyecek, silah, cephane ve taşıt gibi acil lojistik gereksinimlerini karşılamak amacıyla Başkomutan Mustafa Kemal Paşa tarafından yayımlanan kararlar bütünü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşkilât-ı Esasiye",
+      "Takrir-i Sükûn",
+      "Tekâlif-i Milliye",
+      "Hıyanet-i Vataniye"
+    ],
+    "correct": 2,
+    "explanation": "Ordunun lojistik ihtiyaçlarını karşılamak ve halkı topyekûn seferber etmek amacıyla Mustafa Kemal Paşa Tekâlif-i Milliye (Millî Yükümlülük) Emirleri'ni yayımlamıştır.",
+    "hint": "İpucu: Türk halkının ordusu için yaptığı topyekûn fedakârlığı simgeleyen millî yükümlülük emirlerini hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T30-S07",
+    "prompt": "3 Mart 1924 tarihinde TBMM’de kabul edilen kanunlarla Türkiye Cumhuriyeti’nin laik, çağdaş ve millî devlet yapısı güçlendirilmiştir.\n\nAşağıdakilerden hangisi bu tarihte kabul edilen düzenlemelerden biri değildir?",
+    "choices": [
+      "Tevhid-i Tedrisat Kanunu’nun çıkarılması",
+      "Şeriye ve Evkaf Vekâletinin kaldırılması",
+      "Türk Medeni Kanunu’nun kabul edilmesi",
+      "Erkân-ı Harbiye Vekâletinin kaldırılması"
+    ],
+    "correct": 2,
+    "explanation": "Türk Medeni Kanunu 17 Şubat 1926 tarihinde kabul edilmiştir; 3 Mart 1924 tarihinde çıkarılan kanunlar arasında yer almaz.",
+    "hint": "İpucu: 1926 yılında İsviçre Medeni Kanunu örnek alınarak hukuk sistemine kazandırılan kanunu göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T30-S08",
+    "prompt": "Cumhuriyetin ilk yıllarında, 1925 yılında köylünün üzerindeki ağır ekonomik yükü kaldırmak, tarımsal üretimi rahatlatmak ve halkın refahını sağlamak amacıyla Aşar vergisi kaldırılmıştır.\n\nBu uygulama, Atatürk’ün öncelikle hangi ilkesiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Halkçılık",
+      "Laiklik",
+      "Cumhuriyetçilik",
+      "Devletçilik"
+    ],
+    "correct": 0,
+    "explanation": "Aşar vergisinin kaldırılmasıyla toplumun çoğunluğunu oluşturan köylünün refahı artırılmış ve eşitlik sağlanmıştır; bu da doğrudan Halkçılık ilkesi kapsamındadır.",
+    "hint": "İpucu: Toplumsal adaleti, eşitliği ve halkın ekonomik olarak desteklenmesini amaçlayan ilkeyi düşününüz."
+  },
+  {
+    "id": "INKILAP1-T30-S09",
+    "prompt": "Millî Mücadele Dönemi’nde Mustafa Kemal Paşa, Amasya Görüşmeleri sırasında Osmanlı Mebusan Meclisinin İstanbul dışında toplanması gerektiğini ısrarla savunmuştur.\n\nMustafa Kemal Paşa’nın bu görüşü savunmasındaki temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Meclisin İtilaf Devletleri’nin baskı ve işgal tehdidinden uzak çalışmasını sağlamak",
+      "İstanbul Hükûmetinin siyasi yetkilerini doğrudan sona erdirmek",
+      "Saltanat ve hilafet makamını meclis kararıyla ortadan kaldırmak",
+      "Meclis üyelerinin yalnızca ordu mensuplarından oluşmasını sağlamak"
+    ],
+    "correct": 0,
+    "explanation": "Mustafa Kemal Paşa, İtilaf Devletleri'nin fiilî kontrolü altındaki İstanbul'da meclisin bağımsız ve hür iradesiyle karar alamayacağını bildiği için Mebusan Meclisinin işgal tehlikesinden uzak, güvenli bir Anadolu şehrinde toplanmasını istemiştir.",
+    "hint": "İpucu: Meclisin hiçbir dış askerî baskı veya denetim altında kalmadan milletin bağımsızlığı için hür kararlar alabilmesi hedeflenmiştir."
+  },
+  {
+    "id": "INKILAP1-T30-S10",
+    "prompt": "I. İnönü Muharebesi’nin kazanılmasının ardından İtilaf Devletleri, Sevr Antlaşması’nı bazı değişikliklerle Türk tarafına kabul ettirebilmek ve İstanbul Hükûmeti ile TBMM arasındaki fikir ayrılıklarından faydalanmak amacıyla aşağıdaki toplantılardan hangisini düzenlemişlerdir?",
+    "choices": [
+      "Paris Barış Konferansı",
+      "San Remo Konferansı",
+      "Londra Konferansı",
+      "Mudanya Konferansı"
+    ],
+    "correct": 2,
+    "explanation": "I. İnönü Zaferi'nin ardından İtilaf Devletleri, hem Sevr Antlaşması'nı yumuşatarak kabul ettirmek hem de taraflar arasında ikilik çıkarmak amacıyla 1921 yılında Londra Konferansı'nı toplamıştır. Bu konferansla İtilaf Devletleri, TBMM'nin varlığını hukuken ilk kez tanımıştır.",
+    "hint": "İpucu: İstanbul Hükûmeti temsilcisi Tevfik Paşa'nın \"Sözü milletin hakiki temsilcisi olan TBMM delegesine bırakıyorum.\" dediği konferansı hatırlayınız."
   }
 ]
