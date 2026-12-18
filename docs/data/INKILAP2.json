@@ -1,0 +1,782 @@
+[
+  {
+    "id": "INKILAP2-T01-S01",
+    "prompt": "Nazi Almanyası'nın, sınırlarını genişleterek Alman ırkı için yeterli yaşam alanı sağlamak amacıyla uyguladığı yayılmacı dış politika aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yatıştırma Politikası",
+      "Hayat Sahası",
+      "Demir Perde",
+      "Çevreleme Stratejisi"
+    ],
+    "correct": 1,
+    "explanation": "Hitler liderliğindeki Almanya'nın Avrupa'da yeni topraklar ele geçirmeyi ve Alman milletine geniş bir yaşam alanı açmayı amaçlayan yayılmacı siyasetine 'Hayat Sahası' (Lebensraum) adı verilmiştir.",
+    "hint": "İpucu: Adolf Hitler'in Alman ulusunun geleceği için Doğu Avrupa topraklarını ele geçirme hedefini tanımlayan kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T01-S02",
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye’de fiyat artışlarını kontrol altına almak, temel ihtiyaç maddelerini depolamak ve hükûmete olağanüstü ekonomik yetkiler tanımak amacıyla 1940 yılında çıkarılan kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Millî Korunma Kanunu",
+      "Takrir-i Sükûn Kanunu",
+      "Teşvik-i Sanayi Kanunu",
+      "Köy Enstitüleri Kanunu"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye, II. Dünya Savaşı'nın getirdiği olağanüstü koşullarda ekonomiyi düzenlemek ve karaborsayı önlemek amacıyla 1940 yılında Millî Korunma Kanunu'nu yürürlüğe koymuştur.",
+    "hint": "İpucu: Savaş koşullarında iç piyasayı ve üretimi devlet denetimine alarak ülkeyi korumayı amaçlayan kanun adını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T01-S03",
+    "prompt": "Soğuk Savaş Dönemi'nde SSCB öncülüğünde, sosyalist ülkeler arasındaki ekonomik iş birliğini ve dayanışmayı artırmak amacıyla 1949 yılında kurulan teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cominform",
+      "Comecon",
+      "Varşova Paktı",
+      "Avrupa Konseyi"
+    ],
+    "correct": 1,
+    "explanation": "Comecon (Karşılıklı Ekonomik Yardımlaşma Konseyi), Doğu Bloku ülkeleri arasında ekonomik bütünleşme ve iş birliği sağlamak amacıyla 1949'da kurulmuştur.",
+    "hint": "İpucu: Marshall Planı'na karşılık sosyalist ülkelerin ticari ve ekonomik dayanışması için kurulan konseyi arayınız."
+  },
+  {
+    "id": "INKILAP2-T01-S04",
+    "prompt": "1945 yılında Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü tarafından CHP Meclis Grubuna sunulan ve Demokrat Partinin kuruluş sürecini başlatan önerge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Misak-ı Millî",
+      "Takrir-i Sükûn",
+      "Dörtlü Takrir",
+      "Tekalif-i Milliye"
+    ],
+    "correct": 2,
+    "explanation": "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü'nün parti tüzüğünde ve kanunlarda demokratik düzenlemeler yapılması amacıyla verdikleri önerge 'Dörtlü Takrir' olarak bilinir.",
+    "hint": "İpucu: Dört kurucu milletvekili tarafından TBMM grubuna verilen siyasi bildiri/önergeyi düşününüz."
+  },
+  {
+    "id": "INKILAP2-T01-S05",
+    "prompt": "Kıbrıs Türklerinin haklarını korumak için Türk Mukavemet Teşkilatının lider kadrosunda yer alan ve 1983'te kurulan Kuzey Kıbrıs Türk Cumhuriyeti'nin ilk cumhurbaşkanı olan devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fazıl Küçük",
+      "Bülent Ecevit",
+      "Turan Güneş",
+      "Rauf Denktaş"
+    ],
+    "correct": 3,
+    "explanation": "Kıbrıs Türk halkının bağımsızlık ve egemenlik mücadelesinde sembolleşen Rauf Denktaş, Kuzey Kıbrıs Türk Cumhuriyeti'nin kurucu cumhurbaşkanıdır.",
+    "hint": "İpucu: Kıbrıs davasının savunucusu ve KKTC'nin ilk cumhurbaşkanı olan lideri hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T01-S06",
+    "prompt": "Soğuk Savaş Dönemi'nde ortaya çıkan nükleer savaş tehdidini azaltmak amacıyla ABD ile SSCB arasında 1972 yılında imzalanan Stratejik Silahları Sınırlandırma Görüşmeleri Antlaşması aşağıdakilerden hangisidir?",
+    "choices": [
+      "SALT-I",
+      "Camp David",
+      "Brest-Litovsk",
+      "Dayton"
+    ],
+    "correct": 0,
+    "explanation": "1972 yılında imzalanan SALT-I (Strategic Arms Limitation Talks) Antlaşması ile ABD ve SSCB, nükleer füze sistemlerini karşılıklı olarak sınırlandırmayı kabul etmiştir.",
+    "hint": "İpucu: Yumuşama Dönemi'nde nükleer silahların sınırlandırılması amacıyla yapılan antlaşmaların kısaltmasını arayınız."
+  },
+  {
+    "id": "INKILAP2-T01-S07",
+    "prompt": "Mısır ve Suriye'nin, 1967'de İsrail'in ele geçirdiği toprakları geri almak amacıyla Yahudilerin kutsal bayram gününde başlattığı ve 1973 Petrol Krizine yol açan savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Altı Gün Savaşı",
+      "Yom Kippur Savaşı",
+      "I. Körfez Savaşı",
+      "Kore Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "1973 yılında Yahudilerin kutsal kefaret günü olan Yom Kippur'da başlayan savaş, İsrail ile Mısır ve Suriye orduları arasında gerçekleşmiş ve ardından OPEC petrol ambargosu başlamıştır.",
+    "hint": "İpucu: Adını Yahudi dinî bayramından alan 1973 Arap-İsrail savaşını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T01-S08",
+    "prompt": "SSCB'nin dağılmasının ardından bağımsızlığına kavuşan Türk cumhuriyetleriyle ekonomik, kültürel ve teknik alanlarda iş birliğini geliştirmek amacıyla 1992 yılında Türkiye Cumhuriyeti tarafından kurulan kuruluş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Avrupa Konseyi",
+      "Kuzey Atlantik Konseyi",
+      "TİKA",
+      "TÜRKSOY"
+    ],
+    "correct": 2,
+    "explanation": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA), 1992'de başta Türk cumhuriyetleri olmak üzere kalkınma projeleri ve teknik iş birliği sağlamak amacıyla Türkiye tarafından kurulmuştur.",
+    "hint": "İpucu: Türkiye'nin yurt dışındaki kalkınma ve teknik yardım faaliyetlerini koordine eden ajansı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T01-S09",
+    "prompt": "Bosna Savaşı sırasında halkının bağımsızlık mücadelesine önderlik eden ve derin felsefi birikimi nedeniyle 'Bilge Kral' olarak anılan Bosna-Hersek'in ilk cumhurbaşkanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Slobodan Miloseviç",
+      "Cevher Dudayev",
+      "Enver Hoca",
+      "Aliya İzzetbegoviç"
+    ],
+    "correct": 3,
+    "explanation": "Bosna-Hersek'in ilk cumhurbaşkanı olan Aliya İzzetbegoviç, hem bağımsızlık mücadelesinin önderi hem de fikir adamı kimliğiyle 'Bilge Kral' olarak tanınmaktadır.",
+    "hint": "İpucu: Dayton Antlaşması ile sonuçlanan bağımsızlık mücadelesine öncülük eden Boşnak lideri düşününüz."
+  },
+  {
+    "id": "INKILAP2-T01-S10",
+    "prompt": "II. Dünya Savaşı sonrasında uluslararası barışı ve güvenliği korumak amacıyla Birleşmiş Milletler Teşkilatının kurucu antlaşmasının kabul edildiği konferans aşağıdakilerden hangisidir?",
+    "choices": [
+      "San Francisco Konferansı",
+      "Bandung Konferansı",
+      "Helsinki Konferansı",
+      "Camp David Konferansı"
+    ],
+    "correct": 0,
+    "explanation": "Nisan-Haziran 1945 tarihlerinde toplanan San Francisco Konferansı'nda Birleşmiş Milletler Şartı kabul edilmiş ve Birleşmiş Milletler Teşkilatı resmen kurulmuştur.",
+    "hint": "İpucu: ABD'nin batı kıyısında düzenlenen ve BM Şartı'nın imzalandığı konferansı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T02-S01",
+    "prompt": "II. Dünya Savaşı sırasında Müttefik Devletlerin, Nazi Almanyası'nın işgali altındaki Fransa'yı kurtarmak ve Batı Cephesi'ni açmak amacıyla 1944 yılında başlattığı askerî harekât aşağıdakilerden hangisidir?",
+    "choices": [
+      "Normandiya Çıkarması",
+      "Barbarossa Harekâtı",
+      "Pearl Harbor Baskını",
+      "Stalingrad Kuşatması"
+    ],
+    "correct": 0,
+    "explanation": "Müttefik kuvvetlerin 6 Haziran 1944'te Fransa kıyılarına başlattığı Normandiya Çıkarması, Batı Cephesi'nin açılmasını ve Fransa'nın Alman işgalinden kurtarılmasını sağlamıştır.",
+    "hint": "İpucu: Fransa kıyılarında Müttefiklerin Batı Cephesi'ni açtığı çıkarma harekâtını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T02-S02",
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye'de savaş şartlarının getirdiği yüksek enflasyon, karaborsa ve olağanüstü kazançları vergilendirmek amacıyla 1942 yılında çıkarılan yasal düzenleme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aşar Vergisi",
+      "Varlık Vergisi Kanunu",
+      "Tekâlif-i Milliye Emirleri",
+      "Teşvik-i Sanayi Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "1942 yılında çıkarılan Varlık Vergisi Kanunu ile savaş ortamında oluşan haksız kazanç ve yüksek gelirlerin vergilendirilmesi amaçlanmıştır.",
+    "hint": "İpucu: Savaş sürecinde olağanüstü servet ve gelir elde edenlerden bir defaya mahsus toplanan vergiyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T02-S03",
+    "prompt": "II. Dünya Savaşı'ndan sonra Sovyetler Birliği ve Doğu Avrupa'daki komünist rejimlerin Batı dünyasıyla ilişkilerini kesmesini ve uyguladıkları kapalılık siyasetini tanımlamak için ilk kez Winston Churchill tarafından kullanılan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hayat Sahası",
+      "Demir Perde",
+      "Yatıştırma",
+      "Kırmızı Çizgi"
+    ],
+    "correct": 1,
+    "explanation": "Eski İngiltere Başbakanı Churchill, SSCB ve denetimindeki komünist Doğu Bloku ülkelerinin dünyadan soyutlanan kapalı yapısını 'Demir Perde' kavramıyla ifade etmiştir.",
+    "hint": "İpucu: Soğuk Savaş başında Doğu Bloku'nun gizlilik ve kapalılık siyasetini niteleyen mecazi perde tanımını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T02-S04",
+    "prompt": "1950 genel seçimlerini kazanarak TBMM'de çoğunluğu sağlayan ve Türkiye'de 1950-1960 yılları arasında kesintisiz olarak hükûmeti yöneten siyasi parti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Demokrat Parti",
+      "Millet Partisi",
+      "Cumhuriyet Halk Partisi",
+      "Millî Kalkınma Partisi"
+    ],
+    "correct": 0,
+    "explanation": "14 Mayıs 1950 seçimlerini kazanan Demokrat Parti, Celal Bayar'ın cumhurbaşkanlığı ve Adnan Menderes'in başbakanlığında tek başına iktidara gelmiştir.",
+    "hint": "İpucu: 1950'de iktidara gelerek 27 yıllık tek parti dönemine son veren partiyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T02-S05",
+    "prompt": "II. Dünya Savaşı sonrasında SSCB ve komünizm tehdidi altındaki Avrupa ülkelerinin ekonomik yönden güçlendirilmesi amacıyla ABD Dışişleri Bakanı öncülüğünde hazırlanan yardım programı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Molotof Planı",
+      "Monroe Doktrini",
+      "Marshall Planı",
+      "Balfour Deklarasyonu"
+    ],
+    "correct": 2,
+    "explanation": "ABD, 1947 yılında Dışişleri Bakanı George Marshall'ın adıyla anılan Marshall Planı'nı uygulamaya koyarak Batı Avrupa ülkelerine kapsamlı ekonomik yardım sağlamıştır.",
+    "hint": "İpucu: Truman Doktrini'nin ekonomik ayağı olarak Avrupa'nın kalkınması için ABD tarafından başlatılan mali yardım planını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T02-S06",
+    "prompt": "Soğuk Savaş Dönemi'nde Doğu ve Batı blokları dışında kalarak bağımsız bir dış politika izlemek isteyen Asya ve Afrika ülkelerinin bir araya gelerek Bağlantısızlar Hareketi'nin temellerini attığı 1955 yılındaki uluslararası toplantı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bandung Konferansı",
+      "Helsinki Konferansı",
+      "Yalta Konferansı",
+      "Potsdam Konferansı"
+    ],
+    "correct": 0,
+    "explanation": "1955 yılında Endonezya'da düzenlenen Bandung Konferansı ile Bağlantısızlar Hareketi resmî olarak başlamış ve iki süper gücün bloklarına girmeyen devletler dayanışma içine girmiştir.",
+    "hint": "İpucu: Endonezya'da toplanan ve Üçüncü Dünya ülkelerinin tarafsızlık politikasını başlatan konferansı anımsayınız."
+  },
+  {
+    "id": "INKILAP2-T02-S07",
+    "prompt": "Yunanistan ve Kıbrıslı Rumların, adanın tamamını Yunanistan'a bağlamak ve Osmanlı öncesi Bizans sınırlarını canlandırmak amacıyla yürüttükleri politika ve ülküye verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Taksim",
+      "Enosis",
+      "Glasnost",
+      "Revizyonizm"
+    ],
+    "correct": 1,
+    "explanation": "Enosis, Kıbrıs'ın Yunanistan ile birleşmesini hedefleyen tarihî ve siyasi Rum ülküsüne verilen addır.",
+    "hint": "İpucu: EOKA örgütünün adayı Yunanistan'a katma hedefini ifade eden Rumca kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T02-S08",
+    "prompt": "1956 yılında Orta Doğu'da büyük bir uluslararası krize yol açan Süveyş Kanalı'nı millîleştirdiğini ilan ederek İngiltere, Fransa ve İsrail'in saldırısına uğrayan Mısır Devlet Başkanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cemal Abdünnâsır",
+      "Enver Sedat",
+      "Yaser Arafat",
+      "Muhammed Rıza Pehlevi"
+    ],
+    "correct": 0,
+    "explanation": "Mısır Devlet Başkanı Cemal Abdünnâsır, Süveyş Kanalı'nı millîleştirdiğini duyurmuş; bu durum 1956 Süveyş Krizinin ve askerî müdahalenin patlak vermesine yol açmıştır.",
+    "hint": "İpucu: Arap milliyetçiliğinin öncülüğünü yapan ve Süveyş Kanalı'nı devletleştiren dönemin ünlü Mısır liderini hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T02-S09",
+    "prompt": "Sovyetler Birliği lideri Mihail Gorbaçov tarafından ekonomik durgunluğu aşmak ve devleti yeniden yapılandırmak amacıyla 1980'lerin ortalarında uygulamaya konulan reform siyaseti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Perestroyka",
+      "Hayat Sahası",
+      "Yatıştırma",
+      "Cominform"
+    ],
+    "correct": 0,
+    "explanation": "Gorbaçov'un Sovyet sistemini yenilemek ve ekonomik yapıyı dönüştürmek için başlattığı 'yeniden yapılanma' politikası Perestroyka olarak adlandırılır.",
+    "hint": "İpucu: Sovyetler Birliği'nde Glasnost (açıklık) ile birlikte uygulanan 'yeniden yapılanma' kavramının Rusça adını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T02-S10",
+    "prompt": "Türkiye'nin uluslararası hukuktan kaynaklanan hakları doğrultusunda Karadeniz, Akdeniz ve Ege'deki deniz sınırlarını, kıta sahanlığını ve münhasır ekonomik alanlarını kapsayan jeopolitik doktrin aşağıdakilerden hangisidir?",
+    "choices": [
+      "Misak-ı Millî",
+      "Yurtta Sulh",
+      "Mavi Vatan",
+      "Sadabat Paktı"
+    ],
+    "correct": 2,
+    "explanation": "Mavi Vatan, Türkiye'nin çevre denizlerinde sahip olduğu egemenlik, deniz yetki alanları ve kıta sahanlığı haklarını savunan jeopolitik bir yaklaşımdır.",
+    "hint": "İpucu: Türkiye'nin denizlerdeki yetki ve haklarını korumaya yönelik doktrini düşününüz."
+  },
+  {
+    "id": "INKILAP2-T03-S01",
+    "prompt": "Nazi Almanyası'nın lideri Adolf Hitler’in, Alman ırkına yeterli yaşam alanı sağlamak amacıyla sınırlarını Doğu Avrupa ve Sovyet topraklarına doğru genişletmeyi hedefleyen dış politika anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hayat Sahası",
+      "Yatıştırma Politikası",
+      "Yıldırım Savaşı",
+      "Demir Perde"
+    ],
+    "correct": 0,
+    "explanation": "Hitler'in Alman ırkına yeni yaşam alanları açmak amacıyla Doğu Avrupa ve Sovyet coğrafyasına doğru yürüttüğü yayılmacı dış politikaya 'Hayat Sahası' (Lebensraum) denir.",
+    "hint": "İpucu: Almanca 'Lebensraum' kavramıyla ifade edilen ve Alman ulusuna yaşamsal coğrafya oluşturmayı amaçlayan yayılmacı doktrindir."
+  },
+  {
+    "id": "INKILAP2-T03-S02",
+    "prompt": "Almanya’nın II. Dünya Savaşı sırasında 1941 yılında Sovyet Sosyalist Cumhuriyetler Birliği’ni (SSCB) işgal etmek amacıyla başlattığı geniş çaplı askerî harekât aşağıdakilerden hangisidir?",
+    "choices": [
+      "Normandiya Çıkarması",
+      "Barbarossa Harekâtı",
+      "Kartal Harekâtı",
+      "Meşale Harekâtı"
+    ],
+    "correct": 1,
+    "explanation": "Nazi Almanyası'nın 22 Haziran 1941 tarihinde Sovyetler Birliği'ni istila etmek amacıyla başlattığı askerî operasyona 'Barbarossa Harekâtı' adı verilmiştir.",
+    "hint": "İpucu: Adını Kutsal Roma-Germen İmparatoru Friedrich Barbarossa'dan alan ve Doğu Cephesi'ni açan askerî operasyondur."
+  },
+  {
+    "id": "INKILAP2-T03-S03",
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye’de savaşın oluşturduğu ekonomik sıkıntıları gidermek, karaborsacılığı engellemek ve devlete üretim ile fiyatları denetleme yetkisi vermek amacıyla 1940 yılında yürürlüğe konulan kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takrir-i Sükûn Kanunu",
+      "Çiftçiyi Topraklandırma Kanunu",
+      "Millî Korunma Kanunu",
+      "Teşvik-i Sanayi Kanunu"
+    ],
+    "correct": 2,
+    "explanation": "1940 yılında kabul edilen Millî Korunma Kanunu, hükûmete savaş ekonomisini kontrol altında tutabilmesi ve temel gıda maddelerinin dağıtımını düzenleyebilmesi için geniş yetkiler tanımıştır.",
+    "hint": "İpucu: Savaş ekonomisini kontrol altına alıp halkın temel tüketim ihtiyaçlarını güvenceye bağlamak için çıkarılan kanundur."
+  },
+  {
+    "id": "INKILAP2-T03-S04",
+    "prompt": "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü tarafından 1945 yılında CHP Meclis Grubuna sunulan ve Türkiye’de çok partili hayata geçilmesine zemin hazırlayan önerge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dörtlü Takrir",
+      "Dokuz Umde",
+      "Misak-ı Maarif",
+      "Hürriyet Misakı"
+    ],
+    "correct": 0,
+    "explanation": "CHP milletvekili olan dört kurucu üyenin parti içi denetim ve demokratikleşme talebiyle Meclis grubuna sunduğu önerge tarihe 'Dörtlü Takrir' olarak geçmiş ve Demokrat Partinin kurulmasına yol açmıştır.",
+    "hint": "İpucu: Dört milletvekili tarafından parti yönetimine sunulan ve Türk siyasi hayatında çok partili dönemi başlatan tarihî önergedir."
+  },
+  {
+    "id": "INKILAP2-T03-S05",
+    "prompt": "Soğuk Savaş Dönemi'nde Batı Bloku'nun askerî kanadı olan NATO’nun kurulmasına karşılık olarak SSCB ve Doğu Bloku ülkeleri tarafından 1955 yılında oluşturulan savunma ittifakı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Comecon",
+      "Varşova Paktı",
+      "Kominform",
+      "Balkan Paktı"
+    ],
+    "correct": 1,
+    "explanation": "1955 yılında Sovyetler Birliği ve Doğu Avrupa'daki müttefikleri tarafından imzalanan Varşova Paktı, Batı Bloku'nun askerî örgütü NATO'ya karşı kurulmuş bir savunma ittifakıdır.",
+    "hint": "İpucu: Polonya'nın başkentinde imzalanarak Doğu Bloku'nun askerî gücünü bir araya getiren antlaşmadır."
+  },
+  {
+    "id": "INKILAP2-T03-S06",
+    "prompt": "1962 yılında Sovyetler Birliği’nin ABD kıyılarına çok yakın bir ada ülkesine nükleer füzeler yerleştirmesiyle başlayan ve dünyayı nükleer bir savaşın eşiğine getiren uluslararası kriz aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süveyş Krizi",
+      "Küba Krizi",
+      "Kore Krizi",
+      "Berlin Buhranı"
+    ],
+    "correct": 1,
+    "explanation": "1962 yılında SSCB'nin Küba'ya gizlice balistik füzeler konuşlandırması üzerine patlak veren Küba Füze Krizi, tarafların uzlaşması ve Türkiye'deki Jüpiter füzelerinin de sökülmesi kararıyla aşılmıştır.",
+    "hint": "İpucu: Karayipler'deki bir ada ülkesi üzerinden ABD ile SSCB arasında yaşanan ve nükleer savaş tehdidi oluşturan bunalımdır."
+  },
+  {
+    "id": "INKILAP2-T03-S07",
+    "prompt": "Kıbrıs’ta Rumların silahlı örgütü EOKA’nın saldırılarına karşı Kıbrıs Türk halkının can güvenliğini sağlamak ve direnişini örgütlemek amacıyla 1958 yılında kurulan teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Türk Mukavemet Teşkilatı",
+      "Kuvayımilliye",
+      "Karakol Cemiyeti",
+      "Müdafaa-i Hukuk Cemiyeti"
+    ],
+    "correct": 0,
+    "explanation": "EOKA terörüne ve Rum saldırılarına karşı Kıbrıs Türklerini korumak ve halkı savunma amacıyla organize etmek üzere 1958 yılında Türk Mukavemet Teşkilatı (TMT) kurulmuştur.",
+    "hint": "İpucu: Kıbrıs Türk davasının savunulmasında kilit rol oynayan ve kısaca TMT olarak bilinen millî teşkilattır."
+  },
+  {
+    "id": "INKILAP2-T03-S08",
+    "prompt": "1978 yılında ABD arabuluculuğunda Mısır ile İsrail arasında imzalanan ve bir Arap devletinin İsrail’i resmen tanımasını sağlayan diplomatik antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balfour Deklarasyonu",
+      "Dayton Antlaşması",
+      "Camp David Antlaşmaları",
+      "Paris Antlaşması"
+    ],
+    "correct": 2,
+    "explanation": "Camp David Antlaşmaları ile Mısır Devlet Başkanı Enver Sedat ve İsrail Başbakanı Menahem Begin barış masasına oturmuş, İsrail ilk kez bir Arap devleti tarafından resmen tanınmıştır.",
+    "hint": "İpucu: ABD başkanlık dinlenme tesisinde yürütülen görüşmeler sonucunda imzalanan Orta Doğu barış uzlaşmasıdır."
+  },
+  {
+    "id": "INKILAP2-T03-S09",
+    "prompt": "1992-1995 yılları arasında Bosna-Hersek’te yaşanan kanlı savaşı resmen sona erdiren ve Bosna-Hersek devletinin anayasal ve siyasi yapısını belirleyen uluslararası antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dayton Antlaşması",
+      "Helsinki Nihai Senedi",
+      "Yalta Antlaşması",
+      "Potsdam Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1995 yılında ABD'nin Dayton kasabasında parafe edilen ve aynı yıl Paris'te imzalanan Dayton Antlaşması ile Bosna Savaşı sona ermiş ve ülkenin bugünkü siyasi çerçevesi çizilmiştir.",
+    "hint": "İpucu: ABD'nin Ohio eyaletindeki askerî üste müzakere edilen ve Bosna'daki çatışmaları durduran antlaşmadır."
+  },
+  {
+    "id": "INKILAP2-T03-S10",
+    "prompt": "2009 yılında Türkiye, Azerbaycan, Kazakistan ve Kırgızistan tarafından imzalanan Nahçıvan Anlaşması ile kurulan ve 2021 yılında adını 'Türk Devletleri Teşkilatı' olarak güncelleyen uluslararası iş birliği örgütü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Avrupa Konseyi",
+      "Türk Keneşi",
+      "Bağımsız Devletler Topluluğu",
+      "İslam İşbirliği Teşkilatı"
+    ],
+    "correct": 1,
+    "explanation": "2009 Nahçıvan Anlaşması'yla Türk Keneşi (Türk Konseyi) adıyla kurulan yapı, Türk dilli devletler arasındaki bütünleşmeyi güçlendirmiş ve 2021'de Türk Devletleri Teşkilatı adını almıştır.",
+    "hint": "İpucu: 'Konsey' veya 'meclis' manasına gelen tarihî bir Türkçe kelimeyle kurulan ve daha sonra teşkilat statüsü kazanan yapıdır."
+  },
+  {
+    "id": "INKILAP2-T04-S01",
+    "prompt": "7 Aralık 1941 tarihinde Japon savaş uçaklarının, Büyük Okyanus’taki Amerikan donanmasına düzenlediği ve ABD’nin II. Dünya Savaşı’na Müttefik Devletler safında fiilen girmesine yol açan askerî gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Midway Deniz Muharebesi",
+      "Pearl Harbor Baskını",
+      "Normandiya Çıkarması",
+      "Koral Denizi Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "Japonya'nın ABD üssü Pearl Harbor'a düzenlediği ani baskın, ABD'nin tarafsızlığını bırakarak II. Dünya Savaşı'na girmesine neden olmuştur.",
+    "hint": "İpucu: Pasifik'teki Hawaii Adaları'nda yer alan Amerikan deniz üssüne yapılan baskını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T04-S02",
+    "prompt": "II. Dünya Savaşı sırasında Müttefik Devletlerin 1944 yılında Fransa kıyılarına asker çıkararak Batı Avrupa’yı Nazi Almanyası’nın işgalinden kurtarmak amacıyla başlattığı geniş çaplı askerî harekât aşağıdakilerden hangisidir?",
+    "choices": [
+      "Normandiya Çıkarması",
+      "Barbarossa Harekâtı",
+      "Stalingrad Kuşatması",
+      "Kış Savaşı Harekâtı"
+    ],
+    "correct": 0,
+    "explanation": "Müttefikler, 6 Haziran 1944'te başlattıkları Normandiya Çıkarması ile Batı Avrupa cephesini açmış ve Fransa'yı Alman işgalinden kurtarmıştır.",
+    "hint": "İpucu: Fransa'nın kuzey kıyılarında müttefik kuvvetlerince gerçekleştirilen tarihin en büyük deniz çıkarma operasyonunu hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T04-S03",
+    "prompt": "II. Dünya Savaşı tehlikesi karşısında Türkiye’de 1940 yılında yürürlüğe giren; hükûmete üretimi denetleme, fiyatları belirleme, gerekirse fabrikalara el koyma ve zorunlu çalışma yükümlülüğü getirme gibi çok geniş yetkiler tanıyan yasal düzenleme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşvik-i Sanayi Kanunu",
+      "Millî Korunma Kanunu",
+      "Varlık Vergisi Kanunu",
+      "Takrir-i Sükûn Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "1940'ta savaş ekonomisinin getirdiği olağanüstü koşulları yönetebilmek amacıyla hükûmete geniş yetkiler veren Millî Korunma Kanunu çıkarılmıştır.",
+    "hint": "İpucu: 1940 yılında savaşın yarattığı olağanüstü iktisadi koşulları koruma ve denetim altına alma amacıyla çıkarılan kanunu arayınız."
+  },
+  {
+    "id": "INKILAP2-T04-S04",
+    "prompt": "II. Dünya Savaşı sonrasında uluslararası barış ve güvenliği sürekli kılmak amacıyla Yalta Konferansı kararları doğrultusunda toplanan ve Birleşmiş Milletler Teşkilatının kurucu antlaşmasının kabul edildiği uluslararası toplantı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bandung Konferansı",
+      "San Francisco Konferansı",
+      "Potsdam Konferansı",
+      "Cenevre Konferansı"
+    ],
+    "correct": 1,
+    "explanation": "Nisan-Haziran 1945'te toplanan San Francisco Konferansı ile Birleşmiş Milletler Antlaşması kabul edilmiş ve teşkilat resmen kurulmuştur.",
+    "hint": "İpucu: ABD'nin batı kıyısında düzenlenen ve BM Ana Tüzüğü'nün imzalandığı konferansı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T04-S05",
+    "prompt": "Türkiye’de 1946 genel seçimlerinde 'açık oy, gizli sayım' esası uygulanmışken 1950 seçimleri öncesinde Seçim Kanunu’nda düzenleme yapılarak yargı denetiminde 'gizli oy, açık sayım' esasına geçilmiştir.\n\nSeçim sisteminde yapılan bu değişiklikle aşağıdakilerden hangisi amaçlanmıştır?",
+    "choices": [
+      "Meclis hükûmeti sistemine geri dönmek",
+      "Seçimlerin demokratik ve şeffaf olmasını sağlamak",
+      "Milletvekili genel sayısını sınırlandırmak",
+      "Tek partili siyasal düzeni kalıcı kılmak"
+    ],
+    "correct": 1,
+    "explanation": "Gizli oy ve açık sayım esası ile seçimlerin yargı güvencesine alınması, milli iradenin sandığa şeffaf ve demokratik biçimde yansımasını sağlamıştır.",
+    "hint": "İpucu: Seçmen iradesinin baskı altında kalmadan yansıması ve sayımın güvenilirliğiyle ilgili seçeneğe odaklanınız."
+  },
+  {
+    "id": "INKILAP2-T04-S06",
+    "prompt": "Soğuk Savaş Dönemi'nde SSCB öncülüğünde 1949 yılında, Marshall Planı ve Batı Bloku'nun ekonomik adımlarına karşılık olarak sosyalist ülkeler arasında ekonomik iş birliği ve dayanışmayı sağlamak amacıyla kurulan örgüt aşağıdakilerden hangisidir?",
+    "choices": [
+      "Comecon",
+      "Cominform",
+      "Komintern",
+      "Avrupa Konseyi"
+    ],
+    "correct": 0,
+    "explanation": "Comecon (Karşılıklı Ekonomik Yardımlaşma Konseyi), Doğu Bloku ülkeleri arasında iktisadi planlama ve iş birliğini yürütmek amacıyla kurulmuştur.",
+    "hint": "İpucu: Doğu Bloku'nun siyasi bilgi örgütü Cominform iken ekonomik dayanışma teşkilatının adını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T04-S07",
+    "prompt": "1973 yılında Mısır ve Suriye'nin, 1967'de kaybettikleri toprakları geri almak amacıyla Yahudilerin kutsal kefaret gününde İsrail'e karşı başlattıkları savaş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yom Kippur Savaşı",
+      "Kore Savaşı",
+      "Körfez Savaşı",
+      "Irak-İran Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "1973 yılında Mısır ve Suriye'nin İsrail'e karşı kutsal Yom Kippur gününde başlattığı savaş, tarihe Yom Kippur Savaşı olarak geçmiştir.",
+    "hint": "İpucu: Musevilerce kutsal kabul edilen af ve tövbe gününün adıyla anılan savaşı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T04-S08",
+    "prompt": "1974 Kıbrıs Barış Harekâtı’nın ikinci aşamasını başlatmak üzere Başbakan Bülent Ecevit’e 'Ayşe tatile çıksın!' parolasını ileten dönemin Türkiye Dışişleri Bakanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rauf Denktaş",
+      "Turan Güneş",
+      "Fatin Rüştü Zorlu",
+      "Fazıl Küçük"
+    ],
+    "correct": 1,
+    "explanation": "1974 Cenevre görüşmeleri tıkanınca dönemin Dışişleri Bakanı Turan Güneş, Başbakan Bülent Ecevit'e kızı Ayşe Güneş'in adını içeren bu ünlü parolayı iletmiştir.",
+    "hint": "İpucu: Cenevre Konferansı'nda Türkiye'yi temsil eden ve paroladaki Ayşe'nin babası olan Türk diplomatı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T04-S09",
+    "prompt": "Yumuşama (Detant) Dönemi'nde Doğu ve Batı blokları arasındaki gerginliği azaltmak, insan haklarına saygı göstermek ve Avrupa'da sınırların dokunulmazlığını teyit etmek amacıyla 1975 yılında 35 ülkenin imzasıyla yayımlanan belge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Helsinki Nihai Senedi",
+      "Atlantik Bildirisi",
+      "Roma Antlaşması",
+      "Versay Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "Avrupa Güvenlik ve İş Birliği Konferansı (AGİK) kapsamında 1975 yılında imzalanan Helsinki Nihai Senedi, Yumuşama Dönemi'nin en önemli diplomatik adımıdır.",
+    "hint": "İpucu: Finlandiya'nın başkentinde imzalanan ve sınırların değişmezliği ile insan haklarını öne çıkaran senedi düşününüz."
+  },
+  {
+    "id": "INKILAP2-T04-S10",
+    "prompt": "1990'lı yıllarda Bosna-Hersek’in bağımsızlık mücadelesine önderlik eden, halkı tarafından 'Bilge Kral' unvanıyla anılan ve ülkesinin bağımsız ilk cumhurbaşkanı olan devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aliya İzzetbegoviç",
+      "Slobodan Miloşeviç",
+      "Radovan Karaciç",
+      "Cevher Dudayev"
+    ],
+    "correct": 0,
+    "explanation": "Bosna-Hersek'in bağımsızlık lideri ve ilk cumhurbaşkanı Aliya İzzetbegoviç, düşünür kimliği ve liderliği dolayısıyla 'Bilge Kral' olarak tanınır.",
+    "hint": "İpucu: Hem felsefi ve dinî eserleriyle hem de Bosna Savaşı'ndaki liderliğiyle tanınan Boşnak lideri anımsayınız."
+  },
+  {
+    "id": "INKILAP2-T05-S01",
+    "prompt": "Nazi Almanyası’nın lideri Adolf Hitler’in, Alman ırkının gelişmesi ve egemenliğini sürdürebilmesi için yeni topraklara yayılması gerektiğini savunduğu dış politika anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hayat sahası",
+      "Yatıştırma politikası",
+      "Demir perde",
+      "Açıklık politikası"
+    ],
+    "correct": 0,
+    "explanation": "Hitler'in Alman nüfusunun refahı ve genişlemesi amacıyla Doğu Avrupa topraklarını ele geçirmeyi hedefleyen yayılmacı teorisine 'Hayat Sahası' (Lebensraum) adı verilir.",
+    "hint": "İpucu: Hitler'in Almanya sınırları dışındaki Almanları tek bayrak altında toplama ve yeni yaşam alanları elde etme hedefini düşününüz."
+  },
+  {
+    "id": "INKILAP2-T05-S02",
+    "prompt": "Türkiye, II. Dünya Savaşı’nın sonlarına doğru 23 Şubat 1945’te Almanya ve Japonya’ya savaş ilan etmiştir.\n\nTürkiye’nin savaşın fiilen sona ermek üzere olduğu bu dönemde savaş ilanı kararı almasındaki temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mihver Devletlerin Akdeniz’deki hâkimiyetine son vermek",
+      "San Francisco Konferansı’na katılarak Birleşmiş Milletlerin kurucu üyesi olmak",
+      "Marshall Planı kapsamında yapılacak yardımlardan doğrudan faydalanmak",
+      "Balkan Antantı’nın geçerliliğini yeniden sağlamak"
+    ],
+    "correct": 1,
+    "explanation": "Yalta Konferansı'nda 1 Mart 1945'e kadar Mihver Devletler'e savaş açanların Birleşmiş Milletlere kurucu üye olarak alınacağı kararlaştırıldığı için Türkiye bu tarihte savaş ilan etmiştir.",
+    "hint": "İpucu: Yalta Konferansı'nda yeni kurulacak küresel barış teşkilatına katılabilmek için konulan şartı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T05-S03",
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye’de savaşın yol açtığı ekonomik güçlükleri hafifletmek, karaborsacılığı engellemek ve savaş koşullarında aşırı kazanç elde edenlerden bir defaya mahsus vergi almak amacıyla 1942 yılında çıkarılan kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Millî Korunma Kanunu",
+      "Çiftçiyi Topraklandırma Kanunu",
+      "Varlık Vergisi Kanunu",
+      "Teşvik-i Sanayi Kanunu"
+    ],
+    "correct": 2,
+    "explanation": "1942 yılında savaş zenginlerini ve yüksek kazanç elde eden tüccarları vergilendirmek amacıyla Varlık Vergisi Kanunu kabul edilmiştir.",
+    "hint": "İpucu: Savaş ortamında yüksek servet ve kâr elde edenlerden alınan olağanüstü vergiyi düşününüz."
+  },
+  {
+    "id": "INKILAP2-T05-S04",
+    "prompt": "Demokrat Partinin kuruluş sürecinde Celâl Bayar, Adnan Menderes, Fuat Köprülü ve Refik Koraltan tarafından CHP Meclis Grubuna verilen ve parti tüzüğü ile bazı yasalarda demokratik değişiklikler yapılmasını talep eden belgenin adı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dörtlü Takrir",
+      "Misak-ı İktisadi",
+      "Dokuz Umde",
+      "Tekalif-i Millîye"
+    ],
+    "correct": 0,
+    "explanation": "1945 yılında Celâl Bayar, Adnan Menderes, Fuat Köprülü ve Refik Koraltan tarafından verilen ve parti içi demokrasi talep eden önergeye 'Dörtlü Takrir' adı verilmiştir.",
+    "hint": "İpucu: DP'nin kurucusu olan dört milletvekilinin meclise sunduğu ortak önergeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T05-S05",
+    "prompt": "Soğuk Savaş Dönemi’nde, Batı Bloku’nun kurduğu NATO’ya ve Batı Almanya’nın bu örgüte dâhil edilmesine karşılık, 1955 yılında SSCB öncülüğünde Doğu Bloku ülkeleri tarafından oluşturulan askerî ittifak aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bağdat Paktı",
+      "Balkan Paktı",
+      "Varşova Paktı",
+      "Sadabat Paktı"
+    ],
+    "correct": 2,
+    "explanation": "Doğu Bloku ülkeleri, Batı Almanya'nın NATO'ya üye yapılmasına tepki olarak 1955'te SSCB liderliğinde Varşova Paktı'nı kurmuştur.",
+    "hint": "İpucu: NATO'nun askerî karşıtı olarak Polonya'nın başkentinde imzalanan Doğu Bloku paktını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T05-S06",
+    "prompt": "Türkiye, Batı Bloku ile ilişkilerini geliştirmek ve Sovyet tehdidine karşı sınır güvenliğini sağlamak amacıyla Kuzey Atlantik Antlaşması Örgütüne (NATO) üye olmak istemiştir.\n\nTürkiye’nin 1952 yılında NATO’ya kabul edilmesinde aşağıdaki gelişmelerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Bağdat Paktı’nın merkezinin Ankara’ya taşınması",
+      "Kore Savaşı’na Türk askerî birliğinin gönderilmesi",
+      "Çiftçiyi Topraklandırma Kanunu’nun çıkarılması",
+      "Süveyş Krizi’nde tarafsız kalınması"
+    ],
+    "correct": 1,
+    "explanation": "Demokrat Parti Hükûmeti, 1950 yılında Kore'ye asker göndermiş, Türk askerinin Kore'deki başarısı Türkiye'nin 1952'de NATO'ya kabul edilmesinde kilit rol oynamıştır.",
+    "hint": "İpucu: Uzak Doğu'da komünizme karşı verilen ve Türk tugayının kahramanca savaştığı uluslararası çatışmayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T05-S07",
+    "prompt": "Soğuk Savaş yıllarında tırmanan nükleer silahlanma yarışını yavaşlatmak amacıyla ABD ile SSCB arasında 1972 yılında imzalanan ve stratejik savunma füzelerini sınırlandıran antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Briand-Kellogg Paktı",
+      "Camp David Antlaşması",
+      "Maastricht Antlaşması",
+      "SALT-I Antlaşması"
+    ],
+    "correct": 3,
+    "explanation": "Yumuşama Dönemi'nde nükleer füzeleri sınırlandırmak üzere ABD ve SSCB arasında 1972 yılında SALT-I (Stratejik Silahları Sınırlandırma Görüşmeleri) imzalanmıştır.",
+    "hint": "İpucu: İngilizce 'Stratejik Silahları Sınırlandırma Görüşmeleri' ifadesinin kısaltması olan antlaşmayı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T05-S08",
+    "prompt": "1963 yılının Aralık ayında Kıbrıs’ta Rumların Türk köylerine ve mahallelerine düzenlediği kanlı saldırılar (Kanlı Noel) sonrasında, Lefkoşa’da Türk ve Rum kesimlerini birbirinden ayırmak amacıyla harita üzerinde çizilen ateşkes hattına ne ad verilmiştir?",
+    "choices": [
+      "Maginot Hattı",
+      "Yeşil Hat",
+      "Curzon Hattı",
+      "Siegfried Hattı"
+    ],
+    "correct": 1,
+    "explanation": "Kıbrıs'ta 1963 olaylarından sonra bir İngiliz generalin harita üzerinde yeşil kalemle çizdiği sınır 'Yeşil Hat' olarak anılmıştır.",
+    "hint": "İpucu: Lefkoşa'yı ikiye bölen tarafsız bölgenin harita çiziminde kullanılan rengi düşününüz."
+  },
+  {
+    "id": "INKILAP2-T05-S09",
+    "prompt": "1985 yılında SSCB Komünist Partisi Genel Sekreterliğine seçilen Mihail Gorbaçov’un, ülkedeki tıkanıklıkları aşmak amacıyla uygulamaya koyduğu “yeniden yapılanma” ve “açıklık” politikaları sırasıyla aşağıdaki kavramlardan hangisiyle ifade edilmektedir?",
+    "choices": [
+      "Menşevik – Bolşevik",
+      "Enosis – Taksim",
+      "Perestroika – Glasnost",
+      "New Deal – Doktrin"
+    ],
+    "correct": 2,
+    "explanation": "Gorbaçov'un Sovyet sistemini reforme etmek için ortaya koyduğu yeniden yapılanma politikasına 'Perestroika', şeffaflık ve açıklık politikasına ise 'Glasnost' denir.",
+    "hint": "İpucu: Rusça kökenli olup Soğuk Savaş'ın son dönemine damgasını vuran ikili reform kavramlarını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T05-S10",
+    "prompt": "1992 yılında Türkiye Cumhuriyeti tarafından; Sovyetler Birliği’nin dağılmasının ardından bağımsızlığını kazanan Türk cumhuriyetlerinin kalkınmasına destek olmak, bu ülkelerle ekonomik, sosyal ve kültürel iş birliğini geliştirmek amacıyla kurulan teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "TÜRKSOY (Uluslararası Türk Kültürü Teşkilatı)",
+      "8 (Gelişen Sekiz Ülke Teşkilatı)",
+      "KEİ (Karadeniz Ekonomik İşbirliği Teşkilatı)",
+      "TİKA (Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı)"
+    ],
+    "correct": 3,
+    "explanation": "TİKA, 1992 yılında özellikle Sovyetler Birliği'nden ayrılan kardeş Türk cumhuriyetlerine teknik ve kalkınma desteği sağlamak üzere Türkiye tarafından kurulmuştur.",
+    "hint": "İpucu: Türkiye'nin dost ve kardeş ülkelere teknik yardım ve kalkınma projeleri yürüten resmî ajansını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T06-S01",
+    "prompt": "II. Dünya Savaşı sırasında Müttefik Devletlerin, Nazi Almanyası’nın işgali altındaki Fransa ve Batı Avrupa’yı kurtarmak amacıyla 6 Haziran 1944’te General Eisenhower komutasında başlattığı tarihin en büyük amfibi askerî harekâtı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Normandiya Çıkarması",
+      "Barbarossa Harekâtı",
+      "Pearl Harbor Baskını",
+      "Stalingrad Kuşatması"
+    ],
+    "correct": 0,
+    "explanation": "6 Haziran 1944'te Müttefik kuvvetlerin Fransa'nın Normandiya kıyılarına düzenlediği çıkarma, II. Dünya Savaşı'nda Batı Cephesi'ni açmış ve Fransa'nın Alman işgalinden kurtarılmasında belirleyici olmuştur.",
+    "hint": "İpucu: Fransa kıyılarına yapılan ve II. Dünya Savaşı'nda Batı Cephesi'nin açılmasını sağlayan müttefik harekâtını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T06-S02",
+    "prompt": "II. Dünya Savaşı sırasında Almanya'nın Balkanları işgal edip Türk sınırına yaklaşması üzerine Türkiye, Trakya sınırını olası bir saldırıya karşı korumak amacıyla aşağıdaki savunma hatlarından hangisini inşa etmiştir?",
+    "choices": [
+      "Maginot Hattı",
+      "Çakmak Hattı",
+      "Siegfried Hattı",
+      "Mannerheim Hattı"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye, II. Dünya Savaşı yıllarında Trakya sınırında olası Alman tehlikesine karşı Genelkurmay Başkanı Fevzi Çakmak'ın adıyla anılan Çakmak Hattı tahkimatını kurmuştur.",
+    "hint": "İpucu: Dönemin Genelkurmay Başkanı Mareşal Fevzi Paşa'nın soyadıyla anılan askerî savunma hattını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T06-S03",
+    "prompt": "II. Dünya Savaşı'nın sonlarında 50 ülkenin temsilcisinin katılımıyla toplanan, Birleşmiş Milletler Şartı'nın kabul edilmesini ve bu teşkilatın resmen kurulmasını sağlayan konferans aşağıdakilerden hangisidir?",
+    "choices": [
+      "San Francisco Konferansı",
+      "Potsdam Konferansı",
+      "Kahire Konferansı",
+      "Bandung Konferansı"
+    ],
+    "correct": 0,
+    "explanation": "25 Nisan - 26 Haziran 1945 tarihleri arasında toplanan San Francisco Konferansı sonucunda Birleşmiş Milletler Antlaşması imzalanmış ve teşkilat resmen kurulmuştur.",
+    "hint": "İpucu: 1945 yılında ABD'nin batı kıyısındaki önemli bir liman kentinde toplanan ve BM'nin kuruluş belgesinin imzalandığı konferansı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T06-S04",
+    "prompt": "Türkiye’de II. Dünya Savaşı’nın ardından çok partili hayata geçiş sürecinde, 1945 yılında Nuri Demirağ ve arkadaşları tarafından kurulan dönemin ilk muhalefet partisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Demokrat Parti",
+      "Millî Kalkınma Partisi",
+      "Millet Partisi",
+      "Hürriyet Partisi"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye'de çok partili demokratik hayata geçişin ilk muhalefet partisi, 1945 yılında Nuri Demirağ liderliğinde kurulan Millî Kalkınma Partisidir.",
+    "hint": "İpucu: İş insanı ve yerli uçak üretiminin öncülerinden Nuri Demirağ önderliğinde kurulan ilk muhalefet partisini düşününüz."
+  },
+  {
+    "id": "INKILAP2-T06-S05",
+    "prompt": "Soğuk Savaş Dönemi'nde SSCB; Doğu Bloku ülkeleri ile Fransa ve İtalya'daki komünist partiler arasında siyasi eş güdüm ve fikir birliği sağlamak amacıyla 1947 yılında aşağıdaki örgütlerden hangisini kurmuştur?",
+    "choices": [
+      "Kominform (Cominform)",
+      "Comecon",
+      "Varşova Paktı",
+      "Komintern"
+    ],
+    "correct": 0,
+    "explanation": "Kominform, 1947 yılında Sovyetler Birliği öncülüğünde Doğu Bloku partileri ve Batı Avrupa'daki güçlü komünist partiler arasında eş güdüm sağlamak için oluşturulmuştur.",
+    "hint": "İpucu: 1947 yılında komünist partileri bilgi ve politika alışverişi amacıyla bir araya getiren 'Enformasyon Bürosu' niteliğindeki yapıyı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T06-S06",
+    "prompt": "Kıbrıs meselesinde Yunanistan ve Kıbrıslı Rumların, adanın tamamını Yunanistan sınırlarına katarak adayı bir Helen yurdu yapma ülküsüne verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Enosis",
+      "Taksim",
+      "Megali İdea",
+      "Patris"
+    ],
+    "correct": 0,
+    "explanation": "Rumların Kıbrıs adasını Yunanistan ile birleştirme ve ilhak etme hedefine 'Enosis' denir.",
+    "hint": "İpucu: Kıbrıs'ın doğrudan Yunanistan'a bağlanmasını ifade eden Yunanca terimi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T06-S07",
+    "prompt": "1956 Süveyş Krizi sonrasında Orta Doğu’da oluşan güç boşluğunun SSCB tarafından doldurulmasını engellemek amacıyla, ABD Başkanı tarafından 1957 yılında ilan edilen askerî ve ekonomik yardım doktrini aşağıdakilerden hangisidir?",
+    "choices": [
+      "Truman Doktrini",
+      "Eisenhower Doktrini",
+      "Monroe Doktrini",
+      "Carter Doktrini"
+    ],
+    "correct": 1,
+    "explanation": "ABD Başkanı Dwight Eisenhower'ın 1957'de açıkladığı Eisenhower Doktrini, Orta Doğu ülkelerini Sovyet tehlikesine karşı korumayı ve Amerikan nüfuzunu tesis etmeyi hedeflemiştir.",
+    "hint": "İpucu: 1957 yılında özellikle Orta Doğu ülkelerini komünizm tehlikesine karşı koruma vaadi içeren ABD doktrinini hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T06-S08",
+    "prompt": "Mısır ile İsrail arasındaki çatışma durumunu sonlandırmak amacıyla ABD Başkanı Jimmy Carter’ın arabuluculuğunda 1978 yılında imzalanan barış antlaşması aşağıdakilerden hangisidir?",
+    "choices": [
+      "Camp David Antlaşmaları",
+      "Oslo Antlaşması",
+      "Dayton Antlaşması",
+      "Cenevre Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1978 Camp David Antlaşmaları ile Mısır, İsrail'i resmen tanıyan ilk Arap ülkesi olmuş ve iki ülke arasındaki savaş durumu sona ermiştir.",
+    "hint": "İpucu: ABD başkanlık dinlenme tesislerinde Mısır ve İsrail liderleri arasında imzalanan antlaşmayı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T06-S09",
+    "prompt": "Hücrelerin hasar gören DNA’ları nasıl onardığını ve genetik bilgisini nasıl koruduğunu haritalandıran araştırmaları sayesinde 2015 Nobel Kimya Ödülü’ne layık görülen Türk bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Prof. Dr. Aziz Sancar",
+      "Prof. Dr. Oktay Sinanoğlu",
+      "Prof. Dr. Gazi Yaşargil",
+      "Prof. Dr. Fuat Sezgin"
+    ],
+    "correct": 0,
+    "explanation": "Prof. Dr. Aziz Sancar, hücrelerin hasar gören DNA'ları onarma mekanizmalarını ortaya koyan çalışmaları sebebiyle 2015 Nobel Kimya Ödülü'nü kazanmıştır.",
+    "hint": "İpucu: DNA onarımı alanındaki keşifleriyle tıp ve kimya dünyasında büyük yankı uyandıran Türk bilim insanını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T06-S10",
+    "prompt": "Irak’ın 1990 yılında Kuveyt’i işgal etmesiyle başlayan, ardından Birleşmiş Milletler kararı doğrultusunda ABD öncülüğündeki çok uluslu gücün müdahalesiyle sonuçlanan askerî kriz aşağıdakilerden hangisidir?",
+    "choices": [
+      "I. Körfez Savaşı",
+      "İran-Irak Savaşı",
+      "Altı Gün Savaşı",
+      "Kore Savaşı"
+    ],
+    "correct": 0,
+    "explanation": "Irak lideri Saddam Hüseyin'in 1990'da Kuveyt'i işgal etmesiyle başlayan ve Çöl Fırtınası Harekâtı ile Kuveyt'in kurtarılmasıyla sona eren çatışma I. Körfez Savaşı'dır.",
+    "hint": "İpucu: 1990-1991 yıllarında Kuveyt'in işgali nedeniyle Basra bölgesinde uluslararası müdahaleyle sonuçlanan savaşı hatırlayınız."
+  }
+]
