@@ -1,0 +1,119 @@
+[
+  {
+    "id": "INKILAP2-T17-S01",
+    "prompt": "II. Dünya Savaşı öncesinde mevcut uluslararası sınırları ve güç dengesini değiştirmek yerine korumayı amaçlayan tutum aşağıdakilerden hangisiyle ifade edilmektedir?",
+    "choices": [
+      "Revizyonizm",
+      "Statükoculuk",
+      "Militarizm",
+      "Mandaterlik"
+    ],
+    "correct": 1,
+    "explanation": "Statükoculuk, uluslararası siyasette var olan mevcut durumu ve güç dengesini olduğu gibi koruma eğilimidir.",
+    "hint": "İpucu: Var olan durumu değiştirmek yerine korumayı ve mevcut sınırları sürdürmeyi temel alan kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T17-S02",
+    "prompt": "Aşağıdakilerden hangisi II. Dünya Savaşı sürecinde (1939-1945) meydana gelen askerî veya siyasi gelişmelerden biridir?",
+    "choices": [
+      "Süveyş Krizi",
+      "Pearl Harbor Baskını",
+      "Kore Savaşı",
+      "Küba Füze Krizi"
+    ],
+    "correct": 1,
+    "explanation": "7 Aralık 1941 tarihinde Japonya'nın ABD'nin Pearl Harbor üssüne düzenlediği baskın II. Dünya Savaşı sürecinde gerçekleşmiştir.",
+    "hint": "İpucu: ABD'nin II. Dünya Savaşı'na resmen girmesine neden olan Pasifik'teki baskını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T17-S03",
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye’de karaborsacılığı engellemek, mal darlığını önlemek ve hükûmete ekonomiye doğrudan müdahale etme yetkisi vermek amacıyla 1940 yılında çıkarılan kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teşvik-i Sanayi Kanunu",
+      "Millî Korunma Kanunu",
+      "Varlık Vergisi Kanunu",
+      "Çiftçiyi Topraklandırma Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "Savaş ekonomisinin olumsuz etkilerini azaltmak için 1940 yılında Millî Korunma Kanunu çıkarılmış ve devlete geniş ekonomik yetkiler verilmiştir.",
+    "hint": "İpucu: Hükûmete ürün fiyatlarını denetleme ve stokçulukla mücadele etme yetkisi veren yasal düzenlemeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T17-S04",
+    "prompt": "II. Dünya Savaşı devam ederken müttefik devletlerin savaştan sonra uluslararası barış ve güvenliği kurma hedefleri doğrultusunda toplanan ve Birleşmiş Milletlere katılım şartlarını belirleyen konferans aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yalta Konferansı",
+      "Potsdam Konferansı",
+      "Paris Konferansı",
+      "Cenevre Konferansı"
+    ],
+    "correct": 0,
+    "explanation": "Yalta Konferansı'nda 1 Mart 1945'e kadar Mihver Devletler'e savaş ilan eden ülkelerin kurulacak olan Birleşmiş Milletler Teşkilatına katılması kararlaştırılmıştır.",
+    "hint": "İpucu: 1945 başında Roosevelt, Churchill ve Stalin'in katılımıyla toplanan bu önemli diplomasi zirvesini hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T17-S05",
+    "prompt": "1950’li yıllarda Türkiye’de Marshall Planı’nın desteğiyle tarımda traktör ve makine kullanımının yaygınlaşması aşağıdaki sonuçlardan hangisine doğrudan zemin hazırlamıştır?",
+    "choices": [
+      "Tarımsal üretim ve ekili alan miktarının artmasına",
+      "Kırsal nüfusun kent nüfusuna oranının yükselmesine",
+      "Yurt dışından alınan buğday miktarının çoğalmasına",
+      "Kamu iktisadi teşebbüslerinin tamamen kapatılmasına"
+    ],
+    "correct": 0,
+    "explanation": "Makineleşme ve traktör sayısındaki artış ekili arazilerin genişlemesine ve tarımsal üretimin belirgin biçimde artmasına yol açmıştır.",
+    "hint": "İpucu: Tarımda teknolojinin ve araçların yaygınlaşmasının doğrudan toprağın işlenmesine olan etkisini değerlendiriniz."
+  },
+  {
+    "id": "INKILAP2-T17-S06",
+    "prompt": "Mısır Devlet Başkanı Cemal Abdünnâsır’ın 1956 yılında Süveyş Kanalı’nı millîleştirdiğini açıklamasının ardından İngiltere, Fransa ve İsrail’in Mısır’a müdahale etmesiyle başlayan kriz aşağıdakilerden hangisidir?",
+    "choices": [
+      "Altı Gün Savaşı",
+      "Süveyş Krizi",
+      "Yom Kippur Savaşı",
+      "I. Körfez Savaşı"
+    ],
+    "correct": 1,
+    "explanation": "Mısır'ın kanalı kamulaştırması üzerine İngiltere, Fransa ve İsrail müdahalede bulunmuş, bu durum Süveyş Krizi olarak tarihe geçmiştir.",
+    "hint": "İpucu: Akdeniz ile Kızıldeniz'i birbirine bağlayan stratejik su yolunun adıyla anılan gelişmeyi düşününüz."
+  },
+  {
+    "id": "INKILAP2-T17-S07",
+    "prompt": "Kıbrıs’ta Rumların adayı Yunanistan’a bağlama (Enosis) amacına dönük EOKA saldırılarına karşı Kıbrıs Türklerinin can ve mal güvenliğini korumak amacıyla kurulan savunma teşkilatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "EOKA",
+      "Türk Mukavemet Teşkilatı",
+      "ASALA",
+      "Taşnak Komitesi"
+    ],
+    "correct": 1,
+    "explanation": "Türk Mukavemet Teşkilatı (TMT), Rum terör örgütü EOKA'ya karşı Kıbrıs Türklerinin direnişini örgütlemek amacıyla kurulmuştur.",
+    "hint": "İpucu: Kıbrıs Türklerinin direnişini koordine eden ve Rum saldırılarına karşı koyan millî savunma örgütünü hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T17-S08",
+    "prompt": "1980’li yılların ikinci yarısında SSCB lideri Mihail Gorbaçov tarafından Sovyetler Birliği'nde ekonomik ve siyasi yapıyı yenilemeyi hedefleyen \"yeniden yapılandırma\" politikası aşağıdakilerden hangisidir?",
+    "choices": [
+      "Truman Doktrini",
+      "Perestroika",
+      "Marshall Planı",
+      "Molotof Planı"
+    ],
+    "correct": 1,
+    "explanation": "Perestroika, SSCB'de Gorbaçov döneminde başlatılan ve ekonomik reformları içeren yeniden yapılandırma politikasıdır.",
+    "hint": "İpucu: Gorbaçov'un açıklık (Glasnost) ilkesiyle birlikte uyguladığı yeniden yapılandırma anlamına gelen kavramı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T17-S09",
+    "prompt": "II. Dünya Savaşı sonrasında Doğu ve Batı blokları arasında Soğuk Savaş Dönemi başlamıştır.\n\nABD’nin Batı Bloku ülkelerini ekonomik açıdan destekleyen Marshall Planı’na karşılık SSCB, Doğu Bloku ülkeleri arasındaki ekonomik iş birliğini ve dayanışmayı güçlendirmek amacıyla aşağıdaki uygulamalardan hangisini hayata geçirmiştir?",
+    "choices": [
+      "Molotof Planı",
+      "Truman Doktrini",
+      "Atlantik Bildirisi",
+      "Balfour Deklarasyonu"
+    ],
+    "correct": 0,
+    "explanation": "SSCB, ABD'nin Marshall Planı'na tepki olarak Doğu Bloku ülkelerine ekonomik yardım ve iş birliği sağlamak amacıyla Molotof Planı'nı hayata geçirmiştir.",
+    "hint": "İpucu: Sovyet Rusya'nın dışişleri bakanının adıyla anılan bu plan, Doğu Bloku'nun Marshall Planı'na karşı geliştirdiği ekonomik tedbirdir."
+  }
+]
