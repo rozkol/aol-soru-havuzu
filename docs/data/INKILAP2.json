@@ -3248,5 +3248,135 @@
     "correct": 1,
     "explanation": "Nazi Almanya'sının Alman ırkı için Avrupa'da genişleme ve yeni topraklar elde etme hedefini ifade eden politika 'Hayat sahası' (Lebensraum) olarak adlandırılmaktadır.",
     "hint": "İpucu: Almanya'nın sınırlarını genişleterek kendi halkına daha geniş bir yaşam alanı kazandırma amacını temsil eden kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T26-S01",
+    "prompt": "Japonya’nın 7 Aralık 1941 tarihinde ABD’nin Büyük Okyanus’taki deniz ve hava üssüne ani bir saldırı düzenlemesi, ABD’nin II. Dünya Savaşı’na Müttefikler safında resmen katılmasına yol açmıştır.\n\nSözü edilen bu askerî gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Normandiya Çıkarması",
+      "Pearl Harbor Baskını",
+      "Barbarossa Harekâtı",
+      "Stalingrad Kuşatması"
+    ],
+    "correct": 1,
+    "explanation": "Japonya'nın ABD donanmasının bulunduğu Pearl Harbor üssüne yaptığı baskın, ABD'nin II. Dünya Savaşı'na fiilen girmesine neden olmuştur.",
+    "hint": "İpucu: ABD'nin Pasifik Filosu'nun konuşlandığı Hawaii Adaları'ndaki deniz üssüne yapılan baskını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T26-S02",
+    "prompt": "II. Dünya Savaşı yıllarında Cumhurbaşkanı İsmet İnönü ile İngiltere Başbakanı Winston Churchill arasında 30-31 Ocak 1943 tarihlerinde gerçekleşen, Türkiye’nin savaşa girmesi konusunun görüşüldüğü ancak Türkiye’nin yeterli askerî malzeme sağlanmadıkça savaşa giremeyeceğini belirttiği diplomatik temas aşağıdakilerden hangisidir?",
+    "choices": [
+      "Adana Görüşmesi",
+      "Yalta Konferansı",
+      "Potsdam Konferansı",
+      "Tahran Konferansı"
+    ],
+    "correct": 0,
+    "explanation": "İsmet İnönü ile Winston Churchill arasında 1943 yılında Türkiye'de Yenice Tren İstasyonu yakınlarında gerçekleşen diplomatik temas Adana Görüşmesi'dir.",
+    "hint": "İpucu: İngiltere Başbakanı Churchill ile tren vagonunda yapılan ve Türkiye'nin güneyindeki bir şehrimizin adıyla anılan görüşmeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T26-S03",
+    "prompt": "Soğuk Savaş Dönemi’nde, 1955 yılında Batı Bloku’nun oluşturduğu NATO’ya karşı Sovyetler Birliği öncülüğünde Doğu Bloku ülkelerinin kurduğu askerî ve siyasi ittifak aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varşova Paktı",
+      "Bağdat Paktı",
+      "Balkan Antantı",
+      "Sadabat Paktı"
+    ],
+    "correct": 0,
+    "explanation": "NATO'ya karşı Doğu Bloku ülkeleri tarafından SSCB liderliğinde 1955 yılında Varşova Paktı kurulmuştur.",
+    "hint": "İpucu: Polonya'nın başkentinde imzalanan Doğu Bloku askerî ittifakını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T26-S04",
+    "prompt": "Demokrat Partinin kurucuları arasında yer alan, 1950 seçimlerinin ardından TBMM tarafından başbakanlığa getirilen ve 1950-1960 yılları arasında başbakanlık görevini sürdüren devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fuat Köprülü",
+      "Refik Koraltan",
+      "Adnan Menderes",
+      "Hasan Polatkan"
+    ],
+    "correct": 2,
+    "explanation": "Demokrat Parti iktidarında Celal Bayar cumhurbaşkanlığı yaparken, Adnan Menderes 1950-1960 yılları arasında kesintisiz başbakanlık yapmıştır.",
+    "hint": "İpucu: DP döneminde uzun yıllar hükûmet başkanlığı yapan siyasetçiyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T26-S05",
+    "prompt": "Kıbrıs’ta 1964 yılında Rumların Türklere karşı başlattığı saldırıları önlemek amacıyla Türk Hava Kuvvetlerinin gerçekleştirdiği uyarı uçuşu sırasında uçağı isabet alarak düşen ve esir alındıktan sonra şehit edilen ilk Türk hava harp şehidi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cengiz Topel",
+      "Nihat İlhan",
+      "Vecihi Hürkuş",
+      "Fazıl Küçük"
+    ],
+    "correct": 0,
+    "explanation": "Kıbrıs semalarında 1964'te Erenköy direnişini desteklerken uçağı vurulan ve Rumlar tarafından şehit edilen pilotumuz Pilot Yüzbaşı Cengiz Topel'dir.",
+    "hint": "İpucu: Adı Türkiye'de ve Kuzey Kıbrıs'ta pek çok caddeye, okula ve kışlaya verilen şehit pilot yüzbaşımızı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T26-S06",
+    "prompt": "Soğuk Savaş Dönemi’nde Doğu ve Batı blokları arasındaki bölünmüşlüğün en somut simgesi sayılan ve 1989 yılında yıkılarak Soğuk Savaş’ın sona ermesini hızlandıran yapı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maginot Hattı",
+      "Berlin Duvarı",
+      "Siegfried Hattı",
+      "Bar-Lev Hattı"
+    ],
+    "correct": 1,
+    "explanation": "1961'de inşa edilen ve 1989'da yıkılan Berlin Duvarı, Soğuk Savaş'ın ve Doğu-Batı ayrımının simgesiydi.",
+    "hint": "İpucu: İki Almanya'nın birleşmesine zemin hazırlayan, Almanya'nın başkentindeki meşhur duvarı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T26-S07",
+    "prompt": "1992-1995 yılları arasında gerçekleşen Bosna Savaşı’nda halkının bağımsızlık mücadelesine önderlik eden, bağımsız Bosna-Hersek’in ilk cumhurbaşkanı olan ve Türk-İslam dünyasında “Bilge Kral” olarak tanınan devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aliya İzzetbegoviç",
+      "Cemal Abdünnâsır",
+      "Yaser Arafat",
+      "Saddam Hüseyin"
+    ],
+    "correct": 0,
+    "explanation": "Bağımsız Bosna-Hersek Cumhuriyeti'nin ilk cumhurbaşkanı ve fikir adamı Aliya İzzetbegoviç, 'Bilge Kral' unvanıyla anılmaktadır.",
+    "hint": "İpucu: Bosna-Hersek'in bağımsızlık lideri ve mütefekkiri olan devlet adamını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T26-S08",
+    "prompt": "Merkezi Ankara’da bulunan; Türk dili konuşan halklar arasındaki kültürel bağları güçlendirmek, Türk kültürünü, sanatını ve geleneklerini koruyarak dünyaya tanıtmak amacıyla 1993 yılında kurulan uluslararası teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Uluslararası Türk Kültürü Teşkilatı (TÜRKSOY)",
+      "Karadeniz Ekonomik İşbirliği Teşkilatı (KEİ)",
+      "Ekonomik Kalkınma ve İşbirliği Örgütü (OECD)",
+      "Bağımsız Devletler Topluluğu (BDT)"
+    ],
+    "correct": 0,
+    "explanation": "Türk dünyasının kültürel değerlerini korumak ve tanıtmak amacıyla kurulan teşkilat Uluslararası Türk Kültürü Teşkilatıdır (TÜRKSOY).",
+    "hint": "İpucu: Türk dünyasının UNESCO'su olarak kabul edilen ve Nevruz gibi ortak kültürel miras etkinlikleri düzenleyen kuruluşu hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T26-S09",
+    "prompt": "II. Dünya Savaşı yıllarında Türkiye’de stokçuluk ve fahiş fiyat artışlarını önlemek, hükûmete iktisadi hayata doğrudan müdahale edebilme yetkisi tanımak amacıyla 1940 yılında kabul edilen yasa aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varlık Vergisi Kanunu",
+      "Millî Korunma Kanunu",
+      "Çiftçiyi Topraklandırma Kanunu",
+      "Teşvik-i Sanayi Kanunu"
+    ],
+    "correct": 1,
+    "explanation": "1940 yılında çıkarılan Millî Korunma Kanunu ile hükûmete üretimi, tüketimi ve fiyatları denetleme, gerektiğinde ürünlere ve işletmelere el koyma gibi olağanüstü ekonomik yetkiler tanınmıştır.",
+    "hint": "İpucu: Savaş ortamında piyasadaki fiyatları denetlemek ve karaborsayla mücadele ederek iç piyasayı koruma altına almayı amaçlayan düzenlemeyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T26-S10",
+    "prompt": "Kıbrıs Türklerinin haklarını uluslararası alanda savunarak 15 Kasım 1983’te kurulan Kuzey Kıbrıs Türk Cumhuriyeti’nin (KKTC) ilk cumhurbaşkanı seçilen devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fazıl Küçük",
+      "Rauf Denktaş",
+      "Turan Güneş",
+      "Cengiz Topel"
+    ],
+    "correct": 1,
+    "explanation": "15 Kasım 1983'te bağımsızlığını ilan eden Kuzey Kıbrıs Türk Cumhuriyeti'nin (KKTC) kurucu cumhurbaşkanı Rauf Denktaş'tır.",
+    "hint": "İpucu: Kıbrıs Türk davasının simge ismi hâline gelen ve KKTC'nin kuruluşuna önderlik eden ilk cumhurbaşkanını düşününüz."
   }
 ]

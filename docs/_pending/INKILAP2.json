@@ -1,106 +1,106 @@
 [
   {
-    "id": "INKILAP2-T26-S01",
-    "prompt": "Japonya’nın 7 Aralık 1941 tarihinde ABD’nin Büyük Okyanus’taki deniz ve hava üssüne ani bir saldırı düzenlemesi, ABD’nin II. Dünya Savaşı’na Müttefikler safında resmen katılmasına yol açmıştır.\n\nSözü edilen bu askerî gelişme aşağıdakilerden hangisidir?",
+    "id": "INKILAP2-T27-S01",
+    "prompt": "I. Dünya Savaşı sonrasında imzalanan barış antlaşmaları ile oluşan uluslararası siyasi ve hukuki durumu korumaya, mevcut güç dengesini sürdürmeye çalışan devletlerin politik tutumunu ifade eden kavram aşağıdakilerden hangisidir?",
     "choices": [
-      "Normandiya Çıkarması",
-      "Pearl Harbor Baskını",
-      "Barbarossa Harekâtı",
-      "Stalingrad Kuşatması"
+      "Revizyonist",
+      "Statükocu",
+      "Militarist",
+      "Emperyalist"
     ],
     "correct": 1,
-    "explanation": "Japonya'nın ABD donanmasının bulunduğu Pearl Harbor üssüne yaptığı baskın, ABD'nin II. Dünya Savaşı'na fiilen girmesine neden olmuştur.",
-    "hint": "İpucu: ABD'nin Pasifik Filosu'nun konuşlandığı Hawaii Adaları'ndaki deniz üssüne yapılan baskını düşününüz."
+    "explanation": "Mevcut durumu ve sınırları korumaya çalışan anlayış 'statükocu' olarak adlandırılırken, bu düzeni değiştirmek isteyen yayılmacı devletler ise 'revizyonist' olarak adlandırılmıştır.",
+    "hint": "İpucu: Mevcut durumu ve dengeleri değiştirmeden olduğu gibi muhafaza etme eğilimini ifade eden kavramı düşününüz."
   },
   {
-    "id": "INKILAP2-T26-S02",
-    "prompt": "II. Dünya Savaşı yıllarında Cumhurbaşkanı İsmet İnönü ile İngiltere Başbakanı Winston Churchill arasında 30-31 Ocak 1943 tarihlerinde gerçekleşen, Türkiye’nin savaşa girmesi konusunun görüşüldüğü ancak Türkiye’nin yeterli askerî malzeme sağlanmadıkça savaşa giremeyeceğini belirttiği diplomatik temas aşağıdakilerden hangisidir?",
+    "id": "INKILAP2-T27-S02",
+    "prompt": "II. Dünya Savaşı sonrasında Türkiye'de demokratikleşme adımları hız kazanmış ve çok partili hayata geçiş yolunda ilk adımlar atılmıştır.\n\n1945 yılında Nuri Demirağ liderliğinde kurulan ve Türkiye'nin çok partili döneme geçişteki ilk muhalefet partisi olan siyasi parti aşağıdakilerden hangisidir?",
     "choices": [
-      "Adana Görüşmesi",
-      "Yalta Konferansı",
-      "Potsdam Konferansı",
-      "Tahran Konferansı"
+      "Demokrat Parti",
+      "Millet Partisi",
+      "Hürriyet Partisi",
+      "Millî Kalkınma Partisi"
     ],
-    "correct": 0,
-    "explanation": "İsmet İnönü ile Winston Churchill arasında 1943 yılında Türkiye'de Yenice Tren İstasyonu yakınlarında gerçekleşen diplomatik temas Adana Görüşmesi'dir.",
-    "hint": "İpucu: İngiltere Başbakanı Churchill ile tren vagonunda yapılan ve Türkiye'nin güneyindeki bir şehrimizin adıyla anılan görüşmeyi hatırlayınız."
+    "correct": 3,
+    "explanation": "Türkiye'de çok partili hayata geçiş sürecinde 1945 yılında kurulan ilk muhalefet partisi, iş insanı Nuri Demirağ ve arkadaşları tarafından kurulan Millî Kalkınma Partisidir.",
+    "hint": "İpucu: Demokrat Partiden önce, iş insanı Nuri Demirağ tarafından 1945 yılında kurulan partiyi hatırlayınız."
   },
   {
-    "id": "INKILAP2-T26-S03",
-    "prompt": "Soğuk Savaş Dönemi’nde, 1955 yılında Batı Bloku’nun oluşturduğu NATO’ya karşı Sovyetler Birliği öncülüğünde Doğu Bloku ülkelerinin kurduğu askerî ve siyasi ittifak aşağıdakilerden hangisidir?",
+    "id": "INKILAP2-T27-S03",
+    "prompt": "Soğuk Savaş Dönemi'nde ABD'nin uyguladığı Marshall Planı'na karşılık olarak SSCB öncülüğünde, Doğu Bloku ülkeleri arasında ekonomik iş birliği ve dayanışmayı artırmak amacıyla 1949'da kurulan örgüt aşağıdakilerden hangisidir?",
     "choices": [
+      "COMECON",
+      "Kominform",
       "Varşova Paktı",
-      "Bağdat Paktı",
-      "Balkan Antantı",
-      "Sadabat Paktı"
+      "Avrupa Konseyi"
     ],
     "correct": 0,
-    "explanation": "NATO'ya karşı Doğu Bloku ülkeleri tarafından SSCB liderliğinde 1955 yılında Varşova Paktı kurulmuştur.",
-    "hint": "İpucu: Polonya'nın başkentinde imzalanan Doğu Bloku askerî ittifakını düşününüz."
+    "explanation": "COMECON (Karşılıklı Ekonomik Yardımlaşma Konseyi), Doğu Bloku ülkeleri arasında iktisadi kalkınma ve iş birliğini sağlamak amacıyla 1949'da kurulmuştur.",
+    "hint": "İpucu: Doğu Bloku'nun siyasi bilgi alışverişi örgütü Kominform iken ekonomik iş birliği teşkilatının kısaltmasını düşününüz."
   },
   {
-    "id": "INKILAP2-T26-S04",
-    "prompt": "Demokrat Partinin kurucuları arasında yer alan, 1950 seçimlerinin ardından TBMM tarafından başbakanlığa getirilen ve 1950-1960 yılları arasında başbakanlık görevini sürdüren devlet adamı aşağıdakilerden hangisidir?",
+    "id": "INKILAP2-T27-S04",
+    "prompt": "Kıbrıs sorununun gelişim sürecinde Kıbrıslı Rumların adadaki Türk varlığını yok sayarak adayı bütünüyle Yunanistan’a bağlama ve ilhak etme hedefine verilen ad aşağıdakilerden hangisidir?",
     "choices": [
-      "Fuat Köprülü",
-      "Refik Koraltan",
-      "Adnan Menderes",
-      "Hasan Polatkan"
-    ],
-    "correct": 2,
-    "explanation": "Demokrat Parti iktidarında Celal Bayar cumhurbaşkanlığı yaparken, Adnan Menderes 1950-1960 yılları arasında kesintisiz başbakanlık yapmıştır.",
-    "hint": "İpucu: DP döneminde uzun yıllar hükûmet başkanlığı yapan siyasetçiyi hatırlayınız."
-  },
-  {
-    "id": "INKILAP2-T26-S05",
-    "prompt": "Kıbrıs’ta 1964 yılında Rumların Türklere karşı başlattığı saldırıları önlemek amacıyla Türk Hava Kuvvetlerinin gerçekleştirdiği uyarı uçuşu sırasında uçağı isabet alarak düşen ve esir alındıktan sonra şehit edilen ilk Türk hava harp şehidi aşağıdakilerden hangisidir?",
-    "choices": [
-      "Cengiz Topel",
-      "Nihat İlhan",
-      "Vecihi Hürkuş",
-      "Fazıl Küçük"
-    ],
-    "correct": 0,
-    "explanation": "Kıbrıs semalarında 1964'te Erenköy direnişini desteklerken uçağı vurulan ve Rumlar tarafından şehit edilen pilotumuz Pilot Yüzbaşı Cengiz Topel'dir.",
-    "hint": "İpucu: Adı Türkiye'de ve Kuzey Kıbrıs'ta pek çok caddeye, okula ve kışlaya verilen şehit pilot yüzbaşımızı düşününüz."
-  },
-  {
-    "id": "INKILAP2-T26-S06",
-    "prompt": "Soğuk Savaş Dönemi’nde Doğu ve Batı blokları arasındaki bölünmüşlüğün en somut simgesi sayılan ve 1989 yılında yıkılarak Soğuk Savaş’ın sona ermesini hızlandıran yapı aşağıdakilerden hangisidir?",
-    "choices": [
-      "Maginot Hattı",
-      "Berlin Duvarı",
-      "Siegfried Hattı",
-      "Bar-Lev Hattı"
+      "Taksim",
+      "Enosis",
+      "Megali İdea",
+      "Misakımillî"
     ],
     "correct": 1,
-    "explanation": "1961'de inşa edilen ve 1989'da yıkılan Berlin Duvarı, Soğuk Savaş'ın ve Doğu-Batı ayrımının simgesiydi.",
-    "hint": "İpucu: İki Almanya'nın birleşmesine zemin hazırlayan, Almanya'nın başkentindeki meşhur duvarı hatırlayınız."
+    "explanation": "Kıbrıslı Rumların Kıbrıs adasını Yunanistan'a bağlama ve ilhak etme hedefine 'Enosis' adı verilirken, Türkiye ve Kıbrıs Türkleri buna karşı adanın ikiye bölünmesini öngören 'Taksim' tezini savunmuştur.",
+    "hint": "İpucu: Rumların adayı doğrudan Yunanistan ile birleştirme amacına verdikleri Yunanca kavramı hatırlayınız."
   },
   {
-    "id": "INKILAP2-T26-S07",
-    "prompt": "1992-1995 yılları arasında gerçekleşen Bosna Savaşı’nda halkının bağımsızlık mücadelesine önderlik eden, bağımsız Bosna-Hersek’in ilk cumhurbaşkanı olan ve Türk-İslam dünyasında “Bilge Kral” olarak tanınan devlet adamı aşağıdakilerden hangisidir?",
+    "id": "INKILAP2-T27-S05",
+    "prompt": "1975 yılında ABD, SSCB ve çok sayıda Avrupa ülkesinin katılımıyla imzalanan; sınırların dokunulmazlığı, anlaşmazlıkların barışçıl yollarla çözülmesi ve insan haklarına saygı ilkelerini içeren, Yumuşama (Detant) Dönemi'nin en önemli belgesi aşağıdakilerden hangisidir?",
     "choices": [
-      "Aliya İzzetbegoviç",
+      "Helsinki Nihai Senedi",
+      "Atlantik Bildirisi",
+      "Camp David Antlaşması",
+      "Dayton Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1975 yılında imzalanan Helsinki Nihai Senedi, Doğu ve Batı blokları arasında gerginliği azaltmayı hedefleyen ve temel insan haklarını güvenceye alan Yumuşama Dönemi'nin doruk noktasıdır.",
+    "hint": "İpucu: Finlandiya'nın başkentinde toplanan Avrupa Güvenlik ve İş Birliği Konferansı sonunda imzalanan metni düşününüz."
+  },
+  {
+    "id": "INKILAP2-T27-S06",
+    "prompt": "1956 yılında yabancı şirketlerin elinde bulunan Süveyş Kanalı’nı millîleştirdiğini açıklayan, bu kararıyla İngiltere, Fransa ve İsrail’in ülkesine saldırmasına yol açarak Süveyş Krizi’nin merkezinde yer alan Mısır Devlet Başkanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Enver Sedat",
       "Cemal Abdünnâsır",
       "Yaser Arafat",
-      "Saddam Hüseyin"
+      "Hüsnü Mübarek"
     ],
-    "correct": 0,
-    "explanation": "Bağımsız Bosna-Hersek Cumhuriyeti'nin ilk cumhurbaşkanı ve fikir adamı Aliya İzzetbegoviç, 'Bilge Kral' unvanıyla anılmaktadır.",
-    "hint": "İpucu: Bosna-Hersek'in bağımsızlık lideri ve mütefekkiri olan devlet adamını düşününüz."
+    "correct": 1,
+    "explanation": "Mısır Devlet Başkanı Cemal Abdünnâsır, Süveyş Kanalı'nı 1956 yılında millîleştirmiş ve ardından yaşanan Süveyş Krizi'nde Arap milliyetçiliğinin önde gelen lideri konumuna gelmiştir.",
+    "hint": "İpucu: 1950'li ve 60'lı yıllarda İsrail ile yaşanan çatışmalarda Arap dünyasına liderlik eden Mısır devlet başkanını hatırlayınız."
   },
   {
-    "id": "INKILAP2-T26-S08",
-    "prompt": "Merkezi Ankara’da bulunan; Türk dili konuşan halklar arasındaki kültürel bağları güçlendirmek, Türk kültürünü, sanatını ve geleneklerini koruyarak dünyaya tanıtmak amacıyla 1993 yılında kurulan uluslararası teşkilat aşağıdakilerden hangisidir?",
+    "id": "INKILAP2-T27-S07",
+    "prompt": "1980'li yılların ikinci yarısında SSCB lideri Mihail Gorbaçov tarafından Sovyet sisteminin tıkanıklıklarını aşmak amacıyla uygulamaya konulan ve yönetimde şeffaflık, bilgi edinme serbestliği ile fikir özgürlüğünü hedefleyen politika aşağıdakilerden hangisidir?",
     "choices": [
-      "Uluslararası Türk Kültürü Teşkilatı (TÜRKSOY)",
-      "Karadeniz Ekonomik İşbirliği Teşkilatı (KEİ)",
-      "Ekonomik Kalkınma ve İşbirliği Örgütü (OECD)",
-      "Bağımsız Devletler Topluluğu (BDT)"
+      "Perestroyka",
+      "Glasnost",
+      "Yatıştırma",
+      "Monroe Doktrini"
+    ],
+    "correct": 1,
+    "explanation": "Mihail Gorbaçov'un Sovyetler Birliği'nde başlattığı 'Glasnost' açıklık ve şeffaflık anlamına gelirken, 'Perestroyka' ise ekonomik ve siyasi sistemin yeniden yapılandırılmasını ifade eder.",
+    "hint": "İpucu: Rusçada 'açıklık ve şeffaflık' anlamına gelen kavramı göz önüne getiriniz."
+  },
+  {
+    "id": "INKILAP2-T27-S08",
+    "prompt": "1992 yılında imzalanan ve Avrupa Ekonomik Topluluğunu (AET) üye ülkeler arasında ortak bir para birimi ile siyasi-ekonomik bütünleşmeyi amaçlayan \"Avrupa Birliği\"ne dönüştüren antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maastricht Antlaşması",
+      "Roma Antlaşması",
+      "Versay Antlaşması",
+      "Helsinki Sözleşmesi"
     ],
     "correct": 0,
-    "explanation": "Türk dünyasının kültürel değerlerini korumak ve tanıtmak amacıyla kurulan teşkilat Uluslararası Türk Kültürü Teşkilatıdır (TÜRKSOY).",
-    "hint": "İpucu: Türk dünyasının UNESCO'su olarak kabul edilen ve Nevruz gibi ortak kültürel miras etkinlikleri düzenleyen kuruluşu hatırlayınız."
+    "explanation": "1992 yılında imzalanan ve 1993'te yürürlüğe giren Maastricht Antlaşması ile Avrupa Ekonomik Topluluğu resmi olarak Avrupa Birliği (AB) adını almıştır.",
+    "hint": "İpucu: Hollanda'nın bir kentinde imzalanan ve Avrupa Birliği'nin resmen kurulmasını sağlayan antlaşmayı düşününüz."
   }
 ]
