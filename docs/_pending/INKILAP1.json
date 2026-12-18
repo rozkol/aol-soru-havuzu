@@ -1,0 +1,119 @@
+[
+  {
+    "id": "INKILAP1-T15-S01",
+    "prompt": "I. Dünya Savaşı’nda Mustafa Kemal, Çanakkale Cephesi’nde 19. Tümen Komutanı olarak Arıburnu, Conkbayırı ve Anafartalar’da İtilaf Devletleri’ne karşı büyük başarılar kazanmıştır. Çanakkale’de sergilediği askerî deha, onun hem halk nezdinde tanınmasını sağlamış hem de ileride başlayacak olan bağımsızlık hareketine yön vermesinde belirleyici olmuştur.\n\nBu parçaya göre Çanakkale Savaşları’nın Mustafa Kemal açısından en önemli sonucu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rütbesinin ilk kez generalliğe yükseltilmesi",
+      "Millî Mücadele liderliğine ortam hazırlaması",
+      "Sofya Askerî Ataşeliğine atanmasını sağlaması",
+      "İlk askerî tecrübesini bu cephede kazanması"
+    ],
+    "correct": 1,
+    "explanation": "Mustafa Kemal'in Çanakkale Savaşları'ndaki üstün başarıları Türk milleti tarafından tanınmasını sağlamış ve Millî Mücadele'nin önderi olarak benimsenmesinde en önemli etken olmuştur.",
+    "hint": "İpucu: Metnin son cümlesinde Mustafa Kemal'in ileride başlayacak bağımsızlık hareketine yön vermesine yaptığı vurguyu göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T15-S02",
+    "prompt": "Amasya Genelgesi’nde yer alan;\n• “Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.”\n• “Milletin bağımsızlığını, yine milletin azim ve kararı kurtaracaktır.”\nkararları birlikte değerlendirildiğinde aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Millî Mücadele’nin gerekçesi ve yöntemi ortaya konmuştur.",
+      "Millet iradesine dayalı yeni bir yönetimin ilk işaretleri verilmiştir.",
+      "İstanbul Hükûmeti ile tam bir uzlaşma içinde hareket edilmiştir.",
+      "Mücadelenin millete dayanılarak yürütüleceği kararlaştırılmıştır."
+    ],
+    "correct": 2,
+    "explanation": "Amasya Genelgesi, İstanbul Hükûmeti'nin sorumluluklarını yerine getiremediğini belirterek mücadeleyi millete mal etmiştir; dolayısıyla İstanbul Hükûmeti ile uzlaşma değil, bir başkaldırı söz konusudur.",
+    "hint": "İpucu: Genelgenin, İstanbul yönetiminin görevini yapamadığını belirterek milleti harekete geçirmeyi amaçladığını hatırlayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S03",
+    "prompt": "Millî Mücadele Dönemi’nde TBMM’ye karşı doğrudan İstanbul Hükûmeti tarafından kurulan, İngilizlerin desteğiyle donatılan ve Boğazlar çevresindeki Kuvayımilliye birliklerini etkisiz hâle getirmeyi amaçlayan silahlı oluşum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kuvayıseyyare",
+      "Pontus Çeteleri",
+      "Kuvayıinzibatiye",
+      "Demirci Müfrezesi"
+    ],
+    "correct": 2,
+    "explanation": "Kuvayıinzibatiye (Hilafet Ordusu), doğrudan İstanbul Hükûmeti tarafından kurulan ve İngiliz desteğiyle TBMM'yi yok etmeyi amaçlayan bir isyan gücüdür.",
+    "hint": "İpucu: İstanbul Hükûmeti'nce 'Hilafet Ordusu' olarak da adlandırılan ve saltanat yanlısı güçlerden oluşan birliği düşününüz."
+  },
+  {
+    "id": "INKILAP1-T15-S04",
+    "prompt": "Kurtuluş Savaşı’nda Güney Cephesi’nde Fransız işgal kuvvetlerine karşı Antep halkının direnişini teşkilatlandıran ve “Düşman cesedimi çiğnemeden Antep’e giremez!” diyerek Kilis-Antep yolunda şehit düşen Millî Mücadele kahramanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şahin Bey",
+      "Sütçü İmam",
+      "Yörük Ali Efe",
+      "Gördesli Makbule"
+    ],
+    "correct": 0,
+    "explanation": "Antep savunmasının sembol ismi olan Teğmen Mehmed Sait (Şahin Bey), Fransız kuvvetlerinin Antep'e girmesini engellemek için direnmiş ve şehit düşmüştür.",
+    "hint": "İpucu: Maraş'ta değil, özellikle Antep savunmasında Kilis yolu üzerinde direnişi yöneten kahramanı arayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S05",
+    "prompt": "Batı Cephesi’nde kazanılan II. İnönü Muharebesi’nin ardından Mustafa Kemal Paşa, Batı Cephesi Komutanı İsmet Paşa’ya gönderdiği kutlama telgrafında şu ifadelere yer vermiştir:\n\n“Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.”\n\nMustafa Kemal Paşa bu sözüyle II. İnönü Zaferi’nin özellikle hangi yönünü vurgulamıştır?",
+    "choices": [
+      "Halkın zafere olan inancını ve moralini canlandırmasını",
+      "Kuvayımilliyeden düzenli orduya geçişi başlatmasını",
+      "Sevr Antlaşması’nın bütünüyle yürürlükten kalkmasını",
+      "Millî Mücadele’nin askerî safhasını tamamen bitirmesini"
+    ],
+    "correct": 0,
+    "explanation": "'Makûs talih' (kötü giden kader) ifadesi, Osmanlı'nın uzun yıllardır süren yenilgi sürecinin ve halkın yaşadığı ümitsizliğin bu zaferle kırılarak inanç ve moralin tazelendiğini gösterir.",
+    "hint": "İpucu: 'Makûs talih' kavramının yenilgi psikolojisi ve karamsarlıkla ilgili anlamını göz önüne alınız."
+  },
+  {
+    "id": "INKILAP1-T15-S06",
+    "prompt": "1 Kasım 1928 tarihinde Yeni Türk Harflerinin kabul edilmesinin ardından, yeni harfleri kısa sürede yetişkin halk kitlelerine öğretmek ve yurt genelinde okuma yazma seferberliği başlatmak amacıyla açılan eğitim kurumları aşağıdakilerden hangisidir?",
+    "choices": [
+      "Millet Mektepleri",
+      "Köy Enstitüleri",
+      "Medreseler",
+      "Darülmuallimin"
+    ],
+    "correct": 0,
+    "explanation": "Yeni Türk harflerinin halka öğretilmesi ve okuma yazma oranının artırılması amacıyla 1928'de Millet Mektepleri açılmıştır.",
+    "hint": "İpucu: Mustafa Kemal Atatürk'ün 'Başöğretmen' unvanını aldığı ve yetişkinlere yönelik açılan okulları düşününüz."
+  },
+  {
+    "id": "INKILAP1-T15-S07",
+    "prompt": "Atatürk Dönemi’nde gerçekleştirilen;\n• Türk Tarih Kurumunun açılması,\n• Türk Dil Kurumunun kurulması,\n• Türk karasularında deniz ticareti hakkını yalnızca Türk gemilerine tanıyan Kabotaj Kanunu’nun kabul edilmesi\ngibi adımlar doğrudan aşağıdaki Atatürk ilkelerinden hangisiyle ilişkilidir?",
+    "choices": [
+      "Milliyetçilik",
+      "Laiklik",
+      "Devletçilik",
+      "Cumhuriyetçilik"
+    ],
+    "correct": 0,
+    "explanation": "Türk tarihinin, Türk dilinin araştırılması ve denizlerdeki millî hakların millileştirilmesi (Kabotaj Kanunu) doğrudan Milliyetçilik ilkesinin gereğidir.",
+    "hint": "İpucu: Uygulamalardaki 'millî benlik', 'öz kaynakları koruma' ve 'Türk kültürünü geliştirme' amacını dikkate alınız."
+  },
+  {
+    "id": "INKILAP1-T15-S08",
+    "prompt": "1930’lu yıllarda İtalya’nın Doğu Akdeniz ve Afrika’daki yayılmacı emelleri karşısında Orta Doğu’da bölgesel barışı ve sınır güvenliğini korumak amacıyla Türkiye, İran, Irak ve Afganistan arasında 1937 yılında imzalanan pakt aşağıdakilerden hangisidir?",
+    "choices": [
+      "Balkan Antantı",
+      "Sadabat Paktı",
+      "Bağdat Paktı",
+      "Ankara Antlaşması"
+    ],
+    "correct": 1,
+    "explanation": "Türkiye, doğu sınırlarının güvenliğini sağlamak amacıyla 1937'de İran, Irak ve Afganistan ile Tahran'daki Sadabat Sarayı'nda Sadabat Paktı'nı imzalamıştır.",
+    "hint": "İpucu: Türkiye'nin doğu ve güney komşularıyla imzaladığı bölgesel güvenlik antlaşmasını arayınız."
+  },
+  {
+    "id": "INKILAP1-T15-S09",
+    "prompt": "1925 yılında Doğu Anadolu’da cumhuriyet rejimine ve inkılaplara karşı ortaya çıkan Şeyh Sait İsyanı’nı bastırmak, ülkede iç asayişi ve kamu düzenini sağlamak amacıyla TBMM tarafından kabul edilen kanun aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takrir-i Sükûn Kanunu",
+      "Hıyanet-i Vataniye Kanunu",
+      "Teşvik-i Sanayi Kanunu",
+      "Kabotaj Kanunu"
+    ],
+    "correct": 0,
+    "explanation": "Şeyh Sait İsyanı sonrası hükûmete geniş yetkiler vererek huzur ve sükûneti sağlamak amacıyla 4 Mart 1925'te Takrir-i Sükûn Kanunu çıkarılmıştır.",
+    "hint": "İpucu: Kelime anlamı 'huzur ve sükûneti sağlama' olan 1925 tarihli kanunu hatırlayınız."
+  }
+]
