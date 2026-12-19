@@ -3118,5 +3118,135 @@
     "correct": 0,
     "explanation": "Güneydoğu Anadolu Projesi (GAP) Bölgesi, sosyoekonomik kalkınmayı sağlamak amacıyla belirli hedefler doğrultusunda oluşturulmuş bir işlevsel plan-proje bölgesidir. Orman, dağ ve çöl alanları ise doğal unsurlara göre belirlenen şekilsel bölgelerdir.",
     "hint": "İpucu: Belirli bir amaca, kalkınma hedefine veya kurumsal hizmet ağına bağlı olarak oluşturulan proje ve yönetim sahalarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T25-S01",
+    "prompt": "Jeolojik zamanlar boyunca kıtaların kayması ve levha hareketleri, kara kütlelerinin coğrafi konumlarının değişmesine yol açmıştır. Örneğin geçmişte kutup dairesine yakın bir konumda bulunan bir karanın zamanla tropikal kuşağa doğru kaydığı bilinmektedir.\n\nBöyle bir levha hareketi yaşayan kara kütlesinde aşağıdakilerden hangisinin gerçekleşmesi beklenmez?",
+    "choices": [
+      "Yıllık ortalama sıcaklık değerlerinin artması",
+      "Karasal buzulların eriyerek alan kaybetmesi",
+      "Güneş ışınlarının yere düşme açısının büyümesi",
+      "Ana kayayı meydana getiren kayaç türlerinin tamamen yok olması"
+    ],
+    "correct": 3,
+    "explanation": "Karanın kutuptan tropikal kuşağa kayması sıcaklık, güneş ışınlarının geliş açısı ve buzul varlığı gibi iklimsel unsurları doğrudan değiştirir; ancak yer kabuğunun temel litolojik yapısını oluşturan ana kayaçlar bu süreçte tamamen yok olmaz.",
+    "hint": "İpucu: Bir karanın konum değiştirmesi iklim şartlarını derinden etkilerken temel jeolojik kayaç yapısını bütünüyle ortadan kaldırmaz."
+  },
+  {
+    "id": "COGRAFYA2-T25-S02",
+    "prompt": "Yaklaşık 10 bin yıl önce gerçekleşen Neolitik Dönem ile birlikte insanlar yerleşik hayata geçmiş, hayvanları evcilleştirip tarımsal üretime başlamıştır. Bu dönem dünya nüfusunun hızlı artış kaydettiği \"İkinci Sıçrama Dönemi\" olarak kabul edilir.\n\nBu dönemde nüfusun hızla artmasında doğrudan etkili olan temel faktör aşağıdakilerden hangisidir?",
+    "choices": [
+      "Buhar gücüyle çalışan makinelerin yaygınlaşması",
+      "Düzenli ve güvenilir besin kaynaklarına ulaşılması",
+      "Kıtalar arası deniz ticaret yollarının keşfedilmesi",
+      "Tıp alanında aşı ve antibiyotiklerin geliştirilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Neolitik Dönem'de tarım ve hayvancılık sayesinde düzenli gıda temini sağlanmış, bu beslenme güvencesi nüfusun hızla artmasını sağlamıştır.",
+    "hint": "İpucu: Göçebe toplayıcılıktan üretime geçişin insan hayatına sağladığı en büyük katkı gıda güvencesidir."
+  },
+  {
+    "id": "COGRAFYA2-T25-S03",
+    "prompt": "Türkiye'de Cumhuriyet'in ilk yıllarında savaştan çıkmış ülkenin kalkınmasını desteklemek, tarım ve sanayideki iş gücü ihtiyacını karşılamak amacıyla nüfus artış hızını artırıcı politikalar uygulanmıştır.\n\nBuna göre, aşağıdakilerden hangisi bu dönemde nüfusu artırmak için alınan önlemlerden biri değildir?",
+    "choices": [
+      "Çok çocuklu ailelerin bazı vergilerden muaf tutulması",
+      "Altı veya daha fazla çocuğu olan annelere madalya verilmesi",
+      "Aile planlaması ve doğum kontrol yöntemlerinin teşvik edilmesi",
+      "Evlenme yaşının yasal olarak düşürülmesi"
+    ],
+    "correct": 2,
+    "explanation": "Aile planlaması ve doğum kontrol uygulamaları nüfus artışını teşvik eden değil, nüfus artış hızını sınırlandırmayı amaçlayan politikalardır; Türkiye'de 1965 sonrasında gündeme gelmiştir.",
+    "hint": "İpucu: Nüfusu artırma hedefi varken çocuk sayısını kısıtlayıcı uygulamalar tercih edilmez."
+  },
+  {
+    "id": "COGRAFYA2-T25-S04",
+    "prompt": "Bir ülkenin son yirmi yıla ait nüfus piramidi incelendiğinde, piramidin taban kısmının giderek daraldığı gözlemlenmiştir.\n\nBu ülkeyle ilgili olarak aşağıdakilerden hangisi kesinlikle söylenebilir?",
+    "choices": [
+      "Ülkede doğum oranları azalmaktadır.",
+      "Ülke dışına doğru göç hareketleri durmuştur.",
+      "Toplam nüfus miktarı hızla azalmaktadır.",
+      "Tarımsal üretim ve verimlilik gerilemektedir."
+    ],
+    "correct": 0,
+    "explanation": "Nüfus piramidinin tabanı 0-4 yaş gibi en küçük yaş gruplarını temsil eder. Tabanın daralması, yeni doğan çocuk sayısının ve dolayısıyla doğum oranlarının azaldığını kesin olarak gösterir.",
+    "hint": "İpucu: Nüfus piramidinin en alt basamakları en genç yaş grubunu temsil eder."
+  },
+  {
+    "id": "COGRAFYA2-T25-S05",
+    "prompt": "Nüfus artış hızı ekonomik büyüme hızının üzerinde olan az gelişmiş ülkelerde demografik yatırımlara duyulan ihtiyaç artmakta, bu durum kalkınmayı yavaşlatmaktadır.\n\nAşağıdakilerden hangisi bu tür ülkelerde hızlı nüfus artışının yarattığı olumsuz sonuçlardan biri değildir?",
+    "choices": [
+      "İç pazarda mal ve hizmetlere yönelik tüketici talebinin canlanması",
+      "Eğitim, sağlık ve altyapı hizmetlerinin yetersiz kalması",
+      "Kişi başına düşen millî gelir miktarının azalması",
+      "Doğal kaynakların hızla tükenmesi ve çevre sorunlarının artması"
+    ],
+    "correct": 0,
+    "explanation": "Mal ve hizmetlere talebin artması ekonomik canlılık yönüyle olumlu kabul edilebilecek bir piyasa durumudur; yetersiz kamu hizmetleri, çevre tahribatı ve gelir düşüşü ise doğrudan olumsuz sonuçlardır.",
+    "hint": "İpucu: Seçenekler arasında ekonomik açıdan tüketim ve pazar genişlemesi olumlu bir etki sayılır."
+  },
+  {
+    "id": "COGRAFYA2-T25-S06",
+    "prompt": "Sanayi tesislerinin yer seçiminde; ham maddeye yakınlık, enerji kaynaklarına erişim, su temini, ulaşım kolaylığı ve pazara yakınlık gibi unsurlar belirleyicidir.\n\nBuna göre, kâğıt ve demir-çelik sanayisinde tesislerin kurulacağı yer belirlenirken öncelikle bol miktarda ihtiyaç duyulan doğal unsur aşağıdakilerden hangisidir?",
+    "choices": [
+      "Su kaynakları",
+      "Rüzgâr enerjisi",
+      "Petrol yatakları",
+      "Geniş tarım alanları"
+    ],
+    "correct": 0,
+    "explanation": "Demir-çelik sanayisinde soğutma ve işleme süreçlerinde, kâğıt sanayisinde ise selüloz hamurunun hazırlanmasında son derece yüksek miktarda tatlı suya ihtiyaç duyulur.",
+    "hint": "İpucu: Hem metal eritme fırınlarının soğutulmasında hem de hamurun seyreltilmesinde devasa miktarlarda tüketilen sıvıyı düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T25-S07",
+    "prompt": "Teknolojinin gelişmesine rağmen dünya genelinde tekstil, konfeksiyon ve montaj sanayisi gibi sektörlerde insan emeğine olan ihtiyaç sürmektedir. Bu nedenle çok uluslu büyük sermayeli şirketler, fabrika yatırımlarını Güneydoğu Asya ülkelerine yönlendirmektedir.\n\nBu tercihin yapılmasındaki en temel gerekçe aşağıdakilerden hangisidir?",
+    "choices": [
+      "İklim şartlarının sanayi üretimine daha elverişli olması",
+      "Gelişmiş kara yolu ağlarına sahip olunması",
+      "İş gücü maliyetlerinin oldukça düşük olması",
+      "Bu bölgelerde maden çeşitliliğinin fazla olması"
+    ],
+    "correct": 2,
+    "explanation": "Güneydoğu Asya ülkelerinde nüfusun yoğun olması iş gücünü ucuzlatmakta, üretim maliyetlerini düşürmek isteyen küresel firmalar bu nedenle yatırımlarını bu ülkelere kaydırmaktadır.",
+    "hint": "İpucu: Üretim maliyetini doğrudan düşüren ve çalışan sayısıyla ilişkili ekonomik unsuru arayınız."
+  },
+  {
+    "id": "COGRAFYA2-T25-S08",
+    "prompt": "Doğal süreçler ya da insan faaliyetleri sonucunda meydana gelen, toplumun normal düzenini bozan ve can-mal kayıplarına yol açan olaylara afet denir.\n\nBuna göre, aşağıdakilerden hangisi doğrudan \"teknolojik ve beşerî afetler\" grubunda değerlendirilir?",
+    "choices": [
+      "Şiddetli yağışlar sonrası oluşan akarsu taşkınları",
+      "Kimyasal madde taşıyan bir tankerin boğazda kaza yapması",
+      "Fay hatlarının kırılmasıyla ortaya çıkan sarsıntılar",
+      "Eğimli arazide karların kütle hâlinde aşağı kayması"
+    ],
+    "correct": 1,
+    "explanation": "Tanker kazaları, nükleer santral patlamaları ve sanayi yangınları insan yapımı teknolojilerin kazaları sonucu oluştuğu için teknolojik afet kabul edilir. Diğerleri doğal afetlerdir.",
+    "hint": "İpucu: Doğal bir doğa olayından ziyade insan üretimi bir taşıt veya tesisin yol açtığı kazaya odaklanınız."
+  },
+  {
+    "id": "COGRAFYA2-T25-S09",
+    "prompt": "Kurak ve yarı kurak alanlarda bitki örtüsünün tahrip edilmesi, toprağın üst katmanının rüzgâr ve sularla taşınmasına, verimsizleşmesine ve zamanla çölleşme tehlikesinin ortaya çıkmasına yol açar.\n\nBuna göre, bir bölgede erozyon ve çölleşme riskini en aza indirmek için yapılabilecek en etkili çalışma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eğimli yamaçları eğim yönünde dik olarak sürmek",
+      "Bölgede ağaçlandırma yaparak doğal bitki örtüsünü korumak",
+      "Mera ve otlak alanlarında aşırı ve erken otlatma yapmak",
+      "Tarım arazilerini her hasat sonrası nadasa bırakmak"
+    ],
+    "correct": 1,
+    "explanation": "Ağaçlandırma yapmak ve doğal bitki örtüsünü korumak, toprağı kökleriyle tutarak rüzgâr ve su erozyonunu engelleyen en etkili yöntemdir. Eğim yönünde sürme ve nadas erozyonu artırır.",
+    "hint": "İpucu: Toprağı dış etkenlere karşı koruyan ve kökleriyle tutan en önemli unsur bitkidir."
+  },
+  {
+    "id": "COGRAFYA2-T25-S10",
+    "prompt": "Gelişmekte olan ya da az gelişmiş ülkelerde yetişmiş hekim, mühendis ve araştırmacı gibi yüksek eğitimli nitelikli kişilerin, daha gelişmiş ülkelere araştırma ve yaşam imkânlarının yetersizliği nedeniyle göç etmesi sürecine ne ad verilir?\n\nBu metinde özellikleri belirtilen göç türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beyin göçü",
+      "Mübadele göçü",
+      "Mevsimlik işçi göçü",
+      "Mülteci göçü"
+    ],
+    "correct": 0,
+    "explanation": "Yetişmiş, uzman ve yükseköğrenim görmüş nitelikli bireylerin daha iyi ekonomik ve bilimsel olanaklara sahip ülkelere gitmesine 'beyin göçü' adı verilir.",
+    "hint": "İpucu: Alanında uzmanlaşmış, donanımlı ve yüksek eğitimli insan kaynağının gelişmiş ülkelere gitmesini ifade eden kavramı düşününüz."
   }
 ]
