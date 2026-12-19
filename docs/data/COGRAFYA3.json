@@ -258,5 +258,265 @@
     "correct": 0,
     "explanation": "Çöl ve yarı kurak alanlarda rüzgâr biriktirmesi sonucu oluşan hilal şeklindeki kumullara barkan adı verilir; mantarkaya, tafoni ve yardang ise rüzgâr aşınım şeklidir.",
     "hint": "İpucu: Seçenekler arasında rüzgâr aşındırması değil, kumların hilal şeklinde birikmesiyle oluşan şekli arayınız."
+  },
+  {
+    "id": "COGRAFYA3-T03-S01",
+    "prompt": "İki kıtasal levhanın birbirine doğru hareket ederek çarpışması sonucunda aradaki tortul tabakalar sıkışır, kıvrılır ve yükselerek sıradağları oluşturur.\n\nBuna göre, aşağıdaki dağ sıralarından hangisi bu tür bir kıtasal çarpışma sonucunda meydana gelmiştir?",
+    "choices": [
+      "Himalaya Dağları",
+      "İskandinav Dağları",
+      "Ural Dağları",
+      "Appalaş Dağları"
+    ],
+    "correct": 0,
+    "explanation": "Hindistan levhasının Avrasya levhasıyla çarpışması sonucunda kıvrılarak yükselen Himalayalar, kıtasal çarpışmayla oluşan genç orojenik dağ kuşağıdır.",
+    "hint": "İpucu: Hindistan levhasının Asya kıtasına baskı yapmasıyla yükselen dünyanın en yüksek sıradağlarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T03-S02",
+    "prompt": "Eğim ve akış hızının azaldığı yerlerde akarsuların yataklarında büklümler yaparak akmasıyla menderesler oluşur.\n\nBuna göre, menderesler çizen bir akarsu ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Yatak eğimi ve akış hızı azalmıştır.",
+      "Akarsuyun toplam boyu uzamıştır.",
+      "Yana doğru aşındırma belirginleşmiştir.",
+      "Derine doğru aşındırma gücü artmıştır."
+    ],
+    "correct": 3,
+    "explanation": "Menderes oluşturan akarsularda yatak eğimi azaldığı için derine aşındırma gücü azalır, yana aşındırma faaliyeti ön plana çıkar.",
+    "hint": "İpucu: Yatağında kıvrımlar yapan akarsularda aşındırma faaliyetinin tabana mı yoksa kenarlara mı yöneldiğini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA3-T03-S03",
+    "prompt": "Kalker (kireç taşı) kayaçlarının yerin derinliklerinde yüksek sıcaklık ve basınç altında kalmasıyla başkalaşıma uğrayarak oluşan kayaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mermer",
+      "Gnays",
+      "Kuvarsit",
+      "Şist"
+    ],
+    "correct": 0,
+    "explanation": "Kalker yüksek sıcaklık ve basınç altında metamorfizmaya (başkalaşıma) uğradığında mermere dönüşür.",
+    "hint": "İpucu: Heykelcilik ve inşaat sektöründe kaplama malzemesi olarak çokça tercih edilen açık renkli başkalaşım kayacını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T03-S04",
+    "prompt": "Volkanik faaliyetler sırasında püsküren lavların bir vadi veya akarsu yatağının önünü kapatması sonucunda lav seti gölleri oluşur.\n\nBuna göre, Türkiye'de bulunan aşağıdaki göllerden hangisi bu şekilde oluşmuş lav seti göllerine örnektir?",
+    "choices": [
+      "Çıldır Gölü",
+      "İznik Gölü",
+      "Eğirdir Gölü",
+      "Burdur Gölü"
+    ],
+    "correct": 0,
+    "explanation": "Doğu Anadolu'da yer alan Çıldır Gölü (ve Van, Erçek, Nazik gölleri) volkanik lavların vadilerin önünü tıkamasıyla oluşan lav seti göllerindendir.",
+    "hint": "İpucu: Doğu Anadolu Bölgesi'nde volkanik kütlelerin yaygın olduğu sahada yer alan ve kışın yüzeyi donan gölü düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T03-S05",
+    "prompt": "Eski akarsu vadilerinin deniz suları altında kalmasıyla oluşan, girintili çıkıntılı kıyılara \"ria tipi kıyı\" adı verilir.\n\nBuna göre, Türkiye'de ria tipi kıyılara aşağıdaki alanların hangisinde rastlanır?",
+    "choices": [
+      "İstanbul ve Çanakkale boğazlarında",
+      "Kaş ile Finike arasındaki kıyılarda",
+      "Rize ve Trabzon arasındaki kıyılarda",
+      "Çarşamba ve Bafra delta kıyılarında"
+    ],
+    "correct": 0,
+    "explanation": "İstanbul ve Çanakkale boğazları ile Haliç, eski akarsu vadilerinin deniz seviyesinin yükselmesiyle sular altında kalması sonucu oluşmuş ria tipi kıyılardır.",
+    "hint": "İpucu: Geçmiş jeolojik devirlerde birer vadiyken sonradan deniz sularının basmasıyla boğaz hâline gelen su yollarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T03-S06",
+    "prompt": "Günlük sıcaklık farklarının fazla, nem oranının ise düşük olduğu sahalarda kayaçlar gündüz ısınıp genleşir, gece ise soğuyup büzülür. Bu sürecin sürekli tekrarlanması sonucunda kayaçlar mekanik (fiziksel) yolla parçalanır.\n\nBuna göre, aşağıdaki alanların hangisinde mekanik parçalanmanın en şiddetli olması beklenir?",
+    "choices": [
+      "Dönenceler çevresindeki çöllerde",
+      "Ekvatoral yağmur ormanlarında",
+      "Güneydoğu Asya muson kıyılarında",
+      "Batı Avrupa ılıman okyanus kıyılarında"
+    ],
+    "correct": 0,
+    "explanation": "Mekanik parçalanma nemin çok yetersiz olduğu ve günlük sıcaklık farklarının en yüksek düzeyde seyrettiği çöl bölgelerinde en etkilidir.",
+    "hint": "İpucu: Nemin yok denecek kadar az, gece ile gündüz arasındaki sıcaklık farkının çok yüksek olduğu bölgeyi dikkate alınız."
+  },
+  {
+    "id": "COGRAFYA3-T03-S07",
+    "prompt": "Soğuk ve nemli iklim bölgelerinde, özellikle iğne yapraklı ormanların altında oluşan, aşırı yıkanma nedeniyle mineral ve besin maddeleri bakımından fakir olan kül renkli topraklardır.\n\nÖzellikleri belirtilen bu toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Podzol",
+      "Laterit",
+      "Vertisol",
+      "Terra rossa"
+    ],
+    "correct": 0,
+    "explanation": "Soğuk ve nemli yüksek enlem bölgelerinde iğne yapraklı tayga ormanları altında yıkanmış, açık kül rengindeki topraklara podzol denir.",
+    "hint": "İpucu: İğne yapraklı ormanların altında yıkanma sonucu kül rengini almış soğuk-nemli bölge toprağını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T03-S08",
+    "prompt": "Akdeniz iklim bölgesinde maki bitki örtüsünün tahrip edildiği alanlarda oluşan; diz boyu yüksekliğinde, dikenli ve kurakçıl kısa çalılardan meydana gelen bitki topluluğuna ne ad verilir?",
+    "choices": [
+      "Garig",
+      "Tundra",
+      "Savan",
+      "Bozkır"
+    ],
+    "correct": 0,
+    "explanation": "Makilerin tahrip edildiği alanlarda lavanta, kekik, abdestbozan gibi türlerden oluşan kısa boylu çalılıklara garig (frigana) adı verilir.",
+    "hint": "İpucu: Lavanta, funda ve kekik gibi türleri içeren, makinin bozulmasıyla gelişen çalı formasyonunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T03-S09",
+    "prompt": "Türkiye'de kütle hareketlerinin (heyelanların) en fazla ilkbahar mevsiminde görülmesinde aşağıdakilerden hangisi doğrudan etkilidir?",
+    "choices": [
+      "Kar erimeleriyle birlikte toprağın suya doyması",
+      "Rüzgâr hızının ilkbahar aylarında artış göstermesi",
+      "Tarımsal sulama faaliyetlerinin bu dönemde başlaması",
+      "Bitki örtüsünün yapraklarını dökerek seyrekleşmesi"
+    ],
+    "correct": 0,
+    "explanation": "İlkbahar mevsiminde sıcaklık artışıyla hızlanan kar erimeleri ve yağışlar toprağı aşırı suya doyurur ve ağırlığını artırarak heyelanı tetikler.",
+    "hint": "İpucu: Kış aylarında biriken karların sıcaklığın yükselmesiyle eriyerek zemin tabakalarına sızmasını dikkate alınız."
+  },
+  {
+    "id": "COGRAFYA3-T03-S10",
+    "prompt": "İki geçirimsiz tabaka arasında sıkışmış bulunan geçirimli tabakadaki yer altı suyunun, insanlar tarafından sondaj yapılarak delinmesi sonucu basınçlı bir şekilde fışkırarak yeryüzüne çıktığı kaynak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Artezyen kaynak",
+      "Gayzer kaynağı",
+      "Voklüz kaynağı",
+      "Fay kaynağı"
+    ],
+    "correct": 0,
+    "explanation": "İki geçirimsiz tabaka arasındaki geçirimli tabakadan sondaj yardımıyla basınçla çıkarılan soğuk yer altı sularına artezyen kaynak denir.",
+    "hint": "İpucu: Çanak biçimli arazilerde insan eliyle kuyu açılarak basınçla yüzeye ulaştırılan kaynağı düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T04-S01",
+    "prompt": "Kıta oluşumu (epirojenez) sürecinde yer kabuğunun ağırlığının değişmesiyle izostatik denge bozulur. Buzulların erimesi ya da karaların dış kuvvetlerle aşınarak hafiflemesi sonucunda kara kütlesi yükselirken denizin geriye çekilmesi olayı gerçekleşir.\n\nBu durum coğrafyada aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Transgresyon",
+      "Regresyon",
+      "Orojenez",
+      "Subdüksiyon"
+    ],
+    "correct": 1,
+    "explanation": "Epirojenez sürecinde karaların aşınma veya buzul erimesi nedeniyle hafifleyip yükselmesiyle deniz seviyesinin çekilmesine 'regresyon' (deniz gerilemesi) adı verilir.",
+    "hint": "İpucu: Karaların yükselmesi sonucunda deniz suyunun kıyıdan geriye doğru çekilmesini ifade eden terimi düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T04-S02",
+    "prompt": "Derinlik volkanizması; magmanın yer kabuğunun derinliklerindeki çatlak ve boşluklara sokularak yüzeye çıkamadan yavaş yavaş katılaşmasıyla gerçekleşir.\n\nBuna göre, magmanın tortul tabakaları dikine keserek bir duvar veya damar şeklinde katılaşmasıyla oluşan volkanik şekil aşağıdakilerden hangisidir?",
+    "choices": [
+      "Batolit",
+      "Dayk",
+      "Lakolit",
+      "Sill"
+    ],
+    "correct": 1,
+    "explanation": "Magmanın tabakaları dikine keserek çatlaklar boyunca damar şeklinde katılaşmasıyla 'dayk' oluşur. Tabakalara paralel katılaşmaya ise 'sill' adı verilir.",
+    "hint": "İpucu: Magmanın tabakaları diklemesine keserek adeta bir duvar gibi katılaşmasıyla oluşan derinlik volkanizması şeklini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T04-S03",
+    "prompt": "Kalker, jips ve kaya tuzu gibi suda kolay çözünebilen kayaçların bulunduğu sahalarda yer altı ve yer üstü sularının aşındırması sonucu karstik şekiller meydana gelir.\n\nBuna göre; lapya, dolin ve uvalaların erime yoluyla birleşip genişlemesiyle oluşan en geniş karstik aşınım çukurluğu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Polye",
+      "Obruk",
+      "Sarkıt",
+      "Traverten"
+    ],
+    "correct": 0,
+    "explanation": "Dolin ve uvalaların eriyerek birleşmesiyle oluşan, tabanı alüvyonlarla kaplı ve geniş düzlükler oluşturan en büyük karstik aşınım çukurluklarına polye (göl ova) denir.",
+    "hint": "İpucu: Gölova olarak da bilinen ve karstik erime çukurluklarının en büyüğü sayılan yer şeklini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T04-S04",
+    "prompt": "Kıyı okları ve kordonlarının açıkta bulunan bir adayı ana karaya bağlaması sonucunda 'saplı ada' (tombolo) adı verilen yer şekilleri meydana gelir.\n\nAşağıdakilerden hangisi Türkiye'de tombolo oluşumuna örnek gösterilebilir?",
+    "choices": [
+      "Çukurova Deltası",
+      "Kapıdağ Yarımadası",
+      "Gelibolu Yarımadası",
+      "Bafra Ovası"
+    ],
+    "correct": 1,
+    "explanation": "Marmara Denizi'ndeki Kapıdağ Yarımadası ve Karadeniz'deki Sinop İnceburun, birikinti kıyı kordonunun bir adayı ana karaya bağlamasıyla oluşmuş tombolo örnekleridir.",
+    "hint": "İpucu: Balıkesir sınırlarında Marmara Denizi'ne uzanan ve bir adanın karaya bağlanmasıyla meydana gelmiş yarımadayı düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T04-S05",
+    "prompt": "Yüksek sıcaklık ve basınç altında kalan kayaçların mineral yapılarının ve kristal dizilişlerinin değişmesiyle başkalaşım (metamorfik) kayaçları oluşur.\n\nBuna göre, bir iç püskürük kayaç olan granitin yüksek sıcaklık ve basınç altında başkalaşıma uğramasıyla aşağıdaki kayaçlardan hangisi meydana gelir?",
+    "choices": [
+      "Kuvarsit",
+      "Mermer",
+      "Gnays",
+      "Şist"
+    ],
+    "correct": 2,
+    "explanation": "Granit kayaçlarının yüksek basınç ve sıcaklık altında metamorfizmaya uğramasıyla gnays oluşur. (Kalker mermere, kum taşı kuvarsite, kil taşı ise şiste dönüşür).",
+    "hint": "İpucu: Granitin yapraklı veya bantlı bir doku kazanarak dönüştüğü başkalaşım kayaç türünü düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T04-S06",
+    "prompt": "Kıyı çizgisine paralel uzanmış dağ sıralarının bulunduğu sahalarda, deniz seviyesinin yükselmesiyle vadilerin sular altında kalması ve kıyıya paralel çok sayıda adacığın belirmesiyle dalmaçya kıyı tipi oluşur.\n\nBuna göre, Türkiye'de dalmaçya kıyı tipine ait belirgin özellikler aşağıdaki alanların hangisinde görülür?",
+    "choices": [
+      "Kaş - Finike kıyıları",
+      "Edremit Körfezi kıyıları",
+      "İstanbul Boğazı çevresi",
+      "Doğu Karadeniz kıyıları"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye'de Dalmaçya kıyı tipinin en tipik örneği, Antalya'nın batısında yer alan Kaş ile Finike arasındaki kıyı şeridinde görülmektedir.",
+    "hint": "İpucu: Akdeniz'de, Antalya il sınırları içinde yer alan ve kıyıya paralel ada dizileriyle tanınan yöreyi düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T04-S07",
+    "prompt": "Suda kolay çözünebilen kayaçların bulunduğu arazilerde çözünme sonucu açılan çanaklarda yer altı ve yüzeysel suların birikmesiyle karstik göller oluşur.\n\nBuna göre, aşağıdaki göllerden hangisi karstik kökenli bir göldür?",
+    "choices": [
+      "Van Gölü",
+      "İznik Gölü",
+      "Salda Gölü",
+      "Nemrut Gölü"
+    ],
+    "correct": 2,
+    "explanation": "Salda Gölü, Burdur'da karstik arazi koşullarında oluşmuş çanakta su toplanmasıyla meydana gelen karstik bir göldür.",
+    "hint": "İpucu: Göller Yöresi'nde yer alan ve beyaz renkli magnezyumlu tortullarıyla tanınan karstik gölü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T04-S08",
+    "prompt": "III. Jeolojik Zaman (Tersiyer), yeryüzünün bugünkü ana yer şekillerini kazanmasında ve önemli yer altı zenginliklerinin teşekkül etmesinde çok etkili bir dönemdir.\n\nAşağıdakilerden hangisi bu jeolojik zamanda meydana gelen temel olaylardan biridir?",
+    "choices": [
+      "Pangea süper kıtasının ikiye ayrılması",
+      "Alp-Himalaya orojenezinin gerçekleşmesi",
+      "Taş kömürü yataklarının ilk kez oluşması",
+      "Ege Denizi ve Türk Boğazlarının açılması"
+    ],
+    "correct": 1,
+    "explanation": "Alp-Himalaya kıvrım dağ kuşağının yükselmesi ve Türkiye'deki dağ sıraları ile linyit, petrol, bor yataklarının oluşumu III. Jeolojik Zaman'da (Tersiyer) gerçekleşmiştir.",
+    "hint": "İpucu: Türkiye'nin kuzeyinde ve güneyinde uzanan genç sıradağların yükseldiği jeolojik zamanı düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T04-S09",
+    "prompt": "Killi ve kireçli göl tortulları üzerinde gelişen bu topraklar kurak dönemde çatlar ve yarıntıların içine yüzeydeki malzemeler dökülür. Yağışlı mevsimde ise kil su alıp şişerek yarıklara dolan malzemeyi tekrar yukarı iter. Bu hareketliliğinden dolayı halk arasında 'dönen toprak' ya da 'taş doğuran' olarak da bilinir.\n\nÖzellikleri verilen bu toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Laterit",
+      "Terra rossa",
+      "Vertisol",
+      "Rendzina"
+    ],
+    "correct": 2,
+    "explanation": "Killi yapısıyla kurak mevsimde çatlayıp yağışla şişen ve yarıklara düşen materyali yukarı iten bu intrazonal topraklara 'vertisol' (dönen toprak) adı verilir; Trakya'da yaygındır.",
+    "hint": "İpucu: Trakya'da ayçiçeği tarımında yaygın olarak kullanılan ve halk dilinde taş doğuran adıyla anılan kalsimorfik toprak türünü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T04-S10",
+    "prompt": "Kuzey Yarım Küre'de sert karasal iklimin görüldüğü yüksek enlemlerde geniş sahalar kaplayan; çam, göknar ve ladin gibi soğuğa dayanıklı iğne yapraklı ağaçlardan meydana gelen orman örtüsüne ne ad verilir?",
+    "choices": [
+      "Muson ormanları",
+      "Galeri ormanları",
+      "Tayga ormanları",
+      "Maki topluluğu"
+    ],
+    "correct": 2,
+    "explanation": "Sibirya ve Kanada gibi sert karasal iklim sahalarında soğuğa dayanıklı iğne yapraklı ağaçların oluşturduğu geniş orman kuşağına 'tayga' (boreal ormanlar) denir.",
+    "hint": "İpucu: Sibirya ve İskandinavya gibi soğuk kuşak karalarında yer alan iğne yapraklı orman biyomunu düşününüz."
   }
 ]
