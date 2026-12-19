@@ -3378,5 +3378,135 @@
     "correct": 1,
     "explanation": "15 Kasım 1983'te bağımsızlığını ilan eden Kuzey Kıbrıs Türk Cumhuriyeti'nin (KKTC) kurucu cumhurbaşkanı Rauf Denktaş'tır.",
     "hint": "İpucu: Kıbrıs Türk davasının simge ismi hâline gelen ve KKTC'nin kuruluşuna önderlik eden ilk cumhurbaşkanını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T27-S01",
+    "prompt": "I. Dünya Savaşı sonrasında imzalanan barış antlaşmaları ile oluşan uluslararası siyasi ve hukuki durumu korumaya, mevcut güç dengesini sürdürmeye çalışan devletlerin politik tutumunu ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Revizyonist",
+      "Statükocu",
+      "Militarist",
+      "Emperyalist"
+    ],
+    "correct": 1,
+    "explanation": "Mevcut durumu ve sınırları korumaya çalışan anlayış 'statükocu' olarak adlandırılırken, bu düzeni değiştirmek isteyen yayılmacı devletler ise 'revizyonist' olarak adlandırılmıştır.",
+    "hint": "İpucu: Mevcut durumu ve dengeleri değiştirmeden olduğu gibi muhafaza etme eğilimini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T27-S02",
+    "prompt": "II. Dünya Savaşı sonrasında Türkiye'de demokratikleşme adımları hız kazanmış ve çok partili hayata geçiş yolunda ilk adımlar atılmıştır.\n\n1945 yılında Nuri Demirağ liderliğinde kurulan ve Türkiye'nin çok partili döneme geçişteki ilk muhalefet partisi olan siyasi parti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Demokrat Parti",
+      "Millet Partisi",
+      "Hürriyet Partisi",
+      "Millî Kalkınma Partisi"
+    ],
+    "correct": 3,
+    "explanation": "Türkiye'de çok partili hayata geçiş sürecinde 1945 yılında kurulan ilk muhalefet partisi, iş insanı Nuri Demirağ ve arkadaşları tarafından kurulan Millî Kalkınma Partisidir.",
+    "hint": "İpucu: Demokrat Partiden önce, iş insanı Nuri Demirağ tarafından 1945 yılında kurulan partiyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T27-S03",
+    "prompt": "Soğuk Savaş Dönemi'nde ABD'nin uyguladığı Marshall Planı'na karşılık olarak SSCB öncülüğünde, Doğu Bloku ülkeleri arasında ekonomik iş birliği ve dayanışmayı artırmak amacıyla 1949'da kurulan örgüt aşağıdakilerden hangisidir?",
+    "choices": [
+      "COMECON",
+      "Kominform",
+      "Varşova Paktı",
+      "Avrupa Konseyi"
+    ],
+    "correct": 0,
+    "explanation": "COMECON (Karşılıklı Ekonomik Yardımlaşma Konseyi), Doğu Bloku ülkeleri arasında iktisadi kalkınma ve iş birliğini sağlamak amacıyla 1949'da kurulmuştur.",
+    "hint": "İpucu: Doğu Bloku'nun siyasi bilgi alışverişi örgütü Kominform iken ekonomik iş birliği teşkilatının kısaltmasını düşününüz."
+  },
+  {
+    "id": "INKILAP2-T27-S04",
+    "prompt": "Kıbrıs sorununun gelişim sürecinde Kıbrıslı Rumların adadaki Türk varlığını yok sayarak adayı bütünüyle Yunanistan’a bağlama ve ilhak etme hedefine verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Taksim",
+      "Enosis",
+      "Megali İdea",
+      "Misakımillî"
+    ],
+    "correct": 1,
+    "explanation": "Kıbrıslı Rumların Kıbrıs adasını Yunanistan'a bağlama ve ilhak etme hedefine 'Enosis' adı verilirken, Türkiye ve Kıbrıs Türkleri buna karşı adanın ikiye bölünmesini öngören 'Taksim' tezini savunmuştur.",
+    "hint": "İpucu: Rumların adayı doğrudan Yunanistan ile birleştirme amacına verdikleri Yunanca kavramı hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T27-S05",
+    "prompt": "1975 yılında ABD, SSCB ve çok sayıda Avrupa ülkesinin katılımıyla imzalanan; sınırların dokunulmazlığı, anlaşmazlıkların barışçıl yollarla çözülmesi ve insan haklarına saygı ilkelerini içeren, Yumuşama (Detant) Dönemi'nin en önemli belgesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Helsinki Nihai Senedi",
+      "Atlantik Bildirisi",
+      "Camp David Antlaşması",
+      "Dayton Antlaşması"
+    ],
+    "correct": 0,
+    "explanation": "1975 yılında imzalanan Helsinki Nihai Senedi, Doğu ve Batı blokları arasında gerginliği azaltmayı hedefleyen ve temel insan haklarını güvenceye alan Yumuşama Dönemi'nin doruk noktasıdır.",
+    "hint": "İpucu: Finlandiya'nın başkentinde toplanan Avrupa Güvenlik ve İş Birliği Konferansı sonunda imzalanan metni düşününüz."
+  },
+  {
+    "id": "INKILAP2-T27-S06",
+    "prompt": "1956 yılında yabancı şirketlerin elinde bulunan Süveyş Kanalı’nı millîleştirdiğini açıklayan, bu kararıyla İngiltere, Fransa ve İsrail’in ülkesine saldırmasına yol açarak Süveyş Krizi’nin merkezinde yer alan Mısır Devlet Başkanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Enver Sedat",
+      "Cemal Abdünnâsır",
+      "Yaser Arafat",
+      "Hüsnü Mübarek"
+    ],
+    "correct": 1,
+    "explanation": "Mısır Devlet Başkanı Cemal Abdünnâsır, Süveyş Kanalı'nı 1956 yılında millîleştirmiş ve ardından yaşanan Süveyş Krizi'nde Arap milliyetçiliğinin önde gelen lideri konumuna gelmiştir.",
+    "hint": "İpucu: 1950'li ve 60'lı yıllarda İsrail ile yaşanan çatışmalarda Arap dünyasına liderlik eden Mısır devlet başkanını hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T27-S07",
+    "prompt": "1980'li yılların ikinci yarısında SSCB lideri Mihail Gorbaçov tarafından Sovyet sisteminin tıkanıklıklarını aşmak amacıyla uygulamaya konulan ve yönetimde şeffaflık, bilgi edinme serbestliği ile fikir özgürlüğünü hedefleyen politika aşağıdakilerden hangisidir?",
+    "choices": [
+      "Perestroyka",
+      "Glasnost",
+      "Yatıştırma",
+      "Monroe Doktrini"
+    ],
+    "correct": 1,
+    "explanation": "Mihail Gorbaçov'un Sovyetler Birliği'nde başlattığı 'Glasnost' açıklık ve şeffaflık anlamına gelirken, 'Perestroyka' ise ekonomik ve siyasi sistemin yeniden yapılandırılmasını ifade eder.",
+    "hint": "İpucu: Rusçada 'açıklık ve şeffaflık' anlamına gelen kavramı göz önüne getiriniz."
+  },
+  {
+    "id": "INKILAP2-T27-S08",
+    "prompt": "1992 yılında imzalanan ve Avrupa Ekonomik Topluluğunu (AET) üye ülkeler arasında ortak bir para birimi ile siyasi-ekonomik bütünleşmeyi amaçlayan \"Avrupa Birliği\"ne dönüştüren antlaşma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maastricht Antlaşması",
+      "Roma Antlaşması",
+      "Versay Antlaşması",
+      "Helsinki Sözleşmesi"
+    ],
+    "correct": 0,
+    "explanation": "1992 yılında imzalanan ve 1993'te yürürlüğe giren Maastricht Antlaşması ile Avrupa Ekonomik Topluluğu resmi olarak Avrupa Birliği (AB) adını almıştır.",
+    "hint": "İpucu: Hollanda'nın bir kentinde imzalanan ve Avrupa Birliği'nin resmen kurulmasını sağlayan antlaşmayı düşününüz."
+  },
+  {
+    "id": "INKILAP2-T27-S09",
+    "prompt": "II. Dünya Savaşı’nın sonlarına doğru 1945 yılının şubat ayında ABD, İngiltere ve SSCB liderlerinin bir araya gelerek savaş sonrası dünya düzenini ve Almanya’nın işgal alanlarına bölünmesini görüştükleri konferans aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yalta Konferansı",
+      "Bandung Konferansı",
+      "Paris Konferansı",
+      "Londra Konferansı"
+    ],
+    "correct": 0,
+    "explanation": "II. Dünya Savaşı sonlanmak üzereyken Kırım'da düzenlenen Yalta Konferansı'nda Müttefik devlet liderleri savaş sonrası Avrupa'nın haritasını ve nüfuz alanlarını karara bağlamıştır.",
+    "hint": "İpucu: Müttefik liderlerin Kırım'da toplanarak savaş sonrası nüfuz alanlarını ve Birleşmiş Milletlere katılım şartlarını belirlediği zirveyi hatırlayınız."
+  },
+  {
+    "id": "INKILAP2-T27-S10",
+    "prompt": "II. Dünya Savaşı sonrasında ABD ile SSCB'nin başını çektiği askerî ve siyasi blokların dışında kalmayı tercih eden, sömürgeciliğe karşı durarak tarafsız bir siyaset izlemeyi ilke edinen devletlerin oluşturduğu uluslararası yapı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varşova Paktı",
+      "Bağlantısızlar Hareketi",
+      "Avrupa Konseyi",
+      "Kuzey Atlantik Antlaşması Örgütü"
+    ],
+    "correct": 1,
+    "explanation": "II. Dünya Savaşı sonrası Doğu ve Batı blokları dışında kalarak herhangi bir askerî ittifaka katılmamayı ve sömürgecilik karşıtı tarafsız bir tutum izlemeyi benimseyen devletlerin kurduğu oluşum Bağlantısızlar Hareketi'dir.",
+    "hint": "İpucu: İki kutuplu Soğuk Savaş döneminde taraflardan birine dahil olmadan bağımsız tutum sergileyen Üçüncü Dünya ülkelerinin politikasını düşününüz."
   }
 ]
