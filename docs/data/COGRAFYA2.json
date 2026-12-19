@@ -3248,5 +3248,655 @@
     "correct": 0,
     "explanation": "Yetişmiş, uzman ve yükseköğrenim görmüş nitelikli bireylerin daha iyi ekonomik ve bilimsel olanaklara sahip ülkelere gitmesine 'beyin göçü' adı verilir.",
     "hint": "İpucu: Alanında uzmanlaşmış, donanımlı ve yüksek eğitimli insan kaynağının gelişmiş ülkelere gitmesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T26-S01",
+    "prompt": "Levha tektoniği teorisine göre Hindistan kara kütlesinin kuzeye doğru hareket ederek Avrasya levhası ile çarpışması, yer kabuğunda çok büyük sıkışmalara ve yükselmelere yol açmıştır.\n\nBu çarpışma süreci sonucunda aşağıdaki yer şekillerinden hangisi meydana gelmiştir?",
+    "choices": [
+      "Atlas Okyanusu Sırtı",
+      "Himalaya Dağ Kuşağı",
+      "Mariana Çukuru",
+      "İskandinav Dağları"
+    ],
+    "correct": 1,
+    "explanation": "Hindistan levhasının kuzeye ilerleyerek Avrasya levhası ile çarpışması sonucunda dünyanın en yüksek sıradağ sistemi olan Himalaya Dağları oluşmuştur.",
+    "hint": "İpucu: Hindistan ile Asya kıtasının birleşme hattında dünyanın en yüksek dağ silsilesi yükselmiştir."
+  },
+  {
+    "id": "COGRAFYA2-T26-S02",
+    "prompt": "Dünya nüfusunda yaklaşık 10 bin yıl önce gerçekleşen ve \"ikinci sıçrama dönemi\" olarak nitelendirilen nüfus artışının temel nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Madenlerin işlenerek av aletlerinin yapılması",
+      "Tarımsal üretime ve yerleşik hayata geçilmesi",
+      "Tıp alanındaki gelişmelerle salgınların önlenmesi",
+      "Buhar gücüne dayalı makinelerin icat edilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Nüfustaki ikinci sıçrama dönemi, Neolitik Çağ'da tarımsal üretime geçilmesi, hayvanların evcilleştirilmesi ve yerleşik hayata başlanması sayesinde gıda güvencesinin artmasıyla gerçekleşmiştir.",
+    "hint": "İpucu: İnsanların besin üretmeye başlaması ve köyler kurarak güvenli bir yaşama adım atması bu dönemi başlatmıştır."
+  },
+  {
+    "id": "COGRAFYA2-T26-S03",
+    "prompt": "Tarihsel süreçte Türk topluluklarının ana yurtları olan Orta Asya’dan (Türkistan) çevre bölgelere doğru göç etmelerinde pek çok faktör etkili olmuştur.\n\nAşağıdakilerden hangisi bu göçlerin ortaya çıkmasında etkili olan doğal (fiziki) nedenlerden biridir?",
+    "choices": [
+      "Çin ve Moğol devletlerinin uyguladığı siyasi baskılar",
+      "Boylar arasında yaşanan hâkimiyet ve otlak kavgaları",
+      "Şiddetli kuraklık ve hayvan salgın hastalıkları",
+      "Yeni yerler fethetme ve cihan hâkimiyeti düşüncesi"
+    ],
+    "correct": 2,
+    "explanation": "Şiddetli kuraklık, otlakların yetersiz kalması ve salgın hayvan hastalıkları doğal faktörlerdir; siyasi baskılar ve hâkimiyet mücadeleleri ise beşerî ve siyasi nedenlerdir.",
+    "hint": "İpucu: İnsan iradesi dışında gelişen iklimsel ve çevresel olumsuzlukları aramalısınız."
+  },
+  {
+    "id": "COGRAFYA2-T26-S04",
+    "prompt": "Bazı gelişmiş ülkeler (İsveç, Japonya, Almanya vb.) nüfus artış hızını yükseltmeye yönelik politikalar uygulamaktadır.\n\nAşağıdakilerden hangisi bu ülkelerin nüfus artış hızını artırmak istemelerinin temel nedenidir?",
+    "choices": [
+      "Yaşlanan nüfus nedeniyle ortaya çıkan iş gücü açığı",
+      "Tarım alanlarının mevcut nüfusa yetersiz kalması",
+      "Ülke genelindeki konut açığının giderek artması",
+      "Kırsal kesimden kentlere aşırı göç yaşanması"
+    ],
+    "correct": 0,
+    "explanation": "Gelişmiş ülkelerde doğum oranlarının çok düşük olması nüfusun yaşlanmasına, dinamizmini kaybetmesine ve gelecekte iş gücü açığı ile sosyal güvenlik sorunlarının yaşanmasına neden olur.",
+    "hint": "İpucu: Gelişmiş ülkelerde doğum oranlarının düşmesiyle çalışma çağındaki nüfus azalmakta ve yaşlı nüfus artmaktadır."
+  },
+  {
+    "id": "COGRAFYA2-T26-S05",
+    "prompt": "Çabuk bozulabilir tarımsal ham maddeleri işleyen fabrikalar genellikle bu ürünlerin üretildiği tarım alanlarının hemen yakınına kurulur.\n\nBuna göre, aşağıdaki sanayi kollarından hangisinin yer seçiminde \"ham maddeye yakınlık\" zorunluluğu diğerlerine göre daha belirgindir?",
+    "choices": [
+      "Otomotiv montaj fabrikaları",
+      "Şeker pancarı işleme tesisleri",
+      "Pamuklu dokuma işletmeleri",
+      "Elektronik eşya fabrikaları"
+    ],
+    "correct": 1,
+    "explanation": "Şeker pancarı hasat edildikten hemen sonra işlenmek zorundadır, aksi takdirde çürümeye başlar ve şeker oranı hızla düşer; bu nedenle şeker fabrikaları tarım alanlarına en yakın yerlere kurulur.",
+    "hint": "İpucu: Hasat edildikten sonra kısa sürede işlenmezse bozulup şeker oranı hızla düşen bir tarım ürününü düşünmelisiniz."
+  },
+  {
+    "id": "COGRAFYA2-T26-S06",
+    "prompt": "Eğimli yamaçlarda bulunan toprak ve kaya kütlelerinin yer çekimi, eğim ve aşırı yağışların etkisiyle aşağıya doğru kaymasına heyelan adı verilir.\n\nBuna göre, Türkiye'de heyelan olaylarının en sık Doğu Karadeniz Bölümü'nde görülmesinde aşağıdakilerden hangisinin etkisi yoktur?",
+    "choices": [
+      "Yıllık yağış miktarının oldukça yüksek olmasının",
+      "Yer şekillerinin dik ve engebeli bir yapıya sahip olmasının",
+      "Toprak katmanları arasında killi yapıların bulunmasının",
+      "Bölgede sanayi kuruluşlarının ve fabrikaların fazla olmasının"
+    ],
+    "correct": 3,
+    "explanation": "Heyelanın başlıca fiziki nedenleri engebe, eğim, yoğun yağış ve killi topraktır. Sanayi kuruluşlarının yoğunluğu Doğu Karadeniz'de bulunmadığı gibi heyelanın temel nedeni de değildir.",
+    "hint": "İpucu: Doğu Karadeniz'de kütle hareketlerinin yoğunluğu doğal fiziki coğrafya özellikleriyle açıklanır."
+  },
+  {
+    "id": "COGRAFYA2-T26-S07",
+    "prompt": "Belirli bir kamu hizmetinin ya da planlamanın yürütülmesi amacıyla idari bir merkez etrafında organize edilen alanlar \"işlevsel hizmet bölgesi\" olarak adlandırılır.\n\nAşağıdakilerden hangisi işlevsel hizmet bölgesine örnek gösterilebilir?",
+    "choices": [
+      "Karayolları Genel Müdürlüğü Bölge Sahası",
+      "Güneydoğu Asya Muson Ormanları Bölgesi",
+      "Orta Amerika Tropikal İklim Bölgesi",
+      "Alp-Himalaya Kıvrım Dağları Bölgesi"
+    ],
+    "correct": 0,
+    "explanation": "Karayolları, DSİ veya Orman Genel Müdürlüğü gibi kamu kurumlarının hizmet sunumu ve organizasyonunu sağlamak için oluşturduğu sınırlar işlevsel (fonksiyonel) hizmet bölgeleridir.",
+    "hint": "İpucu: Bir kamu kurumunun yönetim ve hizmet koordinasyonu için sınırlarını belirlediği idari yapılanmayı aramalısınız."
+  },
+  {
+    "id": "COGRAFYA2-T26-S08",
+    "prompt": "Bölge sınırları oluşturulurken kullanılan ölçütlerin özelliğine göre sınırların değişim hızı farklılık gösterir. Doğal faktörlere göre belirlenen bölge sınırları çok uzun zamanda değişirken, beşerî ve ekonomik bölgelerin sınırları kısa sürede değişebilmektedir.\n\nBuna göre, aşağıdaki bölgelerden hangisinin sınırlarının diğerlerine göre daha kısa sürede değişmesi beklenir?",
+    "choices": [
+      "Akdeniz İklim Bölgesi",
+      "Büyük Sahra Çöl Bölgesi",
+      "Avrupa Birliği Ekonomik Bölgesi",
+      "Kayalık Dağları Dağlık Bölgesi"
+    ],
+    "correct": 2,
+    "explanation": "Avrupa Birliği gibi ekonomik ve siyasi birliklerin sınırları ülkelerin katılması veya ayrılmasıyla çok kısa sürede değişebilirken; iklim, çöl ve dağlık alan gibi doğal bölgelerin sınırları binlerce yılda çok zor değişir.",
+    "hint": "İpucu: Üye ülkelerin katılımı veya ayrılması gibi siyasi-ekonomik kararlarla sınırları hızla güncellenebilen bölgeyi düşünün."
+  },
+  {
+    "id": "COGRAFYA2-T26-S09",
+    "prompt": "Doğal afetler oluştukları ortam ve kökenlerine göre jeolojik, meteorolojik-klimatolojik, hidrolojik ve biyolojik kökenli afetler olarak sınıflandırılmaktadır.\n\nBuna göre, aşağıdaki afetlerden hangisi kaynağını doğrudan yerin derinliklerindeki tektonik hareketlerden alan jeolojik bir afettir?",
+    "choices": [
+      "Tsunami",
+      "Kuraklık",
+      "Fırtına",
+      "Çığ"
+    ],
+    "correct": 0,
+    "explanation": "Tsunami; deniz ve okyanus tabanlarında meydana gelen deprem, volkanizma ve taban çökmeleri gibi tektonik hareketler sonucunda oluşan jeolojik kökenli bir afettir. Kuraklık ve fırtına meteorolojik-klimatolojik afetler arasında yer alır.",
+    "hint": "İpucu: Okyanus tabanında meydana gelen sarsıntı ve levha hareketlerinin tetiklediği dev dalgaları düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T26-S10",
+    "prompt": "Yenilenebilir enerji kaynaklarından biri olan güneş enerjisi santrallerinin kurulumunda ve üretim verimliliğinde bölgenin iklim özellikleri doğrudan belirleyici olmaktadır.\n\nBuna göre, bir bölgede güneş enerjisinden elektrik üretiminin verimli ve sürdürülebilir olması için öncelikle aşağıdakilerden hangisinin varlığı gereklidir?",
+    "choices": [
+      "Yıl içindeki güneşlenme süresinin uzun olması",
+      "Yıllık toplam yağış miktarının fazla olması",
+      "Yeryüzü şekillerinin engebeli ve yüksek olması",
+      "Hâkim rüzgâr hızının mevsimlere göre değişmesi"
+    ],
+    "correct": 0,
+    "explanation": "Güneş enerjisi potansiyeli; açık, bulutsuz gün sayısı ve yıl içindeki güneşlenme süresi ile doğrudan ilişkilidir. Güneşlenme süresinin uzun olduğu kurak ve yarı kurak bölgelerde santrallerden alınan verim en yüksek seviyededir.",
+    "hint": "İpucu: Güneş panellerinin elektrik üretebilmesi için gökyüzünün bulutsuz olduğu ve ışınların ulaştığı süreye dikkat ediniz."
+  },
+  {
+    "id": "COGRAFYA2-T27-S01",
+    "prompt": "Küresel sıcaklıkların artmasıyla birlikte kutup bölgelerindeki ve yüksek dağlardaki buzul kütlelerinin erimesi hız kazanmıştır.\n\nKriyosferde meydana gelen bu durumun, hidrosferde aşağıdakilerden hangisine doğrudan yol açması beklenir?",
+    "choices": [
+      "Okyanus ve denizlerde su seviyesinin yükselmesine",
+      "Levha sınırlarında volkanik patlamaların artmasına",
+      "Atmosferdeki toplam gaz yoğunluğunun düşmesine",
+      "Karasal alanlarda ana kaya kalınlığının artmasına"
+    ],
+    "correct": 0,
+    "explanation": "Buzulların (kriyosfer) erimesiyle açığa çıkan sular okyanus ve denizlere karışarak su seviyelerinin yükselmesine neden olur.",
+    "hint": "İpucu: Kara üzerindeki devasa buz kütlelerinin eriyerek deniz havzalarına döküldüğünü göz önüne getiriniz."
+  },
+  {
+    "id": "COGRAFYA2-T27-S02",
+    "prompt": "İnsanlık tarihinde göçebe avcı-toplayıcı yaşam tarzından yerleşik yaşama geçilmesi, nüfusun belirli merkezlerde toplanmasını ve ilk köylerin kurulmasını sağlamıştır.\n\nİnsanların yerleşik hayata geçmesinde ve ilk sürekli yerleşmeleri kurmasında etkili olan temel gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Madenlerin eritilerek silah yapımında kullanılması",
+      "Tarımsal üretime geçilmesi ve hayvanların evcilleştirilmesi",
+      "Buhar gücüyle çalışan fabrikaların inşa edilmesi",
+      "Ticaret filolarıyla yeni kıtaların keşfedilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Neolitik Dönem'de tarımın başlaması ve hayvanların evcilleştirilmesi, insanların toprağa bağlanmasına ve ilk yerleşik köylerin kurulmasına yol açmıştır.",
+    "hint": "İpucu: İnsanların sürekli bir arada kalmasını ve toprağa bağlanmasını zorunlu kılan besin üretim faaliyetini düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T27-S03",
+    "prompt": "Savaş, iç karışıklık, şiddet veya can güvenliği tehdidi gibi zorunlu nedenlerle insanların kendi ülkelerini terk ederek başka bir ülkeye sığınmasıyla gerçekleşen göç hareketleri bulunmaktadır.\n\nBu göç türü aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Beyin göçü",
+      "Mevsimlik işçi göçü",
+      "Mülteci (sığınmacı) göçü",
+      "Mübadele göçü"
+    ],
+    "correct": 2,
+    "explanation": "Can güvenliği, savaş ve iç çatışma gibi siyasi zorunluluklarla ülkesini terk etmek zorunda kalan kişilerin yaptığı göçlere mülteci (sığınmacı) göçü denir.",
+    "hint": "İpucu: İnsanların hayati tehlike nedeniyle başka ülkelere sığınma talebinde bulunmasını ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA2-T27-S04",
+    "prompt": "Bir ülkeye ait nüfus piramidinin alt kısmının (tabanının) yıllar içinde belirgin şekilde daraldığı gözlemlenmiştir.\n\nBu durum, söz konusu ülke nüfusunda aşağıdakilerden hangisinin yaşandığına kesin kanıttır?",
+    "choices": [
+      "Doğum oranlarının giderek azaldığının",
+      "Kırsal nüfus oranının hızla yükseldiğinin",
+      "Dışarıdan yoğun iş gücü göçü alındığının",
+      "Ortalama yaşam süresinin kısaldığının"
+    ],
+    "correct": 0,
+    "explanation": "Nüfus piramidinin tabanı en genç yaş grubunu (0-4 yaş vb.) gösterir. Tabanın daralması, ülkedeki doğum oranlarının ve bebek sayısının azaldığını gösterir.",
+    "hint": "İpucu: Piramidin tabanının yeni doğan ve çocuk yaş gruplarını temsil ettiğini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA2-T27-S05",
+    "prompt": "Doğum oranlarının uzun yıllar düşük seyrettiği gelişmiş ülkelerde genç nüfus oranı azalmakta, yaşlı nüfus oranı artmakta ve iş gücü açığı baş göstermektedir.\n\nBu sorunları hafifletmek isteyen bir ülkenin uygulaması gereken nüfus politikası aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aile planlaması ve doğum kontrolünü teşvik etmek",
+      "Çok çocuklu ailelere yönelik vergileri artırmak",
+      "Nüfus artış hızını yükseltmeye yönelik teşvikler vermek",
+      "Emeklilik yaş sınırını düşürerek üretimi kısıtlamak"
+    ],
+    "correct": 2,
+    "explanation": "Nüfusu yaşlanan ve genç iş gücü açığı yaşayan ülkeler, nüfus artış hızını yükseltmeyi hedefleyen doğum teşvik politikaları uygular.",
+    "hint": "İpucu: Genç nüfusun azalması ve yaşlı nüfusun artması sorununa karşı doğurganlığı artırıcı önlemler gerekir."
+  },
+  {
+    "id": "COGRAFYA2-T27-S06",
+    "prompt": "Şeker fabrikaları genellikle şeker pancarı tarlalarının hemen yakınına kurulmaktadır.\n\nBu tercihin temel nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şeker pancarının hasat edildikten sonra kısa sürede bozulabilmesi",
+      "Şeker pancarı tarımının yalnızca dağlık alanlarda yapılması",
+      "Fabrikaların sadece tarım atıklarıyla çalışan enerjiye ihtiyaç duyması",
+      "Tüketici pazarının yalnızca ekim alanlarının etrafında bulunması"
+    ],
+    "correct": 0,
+    "explanation": "Şeker pancarı söküldükten sonra hızla şeker kaybına uğrayan ve çabuk bozulan bir ürün olduğu için fabrikalar doğrudan ham madde alanlarının yakınına inşa edilir.",
+    "hint": "İpucu: Hasat edilen tarımsal ham maddenin niteliğini ve bekletilme süresini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA2-T27-S07",
+    "prompt": "Sanayi tesislerindeki arızalar, nükleer santral sızıntıları, baraj kapaklarının yıkılması veya tehlikeli kimyasalların taşınması sırasında yaşanan kazalar büyük can ve mal kayıplarına yol açabilir.\n\nBu kazaların neden olduğu afetler aşağıdakilerden hangisinin kapsamında yer alır?",
+    "choices": [
+      "Klimatik afetler",
+      "Teknolojik afetler",
+      "Jeolojik afetler",
+      "Biyolojik afetler"
+    ],
+    "correct": 1,
+    "explanation": "Sanayi kazaları, nükleer sızıntılar ve ulaşım kazaları gibi insan üretimi sistemlerden kaynaklanan afetler teknolojik afetler grubuna girer.",
+    "hint": "İpucu: Doğrudan insan yapımı tesis ve makinelerin arızalanmasıyla ortaya çıkan risk grubunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T27-S08",
+    "prompt": "Yarı kurak iklim bölgelerinde doğal bitki örtüsünün tahrip edilmesi ve meraların aşırı otlatılması erozyonu şiddetlendirmektedir.\n\nBu durumun devam etmesi sonucunda ortaya çıkabilecek en önemli çevresel tehdit aşağıdakilerden hangisidir?",
+    "choices": [
+      "Verimli üst toprağın kaybedilerek çölleşmenin artması",
+      "Yıllık toplam güneşlenme süresinin belirgin azalması",
+      "Fay hatlarındaki kırılma sıklığının artış göstermesi",
+      "Toprağın organik madde ve kireç oranının dengelenmesi"
+    ],
+    "correct": 0,
+    "explanation": "Erozyonla birlikte besleyici ve verimli üst toprak tabakası rüzgâr ve sularla taşınır, bu da arazinin çoraklaşmasına ve çölleşmeye yol açar.",
+    "hint": "İpucu: Kurak alanlarda toprağın verimli üst katmanının süpürülmesinin sonuçlarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T27-S09",
+    "prompt": "Doğal özelliklere göre oluşturulan bölge sınırlarının değişmesi çok uzun bir zaman dilimi gerektirirken beşerî ve ekonomik ölçütlere dayalı bölge sınırları daha kısa sürede değişebilir.\n\nBuna göre, aşağıdaki bölgelerden hangisinin sınırlarının diğerlerine göre daha kısa sürede değişmesi beklenir?",
+    "choices": [
+      "Himalaya dağlık bölgesi",
+      "Akdeniz iklim bölgesi",
+      "Serbest ticaret bölgesi",
+      "Tundra bitki örtüsü bölgesi"
+    ],
+    "correct": 2,
+    "explanation": "Ekonomik, siyasi ve ticari faaliyetlere dayalı bölgeler (serbest ticaret bölgesi vb.) beşerî kararlarla hızla değişebilirken doğal bölgelerin değişimi binlerce yıl sürer.",
+    "hint": "İpucu: Doğal etkenlerle değil, insan kararları ve ekonomik antlaşmalarla belirlenen seçeneğe odaklanınız."
+  },
+  {
+    "id": "COGRAFYA2-T27-S10",
+    "prompt": "Türkiye’de 1923-1963 yılları arasında savaşlar sonrasında azalan nüfusu toparlamak, tarım ve savunmada ihtiyaç duyulan iş gücünü sağlamak amacıyla nüfus artış hızını yükseltmeye yönelik politikalar uygulanmıştır.\n\nAşağıdakilerden hangisi bu dönemde nüfus artışını teşvik etmek amacıyla hayata geçirilen uygulamalardan biri değildir?",
+    "choices": [
+      "Altı veya daha fazla çocuklu annelere madalya verilmesi",
+      "Çok çocuklu ailelerin bazı vergilerden muaf tutulması",
+      "Yurt dışından gelen göçmenlere toprak ve gümrük kolaylığı sağlanması",
+      "Nüfus planlaması kanunu çıkarılarak doğum kontrolünün teşvik edilmesi"
+    ],
+    "correct": 3,
+    "explanation": "Türkiye'de 1923-1963 döneminde nüfus artış hızını artırıcı politikalar izlenmiş; çok çocuklu aileler ödüllendirilmiş ve doğum kontrolünü teşvik eden ilaç ve yöntemler yasaklanmıştır. Doğum kontrolünün ve aile planlamasının yasal olarak serbest bırakılıp teşvik edilmesi ise 1965 yılında çıkarılan Nüfus Planlaması Kanunu ile başlamıştır.",
+    "hint": "İpucu: Savaş sonrası nüfusu hızla çoğaltma hedefinin güdüldüğü Cumhuriyet'in ilk yıllarında, doğurganlığı azaltıcı değil artırıcı yönde teşvikler uygulanmıştır."
+  },
+  {
+    "id": "COGRAFYA2-T28-S01",
+    "prompt": "Kıtaların kayma teorisine göre tektonik hareketler sonucu Ekvator kuşağından kutup bölgelerine doğru kayan bir kara kütlesinde uzun jeolojik zaman diliminde çeşitli değişimler yaşanır.\n\nBuna göre, söz konusu kara kütlesinde aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
+    "choices": [
+      "Yıllık ortalama sıcaklık değerlerinin belirgin şekilde düşmesi",
+      "Tarım yapılan alanların ve ürün çeşitliliğinin artması",
+      "Tropikal ve subtropikal bitki örtüsünün yaygınlaşması",
+      "Kar ve don olaylarının görüldüğü gün sayısının azalması"
+    ],
+    "correct": 0,
+    "explanation": "Ekvator'dan kutuplara doğru kayan bir kıta kütlesi Güneş ışınlarını daha eğik açıyla alacağı için yıllık ortalama sıcaklıklar belirgin şekilde düşer ve soğuk iklim koşulları hâkim olur.",
+    "hint": "İpucu: Ekvator'dan kutuplara doğru gidildikçe güneş ışınlarının düşme açısının ve buna bağlı olarak sıcaklık şartlarının nasıl değişeceğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T28-S02",
+    "prompt": "Dünya nüfusunda yaşanan ikinci büyük sıçrama dönemi, günümüzden yaklaşık 10.000 yıl önce insanların yerleşik hayata geçerek tarımsal üretime başlaması ve bazı hayvanları evcilleştirmesiyle gerçekleşmiştir.\n\nBu gelişmenin dünya nüfusunun hızla artmasında aşağıdakilerden hangisini sağlamış olması en temel etkendir?",
+    "choices": [
+      "Tıp alanındaki aşı ve ilaç buluşlarının yaygınlaşmasını",
+      "Besin kaynaklarının düzenli ve sürekli hâle getirilmesini",
+      "Fabrikaların kurulmasıyla iş olanaklarının artmasını",
+      "Kıtalar arası deniz ticareti yollarının açılmasını"
+    ],
+    "correct": 1,
+    "explanation": "Tarımsal üretimle birlikte insanlar doğadaki hazır besin arayışından kurtulmuş, gıda arzı düzenli ve güvenli hâle gelerek nüfusun hızla artmasını sağlamıştır.",
+    "hint": "İpucu: Tarımsal faaliyetlerle birlikte avcılık ve toplayıcılığın getirdiği yiyecek bulamama belirsizliğinin ortadan kalkmasını göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA2-T28-S03",
+    "prompt": "Türklerin ana yurtları olan Türkistan'dan kuraklık, otlakların yetersizliği, hızlı nüfus artışı ve komşu devletlerin baskıları nedeniyle farklı yönlere göç etmesi dünya tarihinde önemli gelişmelere yol açmıştır.\n\nAşağıdakilerden hangisi bu göçlerin ortaya çıkardığı sonuçlardan biri değildir?",
+    "choices": [
+      "Türk kültür ve yaşam tarzının geniş bir coğrafyaya yayılması",
+      "Göç edilen yeni coğrafyalarda farklı Türk devletlerinin kurulması",
+      "Türkistan coğrafyasındaki Türk nüfus ve varlığının tamamen sona ermesi",
+      "Avrasya kıtasındaki farklı toplumlar arasında kültürel etkileşim yaşanması"
+    ],
+    "correct": 2,
+    "explanation": "Göçler sonucunda Türkler dünyanın farklı bölgelerine yayılmış olsa da ana yurt sayılan Orta Asya'da (Türkistan) Türk nüfusu hiçbir zaman tamamen sona ermemiştir.",
+    "hint": "İpucu: Günümüz bağımsız Orta Asya Türk cumhuriyetlerinin (Kazakistan, Özbekistan, Türkmenistan vb.) varlığını göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA2-T28-S04",
+    "prompt": "Bir ülkeye ait nüfus piramidi incelendiğinde; piramidin tabanının geniş, tepe noktasının (yaşlı nüfus diliminin) ise oldukça dar olduğu belirlenmiştir.\n\nBuna göre, bu ülke nüfusuyla ilgili aşağıdaki yargılardan hangisine kesin olarak ulaşılabilir?",
+    "choices": [
+      "Doğum oranları ve genç bağımlı nüfus payı yüksektir.",
+      "Ortalama yaşam süresi gelişmiş ülkelere göre daha uzundur.",
+      "Nüfusun büyük bölümü sanayi ve hizmet sektöründe çalışır.",
+      "Ülke nüfusunun çoğunluğunu 65 yaş üstü vatandaşlar oluşturur."
+    ],
+    "correct": 0,
+    "explanation": "Nüfus piramidinin tabanının geniş olması çocuk yaş grubundaki nüfusun ve doğum oranlarının yüksek olduğunu, yani genç bağımlı nüfus oranının fazla olduğunu gösterir.",
+    "hint": "İpucu: Nüfus piramidinin en alt dilimlerinin çocuk yaş gruplarını (0-14 yaş) temsil ettiğini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA2-T28-S05",
+    "prompt": "Doğum oranlarının uzun süre düşük seyrettiği ve ortalama yaşam süresinin uzun olduğu ülkelerde yaşlı nüfus oranı artarken çalışabilecek genç nüfus oranı azalmaktadır. Bu durumdaki ülkeler ekonomik dengelerini korumak için nüfus artış hızını yükseltmeyi amaçlayan politikalar uygular.\n\nBuna göre, aşağıdaki ülkelerden hangisinin günümüzde nüfus artış hızını artırmaya yönelik politikalar uygulaması beklenir?",
+    "choices": [
+      "İtalya",
+      "Nijerya",
+      "Bangladeş",
+      "Afganistan"
+    ],
+    "correct": 0,
+    "explanation": "İtalya doğum oranlarının son derece düşük ve yaşlı nüfus oranının yüksek olduğu gelişmiş bir ülkedir; bu nedenle nüfus artış hızını artırıcı politikalar uygular. Diğer ülkeler ise nüfus artış hızını düşürmeye çalışmaktadır.",
+    "hint": "İpucu: Nüfusu hızla yaşlanan ve sanayileşmiş Batı Avrupa ülkelerinden birini tercih etmelisiniz."
+  },
+  {
+    "id": "COGRAFYA2-T28-S06",
+    "prompt": "Sanayi kuruluşlarının yer seçiminde ham madde, enerji, sermaye, ulaşım ve pazar gibi faktörler etkilidir. Özellikle çabuk bozulabilen ürünleri işleyen ve üreten fabrikaların doğrudan tüketim merkezlerinin yakınına kurulması tercih edilir.\n\nBuna göre; unlu mamuller, et kombinaları ve süt işleme tesislerinin büyükşehirlerin yakınında toplanması aşağıdakilerden hangisiyle açıklanır?",
+    "choices": [
+      "Tüketim alanlarına ve pazara yakın olma ihtiyacıyla",
+      "Enerji kaynağı olarak taş kömürüne bağımlı olunmasıyla",
+      "Kuruluş yerinde geniş maden yataklarının bulunmasıyla",
+      "Bölgede tarımsal ham madde üretiminin daha fazla olmasıyla"
+    ],
+    "correct": 0,
+    "explanation": "Bozulabilir gıda maddeleri nakliye süresini ve maliyetini en aza indirerek tüketiciye taze ulaşabilmesi amacıyla tüketim merkezlerine (pazara) yakın kurulur.",
+    "hint": "İpucu: Raf ömrü kısa gıdaların kalabalık tüketici kitlelerine kısa sürede ulaştırılma gerekliliğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T28-S07",
+    "prompt": "Küresel ölçekte faaliyet gösteren bazı teknoloji firmaları, ürünlerin araştırma, geliştirme ve tasarım süreçlerini ana merkezlerinde yürütürken montaj ve parça üretimini Güneydoğu Asya ülkelerindeki tesislerde gerçekleştirmektedir.\n\nÇok uluslu şirketlerin üretim süreçlerinde bu yöntemi uygulamalarındaki temel amaç aşağıdakilerden hangisidir?",
+    "choices": [
+      "İş gücü maliyetlerini düşürerek kâr oranını artırmak",
+      "Tüm üretim aşamalarında sadece robotik sistemler kullanmak",
+      "Üretimde kullanılan doğal ham maddeleri tamamen tüketmek",
+      "Uluslararası deniz taşımacılığı ağını tekeline almak"
+    ],
+    "correct": 0,
+    "explanation": "Gelişmiş ülkelerdeki firmalar, Asya ülkelerindeki ucuz iş gücü avantajından yararlanarak toplam üretim maliyetlerini düşürmeyi hedefler.",
+    "hint": "İpucu: Kalabalık nüfuslu Asya ülkelerindeki işçilik ve ücret maliyetlerinin yatırımcı firmalara sağladığı avantajı değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA2-T28-S08",
+    "prompt": "Afet yönetiminde; afet zararlarını en aza indirmek ve toplumu dirençli kılmak amacıyla afet öncesinde, afet anında ve afet sonrasında yürütülecek çalışmalar planlanmaktadır.\n\nBuna göre, aşağıdakilerden hangisi afet öncesinde yürütülmesi gereken risk azaltma çalışmalarından biri değildir?",
+    "choices": [
+      "Erken uyarı ve meteorolojik takip sistemlerinin kurulması",
+      "Enkaz altında kalan canlar için arama-kurtarma çalışmalarının başlatılması",
+      "Binaların deprem ve afet yönetmeliklerine tam uygun inşa edilmesi",
+      "Toplumun afet bilinci konusunda tatbikatlarla eğitilmesi"
+    ],
+    "correct": 1,
+    "explanation": "Arama ve kurtarma çalışmaları afet oluştuktan sonraki acil müdahale aşamasında yürütülür; afet öncesi hazırlık ya da risk azaltma aşamasına dâhil değildir.",
+    "hint": "İpucu: Afetin henüz yaşanmadığı zaman dilimindeki hazırlıklar ile afetin hemen ardından devreye giren acil müdahaleleri birbirinden ayırt ediniz."
+  },
+  {
+    "id": "COGRAFYA2-T28-S09",
+    "prompt": "Bir ülkede devlet hizmetlerinin düzenli yürütülmesi, kamu düzeninin sağlanması ve kanunların uygulanması amacıyla belirlenen sınırlara işlevsel yönetim bölgeleri denir.\n\nBuna göre, aşağıdakilerden hangisi işlevsel yönetim bölgelerine örnek gösterilebilir?",
+    "choices": [
+      "Türkiye'deki il ve ilçe idari mülki sınırları",
+      "Akdeniz iklim bölgesinin etki sahası",
+      "Dünya geneline yayılan taş kömürü havzaları",
+      "Kuzey Afrika'daki Büyük Sahra Çölü bölgesi"
+    ],
+    "correct": 0,
+    "explanation": "İl, ilçe ve büyükşehir idari sınırları devletin yönetim ve kamu hizmetlerini yürütmek için kanunla çizdiği işlevsel yönetim bölgeleridir. Diğerleri ise doğal şekilsel bölgelerdir.",
+    "hint": "İpucu: Valilik ve kaymakamlıklar gibi idari teşkilatlanmaya dayalı resmi sınırları arayınız."
+  },
+  {
+    "id": "COGRAFYA2-T28-S10",
+    "prompt": "Bir bölgenin coğrafi ve topoğrafik özellikleri, orada kurulabilecek yenilenebilir enerji tesislerinin verimliliğini doğrudan belirler.\n\nBuna göre, bir akarsu üzerinde kurulacak hidroelektrik santralinin (HES) elektrik üretim potansiyelinin yüksek olması öncelikle aşağıdakilerden hangisine bağlıdır?",
+    "choices": [
+      "Akarsu yatak eğiminin ve suyun akış hızının fazla olmasına",
+      "Arazinin geniş düzlükler ve alçak ovalardan oluşmasına",
+      "Bölgede yıllık güneşlenme süresinin çok uzun olmasına",
+      "Doğal bitki örtüsünün bozkır ve çalılardan meydana gelmesine"
+    ],
+    "correct": 0,
+    "explanation": "Hidroelektrik santrallerde suyun potansiyel ve kinetik enerjisi elektrik enerjisine dönüştürülür. Bu nedenle yatak eğimi ve akış hızı yüksek olan akarsularda enerji potansiyeli çok daha fazladır.",
+    "hint": "İpucu: Suyun türbin çarklarını döndürebilmesi için gereken eğim ve yer çekimi etkisini dikkate alınız."
+  },
+  {
+    "id": "COGRAFYA2-T29-S01",
+    "prompt": "Antarktika Kıtası'nın kalın buz örtüsü altında zengin taş kömürü yataklarının bulunduğu tespit edilmiştir. Taş kömürü ancak gür ve nemli tropikal orman örtüsünün yer altında milyonlarca yıl boyunca fosilleşmesiyle oluşabilmektedir.\n\nBu durum, Antarktika ile ilgili aşağıdakilerden hangisinin kesin bir kanıtıdır?",
+    "choices": [
+      "Geçmiş jeolojik dönemlerde daha sıcak bir iklim kuşağında yer aldığının",
+      "Kıtanın her zaman günümüzdeki coğrafi konumunda bulunduğunun",
+      "Buzul tabakalarının yakın bir tarihte aniden oluştuğunun",
+      "Fosil yakıtların sadece soğuk kutup iklimlerinde oluşabileceğinin"
+    ],
+    "correct": 0,
+    "explanation": "Kıtaların kayması teorisine göre levhalar zamanla yer değiştirir. Antarktika'da kömür bulunması, kıtanın geçmişte Ekvator'a yakın, sıcak ve gür bitki örtüsüne sahip bir iklim kuşağında bulunduğunu kanıtlar.",
+    "hint": "İpucu: Kömürün oluşması için gereken sıcak ve nemli bitki örtüsü koşulları ile kıtaların kayma teorisini birlikte değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA2-T29-S02",
+    "prompt": "18. yüzyılın ortalarında İngiltere'de başlayıp dünyaya yayılan Sanayi Devrimi; tıp, tarım, ulaşım ve halk sağlığı alanlarında büyük gelişmelere zemin hazırlamış ve dünya nüfusunda üçüncü büyük sıçrama döneminin yaşanmasına yol açmıştır.\n\nBu dönemde dünya nüfusunun hızlı bir artış sürecine girmesinde aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Ölüm oranlarının belirgin biçimde azalması",
+      "Tarımsal üretimin tamamen durma noktasına gelmesi",
+      "Doğal afetlerin dünya genelinde sona ermesi",
+      "İnsanların yeniden avcılık ve toplayıcılığa dönmesi"
+    ],
+    "correct": 0,
+    "explanation": "Sanayi Devrimi sonrasında beslenme ve tıp imkânlarının iyileşmesi, salgın hastalıkların kontrol altına alınması ölüm oranlarını büyük oranda düşürmüş ve nüfusun hızla artmasını sağlamıştır.",
+    "hint": "İpucu: Sağlık ve beslenme koşullarındaki iyileşmelerin insan ömrü ve kayıplar üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T29-S03",
+    "prompt": "İyi eğitim almış, uzmanlaşmış bilim insanı, hekim, mühendis ve araştırmacıların kendi ülkelerindeki sınırlı imkânlar, yetersiz ücretler veya araştırma olanaklarının darlığı nedeniyle gelişmiş ülkelere çalışmak üzere gitmesine yol açan göç türüdür.\n\nMetinde tanımlanan ve az gelişmiş ülkelerin kalkınmasını olumsuz etkileyen göç türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mübadele göçü",
+      "Beyin göçü",
+      "Mevsimlik göç",
+      "Doğal afet göçü"
+    ],
+    "correct": 1,
+    "explanation": "Nitelikli, iyi eğitim görmüş bilim insanı ve uzmanların çalışma koşulları daha iyi olan ülkelere göç etmesine 'beyin göçü' denir.",
+    "hint": "İpucu: Yükseköğrenimli, nitelikli ve uzman iş gücünün yurt dışına yönelmesini anlatan terimi hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA2-T29-S04",
+    "prompt": "Nüfus piramitleri, bir ülkenin nüfus yapısı hakkında çok yönlü çıkarımlar yapılmasına olanak tanır.\n\nBuna göre, yalnızca bir ülkeye ait yaş ve cinsiyet piramidinden yararlanılarak aşağıdaki bilgilerden hangisine ulaşılamaz?",
+    "choices": [
+      "Halkın konuştuğu ana dil ve inandığı dinî inançlara",
+      "Kadın ve erkek nüfusun sayısal dağılımına",
+      "Çocuk ve yaşlı bağımlı nüfus oranına",
+      "Ülkenin genel ekonomik gelişmişlik düzeyine"
+    ],
+    "correct": 0,
+    "explanation": "Nüfus piramitlerinden yaş grupları, cinsiyet dağılımı, bağımlı nüfus ve gelişmişlik düzeyi hakkında çıkarım yapılabilir ancak etnik yapı, ana dil veya dinî inanç bilgisine ulaşılamaz.",
+    "hint": "İpucu: Grafiğin sadece sayı, cinsiyet ve yaş aralıklarını gösterdiğini dikkate alınız."
+  },
+  {
+    "id": "COGRAFYA2-T29-S05",
+    "prompt": "Doğum oranlarının uzun yıllar boyunca çok düşük seviyelerde seyrettiği ve ortalama yaşam süresinin uzun olduğu gelişmiş bir ülkede aşağıdakilerden hangisinin yaşanması beklenmez?",
+    "choices": [
+      "Sosyal güvenlik ve emeklilik harcamalarının bütçedeki payının artması",
+      "İş gücü açığı nedeniyle dış ülkelerden göçmen talep edilmesi",
+      "Yetersiz beslenme ve konut açığı sorunlarının giderek şiddetlenmesi",
+      "Genç nüfus oranının toplam nüfus içindeki payının azalması"
+    ],
+    "correct": 2,
+    "explanation": "Doğum oranlarının çok düşük olduğu gelişmiş ülkelerde hızlı nüfus artışının yarattığı yetersiz beslenme ve konut açığı değil; yaşlı nüfus artışı ve iş gücü yetersizliği gibi sorunlar yaşanır.",
+    "hint": "İpucu: Soruda bahsedilen ülkenin gelişmiş ve nüfus artışı çok düşük bir ülke olduğunu unutmayınız."
+  },
+  {
+    "id": "COGRAFYA2-T29-S06",
+    "prompt": "Doğadan elde edilen ham veya yarı işlenmiş maddelerin fabrikalarda işlenerek kullanılabilir mamul maddelere dönüştürülmesi ikincil (sanayi) ekonomik faaliyetler kapsamındadır.\n\nBuna göre, aşağıdakilerden hangisi ikincil ekonomik faaliyet grubuna örnek gösterilebilir?",
+    "choices": [
+      "Maden ocaklarından çıkarılan boksitin işlenerek alüminyuma dönüştürülmesi",
+      "Tarlada buğdayın ekilip biçilerek hasat edilmesi",
+      "Ürünlerin kamyon ve tırlarla pazarlara taşınması",
+      "Hastanelerde hastalara muayene ve tedavi hizmeti sunulması"
+    ],
+    "correct": 0,
+    "explanation": "Ham maddenin fabrikada işlenerek mamul maddeye dönüştürülmesi (boksitten alüminyum üretimi) ikincil (sanayi) faaliyettir. Tarım birincil, ulaşım ve sağlık ise üçüncül faaliyettir.",
+    "hint": "İpucu: Fabrikada üretim ve işleme sürecini içeren seçeneğe odaklanınız."
+  },
+  {
+    "id": "COGRAFYA2-T29-S07",
+    "prompt": "Çabuk bozulabilen taze sebze, meyve, yumurta, süt ve et ürünleri üreten sanayi işletmelerinin kuruluş yeri seçilirken büyük şehirlerin yakın çevresi tercih edilir.\n\nBu sanayi tesislerinin yer seçiminde aşağıdakilerden hangisi belirleyici faktör olmuştur?",
+    "choices": [
+      "Tüketim merkezine yani pazara yakınlık",
+      "Zengin yer altı maden kaynaklarına yakınlık",
+      "Ucuz ve bol enerji kaynaklarının varlığı",
+      "Arazinin dağlık ve engebeli olması"
+    ],
+    "correct": 0,
+    "explanation": "Çabuk bozulan gıda maddelerini işleyen tesisler, ürünlerin bozulmadan tüketiciye hızlıca ulaştırılabilmesi için tüketim merkezlerine (pazara) yakın kurulur.",
+    "hint": "İpucu: Çabuk bozulabilen ürünlerin tüketiciye hızlı ulaştırılma gereksinimini düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T29-S08",
+    "prompt": "Oluşumunda doğrudan yer kabuğunun tektonik hareketleri, fay hatları ve magmatik faaliyetlerin etkili olduğu olaylar jeolojik afetler olarak adlandırılır.\n\nBuna göre, aşağıdaki afetlerden hangisi oluşum kökeni bakımından jeolojik afetler grubunda yer alır?",
+    "choices": [
+      "Deprem",
+      "Kuraklık",
+      "Kasırga",
+      "Aşırı kar yağışı"
+    ],
+    "correct": 0,
+    "explanation": "Deprem yer kabuğundaki fay hatları ve tektonizma kaynaklı olduğu için jeolojik afettir. Kuraklık, kasırga ve aşırı kar yağışı ise meteorolojik/klimatolojik afetlerdir.",
+    "hint": "İpucu: Atmosfer olaylarıyla değil, doğrudan yer kabuğu ve kırık hatlarıyla ilgili olan afeti arayınız."
+  },
+  {
+    "id": "COGRAFYA2-T29-S09",
+    "prompt": "Doğal bitki örtüsünün tahrip edildiği kurak ve yarı kurak eğimli alanlarda yağmur ve rüzgâr gibi dış kuvvetlerin etkisiyle toprağın verimli üst kısmının süpürülmesine erozyon denir.\n\nBuna göre, erozyon riskini azaltmak ve toprağı korumak için aşağıdakilerden hangisi uygulanmalıdır?",
+    "choices": [
+      "Eğimli yamaçların basamaklandırılması (taraçalanması) ve ağaçlandırılması",
+      "Doğal meralarda aşırı ve kontrolsüz otlatmanın teşvik edilmesi",
+      "Tarlaların eğim doğrultusuna paralel (yukarıdan aşağıya) sürülmesi",
+      "Mevcut orman örtüsünün açılarak yeni tarım alanları oluşturulması"
+    ],
+    "correct": 0,
+    "explanation": "Eğimli arazileri basamaklandırmak (taraçalamak) ve ağaçlandırmak suyun akış hızını yavaşlatır, bitki kökleriyle toprağı tutarak erozyonu büyük ölçüde engeller.",
+    "hint": "İpucu: Toprağın aşınmasını engelleyen, suyun hızını kesen ve toprağı tutan olumlu uygulamayı bulunuz."
+  },
+  {
+    "id": "COGRAFYA2-T29-S10",
+    "prompt": "Bölgeler, özelliklerine göre şekilsel ve işlevsel bölgeler olmak üzere iki ana gruba ayrılır. İşlevsel bölgeler; yönetim, hizmet ve kalkınma gibi belirli amaçları yerine getirmek için merkezî bir odak noktasına bağlı olarak oluşturulan dinamik alanlardır.\n\nBuna göre, aşağıdakilerden hangisi işlevsel bölgeye örnek gösterilebilir?",
+    "choices": [
+      "Doğu Karadeniz Orman Bölgesi",
+      "Büyük Sahra Kurak İklim Bölgesi",
+      "Devlet Su İşleri Bölge Müdürlüğü",
+      "Alp-Himalaya Dağlık Bölgesi"
+    ],
+    "correct": 2,
+    "explanation": "Devlet Su İşleri Bölge Müdürlüğü sahası, belirli bir merkezden yürütülen kamusal hizmetlerin örgütlendiği işlevsel (hizmet/yönetim) bölge örneğidir. Diğer seçenekler ise doğal unsurlara göre belirlenmiş doğal şekilsel bölgelerdir.",
+    "hint": "İpucu: Doğal bir çevre unsuruna göre değil; belirli bir merkezden yürütülen idari veya kurumsal bir faaliyete göre sınırlandırılan seçeneği aramalısınız."
+  },
+  {
+    "id": "COGRAFYA2-T30-S01",
+    "prompt": "Jeolojik devirler boyunca kıtaların kayması sonucu levhalar farklı enlemlere taşınmış ve bu durum o karaların iklim ve canlı yapısında büyük değişimlere yol açmıştır. Günümüzde Ekvator kuşağına yakın bir konumda yer alan Hindistan levhasında, yüz milyonlarca yıl öncesine ait buzul aşındırma ve biriktirme izlerine rastlanmaktadır.\n\nBuna göre, Hindistan levhasında geçmişte buzulların etkili olması aşağıdakilerden hangisiyle açıklanabilir?",
+    "choices": [
+      "O dönemde Dünya genelinde sıcaklık ortalamalarının aşırı yükselmesiyle",
+      "Levhanın geçmiş jeolojik devirlerde Güney Kutup Noktası'na yakın bulunmasıyla",
+      "Levha üzerindeki okyanusların aniden buharlaşarak kuraklık oluşturmasıyla",
+      "Bölgede günümüzdeki muson rüzgârlarının geçmişte çok daha sert esmesiyle"
+    ],
+    "correct": 1,
+    "explanation": "Hindistan levhası jeolojik geçmişte Güney Kutup Noktası'na yakın bir konumda yer aldığı için buzul izleri taşımakta, levha hareketleriyle kuzeye kayarak günümüzdeki tropikal kuşağa ulaşmıştır.",
+    "hint": "İpucu: Kıtaların bugünkü bulundukları enlemler ile yüz milyonlarca yıl önceki konumları arasındaki farkı düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T30-S02",
+    "prompt": "İnsanlık tarihinde ikinci büyük nüfus sıçraması, insanların yerleşik hayata geçerek tarımsal faaliyetlere başlaması ve hayvanları evcilleştirmesiyle gerçekleşmiştir.\n\nBu dönemde nüfusun hızla artmasında aşağıdakilerden hangisinin etkili olduğu savunulamaz?",
+    "choices": [
+      "Besin kaynaklarının daha düzenli ve sürekli hâle gelmesinin",
+      "Yabani hayvan saldırılarına karşı korunaklı meskenlerin yapılmasının",
+      "Fabrikaların açılması ve seri üretime dayalı sanayileşmeye geçilmesinin",
+      "Daha güvenli yaşam alanları sayesinde bebek ölümlerinin azalmasının"
+    ],
+    "correct": 2,
+    "explanation": "Fabrikaların kurulması ve seri üretime geçiş Sanayi Devrimi'ne aittir; bu durum ikinci değil, üçüncü nüfus sıçrama döneminin nedenidir.",
+    "hint": "İpucu: Tarım ve yerleşik hayata geçiş Neolitik Çağ ile ilgilidir, fabrika ve sanayi üretimi ise çok daha sonraki dönemleri kapsar."
+  },
+  {
+    "id": "COGRAFYA2-T30-S03",
+    "prompt": "Lozan Barış Antlaşması'na eklenen sözleşme gereğince, Türkiye sınırları içindeki Rumlar ile Yunanistan sınırları içindeki Türkler karşılıklı olarak yer değiştirmiştir.\n\nBu göç hareketinin en belirgin özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bireylerin tamamen kendi istek ve iradelerine bağlı olarak gerçekleşmesi",
+      "İki devlet arasında yapılan resmî antlaşmaya dayalı ve zorunlu olması",
+      "Yalnızca belirli bilim insanları ve uzman çalışanları kapsaması",
+      "Yaz mevsiminde geçici olarak yapılan tarımsal iş göçü niteliği taşıması"
+    ],
+    "correct": 1,
+    "explanation": "Mübadele göçleri, devletler arasında yapılan uluslararası antlaşmalara dayanan ve zorunlu olarak gerçekleştirilen nüfus değişimleridir.",
+    "hint": "İpucu: Mübadele kavramının devletler arası yasal zorunluluk boyutunu göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA2-T30-S04",
+    "prompt": "Gelişmiş bir ülkeye ait nüfus piramidi incelendiğinde; piramit tabanının daraldığı, üst yaş grubunu temsil eden piramit tavanının ise oldukça geniş olduğu görülmektedir.\n\nBuna göre, bu ülke nüfusu hakkında aşağıdaki yargılardan hangisine kesin olarak ulaşılır?",
+    "choices": [
+      "Doğum oranlarının azaldığına ve ortalama yaşam süresinin uzun olduğuna",
+      "Çalışan nüfusun büyük bölümünün tarım sektöründe istihdam edildiğine",
+      "İş imkânlarının yetersizliğinden dolayı sürekli dışarıya göç verdiğine",
+      "Yıllık nüfus artış hızının dünya ortalamasının oldukça üstünde seyrettiğine"
+    ],
+    "correct": 0,
+    "explanation": "Nüfus piramidinin tabanının daralması doğum oranlarının düştüğünü, tavanının geniş olması ise yaşlı nüfus oranının yüksekliğini ve ortalama ömrün uzun olduğunu gösterir.",
+    "hint": "İpucu: Piramidin tabanı yeni doğanları (çocuk nüfus), tepe kısmı ise yaşlı nüfusu ifade eder."
+  },
+  {
+    "id": "COGRAFYA2-T30-S05",
+    "prompt": "Nüfus artış hızı çok yüksek olan ve mevcut kaynakları nüfusuna yetersiz kalan gelişmekte olan bazı ülkeler, nüfus artış hızını düşürmeye yönelik politikalar uygulamaktadır.\n\nAşağıdakilerden hangisi bu amaca yönelik uygulamalar arasında yer almaz?",
+    "choices": [
+      "Aile planlaması ve üreme sağlığı hizmetlerinin yaygınlaştırılması",
+      "Çok çocuklu ailelere yönelik nakdi yardım ve vergi muafiyeti sağlanması",
+      "Kız çocuklarının ve kadınların eğitim düzeylerinin yükseltilmesi",
+      "Yasal evlenme yaş sınırının kanunlarla artırılması"
+    ],
+    "correct": 1,
+    "explanation": "Çok çocuklu ailelere yardım ve vergi muafiyeti tanımak, nüfus artış hızını düşürmeye değil, artırmaya yönelik politikalardandır.",
+    "hint": "İpucu: Çocuk sayısını artırmayı teşvik eden ekonomik önlemleri ayırt ediniz."
+  },
+  {
+    "id": "COGRAFYA2-T30-S06",
+    "prompt": "Sanayi sektörü; tarım, hayvancılık, ormancılık ve madencilik gibi sektörlerden elde edilen ham maddelerin işlenerek mamul veya yarı mamul hâle getirildiği ekonomik faaliyetleri kapsar.\n\nBuna göre, aşağıdakilerden hangisi sanayi sektörünün temel özellikleri arasında gösterilemez?",
+    "choices": [
+      "Üretim aşamalarında makineleşme ve teknolojiden yoğun biçimde yararlanılması",
+      "İşleme ve üretim süreçlerinde yüksek miktarda enerjiye ihtiyaç duyulması",
+      "Üretim miktarının anlık hava durumu ve mevsimsel koşullara doğrudan bağlı olması",
+      "Elde edilen ürünlerin katma değerinin ham maddeye göre daha yüksek olması"
+    ],
+    "correct": 2,
+    "explanation": "Üretimin doğrudan hava durumuna ve iklimsel dalgalanmalara bağlı olması sanayinin değil, geleneksel tarım sektörünün özelliğidir.",
+    "hint": "İpucu: Fabrika ortamında kapalı alanda yapılan üretimin doğa koşullarına bağımlılık düzeyini değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA2-T30-S07",
+    "prompt": "Kuzey Amerika ve Batı Avrupa merkezli teknoloji ve tekstil firmaları, üretim tesislerinin önemli bir bölümünü Bangladeş, Vietnam ve Hindistan gibi ülkelere taşımaktadır.\n\nBu firmaların üretim merkezlerini bu bölgelere kaydırmasındaki temel faktör aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gelişmiş ülkelerde ham madde kaynaklarının tamamen tükenmiş olması",
+      "Üretimin yapılacağı ülkelerde ucuz iş gücü olanaklarının bulunması",
+      "Gelişmiş ülkelerdeki fabrikalarda insan gücüne hiç ihtiyaç kalmaması",
+      "Asya ülkelerinde taşıma ve ulaşım olanaklarının daha modern olması"
+    ],
+    "correct": 1,
+    "explanation": "Gelişmiş ülkelerdeki firmaların üretimlerini gelişmekte olan Asya ülkelerine kaydırmasının ana sebebi, iş gücü maliyetlerini düşürerek kârı artırmaktır.",
+    "hint": "İpucu: Kalabalık nüfuslu ülkelerdeki işçi ücretlerinin maliyet üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "COGRAFYA2-T30-S08",
+    "prompt": "Afetler oluşum kökenlerine göre doğal afetler ve insan kaynaklı (beşerî / teknolojik) afetler olmak üzere sınıflandırılır.\n\nBuna göre, aşağıdakilerden hangisi teknolojik veya beşerî kökenli afetlere örnek gösterilebilir?",
+    "choices": [
+      "Büyük bir nükleer santralde meydana gelen sızıntının çevreyi kirletmesi",
+      "Okyanus tabanında meydana gelen fay kırılmasıyla dev dalgaların oluşması",
+      "Aşırı yağışlar sonucu dağlık yamaçta gevşek toprağın aşağıya kayması",
+      "Volkanik püskürmeyle çevreye zehirli gaz ve lavların yayılması"
+    ],
+    "correct": 0,
+    "explanation": "Nükleer santral kazaları, baraj patlamaları ve sanayi kazaları doğrudan insanın geliştirdiği tesisler ve teknolojik süreçlerle ilgili afetlerdir.",
+    "hint": "İpucu: Doğanın kendi döngüsünden değil, insan yapımı tesis ve sanayi yapılarından kaynaklanan olayı bulunuz."
+  },
+  {
+    "id": "COGRAFYA2-T30-S09",
+    "prompt": "Kurak ve yarı kurak iklim bölgelerinde doğal bitki örtüsünün tahrip edilmesi, toprağın dış kuvvetlerle süpürülmesine ve arazinin çölleşmesine neden olmaktadır.\n\nAşağıdakilerden hangisi erozyon ve çölleşme tehlikesini önlemeye yönelik uygulamalardan biri değildir?",
+    "choices": [
+      "Eğimli yamaçlarda tarım arazilerinin eğim yönünde yukarıdan aşağıya sürülmesi",
+      "Bitki örtüsünden yoksun eğimli alanlarda teraslama ve ağaçlandırma yapılması",
+      "Meraların aşırı ve zamansız otlatılmasını engelleyici takvim uygulanması",
+      "Nadas yönteminin yerine nöbetleşe ekim uygulamalarının yaygınlaştırılması"
+    ],
+    "correct": 0,
+    "explanation": "Eğimli arazilerin eğim yönünde (yukarıdan aşağıya) sürülmesi suyun hızla akmasına ve toprağın taşınmasına yol açarak erozyonu artırır; araziler eğime dik sürülmelidir.",
+    "hint": "İpucu: Suyun akış hızını kesmek yerine toprağın aşağıya doğru süpürülmesini kolaylaştıran hatalı yönteme dikkat ediniz."
+  },
+  {
+    "id": "COGRAFYA2-T30-S10",
+    "prompt": "Doğal şekilsel bölgelerin sınırları çok uzun zaman diliminde değişirken, beşerî ve işlevsel özelliklere göre belirlenen bölgelerin sınırları çok daha kısa sürede değişebilmektedir.\n\nBuna göre, aşağıdaki bölgelerden hangisinin sınırlarının diğerlerine göre daha kısa sürede değişmesi beklenir?",
+    "choices": [
+      "Kuzey Amerika Kayalık Dağları Dağlık Bölgesi",
+      "Afrika Kıtası Büyük Sahra Çöl Bölgesi",
+      "Avrupa Birliği Ekonomik ve Siyasi Bölgesi",
+      "Ekvatoral Kuşak Yağmur Ormanları Bölgesi"
+    ],
+    "correct": 2,
+    "explanation": "Avrupa Birliği bölgesi siyasi ve beşerî bir bölgedir; yeni üye ülkelerin katılımı veya ayrılmasıyla sınırları kısa süre içerisinde değişebilir.",
+    "hint": "İpucu: İklim ve yer şekilleri gibi fiziki unsurlar yerine insanların siyasi kararlarıyla oluşturulmuş bölgeyi arayınız."
   }
 ]
