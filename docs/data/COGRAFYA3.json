@@ -1,0 +1,262 @@
+[
+  {
+    "id": "COGRAFYA3-T01-S01",
+    "prompt": "Esnek yapıdaki tortul tabakaların levha hareketleri sonucu yan basınçlara uğramasıyla kıvrım dağları oluşur. Bu kıvrılma sonucunda kubbe şeklinde yükselen kısımlara - - - - , çanak şeklinde alçakta kalan kısımlara ise - - - - adı verilir.\n\nBu parçada boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "horst - graben",
+      "antiklinal - senklinal",
+      "kanyon - boğaz",
+      "kaldera - krater"
+    ],
+    "correct": 1,
+    "explanation": "Kıvrılma sonucunda yükselen kubbe şeklindeki kısımlara antiklinal, alçakta kalan çanak şeklindeki kısımlara ise senklinal denir. Horst ve graben ise kırılma sonucu oluşur.",
+    "hint": "İpucu: Kırılma değil, kıvrılma hareketinde kubbe ve çanak şeklindeki alanları niteleyen kavramları düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T01-S02",
+    "prompt": "Yüksek sıcaklık ve basınç altında kalarak yapısal değişime uğrayan kayaçlara başkalaşım (metamorfik) kayaçlar denir.\n\nBuna göre, kalkerin (kireç taşı) yüksek sıcaklık ve basınç altında değişime uğramasıyla oluşan başkalaşım kayacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gnays",
+      "Mermer",
+      "Kuvarsit",
+      "Elmas"
+    ],
+    "correct": 1,
+    "explanation": "Kireç taşının (kalker) yüksek sıcaklık ve basınç altında başkalaşması sonucunda mermer oluşur. Granit başkalaşınca gnays, kum taşı başkalaşınca kuvarsit meydana gelir.",
+    "hint": "İpucu: İnşaat ve heykelcilikte yaygın olarak kullanılan, kireç taşının başkalaşmış hâli olan beyaz ve desenli kayacı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T01-S03",
+    "prompt": "Eski akarsu vadilerinin deniz seviyesinin yükselmesi sonucunda sular altında kalmasıyla oluşan dik ve girintili çıkıntılı kıyı tipine 'ria' adı verilir.\n\nBuna göre, Türkiye'de ria tipi kıyılara aşağıdakilerden hangisi örnek gösterilebilir?",
+    "choices": [
+      "İstanbul ve Çanakkale boğazları",
+      "Antalya - Kaş kıyıları",
+      "Doğu Karadeniz kıyıları",
+      "Çukurova Deltası kıyıları"
+    ],
+    "correct": 0,
+    "explanation": "İstanbul ve Çanakkale boğazları ile Haliç, eski akarsu vadilerinin sular altında kalmasıyla oluşmuş ria tipi kıyıların Türkiye'deki en tipik örnekleridir.",
+    "hint": "İpucu: Geçmişte birer akarsu vadisi olup sonradan deniz sularının basmasıyla boğaz hâline gelen su yollarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T01-S04",
+    "prompt": "Kalker, jips ve kaya tuzu gibi suda kolay çözünebilen kayaçların bulunduğu arazilerde yer altı sularının yüzeye çıktığı kaynaklara karstik kaynak (voklüz) adı verilir.\n\nBuna göre, karstik kaynaklarla ilgili aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Suları genellikle aşırı sıcak ve buharlıdır.",
+      "Sularındaki erimiş kireç oranı oldukça yüksektir.",
+      "Volkanik faaliyetlerin yaygın olduğu alanlarda görülür.",
+      "Belirli aralıklarla fışkırarak yüzeye çıkar."
+    ],
+    "correct": 1,
+    "explanation": "Karstik araziler kalker (kireç taşı) gibi çözünebilir kayaçlardan oluştuğu için bu arazilerden çıkan karstik kaynakların sularındaki kireç miktarı oldukça yüksektir.",
+    "hint": "İpucu: Kaynağın içinden geçtiği çözünebilen kayaç türlerinin kimyasal bileşimini göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA3-T01-S05",
+    "prompt": "Yatak eğiminin azaldığı ve akış hızının yavaşladığı yerlerde akarsuların büklümler yaparak akması sonucunda menderesler oluşur.\n\nBuna göre, menderes oluşturan bir akarsu ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Akarsuyun boyu uzamıştır.",
+      "Akış hızı ve aşındırma gücü azalmıştır.",
+      "Hem aşındırma hem de biriktirme yapar.",
+      "Hidroelektrik enerji potansiyeli artmıştır."
+    ],
+    "correct": 3,
+    "explanation": "Menderes oluşturan akarsularda yatak eğimi ve akış hızı azaldığı için akarsuyun hidroelektrik enerji üretme potansiyeli artmaz, aksine azalır.",
+    "hint": "İpucu: Yatak eğimi ve akış hızı azalan bir akarsuyun enerji üretme gücündeki değişimi düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T01-S06",
+    "prompt": "Heyelan, yamaç boyunca toprak ve kaya kütlelerinin yer çekimi etkisiyle aşağıya doğru kayması olayıdır.\n\nBuna göre, bir bölgede heyelan riskinin artmasında aşağıdakilerden hangisi etkili değildir?",
+    "choices": [
+      "Yağış miktarının ve kar erimelerinin fazla olması",
+      "Yamaç eğiminin ve engebenin fazla olması",
+      "Killi tabakaların suyu emerek kayganlaşması",
+      "Arazinin basamaklandırılarak (taraçalama) ağaçlandırılması"
+    ],
+    "correct": 3,
+    "explanation": "Yamaçların basamaklandırılması (taraçalanması) ve ağaçlandırılması eğimi kırarak toprağı tuttuğu için kütle hareketlerini ve erozyonu önleyici bir tedbirdir; heyelan riskini artırmaz.",
+    "hint": "İpucu: Yamaç dengesini koruyan ve toprağın yerinde kalmasını sağlayan insan faaliyetini arayınız."
+  },
+  {
+    "id": "COGRAFYA3-T01-S07",
+    "prompt": "Akdeniz iklim bölgesinde kalkerler üzerinde oluşan, bileşimindeki demir oksit oranının fazla olmasından dolayı kırmızı renkli olan zonal toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Terra rossa",
+      "Podzol",
+      "Çernezyom",
+      "Tundra"
+    ],
+    "correct": 0,
+    "explanation": "Terra rossa (kırmızı Akdeniz toprağı), Akdeniz iklim bölgesinde kalkerler üzerinde kimyasal çözünmeyle oluşan ve içerdiği demir oksit nedeniyle kırmızı olan topraktır.",
+    "hint": "İpucu: Akdeniz havzası ile özdeşleşen ve İtalyancada 'kırmızı toprak' anlamına gelen toprak türünü düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T01-S08",
+    "prompt": "Sert karasal iklimin hüküm sürdüğü yüksek enlemlerde, özellikle Sibirya ve Kanada'da geniş alanlar kaplayan iğne yapraklı ormanlara verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Muson",
+      "Savan",
+      "Tayga (Boreal)",
+      "Garig"
+    ],
+    "correct": 2,
+    "explanation": "Sert karasal iklimin nemli ve soğuk alanlarında görülen iğne yapraklı ormanlara tayga (veya boreal) ormanları adı verilir.",
+    "hint": "İpucu: Soğuk kış şartlarına dayanıklı, reçineli ve iğne yapraklı ağaçlardan oluşan orman formasyonunu hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T01-S09",
+    "prompt": "Kalker, jips ve kaya tuzu gibi suda eriyebilen kayaçların çözünmesi sonucu oluşan çukurluklarda suların birikmesiyle karstik göller meydana gelir.\n\nBuna göre, karstik göllerin Türkiye'de aşağıdaki alanların hangisinde daha yaygın olması beklenir?",
+    "choices": [
+      "Batı Karadeniz Bölümü",
+      "Doğu Anadolu Dağlık Alanları",
+      "Akdeniz Kuşağı (Toroslar)",
+      "Ergene Havzası"
+    ],
+    "correct": 2,
+    "explanation": "Kalkerli arazilerin en yaygın olduğu bölge Toros Dağları kuşağı ve Akdeniz Bölgesi olduğu için karstik göller de en fazla bu alanda görülür.",
+    "hint": "İpucu: Türkiye'de kireç taşı (kalker) arazisinin ve Göller Yöresi'nin yer aldığı coğrafi kuşağı göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA3-T01-S10",
+    "prompt": "Dalga ve akıntıların getirdiği kıyı kordonlarının bir koy ya da körfezin önünü kapatması sonucunda denizle bağlantısı kesilen veya daralan çukurluklarda kıyı set gölleri (lagün) oluşur.\n\nBuna göre, aşağıdakilerden hangisi Türkiye'de bu şekilde oluşmuş göllerden biridir?",
+    "choices": [
+      "Beyşehir Gölü",
+      "Terkos (Durusu) Gölü",
+      "Tortum Gölü",
+      "Nemrut Gölü"
+    ],
+    "correct": 1,
+    "explanation": "Terkos (Durusu) Gölü, Marmara kıyılarındaki Büyük Çekmece ve Küçük Çekmece ile birlikte Türkiye'deki en belirgin kıyı set (lagün) göllerindendir. Beyşehir Gölü tektonik-karstik, Tortum Gölü heyelan set, Nemrut Gölü ise volkanik (kaldera) oluşumludur.",
+    "hint": "İpucu: İstanbul'un Karadeniz kıyısında yer alan ve kentin önemli içme suyu kaynaklarından olan lagünü düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T02-S01",
+    "prompt": "III. Jeolojik Zaman'da (Tersiyer) meydana gelen tektonik olaylar, Türkiye'nin günümüzdeki yer şekillerinin ve önemli yer altı kaynaklarının temelini oluşturmuştur.\n\nAşağıdakilerden hangisi bu dönemde Türkiye arazisinde meydana gelen gelişmelerden biri değildir?",
+    "choices": [
+      "Alp-Himalaya orojenezi ile Toroslar ve Kuzey Anadolu Dağları'nın yükselmesi",
+      "Geniş orman kalıntılarının fosilleşmesiyle taş kömürü yataklarının oluşması",
+      "Göl ve lagün tabanlarında linyit, tuz ve bor yataklarının meydana gelmesi",
+      "Kırılma ve sıkışmalarla birlikte şiddetli volkanik faaliyetlerin yaşanması"
+    ],
+    "correct": 1,
+    "explanation": "Taş kömürü yatakları I. Jeolojik Zaman'da (Paleozoik) oluşmuştur; III. Jeolojik Zaman'da ise linyit, petrol, bor ve tuz yatakları meydana gelmiştir.",
+    "hint": "İpucu: Zonguldak ve çevresindeki kömürleşme süreci günümüzden yüz milyonlarca yıl önce, ilk jeolojik devirde gerçekleşmiştir."
+  },
+  {
+    "id": "COGRAFYA3-T02-S02",
+    "prompt": "Magmanın yeryüzüne kadar ulaşıp hızla soğuması ve katılaşması sonucunda dış püskürük kayaçlar meydana gelir. Hızlı soğuma nedeniyle bu kayaçlar genellikle ince unsurlu ya da camsı bir yapıya sahiptir.\n\nAşağıdakilerden hangisi bu tür kayaçlara örnek gösterilemez?",
+    "choices": [
+      "Bazalt",
+      "Andezit",
+      "Granit",
+      "Obsidyen"
+    ],
+    "correct": 2,
+    "explanation": "Granit yerin derinliklerinde yavaşça soğuyup katılaşan bir iç püskürük kayaçtır; bazalt, andezit ve obsidyen ise dış püskürük kayaçlardandır.",
+    "hint": "İpucu: Yerin derinliklerinde yavaş soğuduğu için iri taneli kristal yapıya sahip olan ve Tor topoğrafyasını oluşturan kayacı düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T02-S03",
+    "prompt": "Batı Anadolu'da tektonik kırılma hareketleri sonucunda horst ve graben sistemleri meydana gelmiştir. Fay hatları boyunca çöken graben sahaları günümüzde verimli akarsu ovalarını oluşturmaktadır.\n\nAşağıdakilerden hangisi Ege Bölgesi'ndeki bu kırılma sonucu oluşan graben ovalarından biri değildir?",
+    "choices": [
+      "Bakırçay Ovası",
+      "Gediz Ovası",
+      "Konya Ovası",
+      "Büyük Menderes Ovası"
+    ],
+    "correct": 2,
+    "explanation": "Bakırçay, Gediz ve Büyük Menderes Ege Bölgesi'ndeki fay hatlarına bağlı graben ovalarıdır; Konya Ovası ise İç Anadolu'da yer alan eski bir göl tabanı çanağıdır.",
+    "hint": "İpucu: Seçenekler arasında Ege Bölgesi'nde değil, İç Anadolu'da yer alan geniş düzlüğü arayınız."
+  },
+  {
+    "id": "COGRAFYA3-T02-S04",
+    "prompt": "Kıyıya yakın bir adanın, dalga ve akıntıların biriktirdiği kum ve çakıl gibi malzemelerden oluşan kıyı kordonuyla karaya bağlanması sonucunda tombolo (saplı ada) meydana gelir.\n\nAşağıdakilerden hangisi Türkiye kıyılarında yer alan tombolo oluşumuna örnektir?",
+    "choices": [
+      "Kapıdağ Yarımadası",
+      "Çatalca Yarımadası",
+      "Gelibolu Yarımadası",
+      "Datça Yarımadası"
+    ],
+    "correct": 0,
+    "explanation": "Marmara Denizi'ndeki Kapıdağ Yarımadası ve Karadeniz'deki Sinop İnceburun Yarımadası, önceden adayken bir kıyı kordonu ile karaya bağlanarak tomboloya dönüşmüştür.",
+    "hint": "İpucu: Balıkesir il sınırlarında, Marmara Denizi'ne bir kıstakla bağlanan yarımadayı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T02-S05",
+    "prompt": "Kalker, jips ve kaya tuzu gibi kolay çözünebilen kayaçların bulunduğu sahalarda suyun kimyasal etkisiyle çeşitli aşınım şekilleri oluşur. Dolinlerin zamanla genişleyip birleşmesiyle uvalalar, uvalaların da birleşmesiyle karstik arazilerdeki en geniş çukurluklar meydana gelir.\n\nBahsedilen bu en geniş karstik aşınım çukurluğuna ne ad verilir?",
+    "choices": [
+      "Lapya",
+      "Polye",
+      "Sarkıt",
+      "Traverten"
+    ],
+    "correct": 1,
+    "explanation": "Uvalaların birleşmesiyle oluşan ve karstik ovalar (gölova) olarak da adlandırılan en geniş karstik aşınım şekline polye adı verilir.",
+    "hint": "İpucu: Tabanında alüvyon birikmesiyle geniş tarım alanlarına dönüşen ve 'karstik ova' olarak da adlandırılan şekli düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T02-S06",
+    "prompt": "Volkanik arazilerde gaz patlamaları sonucunda açılan çukurluklara maar denir. Bu çukurlukların yer altı suları veya yağışlarla dolması sonucunda maar gölleri meydana gelir.\n\nAşağıdakilerden hangisi Türkiye'de bulunan maar göllerine bir örnektir?",
+    "choices": [
+      "Meke Gölü",
+      "Çıldır Gölü",
+      "Beyşehir Gölü",
+      "Abant Gölü"
+    ],
+    "correct": 0,
+    "explanation": "Konya Karapınar yakınlarında yer alan Meke Gölü, volkanik gaz patlamasıyla oluşan çanakta suların birikmesiyle meydana gelmiş tipik bir maar gölüdür.",
+    "hint": "İpucu: 'Dünyanın nazar boncuğu' olarak anılan ve Konya'nın Karapınar ilçesinde yer alan volkanik gölü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA3-T02-S07",
+    "prompt": "Akarsuyun yatağından yıl boyunca geçirdiği su miktarında meydana gelen mevsimsel değişikliklere akarsu akım düzeni (rejimi) denir. Akarsuyun beslendiği havzanın yağış rejimi, akarsu rejimi üzerinde doğrudan belirleyicidir.\n\nBuna göre, akış rejimi en düzenli olan akarsuların aşağıdaki iklim bölgelerinden hangisinde yer alması beklenir?",
+    "choices": [
+      "Ekvatoral iklim",
+      "Akdeniz iklimi",
+      "Muson iklimi",
+      "Savan iklimi"
+    ],
+    "correct": 0,
+    "explanation": "Ekvatoral iklimde her mevsim bol ve düzenli yağış görüldüğü için bu bölgede yer alan Amazon ve Kongo gibi akarsuların rejimleri oldukça düzenlidir.",
+    "hint": "İpucu: Yıl boyunca kurak mevsimi bulunmayan, her mevsimi düzenli ve bol yağışlı olan iklim kuşağını değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA3-T02-S08",
+    "prompt": "Yarı nemli karasal iklim bölgelerinde, yaz yağışlarıyla yeşeren gür dağ çayırlarının altında gelişen; organik madde (humus) bakımından son derece zengin, koyu renkli bu topraklara 'kara topraklar' da denir. Türkiye'de Erzurum-Kars ve Ardahan platolarında yaygın olarak görülür.\n\nÖzellikleri verilen bu zonal toprak türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Podzol",
+      "Laterit",
+      "Çernezyom",
+      "Tundra"
+    ],
+    "correct": 2,
+    "explanation": "Gür çayır bitki örtüsü altında gelişen, humus oranı yüksek, koyu renkli ve dünyanın en verimli yerli topraklarından biri olan toprak türü çernezyomdur.",
+    "hint": "İpucu: Soğuk ve yarı nemli yaylalarda çayır örtüsü altında oluşan, Rusça kökenli adı 'kara toprak' anlamına gelen örtüyü düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T02-S09",
+    "prompt": "Yıllık yağışın büyük kısmının yaz aylarında düştüğü, kışların ise oldukça kurak geçtiği tropikal kuşakta görülen; yaz yağışlarıyla yeşeren uzun boylu otlar ile yer yer tek tek veya küçük gruplar hâlindeki ağaçlardan oluşan bitki topluluğudur.\n\nBahsedilen bu bitki topluluğu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Savan",
+      "Maki",
+      "Bozkır",
+      "Tayga"
+    ],
+    "correct": 0,
+    "explanation": "10°-20° kuzey ve güney enlemleri arasında yer alan, yaz yağışlarıyla uzayan yüksek boylu ot topluluklarına savan adı verilir.",
+    "hint": "İpucu: Belgesellerde sıkça görülen zürafa, zebra ve aslanların yaşadığı geniş tropikal otlukları düşününüz."
+  },
+  {
+    "id": "COGRAFYA3-T02-S10",
+    "prompt": "Bitki örtüsünden yoksun, kurak ve yarı kurak bölgelerde rüzgârın taşıdığı kum tanelerini belirli bir alanda yığmasıyla oluşan, rüzgâr yönünde hareket edebilen hilal biçimindeki kum tepelerine ne ad verilir?",
+    "choices": [
+      "Barkan",
+      "Tafoni",
+      "Yardang",
+      "Mantarkaya"
+    ],
+    "correct": 0,
+    "explanation": "Çöl ve yarı kurak alanlarda rüzgâr biriktirmesi sonucu oluşan hilal şeklindeki kumullara barkan adı verilir; mantarkaya, tafoni ve yardang ise rüzgâr aşınım şeklidir.",
+    "hint": "İpucu: Seçenekler arasında rüzgâr aşındırması değil, kumların hilal şeklinde birikmesiyle oluşan şekli arayınız."
+  }
+]
