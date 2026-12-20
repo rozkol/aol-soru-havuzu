@@ -128,5 +128,135 @@
     "correct": 1,
     "explanation": "Muhalefetün lilhavadis, Allah’ın sonradan yaratılmış olan hiçbir varlığa benzememesi anlamına gelen zatî sıfatıdır. Ayetteki 'O'nun benzeri hiçbir şey yoktur.' ifadesi bu sıfatı doğrudan açıklar.",
     "hint": "İpucu: Allah'ın yaratılmışlara ve sonradan var olan şeylere hiçbir bakımdan benzemediğini bildiren kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T02-S01",
+    "prompt": "İslam dininde ibadetlerin geçerli olması ve Allah katında makbul sayılması için belirli şartlar ve ilkeler bulunmaktadır. İbadetlerin Hz. Peygamber’in (sav) gösterdiği, öğrettiği ve uyguladığı biçimde yerine getirilmesi bu ilkelerden biridir.\n\nBu durum ibadetlerin temel ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Sünnete uygunluk",
+      "Kolaylık ve güç yetirebilirlik",
+      "İbadetlerde devamlılık",
+      "Sırf Allah rızası gözetme"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin kabul olmasında Hz. Peygamber'in uygulamalarına ve gösterdiği şekle uygun olarak yapılması 'sünnete uygunluk' ilkesiyle ifade edilir.",
+    "hint": "İpucu: Peygamberimizin söz, fiil ve onaylarını ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T02-S02",
+    "prompt": "“De ki: O, Allah birdir. Allah samettir. O, doğurmamış ve doğmamıştır. O’nun hiçbir dengi yoktur.”\n(İhlas suresi, 1-4. ayetler)\n\nBu surede Allah’ın aşağıdaki zatî sıfatlarından hangisi en açık şekilde vurgulanmaktadır?",
+    "choices": [
+      "Kıdem",
+      "Vahdaniyet",
+      "Kıyam binefsihi",
+      "Tekvin"
+    ],
+    "correct": 1,
+    "explanation": "İhlas suresinde Allah'ın bir ve tek olduğu, denginin ve benzerinin bulunmadığı açıkça vurgulanmaktadır. Bu durum Allah'ın 'Vahdaniyet' sıfatıyla ilgilidir.",
+    "hint": "İpucu: Allah'ın bir ve tek olması, eşi ve ortağının bulunmaması anlamına gelen sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T02-S03",
+    "prompt": "İmanın gerçekleşmesi için kalp ile benimsenen inanç esaslarının, kişinin Müslüman olarak tanınabilmesi ve toplumda bu doğrultuda muamele görebilmesi amacıyla dille ifade edilmesi gerekir.\n\nBu açıklamada imanın aşağıdaki unsurlarından hangisi üzerinde durulmaktadır?",
+    "choices": [
+      "İkrar",
+      "Tasdik",
+      "Amel",
+      "İhsan"
+    ],
+    "correct": 0,
+    "explanation": "Kalpte bulunan imanın dil ile açıkça söylenip beyan edilmesine 'ikrar' denir.",
+    "hint": "İpucu: Dille söylemek, açıkça belirtmek ve itiraf etmek anlamına gelen kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T02-S04",
+    "prompt": "İslam dinine göre akıl sağlığı yerinde olan ve ergenlik çağına ulaşmış her birey, ilahi emir ve yasaklara uymakla yükümlüdür.\n\nBu şartları taşıyarak dinin emir ve yasaklarından sorumlu tutulan kimseye ne ad verilir?",
+    "choices": [
+      "Mükellef",
+      "Mücahit",
+      "Muhsin",
+      "Muttaki"
+    ],
+    "correct": 0,
+    "explanation": "Dinin emir ve yasaklarını yerine getirmekle sorumlu tutulan, akıllı ve ergenlik çağına girmiş kişilere 'mükellef' denir.",
+    "hint": "İpucu: Dinen yükümlü tutulan ve sorumluluk taşıyan kimseyi belirten terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T02-S05",
+    "prompt": "İslam’da iman esasları bölünmez bir bütündür. İnanılması gereken esasların bir kısmına inanıp bir kısmını inkâr etmek veya reddetmek caiz değildir. Kişi, bildirilen bütün inanç esaslarını bütünüyle kabul etmekle yükümlüdür.\n\nBu durum iman esaslarının aşağıdaki özelliklerinden hangisini ifade eder?",
+    "choices": [
+      "İnsan fıtratına uygun olmasını",
+      "Bölünme ve ayrılma kabul etmemesini",
+      "Kişinin hür iradesine dayanmasını",
+      "Açık ve anlaşılır mahiyette olmasını"
+    ],
+    "correct": 1,
+    "explanation": "İslam inanç esasları bir bütündür, tecezzi (bölünme) kabul etmez; yani bir kısmına inanıp diğer kısmını inkâr eden kişi iman etmiş sayılmaz.",
+    "hint": "İpucu: Parçada inanç esaslarının parçalanamaz ve bir bütün olduğu vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU1-T02-S06",
+    "prompt": "“Kullarım sana beni sorduklarında bilsinler ki şüphesiz ben onlara çok yakınım. Bana dua ettiği vakit dua edenin dileğine karşılık veririm...”\n(Bakara suresi, 186. ayet)\n\nBu ayetten dua ile ilgili aşağıdaki yargılardan hangisine doğrudan ulaşılabilir?",
+    "choices": [
+      "Allah, kendisine içtenlikle yönelen kullarına yakındır ve dualarına karşılık verir.",
+      "Dua yalnızca belli başlı ibadetlerin ardından yerine getirilmelidir.",
+      "İnsan sadece darda kaldığı ve sıkıntıya düştüğü zamanlarda dua etmelidir.",
+      "Duaların kabulü sadece başkaları için yapılan niyazlara bağlıdır."
+    ],
+    "correct": 0,
+    "explanation": "Ayet metninde Allah'ın kullarına çok yakın olduğu ve kendisine dua edenlerin isteklerine karşılık verdiği açıkça bildirilmektedir.",
+    "hint": "İpucu: Ayette geçen 'ben onlara çok yakınım' ve 'dua edenin dileğine karşılık veririm' ifadelerine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T02-S07",
+    "prompt": "Hz. Peygamber (sav) bir hadisinde bu kavramı; “Allah’ı görüyormuş gibi O’na kulluk etmendir. Her ne kadar sen O’nu görmesen de O seni görmektedir.” şeklinde açıklamıştır.\n\nBu hadiste tanımlanan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhsan",
+      "İhlas",
+      "Tevazu",
+      "Tevekkül"
+    ],
+    "correct": 0,
+    "explanation": "Cibril hadisinde geçen ve Allah'ı görüyormuşçasına derin bir saygı ve şuurla ibadet etmeyi tanımlayan kavram 'ihsan'dır.",
+    "hint": "İpucu: Allah'ın her an kendisini gördüğü bilinciyle hareket etme erdemini karşılayan kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T02-S08",
+    "prompt": "Allah’ın sınırsız güç sahibi olması, dilediği her şeyi yaratmaya, yok etmeye ve her varlık üzerinde mutlak tasarrufta bulunmaya gücünün yetmesi anlamına gelen sübuti sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kudret",
+      "Basar",
+      "Hayat",
+      "Kelam"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın her şeye gücünün yetmesi anlamına gelen sübuti sıfatı 'kudret'tir.",
+    "hint": "İpucu: Güç, takat ve güç yetirebilme anlamına gelen ilahi sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T02-S09",
+    "prompt": "İslam dininde ibadetler mükellefin yapış şekline göre; yalnızca bedenle yapılanlar, yalnızca mal ile yapılanlar ve hem beden hem de mal ile yapılanlar şeklinde sınıflandırılır.\n\nBuna göre, aşağıdaki ibadetlerden hangisi yalnızca mal ile yapılan ibadetler grubunda yer alır?",
+    "choices": [
+      "Zekât",
+      "Namaz",
+      "Oruç",
+      "Hac"
+    ],
+    "correct": 0,
+    "explanation": "Zekât yalnızca belirli bir miktar mala sahip olanların yerine getirdiği, sırf mal ile yapılan bir ibadettir. Namaz ve oruç bedenî, hac ise hem bedenî hem malî bir ibadettir.",
+    "hint": "İpucu: Maddi varlık ve zenginlik ölçüsüne göre ihtiyaç sahiplerine verilen ibadeti arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T02-S10",
+    "prompt": "“Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım.”\n(Zâriyât suresi, 56. ayet)\n\nBu ayette insanın var edilişiyle ilgili asıl vurgulanan husus aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yaratılışın temel gayesinin yalnızca Allah’a ibadet ve itaat etmek olduğu",
+      "İnsanın dünyadaki diğer varlıklara üstün bir konumda yaratıldığı",
+      "İnsanın tabiatı araştırarak medeniyetler kurmakla sorumlu tutulduğu",
+      "Dünya hayatının geçici nimetlerle dolu bir imtihan yeri olduğu"
+    ],
+    "correct": 0,
+    "explanation": "Ayette insanın ve cinlerin yaratılış amacının yalnızca Allah'a kulluk (ibadet) etmek olduğu açıkça ifade edilmektedir.",
+    "hint": "İpucu: Ayette yer alan 'ancak bana kulluk etsinler diye' ifadesindeki amaca dikkat ediniz."
   }
 ]

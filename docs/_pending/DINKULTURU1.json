@@ -1,0 +1,119 @@
+[
+  {
+    "id": "DINKULTURU1-T03-S01",
+    "prompt": "“Sen yüzünü hanîf olarak dine, Allah insanları hangi fıtrat üzere yaratmış ise ona çevir. Allah’ın yaratışında bir değişme yoktur. İşte dosdoğru din budur...”\n(Rûm suresi, 30. ayet)\n\nBu ayette aşağıdakilerden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İbadetlerin yalnızca camilerde yapılabileceği",
+      "İnanma duygusunun insanın yaratılışında yer aldığı",
+      "İnsanın kaderini önceden bilmesinin mümkün olduğu",
+      "Dinî sorumluluğun sadece yaşlılara yönelik olduğu"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, Allah'ın insanı dine ve inanmaya yatkın bir yaratılışla (fıtrat) var ettiğini ve bu fıtratın insanın özünde bulunduğunu bildirmektedir.",
+    "hint": "İpucu: Ayette geçen 'fıtrat' kelimesi insanın yaratılıştan getirdiği öz ve özelliklerle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU1-T03-S02",
+    "prompt": "Kişinin İslam’ın inanç esaslarını delillere, akla, bilgiye ve araştırmaya dayalı olarak bilinçli bir şekilde benimsemesine ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Naklî amel",
+      "Takva ameli"
+    ],
+    "correct": 1,
+    "explanation": "İnanç esaslarının delillere, bilgiye ve şuurlu bir araştırmaya dayanarak kabul edilmesine tahkikî iman adı verilir.",
+    "hint": "İpucu: 'Hakikat' kelimesiyle aynı kökten gelen ve gerçeği araştırıp inceleyerek ulaşılan iman türünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T03-S03",
+    "prompt": "Hz. Peygamber, “Namazı benden gördüğünüz şekilde kılınız.” buyurarak ibadetlerin yapılışında belirli bir ilkeye işaret etmiştir.\n\nBu hadis, ibadetlerin geçerli olmasında aşağıdaki ilkelerden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İtidale dikkat etme",
+      "Niyetin gizli tutulması",
+      "Sünnete uygunluk",
+      "Sürekli ve eksiksiz olma"
+    ],
+    "correct": 2,
+    "explanation": "İbadetlerin geçerli olmasında niyet ve ihlasın yanı sıra ibadetin Hz. Peygamber'in öğrettiği şekil ve usullere yani sünnete uygun olması şarttır.",
+    "hint": "İpucu: Peygamberimizin bizzat gösterdiği uygulamalara ve örnekliklere verilen ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T03-S04",
+    "prompt": "Bir kimsenin ibadetlerini ve hayırlı işlerini sırf Allah rızası için yapması, gösteriş, çıkar ve riyadan uzak durması İslam’da - - - - kavramıyla ifade edilir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "taklit",
+      "tasdik",
+      "ihlas",
+      "tefekkür"
+    ],
+    "correct": 2,
+    "explanation": "İbadet ve amellerin sırf Allah rızası gözetilerek samimiyetle yapılmasına 'ihlas' adı verilir.",
+    "hint": "İpucu: Samimiyet, içtenlik ve riyakârlığın zıddı olan kavramı göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU1-T03-S05",
+    "prompt": "“O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır...”\n(Mülk suresi, 2. ayet)\n\nBu ayetten hareketle aşağıdaki yargıların hangisine ulaşılamaz?",
+    "choices": [
+      "Hayat ve ölüm Allah tarafından yaratılmıştır.",
+      "Dünya hayatı insan için bir imtihan alanıdır.",
+      "İnsandan güzel iş ve davranışlar sergilemesi beklenir.",
+      "İnsanın eylemleri üzerinde hiçbir iradesi yoktur."
+    ],
+    "correct": 3,
+    "explanation": "Ayet insanın sınanmak için var edildiğini belirtir; bu da insanın özgür irade ve sorumluluk sahibi olduğunu gösterir. 'İradenin hiç olmadığı' yargısına ulaşılamaz.",
+    "hint": "İpucu: İmtihan ve sınanma kavramı ancak bireyin kendi seçimleri ve iradesi varsa anlam taşır."
+  },
+  {
+    "id": "DINKULTURU1-T03-S06",
+    "prompt": "İmanın temel unsuru kalbin tereddütsüz kabulü yani tasdiktir. Ancak kalpteki bu inancın dünyada başkaları tarafından bilinmesi ve toplumsal açıdan Müslüman olarak kabul edilebilmesi için dil ile ifade edilmesi gerekir.\n\nİnancın dil ile açıkça söylenmesini ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İkrar",
+      "İhsan",
+      "İtikat",
+      "İçtihat"
+    ],
+    "correct": 0,
+    "explanation": "İmanın kalple tasdik edilen esaslarının dille söylenip açığa vurulmasına 'ikrar' denir.",
+    "hint": "İpucu: 'Dille söylemek, beyan etmek' anlamına gelen kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T03-S07",
+    "prompt": "“Bir şeyi dilediği zaman, O’nun emri yalnızca ‘Ol!’ demekten ibarettir; o da hemen oluş sürecine girer.”\n(Yâsîn suresi, 82. ayet)\n\nBu ayette Allah’ın aşağıdaki sıfatlarından hangisi doğrudan vurgulanmaktadır?",
+    "choices": [
+      "Semî",
+      "İrade",
+      "Basar",
+      "Vahdaniyet"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, Allah'ın bir şeyin meydana gelmesini dilemesini ifade eder. Allah'ın dilemesi ve tercih etmesi O'nun 'İrade' sıfatını anlatır.",
+    "hint": "İpucu: Ayette yer alan 'dilediği zaman' ifadesi dileme ve tercih etme sıfatına işaret eder."
+  },
+  {
+    "id": "DINKULTURU1-T03-S08",
+    "prompt": "İslam’a göre kâmil ve güçlü bir imana sahip olan kimseden yüksek ahlaki nitelikler sergilemesi beklenir.\n\nBuna göre, aşağıdakilerden hangisi gerçek anlamda iman etmiş bir kimseden beklenen bir davranış olamaz?",
+    "choices": [
+      "Emanete riayet edip sözünde durması",
+      "Haksızlık karşısında adaleti gözetmesi",
+      "Yalnızca kendi çıkarlarını ön planda tutması",
+      "Yaratılanlara karşı merhametli davranması"
+    ],
+    "correct": 2,
+    "explanation": "Mümin kişi bencilce sadece kendi menfaatini düşünmez; aksine fedakâr, cömert ve adil olur.",
+    "hint": "İpucu: Ahlakî açıdan olumsuz ve bencillik içeren seçeneğe odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T03-S09",
+    "prompt": "Kulun kendisine sayısız lütufta bulunan Yüce Allah’a minnet duyması, O’na teşekkür etmesi ve verilen nimetleri O’nun rızasına uygun şekilde kullanması aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Şükür",
+      "Sabır",
+      "Tevekkül",
+      "Tövbe"
+    ],
+    "correct": 0,
+    "explanation": "Kulun verilen nimetleri fark edip Allah'a teşekkür etmesi ve minnettarlığını ibadet ve ahlakla göstermesi şükür kavramıdır.",
+    "hint": "İpucu: Nimeti verene karşı teşekkür ve minnet duygusunu belirten ibadet tutumunu düşününüz."
+  }
+]
