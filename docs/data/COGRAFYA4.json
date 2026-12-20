@@ -1298,5 +1298,2215 @@
     "correct": 1,
     "explanation": "Hızlı ve çarpık kentleşme yaşanan şehirlerde yeşil alanlar hızla betonlaşır, kişi başına düşen yeşil alan miktarı artmaz aksine azalır.",
     "hint": "İpucu: Yoğun yapılaşma ve düzensiz nüfus artışının yeşil alanları nasıl etkilediğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T11-S01",
+    "prompt": "Deprem sarsıntısı başladığında kapalı bir mekânda bulunan kişilerin güvenliğini sağlamak için uygulaması gereken en doğru davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Asansöre binerek hızla binayı terk etmek",
+      "Pencerelere ve balkon kenarlarına doğru koşmak",
+      "Merdivenlere yönelip hızlıca dışarı kaçmaya çalışmak",
+      "Sağlam bir eşyanın yanında çök-kapan-tutun pozisyonu almak"
+    ],
+    "correct": 3,
+    "explanation": "Deprem sırasında paniğe kapılmadan pencerelerden, merdivenlerden ve asansörlerden uzak durulmalı; devrilmeyecek sağlam bir eşyanın yanında çök-kapan-tutun pozisyonu alınmalıdır.",
+    "hint": "İpucu: Sarsıntı sırasında düşen veya devrilen nesnelerden korunmak ve baş-boyun bölgesini emniyete almak esastır."
+  },
+  {
+    "id": "COGRAFYA4-T11-S02",
+    "prompt": "Endonezya ile Malezya arasında yer alan, Hint Okyanusu ile Büyük Okyanus arasındaki deniz ticaretinde kilit rol oynayan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Malakka Boğazı",
+      "Bering Boğazı",
+      "Korint Kanalı",
+      "Macellan Boğazı"
+    ],
+    "correct": 0,
+    "explanation": "Endonezya ile Malezya arasında bulunan Malakka Boğazı, Hint Okyanusu'nu Büyük Okyanus'a bağlayan dünyanın en yoğun deniz ticaret yollarından biridir.",
+    "hint": "İpucu: Güneydoğu Asya'da, Uzak Doğu ülkelerinin petrol ve ticaret taşımacılığında kullandığı kritik boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T11-S03",
+    "prompt": "Bilgi ve iletişim teknolojilerindeki hızlı gelişmelere bağlı olarak ortaya çıkan; yazılım geliştiriciliği, veri tabanı yöneticiliği, ağ işletmenliği ve sistem analistliği gibi bilgiye dayalı meslekler aşağıdaki ekonomik faaliyet kollarından hangisinde yer alır?",
+    "choices": [
+      "Birincil",
+      "İkincil",
+      "Üçüncül",
+      "Dördüncül"
+    ],
+    "correct": 3,
+    "explanation": "Donanım, yazılım, bilişim teknolojileri, AR-GE ve veri işleme gibi bilgi tabanlı hizmetler dördüncül ekonomik faaliyetler grubunda yer alır.",
+    "hint": "İpucu: Bilişim, bilgisayar yazılımları, veri analizi ve bilgi teknolojilerine dayalı ileri düzey hizmet grubunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T11-S04",
+    "prompt": "Dünya genelinde bazı alanlar aşırı kuraklık ve yetersiz su kaynakları nedeniyle çok seyrek nüfuslanmıştır.\n\nAşağıdakilerden hangisi bu duruma örnek gösterilebilecek alanlardan biridir?",
+    "choices": [
+      "Batı Avrupa kıyıları",
+      "Büyük Sahra Çölü",
+      "Güneydoğu Asya",
+      "Kuzey Amerika'nın doğusu"
+    ],
+    "correct": 1,
+    "explanation": "Büyük Sahra Çölü, aşırı sıcaklık, kuraklık ve su kaynaklarının yetersizliği nedeniyle dünyanın en seyrek nüfuslu alanlarından biridir.",
+    "hint": "İpucu: Yıllık yağış miktarının son derece az olduğu, Afrika kıtasının kuzeyindeki kurak sahayı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T11-S05",
+    "prompt": "Kaşgarlı Mahmut tarafından Araplara Türkçeyi öğretmek ve Türk dilinin zenginliğini ortaya koymak amacıyla 11. yüzyılda yazılan ilk Türkçe sözlük aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kutadgu Bilig",
+      "Divanu Lügati’t-Türk",
+      "Atabetü’l-Hakayık",
+      "Divan-ı Hikmet"
+    ],
+    "correct": 1,
+    "explanation": "Divanu Lügati't-Türk, 11. yüzyılda Kaşgarlı Mahmut tarafından Türkçenin zenginliğini göstermek amacıyla yazılan ilk Türkçe sözlüktür.",
+    "hint": "İpucu: İçerisinde ilk Türk dünyası haritasının da yer aldığı, Türk dili ve kültürünün ansiklopedik sözlüğünü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T11-S06",
+    "prompt": "Eğimli arazilerde toprağın su ve rüzgâr tarafından süpürülmesini (erozyonu) önlemek amacıyla aşağıdakilerden hangisinin yapılması doğru bir uygulama değildir?",
+    "choices": [
+      "Tarlaların eğime dik yönde sürülmesi",
+      "Eğimli yamaçlarda basamaklama (taraçalama) yapılması",
+      "Arazinin hasattan sonra nadasa bırakılarak boş tutulması",
+      "Eğimli alanların ağaçlandırılarak bitki örtüsünün korunması"
+    ],
+    "correct": 2,
+    "explanation": "Nadas uygulaması tarlanın boş bırakılması anlamına gelir ve toprağın rüzgâr ile su tarafından süpürülmesini kolaylaştırarak erozyonu artırır. Bunun yerine nöbetleşe ekim yapılmalıdır.",
+    "hint": "İpucu: Toprağın üzerindeki koruyucu örtünün tamamen kaldırılarak arazinin açık bırakılması erozyonu şiddetlendirir."
+  },
+  {
+    "id": "COGRAFYA4-T11-S07",
+    "prompt": "Doğum oranlarının düşük ve ortalama yaşam süresinin uzun olduğu gelişmiş bir ülke nüfusuyla ilgili olarak aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Yaşlı nüfus oranı yüksektir.",
+      "Nüfus artış hızı düşüktür.",
+      "Çalışan nüfusun yaş ortalaması düşüktür.",
+      "Nüfus piramidinin tabanı dardır."
+    ],
+    "correct": 2,
+    "explanation": "Gelişmiş ülkelerde doğum oranlarının az olması ve ortalama ömrün uzun olması nedeniyle nüfus hızla yaşlanır; bu durum çalışan nüfusun yaş ortalamasının yüksek olmasına yol açar.",
+    "hint": "İpucu: Genç ve çocuk nüfus oranının azaldığı toplumlarda çalışma çağındaki insanların yaş dağılımını göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T11-S08",
+    "prompt": "Türkiye’de kırsal yerleşmeler idari ve ekonomik yapılarına göre sürekli ve geçici yerleşmeler olarak gruplandırılır.\n\nBuna göre, aşağıdakilerden hangisi genellikle hayvancılık faaliyetlerine bağlı olarak ortaya çıkan geçici kırsal yerleşmeler arasında yer alır?",
+    "choices": [
+      "Çiftlik",
+      "Yayla",
+      "Mahalle",
+      "Köy"
+    ],
+    "correct": 1,
+    "explanation": "Yayla, oba, kom, dam ve ağıl gibi yerleşmeler hayvancılık faaliyetleri amacıyla genellikle yılın belli dönemlerinde kullanılan geçici kırsal yerleşmelerdir.",
+    "hint": "İpucu: İlkbahar ve yaz aylarında hayvan otlatmak veya serinlemek amacıyla geçici süreyle çıkılan yüksek alanları düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T11-S09",
+    "prompt": "Aşırı ve sağanak yağışlar sonucu meydana gelebilecek sel ve taşkın zararlarını en aza indirmek için aşağıdakilerden hangisinin yapılması beklenmez?",
+    "choices": [
+      "Akarsu yataklarının temizlenip ıslah edilmesi",
+      "Dere yataklarının yerleşime ve sanayiye açılması",
+      "Havzalardaki orman ve bitki örtüsünün korunması",
+      "Erken uyarı ve meteorolojik takip sistemlerinin kurulması"
+    ],
+    "correct": 1,
+    "explanation": "Dere yataklarının imara ve yerleşime açılması, suyun doğal akışını engelleyerek sel ve taşkın felaketlerinde can ve mal kaybını büyük ölçüde artırır.",
+    "hint": "İpucu: Akarsuyun doğal taşma sahalarına yapılaşma izni verilmesi afet riskini azaltmaz, aksine yükseltir."
+  },
+  {
+    "id": "COGRAFYA4-T11-S10",
+    "prompt": "Uluslararası yük taşımacılığında en çok tercih edilen ulaşım türü deniz yoludur.\n\nAşağıdakilerden hangisi deniz yolunun yük taşımacılığında tercih edilmesinin temel nedenlerinden biridir?",
+    "choices": [
+      "Yol yapım ve bakım maliyetinin olmaması",
+      "Hava muhalefetinden hiçbir şekilde etkilenmemesi",
+      "Kara ve demir yoluna göre en hızlı ulaşım türü olması",
+      "Her yerleşim merkezine doğrudan ulaşabilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Deniz yolu ulaşımında doğal su yolları kullanıldığı için yol yapımı ve hat bakımı gibi maliyetler yoktur. Ayrıca tek seferde büyük miktarda yük taşıma kapasitesi nedeniyle son derece ekonomiktir.",
+    "hint": "İpucu: Deniz yolu altyapısının doğal bir ortam olmasını ve karadaki gibi ray ya da asfalt gerektirmemesini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T12-S01",
+    "prompt": "1923 yılında Türkiye ile Yunanistan arasında imzalanan Lozan Barış Antlaşması'na ek bir sözleşmeyle iki ülke arasında zorunlu nüfus değişimi gerçekleştirilmiştir.\n\nBu durum aşağıdaki göç türlerinden hangisine örnektir?",
+    "choices": [
+      "Mübadele göçü",
+      "Beyin göçü",
+      "Mevsimlik işçi göçü",
+      "Sığınmacı göçü"
+    ],
+    "correct": 0,
+    "explanation": "Uluslararası antlaşmalar gereğince devletlerin karşılıklı olarak vatandaşlarını yer değiştirmesine mübadele göçü denir.",
+    "hint": "İpucu: İki ülke arasında devletler arası antlaşmayla yapılan zorunlu nüfus değişimini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T12-S02",
+    "prompt": "Türkiye'de yer şekillerinin engebeli, su kaynaklarının bol ve tarım alanlarının küçük parçalar hâlinde olduğu yerlerde evler birbirinden uzak mesafelerde inşa edilerek dağınık yerleşmeler oluşturulmuştur.\n\nBuna göre, aşağıdaki yörelerin hangisinde dağınık kır yerleşmeleri daha yaygındır?",
+    "choices": [
+      "Doğu Karadeniz kıyıları",
+      "Güneydoğu Anadolu ovaları",
+      "Tuz Gölü ve çevresi",
+      "Ergene Havzası"
+    ],
+    "correct": 0,
+    "explanation": "Doğu Karadeniz'de yer şekillerinin dağlık olması, arazinin parçalı yapısı ve suyun her yerde kolaylıkla bulunması dağınık dokulu yerleşmelerin ortaya çıkmasına yol açmıştır.",
+    "hint": "İpucu: Arazinin engebeli ve suyun her vadide bol bulunduğu kıyı bölgemizi hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T12-S03",
+    "prompt": "Doğadan elde edilen ham maddelerin fabrikalarda işlenerek sanayi ürününe dönüştürüldüğü faaliyetler ikincil ekonomik sektör içerisinde yer alır. Hizmet sektöründe çalışanlar ise üçüncül ekonomik faaliyetleri oluşturur.\n\nBuna göre, aşağıdakilerden hangisi üçüncül ekonomik faaliyet kapsamında yer alan bir meslektir?",
+    "choices": [
+      "Otomobil montaj ustası",
+      "Banka memuru",
+      "Dokuma fabrikası işçisi",
+      "Demir çelik dökümcüsü"
+    ],
+    "correct": 1,
+    "explanation": "Banka memurluğu insanlara doğrudan hizmet sunan üçüncül ekonomik faaliyet grubunda yer alır. Fabrika ve imalat işleri ise ikincil sektöre aittir.",
+    "hint": "İpucu: Maddi bir ürün üretmek yerine danışmanlık, eğitim, sağlık ve finans gibi hizmet sunan meslek grubuna odaklanınız."
+  },
+  {
+    "id": "COGRAFYA4-T12-S04",
+    "prompt": "Bir ülkede çalışan aktif nüfusun sektörlere göre dağılımı şu şekildedir:\n• Birincil ekonomik sektör: %62\n• İkincil ekonomik sektör: %14\n• Üçüncül ekonomik sektör: %24\n\nBu verilere dayanarak, söz konusu ülke için aşağıdakilerden hangisi kesinlikle söylenebilir?",
+    "choices": [
+      "Gelişmişlik seviyesi düşüktür.",
+      "Kişi başına düşen millî gelir çok yüksektir.",
+      "Nüfusun büyük kısmı kentlerde yaşamaktadır.",
+      "Sanayi ürünleri ihracattaki en büyük paya sahiptir."
+    ],
+    "correct": 0,
+    "explanation": "Çalışan nüfusun yarısından fazlasının tarım, hayvancılık gibi birincil sektörde olduğu ülkeler az gelişmiş veya gelişmekte olan ülkeler kategorisinde yer alır.",
+    "hint": "İpucu: Çalışanların büyük çoğunluğunun tarım sektöründe olduğu ülkelerin kalkınma düzeyini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T12-S05",
+    "prompt": "Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlayan ve açılmasıyla deniz yolu mesafelerini kısaltarak Macellan Boğazı'nın ticari önemini yitirmesine neden olan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süveyş Kanalı",
+      "Panama Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "Orta Amerika'da yer alan Panama Kanalı, Atlas ve Büyük Okyanus'u bağlayarak Güney Amerika'nın en güneyindeki Macellan Boğazı'nın kullanımını büyük ölçüde azaltmıştır.",
+    "hint": "İpucu: Kuzey ve Güney Amerika kıtalarının birleştiği dar kara parçasında açılan kanalı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T12-S06",
+    "prompt": "Türkiye'de heyelan olaylarının dağılışı incelendiğinde özellikle ilkbahar aylarında belirgin bir artış görüldüğü tespit edilmiştir.\n\nHeyelanların bu mevsimde daha sık yaşanmasında aşağıdakilerden hangisi temel faktördür?",
+    "choices": [
+      "Kar erimeleriyle birlikte toprağın suya doyması",
+      "Kuvvetli rüzgârların toprak yüzeyini süpürmesi",
+      "Tarımsal sulamanın araziyi kurutması",
+      "Güneş ışınlarının gelme açısının dikleşmesi"
+    ],
+    "correct": 0,
+    "explanation": "İlkbaharda sıcaklıkların yükselmesiyle gerçekleşen kar erimeleri ve bahar yağışları toprağın aşırı su alıp ağırlaşmasına ve kayganlaşarak heyelana yol açmasına neden olur.",
+    "hint": "İpucu: Kışın biriken karların sıcaklığın artmasıyla toprağa yaptığı etkiyi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T12-S07",
+    "prompt": "Kuraklık, yağışların belirgin şekilde normallerin altına düşmesiyle ortaya çıkan, etkileri zamana yayılan hidrolojik ve meteorolojik bir afettir.\n\nBuna göre, aşağıdakilerden hangisi kuraklığın doğrudan yol açtığı olumsuz sonuçlardan biri değildir?",
+    "choices": [
+      "Tarımsal ürün rekoltesinde azalma olması",
+      "Barajlardaki hidroelektrik üretiminin düşmesi",
+      "Yamaçlarda çığ ve heyelan tehlikesinin artması",
+      "Yer altı ve yer üstü su kaynaklarının tükenmesi"
+    ],
+    "correct": 2,
+    "explanation": "Çığ ve heyelan olayları bol kar birikimi, yoğun yağış ve toprağın aşırı nem kazanmasıyla oluşur; kuraklık bu olayların riskini artırmaz.",
+    "hint": "İpucu: Su ve kar miktarının fazla olmasına ihtiyaç duyan afet türlerini gözden geçiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T12-S08",
+    "prompt": "Levha sınırlarında bulunan ve 'Ateş Çemberi' olarak adlandırılan Pasifik Deprem Kuşağı, dünyadaki deprem ve volkanik faaliyetlerin çok büyük bir kısmının gerçekleştiği alandır.\n\nBuna göre, aşağıdaki ülkelerin hangisi bu kuşak üzerinde yer almaz?",
+    "choices": [
+      "Japonya",
+      "Şili",
+      "İngiltere",
+      "Filipinler"
+    ],
+    "correct": 2,
+    "explanation": "İngiltere, levha sınırlarının uzağında masif ve eski kara kütlesi üzerinde yer aldığından Pasifik Ateş Çemberi kuşağında bulunmaz.",
+    "hint": "İpucu: Büyük Okyanus kıyısında olmayıp eski ve durulmuş jeolojik yapıya sahip Batı Avrupa adasını arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T12-S09",
+    "prompt": "Karahanlılar döneminde yazılan, Türk-İslam edebiyatının ilk büyük eseri kabul edilen ve hükümdarlara devleti adaletle yönetmenin yollarını anlatan 'Kutadgu Bilig' adlı eserin yazarı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yusuf Has Hacib",
+      "Hoca Ahmet Yesevi",
+      "Edip Ahmet Yükneki",
+      "Ali Şîr Nevaî"
+    ],
+    "correct": 0,
+    "explanation": "Mutluluk veren bilgi anlamına gelen Kutadgu Bilig, 11. yüzyılda Karahanlı bilgini Yusuf Has Hacib tarafından kaleme alınmıştır.",
+    "hint": "İpucu: 'Mutluluk veren bilgi' anlamına gelen eseri Karahanlı hükümdarına sunan yazarı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T12-S10",
+    "prompt": "Dünya genelinde nüfusun alansal dağılışı düzenli değildir; bazı bölgeler zorlu coğrafi koşullar sebebiyle çok seyrek nüfuslanmıştır.\n\nAşağıdaki bölgelerin hangisinde nüfusun seyrek olmasının temel nedeni aşırı düşük sıcaklıklar ve yer şekillerinin buzullarla kaplı olmasıdır?",
+    "choices": [
+      "Grönland Adası",
+      "Kalahari Çölü",
+      "Kongo Havzası",
+      "Büyük Sahra Bölgesi"
+    ],
+    "correct": 0,
+    "explanation": "Grönland Adası kutup iklimi şartları, düşük sıcaklıklar ve geniş buzul örtüsü nedeniyle yerleşmeye elverişsiz olup seyrek nüfuslanmıştır.",
+    "hint": "İpucu: Kutba yakınlığı ve kalın buz örtüsüyle bilinen adayı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T13-S01",
+    "prompt": "Bilgi toplama, bilgiyi işleme, yazılım geliştirme, Ar-Ge (araştırma-geliştirme) ve siber hizmetler günümüzde hızla önem kazanan ekonomik faaliyetler arasında yer almaktadır.\n\nBu faaliyetler aşağıdaki ekonomik sektörlerden hangisinin kapsamında değerlendirilir?",
+    "choices": [
+      "Birincil",
+      "İkincil",
+      "Üçüncül",
+      "Dördüncül"
+    ],
+    "correct": 3,
+    "explanation": "Bilgi teknolojileri, yazılım, Ar-Ge ve veri işleme gibi bilgiye dayalı faaliyetler dördüncül ekonomik sektör içerisinde yer alır.",
+    "hint": "İpucu: Donanım, yazılım, ağ işletmenliği ve araştırma-geliştirme gibi bilgi tabanlı modern sektör kategorisini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T13-S02",
+    "prompt": "Nüfus artış hızının çok yüksek olduğu gelişmekte olan ülkelerde devlet bütçesinin önemli bir kısmı halkın temel ihtiyaçlarını karşılamaya ayrılmaktadır.\n\nBuna göre, bu ülkelerde nüfus artış hızının yüksek olması öncelikle aşağıdakilerden hangisine duyulan ihtiyacı artırır?",
+    "choices": [
+      "Demografik yatırımlara",
+      "Nitelikli iş gücü ithalatına",
+      "Dış ticaret fazlası vermeye",
+      "Kişi başına düşen enerji tüketimine"
+    ],
+    "correct": 0,
+    "explanation": "Hızlı nüfus artışı olan ülkelerde eğitim, sağlık ve barınma gibi nüfusa yönelik yapılan harcamalara demografik yatırımlar denir ve bu yatırımlara duyulan ihtiyaç artar.",
+    "hint": "İpucu: Nüfusun okul, hastane, konut gibi temel gereksinimlerini karşılamak için yapılan devlet harcamalarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T13-S03",
+    "prompt": "Kızıldeniz'i Aden Körfezi üzerinden Hint Okyanusu'na bağlayan ve Süveyş Kanalı ile birlikte Asya ile Avrupa arasındaki deniz ticaretinde stratejik öneme sahip olan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hürmüz Boğazı",
+      "Bâbülmendep Boğazı",
+      "Malakka Boğazı",
+      "Cebelitarık Boğazı"
+    ],
+    "correct": 1,
+    "explanation": "Kızıldeniz'i Hint Okyanusu'na bağlayan stratejik su yolu Bâbülmendep Boğazı'dır.",
+    "hint": "İpucu: Afrika Boynuzu ile Arap Yarımadası arasında, Kızıldeniz'in güney çıkışında yer alan boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T13-S04",
+    "prompt": "Eğimli yamaçlarda biriken kalın kar örtüsünün çeşitli etkenlerle dengesini kaybederek aşağıya doğru hızla kayması olayına çığ denir.\n\nBuna göre, Türkiye'nin coğrafi özellikleri göz önüne alındığında çığ felaketinin aşağıdaki alanların hangisinde görülme olasılığı daha fazladır?",
+    "choices": [
+      "Marmara'nın alçak platolarında",
+      "Güneydoğu Anadolu'nun güneyinde",
+      "Doğu Anadolu'nun yüksek ve dağlık yörelerinde",
+      "Ege Bölgesi'nin çöküntü ovalarında"
+    ],
+    "correct": 2,
+    "explanation": "Çığ olayı yüksek eğim ve yoğun kar yağışı gerektirdiğinden Türkiye'de en çok Doğu Anadolu'nun dağlık alanlarında meydana gelir.",
+    "hint": "İpucu: Kış mevsiminde yoğun kar yağışı alan ve engebeli yamaçlara sahip yüksek coğrafi bölgeyi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T13-S05",
+    "prompt": "Bazı şehirlerin büyümesinde ve küresel çapta bir çekim merkezi hâline gelmesinde dinî fonksiyonlar belirleyici olmuştur.\n\nAşağıdaki şehirlerden hangisinin küresel ölçekteki etki alanı öncelikle bu nedene dayanmaktadır?",
+    "choices": [
+      "Mekke",
+      "Essen",
+      "Rotterdam",
+      "Manchester"
+    ],
+    "correct": 0,
+    "explanation": "Mekke, İslam dünyasının kutsal mekânlarına ev sahipliği yapması sebebiyle küresel düzeyde dinî fonksiyona sahip bir şehirdir.",
+    "hint": "İpucu: Milyonlarca insanın her yıl ibadet amacıyla ziyaret ettiği kutsal merkezi göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T13-S06",
+    "prompt": "Kültürü oluşturan unsurlar maddi (somut) ve manevi (soyut) olmak üzere iki grupta incelenir.\n\nBuna göre, aşağıdakilerden hangisi geleneksel Türk kültürünün manevi unsurları arasında yer alır?",
+    "choices": [
+      "Töre ve inanç sistemi",
+      "Çadır ve otağlar",
+      "Dokuma kilim ve halılar",
+      "Demir kılıç ve zırhlar"
+    ],
+    "correct": 0,
+    "explanation": "Töre, inanç, örf ve adetler kültürün manevi (soyut) unsurlarındandır; çadır, dokuma ve kılıç ise maddi unsurlardır.",
+    "hint": "İpucu: Fiziksel bir nesne olmayan, düşünce ve kurallar bütününe dayanan seçeneği arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T13-S07",
+    "prompt": "İyi eğitim almış, uzman doktor, mühendis ve bilim insanlarının kendi ülkelerinden gelişmiş ülkelere gitmesi beyin göçü olarak adlandırılır.\n\nBuna göre, aşağıdakilerden hangisi beyin göçü veren bir ülkenin karşılaşacağı başlıca olumsuzluklardan biridir?",
+    "choices": [
+      "Tarımsal arazilerin miras yoluyla bölünmesi",
+      "Nitelikli iş gücü kaybı ve bilimsel gelişmenin yavaşlaması",
+      "Kırsal kesimde işsizlik oranının hızla artması",
+      "Şehir merkezlerinde trafik yoğunluğunun fazlalaşması"
+    ],
+    "correct": 1,
+    "explanation": "Beyin göçü veren ülkeler en yetenekli ve eğitimli nüfusunu kaybettiği için bilimsel, teknik ve ekonomik gelişimleri yavaşlar.",
+    "hint": "İpucu: Alanında yetişmiş uzman kişilerin ülkeden ayrılmasının araştırma ve üretim kapasitesi üzerindeki etkisini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T13-S08",
+    "prompt": "Deprem sarsıntısı başladığı sırada bina içerisinde bulunan bir kişinin aşağıdakilerden hangisini yapması can güvenliği açısından doğru bir davranıştır?",
+    "choices": [
+      "Pencerelere ve cam kenarlarına doğru koşmak",
+      "Hızla asansöre binip zemin kata inmeye çalışmak",
+      "Sağlam bir eşyanın yanında çök-kapan-tutun hareketini uygulamak",
+      "Balkona çıkarak çevredekilerden yardım istemek"
+    ],
+    "correct": 2,
+    "explanation": "Deprem anında devrilebilecek eşyalardan, balkon ve asansörlerden uzak durulmalı; sağlam bir nesnenin yanında çök-kapan-tutun pozisyonu alınmalıdır.",
+    "hint": "İpucu: Baş ve boyun bölgesini koruyarak hacmi küçültmeyi amaçlayan temel afet savunma hareketini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T13-S09",
+    "prompt": "Türkiye'de kara yolu ve demir yolu güzergâhları genel olarak doğu-batı doğrultusunda uzanış gösterir.\n\nBu durumun ortaya çıkmasındaki temel doğal faktör aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dağ sıralarının doğu-batı yönünde uzanması",
+      "Akarsu debilerinin mevsimlere göre değişmesi",
+      "Karasal iklimin iç kesimlerde yaygın olması",
+      "Toprak türlerinin bölgelere göre farklılaşması"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye'de dağlar genel olarak doğu-batı doğrultusunda uzandığı için ulaşım hatları da vadileri ve olukları takip ederek doğu-batı yönlü gelişmiştir.",
+    "hint": "İpucu: Ulaşım yollarının yapım maliyetini doğrudan etkileyen ana yer şekli hatlarının uzanış yönünü düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T13-S10",
+    "prompt": "Türkiye’de 1923-1960 döneminde savaştan yeni çıkmış ülkenin kalkınmasını desteklemek amacıyla nüfus artışını teşvik edici politikalar uygulanmıştır. Ancak 1960 yılından itibaren nüfus artış hızının kontrol altına alınması ve azaltılması yönünde politikalara geçiş yapılmıştır.\n\nBu politika değişikliğinde aşağıdakilerden hangisi en çok etkili olmuştur?",
+    "choices": [
+      "Hızlı nüfus artışının ekonomik kalkınmayı olumsuz etkilemesi",
+      "Tarımda makineleşmeyle birlikte iş gücü ihtiyacının artması",
+      "Yurt dışına giden Türk işçi sayısının giderek azalması",
+      "Kırsal kesimde ortalama yaşam süresinin belirgin şekilde kısalması"
+    ],
+    "correct": 0,
+    "explanation": "1960 sonrasında hızlı nüfus artışının kişi başına düşen millî geliri azaltması, tasarrufları ve yatırımları kısıtlaması nedeniyle devlet, kalkınma hedeflerini tutturabilmek için nüfus artış hızını düşürmeye yönelik aile planlaması politikalarına yönelmiştir.",
+    "hint": "İpucu: Demografik yatırımların artması ile ekonomik kalkınma arasındaki ilişkiyi göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T14-S01",
+    "prompt": "Doğrudan doğadan ham madde elde etmeyen veya fabrika üretimi yapmayan, insanlara doğrudan hizmet sunarak toplumun ihtiyaçlarını karşılayan faaliyetler üçüncül ekonomik sektör içerisinde yer alır.\n\nBuna göre, aşağıdaki mesleklerden hangisini icra eden bir kişi üçüncül ekonomik sektörde çalışmaktadır?",
+    "choices": [
+      "Maden işçisi",
+      "Çiftçi",
+      "Şehirler arası otobüs şoförü",
+      "Pamuk toplama işçisi"
+    ],
+    "correct": 2,
+    "explanation": "Ulaşım, ticaret, sağlık ve eğitim gibi doğrudan insanlara hizmet sunulan alanlar üçüncül ekonomik faaliyetlerdir. Şoförlük ulaşım hizmeti kapsamındadır.",
+    "hint": "İpucu: Ürün üretmek yerine hizmet sunan meslek dalını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T14-S02",
+    "prompt": "Muson Asyası'nda yaz mevsiminde denizden karaya doğru esen nemli rüzgârların oluşturduğu şiddetli yağışlar, nehirlerin taşmasına ve geniş alanların sular altında kalmasına yol açar.\n\nBuna göre, aşağıdaki ülkelerin hangisinde yaz musonlarına bağlı sel ve su baskını felaketlerinin yaşanma olasılığı diğerlerine göre daha yüksektir?",
+    "choices": [
+      "Bangladeş",
+      "Mısır",
+      "İsveç",
+      "Kazakistan"
+    ],
+    "correct": 0,
+    "explanation": "Bangladeş, Güney Asya'da Ganj ve Brahmaputra nehirlerinin deltası üzerinde kurulu olup yaz musonlarının getirdiği aşırı yağışlar nedeniyle sık sık büyük sel felaketlerine maruz kalır.",
+    "hint": "İpucu: Muson iklim bölgesinde ve alçak delta arazisinde yer alan ülkeyi hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T14-S03",
+    "prompt": "Atlas Okyanusu ile Büyük Okyanus’u birbirine bağlayan ve 1914 yılında ulaşıma açılmasıyla deniz ticaretinde Güney Amerika kıtasının en güneyindeki Macellan Boğazı’nın önemini yitirmesine neden olan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süveyş Kanalı",
+      "Panama Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "Panama Kanalı, Orta Amerika'da Atlas Okyanusu ile Büyük Okyanus'u bağlayarak gemilerin Güney Amerika kıtasını dolaşma zorunluluğunu ortadan kaldırmıştır.",
+    "hint": "İpucu: Orta Amerika kıstağında yer alan ve iki büyük okyanusu birbirine bağlayan kanalı anımsayınız."
+  },
+  {
+    "id": "COGRAFYA4-T14-S04",
+    "prompt": "Türkiye'de özellikle Adana Çukurova, Ege kıyıları ve Doğu Karadeniz gibi tarım alanlarında pamuk, fındık ve çay toplama dönemlerinde diğer illerden yoğun bir nüfus hareketi gözlenir.\n\nBu parçada sözü edilen göç türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mübadele göçü",
+      "Beyin göçü",
+      "Sığınmacı göçü",
+      "Mevsimlik tarım göçü"
+    ],
+    "correct": 3,
+    "explanation": "Yılın belirli dönemlerinde tarımsal hasat ve ürün toplama işlerinde çalışmak üzere yapılan geçici nüfus hareketleri mevsimlik tarım göçü olarak adlandırılır.",
+    "hint": "İpucu: Yılın belirli dönemlerinde yapılan geçici iş gücü hareketini göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA4-T14-S05",
+    "prompt": "Okyanus ve deniz tabanlarında meydana gelen şiddetli depremler, volkanik patlamalar veya denizaltı heyelanları dev dalgaların oluşmasına yol açar. Kıyıya ulaştığında büyük yıkımlara sebep olan bu afet türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tsunami",
+      "Kasırga",
+      "Erozyon",
+      "Çığ"
+    ],
+    "correct": 0,
+    "explanation": "Deniz ve okyanus tabanındaki tektonik hareketler, çöküntüler veya volkanizma sonucu oluşan dev dalgalara tsunami adı verilir.",
+    "hint": "İpucu: Deniz tabanındaki sarsıntıların kıyıda oluşturduğu dev dalgaları düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T14-S06",
+    "prompt": "Babür İmparatoru Şah Cihan tarafından Hindistan'ın Agra kentinde eşi Mümtaz Mahal anısına yaptırılan, Türk-İslam mimarisinin en seçkin ve dünyaca tanınan eserlerinden biri olan anıt mezar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tac Mahal",
+      "Mostar Köprüsü",
+      "Elhamra Sarayı",
+      "Şirvanşahlar Sarayı"
+    ],
+    "correct": 0,
+    "explanation": "Tac Mahal, Babür İmparatorluğu döneminde Hindistan'ın Agra kentinde inşa edilmiş, Türk-İslam sanatının en önemli şaheserlerinden biridir.",
+    "hint": "İpucu: Hindistan'da bulunan beyaz mermerden yapılmış ünlü anıt mezarı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T14-S07",
+    "prompt": "Bir ülkede aktif nüfusun %72'sinin üçüncül (hizmet), %24'ünün ikincil (sanayi) ve yalnızca %4'ünün birincil (tarım) sektörde çalıştığı belirlenmiştir.\n\nBuna göre, bu ülke hakkında aşağıdakilerden hangisi kesinlikle söylenebilir?",
+    "choices": [
+      "Ekonomik gelişmişlik seviyesinin yüksek olduğu",
+      "Kırsal nüfus oranının kent nüfusundan fazla olduğu",
+      "Doğum oranlarının ve çocuk nüfus payının çok yüksek olduğu",
+      "Ortalama insan ömrünün oldukça kısa olduğu"
+    ],
+    "correct": 0,
+    "explanation": "Gelişmiş ülkelerde çalışan nüfusun büyük kısmı hizmet ve sanayi sektörlerinde istihdam edilirken tarım sektöründe çalışanların oranı oldukça düşüktür.",
+    "hint": "İpucu: Hizmet ve sanayi sektörlerinde çalışan nüfus oranının yüksek olmasının ülkenin kalkınmışlığıyla ilişkisini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T14-S08",
+    "prompt": "Depremlerin önceden kesin zamanının bilinmesi ve engellenmesi mümkün olmasa da afet meydana gelmeden önce planlı adımlarla zararlar en aza indirilebilir.\n\nBuna göre, aşağıdakilerden hangisi deprem öncesinde yapılması gereken hazırlık çalışmalarından biridir?",
+    "choices": [
+      "Yapıların zemin etütlerine ve deprem yönetmeliğine uygun inşa edilmesi",
+      "Yıkılan binalardan enkaz kaldırma çalışmalarının başlatılması",
+      "Afetzedeler için geçici çadır ve konteyner kentlerin kurulması",
+      "Arama kurtarma ekiplerinin acil olarak bölgeye intikal ettirilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Zemin etütlerinin yapılması ve binaların depreme dayanıklı inşa edilmesi, afet öncesi risk azaltma çalışmalarındandır. Diğer şıklar deprem sonrasında gerçekleştirilen müdahale faaliyetleridir.",
+    "hint": "İpucu: Sarsıntı henüz yaşanmadan önceki yapısal önlemleri arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T14-S09",
+    "prompt": "Sanayileşmenin hızlandığı büyük kentlerde göç dalgalarıyla birlikte alt yapı yetersizlikleri, sanayi tesislerinin konut alanları arasında sıkışması ve dere yataklarının kontrolsüz yerleşime açılması gibi sorunlar görülmektedir.\n\nBu durum aşağıdaki kentsel sorunlardan öncelikle hangisiyle açıklanır?",
+    "choices": [
+      "Düzensiz ve çarpık kentleşme",
+      "Okuryazarlık oranının yükselmesi",
+      "Kişi başına düşen millî gelirin artması",
+      "Kültürel faaliyet alanlarının çoğalması"
+    ],
+    "correct": 0,
+    "explanation": "Hızlı göç ve plansız büyüme sonucu ortaya çıkan gecekondulaşma, altyapı eksiklikleri ve yerleşim hataları çarpık kentleşme olarak adlandırılır.",
+    "hint": "İpucu: Şehirlerin plansız ve kuralsız biçimde büyümesini tanımlayan kavramı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T14-S10",
+    "prompt": "Eski Türk topluluklarının Orta Asya bozkırlarında konargöçer (göçebe) bir yaşam tarzı sürdürmelerinde ve yaylak-kışlak hayatı yaşamalarında temel geçim kaynağı olan faaliyet belirleyici olmuştur.\n\nBu yaşam tarzını doğrudan şekillendiren temel ekonomik faaliyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bozkır hayvancılığı",
+      "Deniz ticareti",
+      "Ormancılık",
+      "Maden işletmeciliği"
+    ],
+    "correct": 0,
+    "explanation": "Orta Asya'nın karasal iklimi ve bozkır bitki örtüsü altında konargöçer Türklerin en önemli geçim kaynağı hayvan yetiştiriciliği (hayvancılık) olmuştur.",
+    "hint": "İpucu: Bozkır alanlarında otlak arayışına dayalı ekonomik faaliyeti anımsayınız."
+  },
+  {
+    "id": "COGRAFYA4-T15-S01",
+    "prompt": "Su kaynaklarının yetersiz, arazinin düz veya az engebeli olduğu kırsal alanlarda evler su kaynağının etrafında birbirine yakın olarak inşa edilir. Bu tür yerleşmelere \"toplu yerleşmeler\" denir.\n\nBuna göre, Türkiye'nin coğrafi özellikleri dikkate alındığında aşağıdaki yörelerin hangisinde toplu yerleşmelerin daha yaygın olması beklenir?",
+    "choices": [
+      "Rize kıyıları",
+      "Konya Ovası",
+      "Menteşe Yöresi",
+      "Doğu Karadeniz Dağları"
+    ],
+    "correct": 1,
+    "explanation": "Konya Ovası'nda arazinin düz, su kaynaklarının kısıtlı olması nedeniyle kırsal kesimdeki evler su kaynakları etrafında toplanarak toplu dokulu yerleşmeleri oluşturur.",
+    "hint": "İpucu: Yer şekillerinin sade, yer altı ve yer üstü su kaynaklarının sınırlı olduğu kurak ve yarı kurak iç bölgelerimizi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T15-S02",
+    "prompt": "Günümüzde teknolojinin hızla gelişmesiyle ortaya çıkan; bilgi toplama, bilgiyi işleme, yazılım üretimi ve grafik tasarım gibi AR-GE faaliyetlerini kapsayan ekonomik faaliyet türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Birincil",
+      "İkincil",
+      "Üçüncül",
+      "Dördüncül"
+    ],
+    "correct": 3,
+    "explanation": "Yazılım, bilişim, veri işleme ve araştırma-geliştirme (AR-GE) faaliyetleri dördüncül ekonomik faaliyetler grubunda yer alır.",
+    "hint": "İpucu: Bilgi teknolojileri, bilgisayar yazılımları ve araştırma geliştirme alanında çalışan meslekleri kapsayan sektörü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T15-S03",
+    "prompt": "Kızıldeniz'i Hint Okyanusu'na bağlayan ve Orta Doğu petrollerinin dünya pazarlarına deniz yoluyla ulaştırılmasında stratejik bir öneme sahip olan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Babülmendep Boğazı",
+      "Cebelitarık Boğazı",
+      "Bering Boğazı",
+      "Macellan Boğazı"
+    ],
+    "correct": 0,
+    "explanation": "Kızıldeniz ile Aden Körfezi (Hint Okyanusu) arasındaki bağlantıyı Babülmendep Boğazı sağlar. Süveyş Kanalı ile birlikte çok yoğun bir petrol ve ticaret güzergâhıdır.",
+    "hint": "İpucu: Kızıldeniz'in güney çıkışında, Arap Yarımadası ile Afrika Kıtası arasında yer alan boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T15-S04",
+    "prompt": "Türkiye'de 1960 yılından sonra hızlı nüfus artışının yarattığı işsizliği azaltmak amacıyla yurt dışına yönelik işçi göçleri desteklenmiştir.\n\nBu dönemde Türkiye'den en fazla işçi göçünün yaşandığı Avrupa ülkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Almanya",
+      "İtalya",
+      "Portekiz",
+      "Yunanistan"
+    ],
+    "correct": 0,
+    "explanation": "1961 yılında Türkiye ile Almanya arasında imzalanan iş gücü anlaşması sonucunda Türkiye'den en fazla işçi göçü Almanya'ya yapılmıştır.",
+    "hint": "İpucu: 1961 yılında imzalanan İş Gücü Anlaşması ile Türk işçilerinin sanayi sektöründe çalışmak üzere yoğun olarak göç ettiği Orta Avrupa ülkesini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T15-S05",
+    "prompt": "Karahanlılar döneminde Yusuf Has Hacib tarafından yazılan, Türk-İslam edebiyatının ilk siyasetnamesi kabul edilen ve \"mutluluk veren bilgi\" anlamına gelen eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kutadgu Bilig",
+      "Divanu Lügati't-Türk",
+      "Atabetü'l Hakayık",
+      "Manas Destanı"
+    ],
+    "correct": 0,
+    "explanation": "Yusuf Has Hacib tarafından yazılan ve hükümdarlara devleti yönetme konusunda öğütler veren Kutadgu Bilig, Türk-İslam kültürünün ilk yazılı siyasetnamesidir.",
+    "hint": "İpucu: Eserin adı Türkçede 'kut' (mutluluk, devlet idaresi) kökünden türetilmiş olup devlet yönetimi ve adalet ilkelerini ele alır."
+  },
+  {
+    "id": "COGRAFYA4-T15-S06",
+    "prompt": "Heyelan olaylarının can ve mal kayıplarına yol açmasını önlemek ve zararlarını azaltmak için çeşitli tedbirler alınmaktadır.\n\nBuna göre, aşağıdakilerden hangisi heyelan riskini azaltmaya yönelik uygulamalardan biri değildir?",
+    "choices": [
+      "Yamaç dengesini korumak için istinat duvarı örülmesi",
+      "Yamaç tabanlarının yol yapımı için kazılarak dikleştirilmesi",
+      "Eğimli yamaçlarda suyun tahliyesi için drenaj kanalları açılması",
+      "Yamaçlarda uygun ağaçlandırma ve teraslama çalışmalarının yapılması"
+    ],
+    "correct": 1,
+    "explanation": "Yol yapımı sırasında yamaç tabanlarının kazılarak dikleştirilmesi yamacın dengesini bozar ve heyelan tehlikesini artırır.",
+    "hint": "İpucu: Eğimli arazilerde yamacın dengesini bozan ve kütle hareketlerini kolaylaştıran beşerî müdahaleyi belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T15-S07",
+    "prompt": "Yeryüzünde nüfusun dağılışını etkileyen en önemli doğal faktör iklim şartlarıdır. Aşırı sıcak ve kurak alanlar ile aşırı soğuk alanlarda yerleşmeler oldukça sınırlıdır.\n\nBuna göre, aşağıdaki bölgelerin hangisinde nüfusun seyrek olması öncelikle düşük sıcaklık koşullarıyla açıklanır?",
+    "choices": [
+      "Büyük Sahra Çölü",
+      "Grönland Adası",
+      "Arap Yarımadası",
+      "Victoria Çölü"
+    ],
+    "correct": 1,
+    "explanation": "Grönland Adası kutup ikliminin hâkim olduğu, sıcaklıkların yıl boyu sıfırın altında seyrettiği ve buzullarla kaplı bir alan olduğu için seyrek nüfusludur.",
+    "hint": "İpucu: Seçenekler arasında yılın büyük bölümünde sıfırın altındaki sıcaklıklar ve buz örtüsüyle kaplı olan kutup bölgesindeki adayı belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T15-S08",
+    "prompt": "Doğal afetler meydana geldikten hemen sonra arama kurtarma, ilk yardım ve geçici barınma faaliyetlerinin aksamadan yürütülmesi büyük önem taşır.\n\nAşağıdakilerden hangisi bu aşamada yer alan afet sonrası müdahale çalışmalarından biridir?",
+    "choices": [
+      "Erken uyarı sistemlerinin faaliyete geçirilmesi",
+      "Binaların deprem yönetmeliklerine göre inşa edilmesi",
+      "Afet toplanma alanlarında çadır ve seyyar hastanelerin kurulması",
+      "Riskli alanların haritalarının çıkarılıp imar planlarının düzenlenmesi"
+    ],
+    "correct": 2,
+    "explanation": "Çadır ve seyyar hastanelerin kurulması, afetin gerçekleşmesinin hemen ardından afetten etkilenenlerin ihtiyaçlarını gidermek için yapılan müdahale faaliyetlerindendir.",
+    "hint": "İpucu: Afetin gerçekleşmesinin hemen ardından afetzedelerin temel barınma ve sağlık ihtiyaçlarını karşılamaya yönelik uygulamayı bulunuz."
+  },
+  {
+    "id": "COGRAFYA4-T15-S09",
+    "prompt": "Bir ülkenin ekonomik kalkınmışlık düzeyi yükseldikçe çalışan nüfusun ekonomik faaliyet kollarına dağılımında ve Gayrisafi Yurt İçi Hasıla (GSYH) paylarında belirgin değişimler yaşanır.\n\nBuna göre, gelişmiş bir ülke için aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Hizmet sektöründe çalışanların oranının yüksek olduğu",
+      "Kişi başına düşen gayrisafi yurt içi hasılanın fazla olduğu",
+      "Tarım sektörünün gayrisafi yurt içi hasıladaki payının sanayiden yüksek olduğu",
+      "Nüfusun eğitim ve sağlık hizmetlerine erişim düzeyinin gelişmiş olduğu"
+    ],
+    "correct": 2,
+    "explanation": "Gelişmiş ülkelerde tarım sektörünün gayrisafi yurt içi hasıladaki payı düşüktür; ekonomi daha çok hizmet ve sanayi sektörlerine dayanır.",
+    "hint": "İpucu: Gelişmiş ülkelerde ekonominin lokomotifi olan sektörlerin hizmet ve sanayi olduğunu, birincil sektör payının ise düşük kaldığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA4-T15-S10",
+    "prompt": "Sanayi devriminden sonra göç alarak hızla büyüyen şehirlerde kontrolsüz büyümenin sonucunda çeşitli çevresel ve mekânsal sorunlar ortaya çıkmaktadır.\n\nAşağıdakilerden hangisi bu durumun bir sonucu olarak ortaya çıkan mekânsal sorunlardan biri değildir?",
+    "choices": [
+      "Sanayi tesislerinin yerleşim alanları içerisinde kalması",
+      "Şehir içi ulaşımda trafik sıkışıklığının artması",
+      "Tarım ve orman alanlarının betonlaşarak azalması",
+      "Şehir merkezindeki kişi başına düşen yeşil alan miktarının artması"
+    ],
+    "correct": 3,
+    "explanation": "Hızlı ve plansız kentleşme yeşil alanların azalmasına ve betonlaşmaya yol açar; kişi başına düşen yeşil alan miktarını artırmaz, aksine azaltır.",
+    "hint": "İpucu: Hızlı ve çarpık kentleşmenin doğal çevre ve şehir içi dinlenme alanları üzerindeki olumsuz etkisini değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T16-S01",
+    "prompt": "Eğimli yamaçlarda yerçekimi, aşırı yağış ve killi toprak yapısının etkisiyle tabakaların yamaç boyunca aşağıya doğru kayması sonucunda heyelanlar oluşur.\n\nArazinin eğim ve yağış koşulları göz önüne alındığında, Türkiye'de aşağıdaki alanların hangisinde heyelan görülme olasılığı diğerlerine göre daha azdır?",
+    "choices": [
+      "Doğu Karadeniz Dağları",
+      "Menteşe Yöresi",
+      "Konya Ovası",
+      "Batı Karadeniz kıyı dağları"
+    ],
+    "correct": 2,
+    "explanation": "Heyelan oluşabilmesi için dik eğim, bol yağış ve killi arazi gereklidir. Konya Ovası düz ve az engebeli yer şekillerine sahip olup kurak bir iklim hüküm sürdüğü için heyelan riski oldukça düşüktür.",
+    "hint": "İpucu: Heyelan oluşumunda eğimli araziler ve yüksek yağış temel etkendir; yer şekillerinin düz ve kurak olduğu yerleri düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T16-S02",
+    "prompt": "Bilgi ve iletişim teknolojilerinin hızla geliştiği günümüzde; donanım ve yazılım tasarımı, veri işleme ve analiz etme, çevrim içi ağ yönetimi ve AR-GE çalışmaları gibi doğrudan bilgi üretmeye yönelik faaliyetler ayrı bir ekonomik sektör altında toplanmıştır.\n\nBu faaliyetler aşağıdaki ekonomik sektörlerden hangisi içinde yer alır?",
+    "choices": [
+      "Birincil",
+      "İkincil",
+      "Üçüncül",
+      "Dördüncül"
+    ],
+    "correct": 3,
+    "explanation": "Bilişim teknolojileri, yazılım geliştirme, veri tabanı yöneticiliği, internet hizmetleri ve AR-GE gibi bilgi tabanlı faaliyetler dördüncül ekonomik faaliyet sektörünü oluşturur.",
+    "hint": "İpucu: Klasik hizmet sektöründen ayrılarak günümüz bilişim, araştırma ve yazılım temelli bilgi üretim alanını kapsayan sektörü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T16-S03",
+    "prompt": "Atlas Okyanusu ile Akdeniz'i birbirine bağlayan, Avrupa ile Afrika kıtaları arasında yer alan ve dünya deniz ticaretinde çok önemli bir geçiş noktası olan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cebelitarık Boğazı",
+      "Malakka Boğazı",
+      "Hürmüz Boğazı",
+      "Panama Kanalı"
+    ],
+    "correct": 0,
+    "explanation": "Cebelitarık Boğazı, Akdeniz'i Atlas Okyanusu'na bağlayan ve İspanya ile Fas arasında yer alan stratejik bir su yoludur.",
+    "hint": "İpucu: Akdeniz havzasından batıya, Atlas Okyanusu'na açılan tarihi boğazı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T16-S04",
+    "prompt": "Kırsal alanlardan kentlere doğru yaşanan hızlı göçler sonucunda, göç veren kırsal bölgelerde çeşitli mekânsal ve sosyoekonomik sonuçlar ortaya çıkar.\n\nAşağıdakilerden hangisi göç veren kırsal yerleşmelerde ortaya çıkan durumlardan biri değildir?",
+    "choices": [
+      "Tarım arazilerinin ekilmeyip boş kalması",
+      "Kalan nüfus içinde yaşlı oranının yükselmesi",
+      "Okul ve sağlık tesisi gibi yatırımların atıl hâle gelmesi",
+      "Kişi başına düşen mera ve tarım arazisinin yetersiz kalması"
+    ],
+    "correct": 3,
+    "explanation": "Kırsal alanlar göç verdikçe nüfus azalır. Nüfus azaldığı için kişi başına düşen arazi yetersiz kalmaz; tam aksine tarım alanları işlenemez duruma gelir ve boş kalır.",
+    "hint": "İpucu: Göç veren bir bölgede insan sayısı azalacağı için toprak ve kaynak üzerindeki nüfus baskısının nasıl değişeceğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T16-S05",
+    "prompt": "Türklerin İslamiyet'i kabulünden sonraki ilk dönemde, Araplara Türkçeyi öğretmek ve bu dilin zenginliğini ortaya koymak amacıyla Kaşgarlı Mahmud tarafından 11. yüzyılda yazılan ve ilk Türkçe sözlük kabul edilen eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divanu Lügati't-Türk",
+      "Atabetü'l-Hakayık",
+      "Dede Korkut Hikâyeleri",
+      "Risaletü'n-Nushiyye"
+    ],
+    "correct": 0,
+    "explanation": "Kaşgarlı Mahmud tarafından yazılan ve dönemin Türk boyları, coğrafyası ve kültürü hakkında zengin bilgiler sunan ilk sözlük Divanu Lügati't-Türk'tür.",
+    "hint": "İpucu: Eserin adı 'Türk Dillerinin Sözlüğü' anlamına gelir ve Kaşgarlı Mahmud'un en önemli yapıtıdır."
+  },
+  {
+    "id": "COGRAFYA4-T16-S06",
+    "prompt": "Gelişmiş ülkelerde çalışan nüfusun büyük kısmı hizmet (üçüncül) ve sanayi (ikincil) sektörlerinde istihdam edilirken, tarım (birincil) sektöründe çalışanların oranı oldukça düşüktür.\n\nBuna göre, aktif nüfusunun %68'i üçüncül, %28'i ikincil ve %4'ü birincil sektörde çalışan bir ülke için aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Ortalama insan ömrü uzundur.",
+      "Kişi başına düşen enerji tüketimi fazladır.",
+      "Nüfusun büyük bölümü kırsal alanlarda yaşamaktadır.",
+      "Tarımsal üretimde modern teknikler kullanılmaktadır."
+    ],
+    "correct": 2,
+    "explanation": "Sanayi ve hizmet sektörlerinin baskın olduğu gelişmiş ülkelerde nüfusun büyük bölümü kentlerde yaşar; kırsal nüfus oranı oldukça düşüktür.",
+    "hint": "İpucu: Hizmet ve sanayi oranının çok yüksek olduğu gelişmiş toplumlarda kentsel ve kırsal nüfus oranını değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T16-S07",
+    "prompt": "Yeryüzünde sıcaklık ve nemin aşırı yüksek olduğu Amazon ve Kongo havzaları gibi ekvatoral alçak araziler, yerleşmelerin çok seyrek görüldüğü alanlardır.\n\nBu alanlarda nüfus yoğunluğunun az olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sıcak ve aşırı nemli iklim ile sık orman örtüsü",
+      "Buzulların geniş yer kaplaması ve donmuş topraklar",
+      "Şiddetli kuraklık ve su kaynaklarının yetersizliği",
+      "Kış mevsiminin çok sert ve uzun sürmesi"
+    ],
+    "correct": 0,
+    "explanation": "Ekvatoral kuşaktaki alçak araziler yıl boyu aşırı sıcak ve nemli olduğu, aynı zamanda gür yağmur ormanlarıyla kaplı olduğu için yerleşmeye elverişli değildir.",
+    "hint": "İpucu: Ekvator çevresindeki yağmur ormanlarının iklim ve nem koşullarını göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T16-S08",
+    "prompt": "Türkiye'de 1960'lı yıllardan itibaren hızlı nüfus artışının kalkınma üzerindeki baskısını hafifletmek ve toplum sağlığını iyileştirmek amacıyla nüfus artış hızını düşürmeye yönelik yeni politikalar uygulanmaya başlanmıştır.\n\nAşağıdakilerden hangisi bu dönemde alınan kararlar ve yapılan uygulamalar arasında yer alır?",
+    "choices": [
+      "Aile planlaması ve nüfus planlaması yasasının çıkarılması",
+      "Çok çocuklu ailelere arazi ve madalya verilmesi",
+      "Evlenme yaşının yasal olarak düşürülmesi",
+      "Yurt dışından gelen göçmenlere vergi muafiyeti getirilmesi"
+    ],
+    "correct": 0,
+    "explanation": "1965 yılında çıkarılan Nüfus Planlaması Kanunu ile Türkiye'de nüfus artış hızını azaltmaya ve aile planlamasını yaygınlaştırmaya yönelik politikalara geçilmiştir.",
+    "hint": "İpucu: Nüfus artış hızını kontrol altına almak ve ailelerin istedikleri sayıda çocuk sahibi olmalarını sağlamak amacıyla yürürlüğe konan düzenlemeyi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T16-S09",
+    "prompt": "Okyanus veya deniz tabanlarında meydana gelen şiddetli depremler, deniz altı volkanik patlamaları ve denizaltı heyelanları sonucunda dev boyutlu dalgalar oluşarak kıyı alanlarında büyük yıkımlara yol açar.\n\nBu doğal afet türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tsunami",
+      "Kasırga",
+      "Tornado",
+      "Çığ"
+    ],
+    "correct": 0,
+    "explanation": "Deniz ve okyanus tabanlarında meydana gelen tektonik deprem, çökme veya patlamaların oluşturduğu dev dalgalara tsunami denir.",
+    "hint": "İpucu: Deniz tabanındaki tektonik hareketlerin kıyılara ulaştırdığı dev su dalgalarını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T16-S10",
+    "prompt": "Basra Körfezi’ne kıyısı olan ülkelerin dünya pazarlarına sunduğu ham petrolün önemli bir kısmı deniz yoluyla taşınmaktadır. Bu körfezi Umman Denizi ve Hint Okyanusu’na bağlayan su yolu, küresel enerji taşımacılığında vazgeçilmez ve stratejik bir konuma sahiptir.\n\nBu parçada sözü edilen su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hürmüz Boğazı",
+      "Babülmendep Boğazı",
+      "Malakka Boğazı",
+      "Panama Kanalı"
+    ],
+    "correct": 0,
+    "explanation": "Basra Körfezi'ni Umman Denizi üzerinden Hint Okyanusu'na bağlayan ve Orta Doğu petrolünün dünya pazarlarına taşınmasında stratejik rol oynayan su yolu Hürmüz Boğazı'dır.",
+    "hint": "İpucu: Basra Körfezi'ndeki petrol tankerlerinin Umman Denizi ve açık okyanusa çıkabilmek için geçmek zorunda olduğu boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T17-S01",
+    "prompt": "Yükseltinin ve engebenin fazla olduğu alanlarda tarım alanları dar ve parçalıdır. Ulaşım olanaklarının kısıtlı olması sanayi ve ticaretin gelişmesini zorlaştırarak yerleşmelerin seyrek olmasına yol açar.\n\nBuna göre, aşağıdaki yörelerin hangisinde yerleşmenin seyrek olmasında arazinin engebeli olması daha belirleyici olmuştur?",
+    "choices": [
+      "Hakkâri Yöresi",
+      "Konya Ovası",
+      "Ergene Havzası",
+      "Şanlıurfa Platosu"
+    ],
+    "correct": 0,
+    "explanation": "Hakkâri Yöresi son derece yüksek ve dağlık bir araziye sahip olduğu için tarım, sanayi ve ulaşım gelişememiş; buna bağlı olarak nüfus ve yerleşme seyrek kalmıştır.",
+    "hint": "İpucu: Türkiye'nin en dağlık ve sarp arazilerine sahip doğu sınırındaki bölümü düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T17-S02",
+    "prompt": "1960'lı yıllardan itibaren Türkiye'den Almanya başta olmak üzere çeşitli Batı Avrupa ülkelerine çalışmak amacıyla yoğun bir nüfus hareketi yaşanmıştır.\n\nBu durum aşağıdaki göç türlerinden hangisine örnek gösterilebilir?",
+    "choices": [
+      "Siyasi sığınma göçü",
+      "İş gücüne dayalı ekonomik göç",
+      "Doğal afet kaynaklı zorunlu göç",
+      "Mübadele sonucu gerçekleşen göç"
+    ],
+    "correct": 1,
+    "explanation": "1960'lı yıllarda Türkiye ile Batı Avrupa ülkeleri arasında yapılan iş gücü anlaşmalarıyla gerçekleşen göçler ekonomik temelli işçi göçleridir.",
+    "hint": "İpucu: İnsanların yeni iş imkânları ve çalışma amacıyla başka bir ülkeye gitmesini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T17-S03",
+    "prompt": "Ham maddelerin işlenerek sanayi mamullerine veya yarı işlenmiş ürünlere dönüştürüldüğü faaliyetler ikincil ekonomik faaliyetler grubunda yer alır.\n\nBuna göre, aşağıdakilerden hangisi ikincil ekonomik faaliyet kolunda çalışan bir meslek mensubudur?",
+    "choices": [
+      "Madencilik yapan işçi",
+      "Tekstil fabrikasındaki dokuma ustası",
+      "Hastanede çalışan uzman doktor",
+      "Tarlasını sulayan çiftçi"
+    ],
+    "correct": 1,
+    "explanation": "Tekstil fabrikasında kumaş dokuma faaliyeti ham maddenin işlendiği imalat (sanayi) sektörü olduğu için ikincil ekonomik faaliyettir. Madenci ve çiftçi birincil, doktor ise üçüncül sektördedir.",
+    "hint": "İpucu: Fabrikada bir ham maddeyi işleyerek yeni bir sanayi ürünü ortaya çıkaran faaliyeti arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T17-S04",
+    "prompt": "Gelişmiş ülkelerde çalışan nüfusun sektörel dağılımında hizmet ve sanayi sektörlerinin payı çok yüksek iken tarım sektörünün payı oldukça düşüktür.\n\nBuna göre, çalışan nüfusunun %72'si üçüncül (hizmet), %24'ü ikincil (sanayi) sektörde yer alan bir ülke için aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Kişi başına düşen millî gelir yüksektir.",
+      "Ortalama yaşam süresi uzundur.",
+      "Kırsal nüfus oranı kent nüfusundan fazladır.",
+      "Eğitim ve sağlık hizmetleri gelişmiştir."
+    ],
+    "correct": 2,
+    "explanation": "Gelişmiş ülkelerde şehirleşme oranı oldukça yüksektir; kırsal nüfus oranı kent nüfusundan fazla değil, çok daha azdır.",
+    "hint": "İpucu: Gelişmiş ülkelerde halkın çoğunluğunun nerede (köyde mi, kentte mi) yaşadığını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T17-S05",
+    "prompt": "Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlayan ve deniz ulaşımında Güney Amerika kıtasını dolaşma zorunluluğunu ortadan kaldıran su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süveyş Kanalı",
+      "Panama Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "Panama Kanalı, Orta Amerika'da yer alarak Atlas Okyanusu ile Büyük Okyanus'u bağlamış ve gemilerin Macellan Boğazı'nı dolaşmasını önlemiştir.",
+    "hint": "İpucu: Kuzey ve Güney Amerika kıtalarını ayıran kıstakta açılmış olan yapay su yolunu hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T17-S06",
+    "prompt": "Yaz musonlarının getirdiği şiddetli yağışlar, alçak kıyı ovaları ve akarsuların taşması sonucunda Asya kıtasında büyük can ve mal kayıplarına yol açan taşkınlar meydana gelmektedir.\n\nBu durum aşağıdaki ülkelerin hangisinde diğerlerine göre daha sık ve etkili olarak yaşanmaktadır?",
+    "choices": [
+      "Suudi Arabistan",
+      "Bangladeş",
+      "Moğolistan",
+      "Mısır"
+    ],
+    "correct": 1,
+    "explanation": "Bangladeş, Muson Asyası'nda yer alması, Ganj ve Brahmaputra nehirlerinin deltalarında kurulmuş düz arazileri nedeniyle sel felaketlerinin en sık yaşandığı ülkedir.",
+    "hint": "İpucu: Güneydoğu Asya'da alçak deltalara ve bol muson yağışlarına sahip olan ülkeyi seçiniz."
+  },
+  {
+    "id": "COGRAFYA4-T17-S07",
+    "prompt": "Yaz aylarının aşırı sıcak ve kurak geçtiği, nem oranının düştüğü ve çam ormanları ile maki örtüsünün yaygın olduğu Akdeniz iklim bölgelerinde orman yangını riski çok yüksektir.\n\nBuna göre, Türkiye'de aşağıdaki alanların hangisinde yaz mevsiminde orman yangını tehlikesi diğerlerine göre daha fazladır?",
+    "choices": [
+      "Antalya ve Muğla kıyıları",
+      "Doğu Karadeniz kıyı kuşağı",
+      "Erzurum-Kars Platosu",
+      "Sivas çevresi"
+    ],
+    "correct": 0,
+    "explanation": "Antalya ve Muğla kıyıları Akdeniz ikliminde yer aldığı için yaz aylarında yüksek sıcaklık ve kuraklığa maruz kalır; bu durum orman yangını riskini en üst seviyeye çıkarır.",
+    "hint": "İpucu: Yaz mevsimi çok sıcak, kurak geçen ve kızılçam ormanlarının geniş yer kapladığı kıyı bölgesini arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T17-S08",
+    "prompt": "Türk-İslam edebiyatının ilk yazılı eserlerinden biridir. Yusuf Has Hacip tarafından 11. yüzyılda kaleme alınmış olup devrin hükümdarına devlet yönetimi, adalet ve ahlak konularında öğütler veren bir siyasetname niteliği taşır.\n\nHakkında bilgi verilen bu eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kutadgu Bilig",
+      "Manas Destanı",
+      "Orhun Yazıtları",
+      "Divan-ı Hikmet"
+    ],
+    "correct": 0,
+    "explanation": "Yusuf Has Hacip tarafından yazılan 'Mutluluk Veren Bilgi' anlamındaki Kutadgu Bilig, Türk-İslam döneminin ilk edebi eseri ve ilk siyasetnamesidir.",
+    "hint": "İpucu: 'Kutlu bilgi' veya 'mutluluk veren bilgi' anlamına gelen Yusuf Has Hacip eserini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T17-S09",
+    "prompt": "Su kaynaklarının bol, arazinin oldukça engebeli ve parçalı olduğu kırsal alanlarda evler birbirinden uzak mesafelere inşa edilir. Bu durum dağınık dokulu kır yerleşmelerinin ortaya çıkmasına neden olur.\n\nBuna göre, Türkiye'de dağınık dokulu kır yerleşmelerinin en yaygın görüldüğü coğrafi alan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Güneydoğu Anadolu Platosu",
+      "Doğu Karadeniz Bölümü",
+      "Konya Kapalı Havzası",
+      "Ergene Havzası"
+    ],
+    "correct": 1,
+    "explanation": "Doğu Karadeniz'de arazinin engebeli, tarım alanlarının parçalı ve su kaynaklarının çok bol olması nedeniyle evler yamaçlara dağınık şekilde serpiştirilmiştir.",
+    "hint": "İpucu: Her köşesinden su fışkıran, düz arazinin çok az olduğu dik yamaçlara sahip kıyı bölgesini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T17-S10",
+    "prompt": "Bilgi teknolojilerinin hızla ilerlemesiyle ortaya çıkan dördüncül ekonomik faaliyetler; bilginin toplanması, işlenmesi, iletilmesi ve araştırma-geliştirme (Ar-Ge) çalışmalarını kapsamaktadır.\n\nBuna göre, aşağıdakilerden hangisi dördüncül ekonomik faaliyet sektöründe çalışan kişilere örnektir?",
+    "choices": [
+      "Tarlada ürün hasadı yapan çiftçi",
+      "Otomobil fabrikasında montaj yapan işçi",
+      "Şirkette veri tabanı tasarlayan yazılım uzmanı",
+      "Şehirler arası hatta yolcu taşıyan otobüs şoförü"
+    ],
+    "correct": 2,
+    "explanation": "Dördüncül ekonomik faaliyetler; bilgi işlem, Ar-Ge, yazılım geliştirme ve veri tabanı yönetimi gibi ileri bilgi teknolojilerine dayalı hizmetleri kapsar. Çiftçilik birincil, fabrika işçiliği ikincil, şoförlük ise üçüncül sektördedir.",
+    "hint": "İpucu: Doğrudan ham madde üretmeyen ya da fabrika üretimi yapmayan; bilgi işlem, kodlama ve ileri teknolojiye dayalı AR-GE süreçlerini yürüten mesleğe odaklanınız."
+  },
+  {
+    "id": "COGRAFYA4-T18-S01",
+    "prompt": "Su kaynaklarının kısıtlı olduğu, arazinin düz veya az engebeli uzandığı kırsal bölgelerde evler genellikle su kuyusu veya çeşme gibi ortak kaynakların çevresinde birbirine yakın inşa edilir.\n\nBuna göre, Türkiye'nin coğrafi özellikleri dikkate alındığında aşağıdaki alanların hangisinde toplu dokulu kırsal yerleşmelerin daha yaygın olması beklenir?",
+    "choices": [
+      "Doğu Karadeniz kıyıları",
+      "İç Anadolu düzlükleri",
+      "Yıldız Dağları çevresi",
+      "Menteşe Yöresi kıyıları"
+    ],
+    "correct": 1,
+    "explanation": "Yer şekillerinin engebesiz ve su kaynaklarının kısıtlı olduğu İç Anadolu gibi kurak/yarı kurak bölgelerde toplu dokulu yerleşmeler yaygındır.",
+    "hint": "İpucu: Yağışın az, su kaynaklarının belirli noktalarda toplandığı ve yer şekillerinin sade olduğu iç bölgeleri düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T18-S02",
+    "prompt": "Gelişmekte olan bir ülkede son yirmi yılda aile planlaması çalışmalarının yaygınlaşması ve kadınların iş hayatına katılımının artmasıyla doğum oranları belirgin şekilde azalmıştır.\n\nBu ülkenin nüfus piramidinde meydana gelecek temel değişim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Piramidin tabanının daralması",
+      "Piramidin tavanının sivrileşmesi",
+      "Çocuk nüfus oranının hızla artması",
+      "Çalışma çağındaki nüfusun tükenmesi"
+    ],
+    "correct": 0,
+    "explanation": "Doğum oranlarının azalması, nüfus piramidinin en alt kısmını oluşturan 0-4 ve 5-9 yaş grubunun payını küçülterek tabanın daralmasına yol açar.",
+    "hint": "İpucu: Doğum oranlarındaki azalış piramidin en altındaki çocuk yaş gruplarını doğrudan etkiler."
+  },
+  {
+    "id": "COGRAFYA4-T18-S03",
+    "prompt": "Üretilen mal ve hizmetlerin tüketiciye ulaştırılması, yönetim, eğitim, sağlık, güvenlik ve bankacılık gibi doğrudan fiziksel bir ürün üretmeyen ancak insan ihtiyaçlarını karşılayan faaliyetler üçüncül ekonomik sektör içinde değerlendirilir.\n\nBuna göre, aşağıdakilerden hangisi üçüncül ekonomik faaliyet grubunda yer alan bir meslektir?",
+    "choices": [
+      "Tekstil fabrikası işçisi",
+      "Linyit madeni mühendisi",
+      "Banka müşteri temsilcisi",
+      "Buğday ve pamuk üreticisi"
+    ],
+    "correct": 2,
+    "explanation": "Banka müşteri temsilciliği finans ve hizmet sektörü bünyesinde yer aldığından üçüncül ekonomik faaliyettir.",
+    "hint": "İpucu: Tarım ve madencilik birincil, fabrika üretimi ikincil, doğrudan hizmet sunumu ise üçüncül sektöre aittir."
+  },
+  {
+    "id": "COGRAFYA4-T18-S04",
+    "prompt": "Akdeniz'i Atlas Okyanusu'na bağlayan ve Avrupa ile Afrika kıtalarını birbirinden ayıran doğal su yoludur. Dünya deniz ticaretinde Cebelitarık Boğazı olarak bilinen bu geçit, kıtalar arası ulaşımda kritik bir öneme sahiptir.\n\nBu boğazın kıyısında aşağıdaki ülkelerden hangisinin toprağı bulunmaktadır?",
+    "choices": [
+      "İspanya",
+      "Yunanistan",
+      "Almanya",
+      "İtalya"
+    ],
+    "correct": 0,
+    "explanation": "Cebelitarık Boğazı, İber Yarımadası'nın güneyinde yer alır ve boğazın kuzey kıyısında İspanya toprakları bulunmaktadır.",
+    "hint": "İpucu: Boğaz, İber Yarımadası ile Fas arasında yer alan stratejik bir geçittir."
+  },
+  {
+    "id": "COGRAFYA4-T18-S05",
+    "prompt": "I. Doğu Anadolu'daki engebeli dağ yamaçları\nII. Güneydoğu Anadolu'daki düz platolar\nIII. Karadeniz'in yoğun kar alan dik yamaçları\nIV. Ege Bölgesi'ndeki çöküntü ovaları\n\nYukarıda verilen alanların hangilerinde kış aylarında çığ afeti yaşanma olasılığı diğerlerine göre daha yüksektir?",
+    "choices": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correct": 1,
+    "explanation": "Çığ afeti, yoğun kar yağışı ile birlikte dik ve engebeli arazilerin bulunduğu Doğu Anadolu ve Doğu Karadeniz gibi dağlık yamaçlarda sık görülür.",
+    "hint": "İpucu: Çığ oluşabilmesi için hem yoğun kar örtüsüne hem de dik eğimli dağlık yamaçlara ihtiyaç vardır."
+  },
+  {
+    "id": "COGRAFYA4-T18-S06",
+    "prompt": "Deprem sarsıntısı başladığında binaların içinde bulunan kişilerin paniğe kapılmadan kendilerini koruyacak doğru davranışları sergilemesi hayati önem taşır.\n\nBuna göre, deprem anında bina içerisinde bulunan bir kişinin aşağıdakilerden hangisini yapması doğru bir davranıştır?",
+    "choices": [
+      "Hızla asansöre binerek alt katlara inmek",
+      "Balkona çıkarak çevredekilerden yardım istemek",
+      "Sağlam bir eşyanın yanında Çök-Kapan-Tutun hareketini uygulamak",
+      "Pencereleri ve kapıları ardına kadar açarak dışarı sarkmak"
+    ],
+    "correct": 2,
+    "explanation": "Deprem anında asansör, balkon ve merdivenlerden uzak durulmalı; devrilmeyecek sağlam bir eşyanın yanında 'Çök-Kapan-Tutun' pozisyonu alınmalıdır.",
+    "hint": "İpucu: Düşen cisimlerden korunmak için hacmi küçülterek güvenli bir nesneye tutunmak gerekir."
+  },
+  {
+    "id": "COGRAFYA4-T18-S07",
+    "prompt": "1923 yılında imzalanan Lozan Barış Antlaşması'na ek olarak yapılan sözleşme doğrultusunda Türkiye ile Yunanistan arasında gerçekleşen ve iki ülkenin karşılıklı olarak vatandaşlarını yer değiştirmesini içeren göç hareketi aşağıdakilerden hangisidir?",
+    "choices": [
+      "İşçi göçü",
+      "Beyin göçü",
+      "Mübadele göçü",
+      "Mevsimlik göç"
+    ],
+    "correct": 2,
+    "explanation": "Türkiye ve Yunanistan arasında antlaşma şartlarına bağlı olarak zorunlu nüfus değişimi şeklinde gerçekleştirilen göç, mübadele göçüdür.",
+    "hint": "İpucu: Uluslararası antlaşmalarla kararlaştırılan karşılıklı nüfus değişimi kavramını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T18-S08",
+    "prompt": "11. yüzyılda Kaşgarlı Mahmut tarafından kaleme alınan, Türk dilinin zenginliğini ve inceliklerini Araplara öğretmek amacıyla hazırlanan ilk Türkçe sözlük niteliğindeki eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divânu Lugâti't-Türk",
+      "Kutadgu Bilig",
+      "Atabetü'l-Hakâyık",
+      "Dede Korkut Hikâyeleri"
+    ],
+    "correct": 0,
+    "explanation": "Kaşgarlı Mahmut'un yazdığı ve Türk dünyasının ilk kapsamlı sözlüğü ile haritasını barındıran eser Divânu Lugâti't-Türk'tür.",
+    "hint": "İpucu: Eserin ismi Türk dillerinin toplanmış sözlüğü anlamına gelmektedir."
+  },
+  {
+    "id": "COGRAFYA4-T18-S09",
+    "prompt": "Kırsal kesimden büyük şehirlere doğru yaşanan kontrolsüz ve hızlı göçler, kentlerde mekânsal ve çevresel pek çok sorunun ortaya çıkmasına zemin hazırlamaktadır.\n\nAşağıdakilerden hangisi bu sürecin sonucunda kentlerde ortaya çıkan sorunlardan biri değildir?",
+    "choices": [
+      "Gecekondulaşma ve altyapı yetersizliği",
+      "Verimli tarım arazilerinin yerleşime açılması",
+      "Trafik yoğunluğunun ve hava kirliliğinin artması",
+      "Tarımsal üretimde modern makinelerin yaygınlaşması"
+    ],
+    "correct": 3,
+    "explanation": "Tarımsal üretimde makineleşme kırsal alanlara yönelik bir teknolojik gelişmedir, hızlı şehirleşmenin kentte yarattığı bir sorun değildir.",
+    "hint": "İpucu: Şehir merkezinde kontrolsüz nüfus yığılmasının meydana getirdiği kentsel problemler dışındaki seçeneğe odaklanınız."
+  },
+  {
+    "id": "COGRAFYA4-T18-S10",
+    "prompt": "Çin, Japonya, Şili ve Filipinler gibi Büyük Okyanus kıyısında yer alan ülkeler dünyada deprem ve volkanizma faaliyetlerinin en yoğun yaşandığı kuşakta yer almaktadır.\n\nSöz konusu bu deprem ve volkanizma kuşağı coğrafyada aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Atlas Okyanusu Sırtı",
+      "Pasifik Ateş Çemberi",
+      "Alp-Himalaya Kuşağı",
+      "Doğu Afrika Kırık Sistemi"
+    ],
+    "correct": 1,
+    "explanation": "Büyük Okyanus (Pasifik) çevresinde yer alan ve yeryüzündeki depremler ile volkanik patlamaların çoğunun gerçekleştiği kuşak Pasifik Ateş Çemberi olarak adlandırılır.",
+    "hint": "İpucu: Büyük Okyanus'un diğer adını taşıyan ve volkanik patlamalara atfen 'ateş' kelimesini içeren kuşağı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T19-S01",
+    "prompt": "İnsanların yerleşim yeri seçiminde su kaynaklarının varlığı ve ılıman iklim şartları en önemli faktörler arasında yer almaktadır. Bazı alanlarda ise aşırı kuraklık ve su kaynaklarının yetersizliği yerleşmelerin çok seyrek olmasına yol açmıştır.\n\nBuna göre, aşağıdaki alanların hangisinde yerleşmelerin seyrek olmasının temel nedeni kuraklık ve su yetersizliğidir?",
+    "choices": [
+      "Amazon Havzası",
+      "Büyük Sahra Çölü",
+      "İskandinav Yarımadası",
+      "Batı Avrupa Kıyıları"
+    ],
+    "correct": 1,
+    "explanation": "Büyük Sahra Çölü, dönenceler çevresindeki aşırı kurak ve sıcak iklim koşulları ile su kaynaklarının kıtlığı nedeniyle dünyada yerleşmelerin en seyrek olduğu alanlardan biridir.",
+    "hint": "İpucu: Dönenceler çevresinde yer alan ve yağış miktarının son derece düşük olduğu geniş çöl alanını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T19-S02",
+    "prompt": "Hammaddeyi işleyerek kullanılabilir mamul veya yarı mamul madde hâline getiren imalat, inşaat ve enerji üretimi gibi faaliyetler ikincil ekonomik sektör içinde yer alır.\n\nBuna göre, aşağıdakilerden hangisi ikincil ekonomik faaliyet kolunda çalışan bir kişidir?",
+    "choices": [
+      "Demir-çelik fabrikasındaki döküm ustası",
+      "Tarlasında pamuk yetiştiren çiftçi",
+      "Hastanede görev yapan göz doktoru",
+      "Madenden kömür çıkaran maden işçisi"
+    ],
+    "correct": 0,
+    "explanation": "Sanayi tesislerinde, fabrikalarda ve atölyelerde hammaddelerin işlenmesinde çalışanlar ikincil ekonomik faaliyet grubunda yer alır. Demir-çelik fabrikası işçisi bir sanayi kolunda yer aldığından ikincil sektöre dahildir.",
+    "hint": "İpucu: Hammaddenin doğrudan doğadan çıkarılması değil, fabrikada işlenerek yeni bir ürüne dönüştürülmesi sürecini arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T19-S03",
+    "prompt": "Bir ülkede çalışan nüfusun ekonomik faaliyet kollarına dağılımı o ülkenin gelişmişlik seviyesi hakkında önemli bilgiler verir. Az gelişmiş ülkelerde nüfusun büyük kısmı birincil sektörde istihdam edilirken gelişmiş ülkelerde bu oran oldukça düşüktür.\n\nBuna göre, aşağıdaki ülkelerin hangisinde çalışan nüfus içinde birincil ekonomik sektörün payı diğerlerine göre daha yüksektir?",
+    "choices": [
+      "Somali",
+      "Almanya",
+      "İngiltere",
+      "Japonya"
+    ],
+    "correct": 0,
+    "explanation": "Somali, ekonomik olarak az gelişmiş bir ülke olduğu için çalışan nüfusunun büyük bir bölümü tarım, hayvancılık gibi birincil ekonomik sektörde faaliyet göstermektedir.",
+    "hint": "İpucu: Sanayileşmemiş ve ekonomik gelişmişlik seviyesi diğer üç ülkeye göre daha geride kalmış olan ülkeyi belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T19-S04",
+    "prompt": "Dünya deniz ticaretinde mesafeleri kısaltmak amacıyla yapılan kanallar, bazı doğal su yollarının önemini azaltmıştır. Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlayan ve Güney Amerika kıtasını dolaşma ihtiyacını ortadan kaldıran yapay su yolu açılmıştır.\n\nSözü edilen bu su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Panama Kanalı",
+      "Süveyş Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 0,
+    "explanation": "Atlas Okyanusu ile Büyük Okyanus'u (Pasifik) birbirine bağlayan ve Macellan Boğazı'nın önemini azaltan yapay su yolu Panama Kanalı'dır.",
+    "hint": "İpucu: Orta Amerika'da yer alan ve Kuzey ile Güney Amerika'yı birbirinden ayıran kanalı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T19-S05",
+    "prompt": "Okyanus veya deniz diplerinde meydana gelen tektonik depremler, deniz altı volkanizması ya da büyük kütle hareketleri sonucunda oluşan dev dalgalar kıyı bölgelerinde büyük can ve mal kayıplarına yol açmaktadır.\n\nBu doğal afet türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tsunami",
+      "Kasırga",
+      "Heyelan",
+      "Erozyon"
+    ],
+    "correct": 0,
+    "explanation": "Deniz tabanında yaşanan deprem, volkanizma ve kütle hareketleri gibi tektonik olaylar sonucu meydana gelen dev dalgalara tsunami denir.",
+    "hint": "İpucu: Okyanus ve deniz kıyılarında hissedilen, deprem kaynaklı dev deniz dalgalarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T19-S06",
+    "prompt": "Eğimli arazilerde yer çekimi, aşırı yağış ve killi toprak yapısının etkisiyle yamaçtaki toprak ve ana kayanın aşağıya doğru hareket etmesi sonucu heyelanlar meydana gelir.\n\nAşağıdakilerden hangisi heyelan tehlikesine karşı alınabilecek önlemlerden biridir?",
+    "choices": [
+      "Yamaç dengesini korumak için istinat duvarları ve drenaj kanalları yapmak",
+      "Eğimli yamaçların etek kısımlarında geniş yol kazıları açmak",
+      "Heyelan riski taşıyan dik yamaçlara çok katlı konutlar inşa etmek",
+      "Yamaçlardaki orman ve çalı örtüsünü temizleyerek tarım arazisi açmak"
+    ],
+    "correct": 0,
+    "explanation": "İstinat duvarları yamacın kaymasını fiziksel olarak tutmaya yararken drenaj kanalları topraktaki fazla suyun tahliyesini sağlayarak heyelan riskini azaltır.",
+    "hint": "İpucu: Yamacın yükünü artıran ya da dengesini bozan değil, suyu tahliye eden ve yamacı destekleyen uygulamayı arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T19-S07",
+    "prompt": "Türkiye'de özellikle 1950'li yıllardan sonra tarımda makineleşme, miras yoluyla tarım alanlarının bölünmesi ve kentlerdeki iş imkânları nedeniyle kırsal kesimden büyük kentlere doğru göç hareketi hız kazanmıştır.\n\nAşağıdakilerden hangisi göç veren kırsal yerleşmelerde ortaya çıkan durumlardan biridir?",
+    "choices": [
+      "Tarım arazilerinin boş kalması ve üretimin azalması",
+      "Konut kiralarının hızla artış göstermesi",
+      "Şehir içi trafikte aksamalar yaşanması",
+      "Sanayi tesislerinin yerleşim yerleri içinde kalması"
+    ],
+    "correct": 0,
+    "explanation": "Kırsal alanların dışarıya yoğun göç vermesi sonucunda iş gücü açığı oluşur, köylerdeki evler metruk hâle gelir ve tarım alanları işlenmeyerek boş kalır.",
+    "hint": "İpucu: Kentlerde yaşanan sorunları değil, nüfusu azalan ve insan gücünü kaybeden köylerdeki değişimleri düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T19-S08",
+    "prompt": "Kazakistan'ın Türkistan şehrinde yer alan, UNESCO Dünya Mirası Listesi'nde koruma altında bulunan ve Türk-İslam dünyasının en önemli manevi merkezlerinden biri kabul edilen tarihi eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hoca Ahmed Yesevi Türbesi",
+      "Mostar Köprüsü",
+      "Mevlana Külliyesi",
+      "Tac Mahal"
+    ],
+    "correct": 0,
+    "explanation": "Kazakistan'ın Türkistan kentinde bulunan Hoca Ahmed Yesevi Türbesi, Türk-İslam dünyasının ortak kültürel mirasının en önemli mimari yapılarından biridir.",
+    "hint": "İpucu: Kazakistan'ın Türkistan kentinde türbesi bulunan büyük Türk mutasavvıfını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T19-S09",
+    "prompt": "Orta Asya'nın coğrafi özellikleri, bozkır iklimi ve geniş otlaklar konargöçer Türk kültürünün temel belirleyicisi olmuştur.\n\nBuna göre, aşağıdakilerden hangisi konargöçer Türk kültürünün özelliklerinden biri değildir?",
+    "choices": [
+      "Geniş alanlarda sulu tarım ve pirinç plantasyonları kurulması",
+      "Hızlı hareket etmeyi sağlayan atın günlük yaşamda önemli yer tutması",
+      "Kolay taşınabilir ve sökülüp takılabilir keçe çadırların (yurt) kullanılması",
+      "Hayvansal ürünlerden elde edilen deri, halı ve kilim dokumacılığının gelişmesi"
+    ],
+    "correct": 0,
+    "explanation": "Geniş sulu tarım ve pirinç plantasyonları yerleşik düzene ve muson/ekvatoral iklim koşullarına aittir; konargöçer Türkler temel geçim kaynağı olarak hayvancılıkla uğraşmıştır.",
+    "hint": "İpucu: Yerleşik hayatın gerektirdiği ve bol su isteyen tarımsal faaliyetleri göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA4-T19-S10",
+    "prompt": "Levha sınırlarında yer alan genç oluşumlu arazilerde fay hatları boyunca şiddetli tektonik depremler ve volkanik patlamalar sık görülür. Eski kara kütlelerinin (kalkanların) bulunduğu arazilerde ise deprem riski oldukça azdır.\n\nBuna göre, aşağıdaki ülkelerin hangisinde yıkıcı deprem riski diğerlerine göre daha düşüktür?",
+    "choices": [
+      "Finlandiya",
+      "Endonezya",
+      "Japonya",
+      "Şili"
+    ],
+    "correct": 0,
+    "explanation": "Finlandiya, Baltık Kalkanı adı verilen çok eski ve masif bir kara kütlesi üzerinde yer aldığı için fay hatlarından uzaktır ve deprem tehlikesi düşüktür.",
+    "hint": "İpucu: Kuzey Avrupa'da yer alan ve aktif levha sınırlarından uzak, masif bir kütleye sahip olan ülkeyi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T20-S01",
+    "prompt": "Günümüzde teknolojinin ve iletişim olanaklarının hızla gelişmesiyle birlikte bilgi toplama, bilgiyi işleme, yazılım üretimi ve araştırma-geliştirme (Ar-Ge) gibi uzmanlık gerektiren faaliyetler ayrı bir sektör olarak değerlendirilmektedir.\n\nBuna göre, aşağıdakilerden hangisi dördüncül ekonomik faaliyet kolunda çalışan bir meslek grubudur?",
+    "choices": [
+      "Yazılım mühendisi",
+      "Kömür madencisi",
+      "Otobüs şoförü",
+      "Tekstil dokumacısı"
+    ],
+    "correct": 0,
+    "explanation": "Dördüncül ekonomik faaliyetler; bilgi teknolojileri, Ar-Ge, yazılım, veri analizi ve grafik tasarım gibi bilgi işlemeye dayalı alanları kapsar.",
+    "hint": "İpucu: Bilgisayar teknolojileri ve veri işleme süreçleriyle doğrudan ilişkili mesleği düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T20-S02",
+    "prompt": "Doğal afetler meydana geliş hızlarına göre \"ani gelişen\" ve \"yavaş gelişen\" afetler olarak iki gruba ayrılır.\n\nBuna göre, aşağıdaki afetlerden hangisinin etkisi uzun bir zamana yayılarak yavaş gerçekleşir?",
+    "choices": [
+      "Deprem",
+      "Çığ",
+      "Kuraklık",
+      "Tsunami"
+    ],
+    "correct": 2,
+    "explanation": "Kuraklık, yağış azlığı ve aşırı buharlaşma sonucu aylarca hatta yıllarca süren bir süreçte geliştiği için yavaş gerçekleşen afetler grubundadır.",
+    "hint": "İpucu: Yağış yetersizliğinin aylar ve yıllar içinde toprakta oluşturduğu su açığını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T20-S03",
+    "prompt": "Atlas Okyanusu ile Akdeniz’i birbirine bağlayan, aynı zamanda Avrupa ile Afrika kıtaları arasında doğal bir sınır oluşturan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süveyş Kanalı",
+      "Cebelitarık Boğazı",
+      "Hürmüz Boğazı",
+      "Panama Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "Akdeniz'i Atlas Okyanusu'na bağlayan ve İspanya ile Fas arasında yer alan doğal su yolu Cebelitarık Boğazı'dır.",
+    "hint": "İpucu: Akdeniz'in batı çıkışında yer alan boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T20-S04",
+    "prompt": "Türkiye’de kırsal alanlardan şehirlere doğru yaşanan yoğun göçler, göç veren kırsal yerleşim birimlerinde de çeşitli mekânsal ve sosyoekonomik sonuçlara neden olmaktadır.\n\nAşağıdakilerden hangisi göç veren kırsal yerleşmelerde ortaya çıkan durumlardan biridir?",
+    "choices": [
+      "Tarım arazilerinin boş kalması",
+      "Şehir içi trafiğin aksaması",
+      "Gecekondu semtlerinin genişlemesi",
+      "Fabrikaların iş gücü bulamaması"
+    ],
+    "correct": 0,
+    "explanation": "Kırsal kesim göç verdiğinde nüfus azalır ve buna bağlı olarak tarım arazileri işlenemeyip boş kalır. Diğer şıklar ise göç alan şehirlerin sorunlarıdır.",
+    "hint": "İpucu: Köyden kente göç edildiğinde kırsalda geride kalan üretim alanlarını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T20-S05",
+    "prompt": "Gelişmiş ülkelerde çalışan nüfusun büyük kısmı üçüncül (hizmet) ve ikincil (sanayi) sektörlerde yer alırken birincil sektörde çalışanların payı oldukça düşüktür.\n\nBuna göre, aşağıdaki ülkelerin hangisinde üçüncül ekonomik faaliyetlerde çalışan nüfus oranının diğerlerinden daha yüksek olması beklenir?",
+    "choices": [
+      "İngiltere",
+      "Çad",
+      "Somali",
+      "Bangladeş"
+    ],
+    "correct": 0,
+    "explanation": "İngiltere gelişmiş bir ülke olduğu için çalışan nüfusun çok büyük bir bölümü üçüncül (hizmet) sektöründe istihdam edilmektedir.",
+    "hint": "İpucu: Seçenekler arasında sanayileşmiş ve kişi başına düşen milli geliri en yüksek olan ülkeye odaklanınız."
+  },
+  {
+    "id": "COGRAFYA4-T20-S06",
+    "prompt": "Türkiye’de yer şekillerinin dağlık, eğimli ve engebeli olduğu sahalarda ulaşım zorlaşmakta, tarım alanları daralmakta ve bu nedenle nüfus ve yerleşme seyrek olmaktadır.\n\nAşağıdaki alanların hangisinde yerleşmelerin seyrek olması temel olarak bu nedene dayanır?",
+    "choices": [
+      "Çukurova",
+      "Ergene Havzası",
+      "Hakkâri Yöresi",
+      "Gediz Ovası"
+    ],
+    "correct": 2,
+    "explanation": "Hakkâri Yöresi yüksek, dağlık ve çok engebeli bir arazi yapısına sahip olduğu için yerleşmeler son derece seyrektir. Çukurova, Ergene ve Gediz ise düz ovalık alanlardır.",
+    "hint": "İpucu: Türkiye'nin doğusunda yer alan ve yükseltisi ile engebesi en fazla olan yöreyi değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T20-S07",
+    "prompt": "Özbekistan sınırları içinde yer alan, tarih boyunca İpek Yolu üzerinde önemli bir ticaret ve kültür merkezi olan, günümüzde de zengin medrese ve camileriyle Türk-İslam mirasını yaşatan tarihi şehir aşağıdakilerden hangisidir?",
+    "choices": [
+      "Semerkant",
+      "Saraybosna",
+      "Üsküp",
+      "Bakü"
+    ],
+    "correct": 0,
+    "explanation": "Özbekistan'da bulunan Semerkant, tarihi Registan Meydanı ve mimari eserleriyle Türk-İslam dünyasının en önemli kültür başkentlerindendir.",
+    "hint": "İpucu: Orta Asya'da bulunan ve Timur Devleti'ne de başkentlik yapmış olan kenti düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T20-S08",
+    "prompt": "Yaz aylarının sıcak ve kurak geçtiği, nem oranının düştüğü ve rüzgârın etkili olduğu alanlarda orman yangınlarının ortaya çıkma ve yayılma tehlikesi oldukça yüksektir.\n\nBuna göre, Türkiye'nin iklim koşulları dikkate alındığında aşağıdaki alanların hangisinde orman yangını tehlikesi diğerlerine göre daha fazladır?",
+    "choices": [
+      "Akdeniz kıyı kuşağı",
+      "Doğu Karadeniz kıyıları",
+      "Erzurum-Kars Platosu",
+      "Kuzeydoğu Anadolu Dağları"
+    ],
+    "correct": 0,
+    "explanation": "Akdeniz kıyılarında yazların çok sıcak ve kurak geçmesi ile kızılçam ormanlarının yaygın olması yangın riskini en üst seviyeye çıkarır.",
+    "hint": "İpucu: Yaz kuraklığının belirgin hissedildiği güney kıyılarımızdaki iklim bölgesini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T20-S09",
+    "prompt": "Su kaynaklarının kısıtlı olduğu ve yer şekillerinin düz ya da az engebeli uzandığı kırsal bölgelerde evler genellikle bir kuyu veya çeşme çevresinde birbirine bitişik olarak kurulur.\n\nBu şekilde kurulan yerleşmeler aşağıdaki yerleşme dokularından hangisiyle ifade edilir?",
+    "choices": [
+      "Dağınık yerleşme",
+      "Toplu yerleşme",
+      "Kıyı boyu yerleşme",
+      "Çizgisel yerleşme"
+    ],
+    "correct": 1,
+    "explanation": "Arazinin düz ve su kaynaklarının yetersiz olduğu alanlarda evlerin bir arada toplandığı yerleşme biçimine toplu yerleşme denir.",
+    "hint": "İpucu: Evlerin dağınık değil, birbirine yakın ve bir merkez çevresinde toplandığı dokuyu hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T20-S10",
+    "prompt": "Türkiye'de dağların denize paralel uzandığı kıyı bölgelerinde, kıyı ile iç kesimler arasındaki karayolu ve demiryolu ulaşımı genellikle doğal geçitler ve tüneller ile sağlanabilmektedir.\n\nAşağıdaki dağ sıralarından hangisinde kıyı ile iç kesimler arasındaki ulaşımda bu durum belirgin olarak yaşanır?",
+    "choices": [
+      "Kuzey Anadolu Dağları",
+      "Yıldız Dağları",
+      "Aydın Dağları",
+      "Menteşe Dağları"
+    ],
+    "correct": 0,
+    "explanation": "Kuzey Anadolu Dağları Karadeniz kıyısına paralel ve yüksek bir duvar gibi uzandığından, kıyı ile iç kesimler arasındaki ulaşım Zigana, Kop gibi dağ geçitleri ve tünellerle sağlanır.",
+    "hint": "İpucu: Karadeniz kıyısı boyunca uzanan yüksek sıradağları düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T21-S01",
+    "prompt": "Sıcaklığın ve kuraklığın çok yüksek, su kaynaklarının ise son derece kısıtlı olduğu çöl alanları, yeryüzünde yerleşmeyi sınırlandıran başlıca bölgeler arasında yer alır.\n\nBuna göre, aşağıdaki alanların hangisinde yerleşmelerin seyrek olması bu duruma örnektir?",
+    "choices": [
+      "Batı Avrupa kıyıları",
+      "Güneydoğu Asya deltaları",
+      "Büyük Sahra Bölgesi",
+      "Kuzeydoğu Amerika kıyıları"
+    ],
+    "correct": 2,
+    "explanation": "Büyük Sahra Bölgesi, dönenceler çevresindeki sıcak ve kurak iklim koşulları ile su yetersizliğine bağlı olarak dünyada yerleşmenin en seyrek olduğu alanlardan biridir.",
+    "hint": "İpucu: Kuzey Afrika'da geniş yer kaplayan ve aşırı kuraklık yaşanan çöl alanını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T21-S02",
+    "prompt": "Türkiye’de 1923-1965 yılları arasında nüfus artış hızını yükseltmeye yönelik politikalar uygulanırken, 1965 yılından itibaren nüfus artış hızını azaltmayı ve nüfusu planlamayı hedefleyen politikalara geçilmiştir.\n\nBu politika değişikliğinde aşağıdakilerden hangisi en çok etkili olmuştur?",
+    "choices": [
+      "Ülke dışından gelen göçlerin tamamen durması",
+      "Kırsal kesimde tarımsal iş gücü açığının oluşması",
+      "Hızlı nüfus artışının ekonomik kalkınmayı yavaşlatması",
+      "Çalışma çağındaki nüfus oranının yetersiz kalması"
+    ],
+    "correct": 2,
+    "explanation": "1960'lı yıllardan sonra hızlı nüfus artışının sağlık, eğitim, istihdam ve kalkınma üzerinde baskı oluşturması nedeniyle nüfus planlaması politikalarına geçilmiştir.",
+    "hint": "İpucu: Nüfusun ekonomik büyüme ve kaynaklar üzerindeki baskısını göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T21-S03",
+    "prompt": "Doğrudan ham madde üretimi ya da fabrika üretimi yapmayıp, insanlara hizmet sunulmasını içeren eğitim, sağlık, turizm, ticaret ve bankacılık gibi iş kolları üçüncül ekonomik faaliyetler içinde yer alır.\n\nBuna göre, aşağıdakilerden hangisi üçüncül ekonomik faaliyet sektöründe çalışan kişilere örnektir?",
+    "choices": [
+      "Pamuk toplayan tarım işçisi",
+      "Kömür ocağında çalışan madenci",
+      "Otel işletmesinde çalışan müdür",
+      "Tekstil fabrikasında çalışan dokuma ustası"
+    ],
+    "correct": 2,
+    "explanation": "Otel işletmesinde çalışmak turizm ve konaklama hizmeti sunduğu için üçüncül (hizmet) ekonomik faaliyet koluna aittir.",
+    "hint": "İpucu: Ham madde üretimi ya da sanayi imalatı yerine doğrudan hizmet sektöründe yer alan mesleği belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T21-S04",
+    "prompt": "Gelişmiş bir ülkede çalışan nüfusun sektörel dağılımında üçüncül (hizmet) ve ikincil (sanayi) sektörlerin oranı oldukça yüksekken, birincil (tarım) sektörün oranı oldukça düşüktür.\n\nBuna göre, çalışan nüfusunun %75'i hizmet, %22'si sanayi, %3'ü tarım sektöründe yer alan bir ülke için aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Ortalama yaşam süresi uzundur.",
+      "Kişi başına düşen millî gelir yüksektir.",
+      "Nüfusun büyük bölümü kentlerde yaşar.",
+      "Tarımsal üretimde geleneksel yöntemler hâkimdir."
+    ],
+    "correct": 3,
+    "explanation": "Gelişmiş ülkelerde tarımda çalışan nüfus oranı düşük olsa da modern tarım (entansif) yöntemleri kullanıldığından verim oldukça yüksektir; geleneksel ilkel yöntemler uygulanmaz.",
+    "hint": "İpucu: Gelişmiş ülkelerde tarımsal faaliyetlerin teknolojik imkânlarla ve yüksek verimle yapıldığını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T21-S05",
+    "prompt": "Büyük Okyanus ile Atlas Okyanusu'nu birbirine bağlayan, gemilerin Güney Amerika kıtasının en güneyindeki fırtınalı Macellan Boğazı’nı dolaşma zorunluluğunu ortadan kaldıran mühendislik harikası su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Süveyş Kanalı",
+      "Panama Kanalı",
+      "Korint Kanalı",
+      "Kiel Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "Panama Kanalı, Orta Amerika'da yer alarak Atlas Okyanusu ile Büyük Okyanus'u bağlamış ve deniz ticaretinde yolu büyük oranda kısaltmıştır.",
+    "hint": "İpucu: Orta Amerika kıstağında yer alan ve iki büyük okyanusu birbirine bağlayan yapay su yolunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T21-S06",
+    "prompt": "Türkiye’de ana dağ sıralarının genellikle doğu-batı doğrultusunda uzanması ulaşım ağlarının yönünü ve maliyetini doğrudan etkilemektedir.\n\nBuna göre, Türkiye'de yer şekillerinin uzanışına bağlı olarak aşağıdaki doğrultulardan hangisinde kara ve demir yolu yapım maliyetlerinin daha düşük olması beklenir?",
+    "choices": [
+      "Doğu - Batı",
+      "Kuzey - Güney",
+      "Kuzeybatı - Güneydoğu",
+      "Kuzeydoğu - Güneybatı"
+    ],
+    "correct": 0,
+    "explanation": "Dağlar doğu-batı yönünde uzandığı için bu doğrultudaki vadiler ve çöküntü alanları boyunca yol yapmak daha az tünel ve köprü gerektirdiğinden maliyet daha düşüktür.",
+    "hint": "İpucu: Dağların uzanış yönüyle paralel olan ulaşım hatlarında doğal engellerin daha az olacağını değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T21-S07",
+    "prompt": "Eğimli yamaçlarda biriken kalın kar örtüsünün iç ve dış dinamiklerin etkisiyle aşağıya doğru kayması sonucu çığ afetleri meydana gelir.\n\nTürkiye’nin yer şekilleri ve iklim özellikleri dikkate alındığında, aşağıdaki alanların hangisinde çığ afetinin görülme olasılığı diğerlerine göre daha yüksektir?",
+    "choices": [
+      "Ergene Havzası",
+      "Şanlıurfa Platosu",
+      "Doğu Anadolu’nun dağlık alanları",
+      "Çukurova Deltası"
+    ],
+    "correct": 2,
+    "explanation": "Doğu Anadolu Bölgesi'nde yükselti, eğim ve kış mevsimindeki yoğun kar yağışı çığ afetinin en fazla bu bölgede görülmesine neden olur.",
+    "hint": "İpucu: Yükseltisi, engebesi fazla ve kış aylarında yoğun kar yağışı alan bölgeyi göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T21-S08",
+    "prompt": "Sağanak yağışlar ve ani kar erimeleri sonucunda akarsu yataklarının taşmasıyla meydana gelen sel ve taşkınlar, can ve mal kayıplarına yol açan önemli afetlerdendir.\n\nAşağıdakilerden hangisi sel ve taşkın afetlerinin zararlarını en aza indirmek için alınması gereken önlemlerden biri değildir?",
+    "choices": [
+      "Akarsu yataklarının ıslah edilmesi",
+      "Dere yataklarının yerleşime açılması",
+      "Erken uyarı sistemlerinin kurulması",
+      "Havzadaki orman örtüsünün korunması"
+    ],
+    "correct": 1,
+    "explanation": "Dere yataklarının yerleşime açılması ve yapılaşma, taşkın riskini ve yaşanacak felaketin boyutunu daha da artırır.",
+    "hint": "İpucu: Afet riskini azaltmak yerine yerleşim alanlarını su baskınına açık hâle getiren uygulamayı arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T21-S09",
+    "prompt": "Kırgız Türklerine ait olan; Türklerin yaşam tarzını, inançlarını, kahramanlıklarını ve kültür ögelerini manzum biçimde dile getiren, dünyanın en uzun destanlarından biri kabul edilen edebî eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ergenekon Destanı",
+      "Manas Destanı",
+      "Türeyiş Destanı",
+      "Göç Destanı"
+    ],
+    "correct": 1,
+    "explanation": "Kırgız Türklerinin zengin sözlü kültür mirasını yansıtan ve dünyanın en uzun destanı kabul edilen eser Manas Destanı'dır.",
+    "hint": "İpucu: Kırgız Türklerinin millî destanı olan ve günümüzde de icra edilmeye devam eden eseri hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T21-S10",
+    "prompt": "Kırsal alanlardan büyük şehirlere doğru yaşanan hızlı ve yoğun göçler, göç alan kentlerde çeşitli mekânsal ve sosyal sorunların ortaya çıkmasına neden olur.\n\nAşağıdakilerden hangisi göç alan büyük şehirlerde bu duruma bağlı olarak ortaya çıkan sorunlardan biri değildir?",
+    "choices": [
+      "Altyapı ve belediye hizmetlerinin yetersiz kalması",
+      "Düzensiz ve kaçak yapılaşmanın yaygınlaşması",
+      "Trafik sıkışıklığı ve hava kirliliğinin artması",
+      "İş gücü açığı nedeniyle fabrikaların kapanması"
+    ],
+    "correct": 3,
+    "explanation": "Hızlı göç alan büyük şehirlerde nüfus hızla arttığı için iş gücü açığı değil, aksine iş gücü fazlalığı ve işsizlik ortaya çıkar.",
+    "hint": "İpucu: Yoğun göç alan bir şehirde çalışan nüfus miktarının artacağını ve iş gücü yetersizliği yaşanmayacağını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T22-S01",
+    "prompt": "Gelişmiş ülkelerde bilişim teknolojilerinin hızla ilerlemesiyle birlikte bilgi toplama, bilgiyi işleme ve yazılım geliştirme gibi faaliyetleri içeren dördüncül ekonomik faaliyetler ön plana çıkmıştır.\n\nBuna göre, aşağıdakilerden hangisi dördüncül ekonomik faaliyet grubu içinde yer alır?",
+    "choices": [
+      "Maden ocağında çalışan işçi",
+      "Yazılım ve veri tabanı uzmanı",
+      "Tarlada pamuk toplayan çiftçi",
+      "Dokuma fabrikasındaki montaj ustası"
+    ],
+    "correct": 1,
+    "explanation": "Dördüncül ekonomik faaliyetler bilgi işlem, yazılım, veri analizi ve Ar-Ge gibi ileri teknoloji ve bilgi odaklı hizmetleri kapsar.",
+    "hint": "İpucu: Bilgi üretimi, bilgisayar teknolojileri ve veri yönetimi ile ilgili olan mesleği düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T22-S02",
+    "prompt": "Yeryüzünde sıcaklık ve nemin yıl boyunca çok yüksek olduğu Ekvatoral iklim bölgesinde (Amazon ve Kongo havzaları gibi), insanlar yerleşmek için genellikle deniz seviyesine yakın alçak alanlar yerine 1000-2000 metre arasındaki yüksek plato ve dağ yamaçlarını tercih etmektedir.\n\nİnsanların bu alanlarda yüksek yerleri tercih etmelerinin temel nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Toprak veriminin yüksek kesimlerde daha fazla olması",
+      "Yüksek alanlarda iklim şartlarının daha ılıman ve yaşanabilir olması",
+      "Alçak ovalarda maden kaynaklarının yetersiz olması",
+      "Ulaşım olanaklarının yüksek bölgelerde daha gelişmiş olması"
+    ],
+    "correct": 1,
+    "explanation": "Ekvatoral kuşakta alçak yerler aşırı sıcak ve nemli olduğundan, insanlar daha serin ve ılıman şartlara sahip yüksek platoları yerleşim yeri olarak seçerler.",
+    "hint": "İpucu: Yükseldikçe sıcaklığın ve bunaltıcı nemin nasıl değiştiğini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T22-S03",
+    "prompt": "Basra Körfezi'nde yer alan zengin petrol sahalarından tankerlere yüklenen ham petrolün açık denizlere ve dünya pazarlarına ulaştırılabilmesi için mutlaka geçilmesi gereken stratejik su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Panama Kanalı",
+      "Cebeli Tarık Boğazı",
+      "Hürmüz Boğazı",
+      "Kiel Kanalı"
+    ],
+    "correct": 2,
+    "explanation": "Hürmüz Boğazı, Basra Körfezi'ni Umman Denizi'ne ve Hint Okyanusu'na bağlayan, küresel petrol taşımacılığında kritik öneme sahip su yoludur.",
+    "hint": "İpucu: Basra Körfezi'nin tek çıkış kapısı olan boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T22-S04",
+    "prompt": "Bir ülkede çalışan nüfusun %65'inin tarım ve hayvancılık gibi birincil ekonomik faaliyetlerde, sadece %10'unun ise sanayi sektöründe yer aldığı belirlenmiştir.\n\nBuna göre, bu ülke ile ilgili olarak aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Kırsal nüfus oranı kentsel nüfus oranından fazladır.",
+      "Kişi başına düşen gayrisafi yurt içi hasıla yüksektir.",
+      "Eğitim ve sağlık hizmetleri yeterince gelişmemiştir.",
+      "Doğal çevre koşullarına olan bağımlılık fazladır."
+    ],
+    "correct": 1,
+    "explanation": "Birincil sektörde çalışanların oranının çok yüksek olduğu ülkeler az gelişmiş ülkelerdir; bu tür ülkelerde kişi başına düşen millî gelir yüksek değil, düşüktür.",
+    "hint": "İpucu: Tarımda çalışan nüfus oranının yüksek olmasının ülkenin gelişmişlik seviyesini nasıl yansıttığını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T22-S05",
+    "prompt": "Eğimli arazilerde yer çekiminin etkisiyle toprak ve kaya kütlelerinin yamaç boyunca aşağıya doğru kayması sonucu heyelan afeti gerçekleşir.\n\nBuna göre, aşağıdakilerden hangisi bir bölgede heyelan riskini artıran doğal faktörlerden biri değildir?",
+    "choices": [
+      "Killi toprak yapısının bulunması",
+      "Kuvvetli sağanak yağışların görülmesi",
+      "Arazinin eğim derecesinin fazla olması",
+      "Bitki örtüsünün sık ve gür olması"
+    ],
+    "correct": 3,
+    "explanation": "Ağaçlandırma ve gür bitki örtüsü kökleriyle toprağı tutarak ve suyu emerek heyelan tehlikesini azaltıcı etki yapar, riski artırmaz.",
+    "hint": "İpucu: Bitki köklerinin toprağı tutma ve yüzeysel akışı dengeleme işlevini değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T22-S06",
+    "prompt": "Bazı doğal afetler aniden ortaya çıkıp kısa sürede büyük hasarlara yol açarken, bazı afetler ise sinsi bir şekilde aylar hatta yıllar süren uzun bir zaman diliminde gelişir ve etkisini gösterir.\n\nAşağıdaki doğal afetlerden hangisi oluşum süreci bakımından diğerlerine göre daha yavaş gerçekleşir?",
+    "choices": [
+      "Deprem",
+      "Kuraklık",
+      "Tsunami",
+      "Çığ"
+    ],
+    "correct": 1,
+    "explanation": "Deprem, çığ ve tsunami saniyeler veya dakikalar içinde aniden gerçekleşirken; kuraklık aylarca ya da yıllarca süren yağış azlığıyla yavaş gelişen bir afettir.",
+    "hint": "İpucu: Yağış azlığı ve su yetersizliğinin zamana yayılan birikimli etkisini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T22-S07",
+    "prompt": "Bir ülkenin son yirmi yılda hazırlanan nüfus piramidi incelendiğinde, taban kısmının giderek daraldığı belirlenmiştir.\n\nBu durum söz konusu ülkede aşağıdakilerden hangisinin gerçekleştiğini kesin olarak gösterir?",
+    "choices": [
+      "Doğum oranlarının azaldığını",
+      "Dış göç alımının hızlandığını",
+      "Ortalama yaşam süresinin kısaldığını",
+      "Kırsal nüfus miktarının arttığını"
+    ],
+    "correct": 0,
+    "explanation": "Nüfus piramidinin tabanı yeni doğan 0-4 yaş grubunu gösterir; tabanın daralması ülkedeki doğum oranlarının azaldığını gösterir.",
+    "hint": "İpucu: Piramidin en alt kısmının hangi yaş grubunu ve hangi demografik olayı temsil ettiğini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T22-S08",
+    "prompt": "Kaşgarlı Mahmud tarafından 11. yüzyılda kaleme alınan, Araplara Türkçeyi öğretmek ve Türk dilinin zenginliğini ortaya koymak amacıyla yazılan, aynı zamanda dönemin Türk dünyasına ait coğrafi bilgileri ve ilk Türk dünyası haritasını içeren eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kutadgu Bilig",
+      "Divanu Lügati't-Türk",
+      "Atabetü'l-Hakayık",
+      "Divan-ı Hikmet"
+    ],
+    "correct": 1,
+    "explanation": "Divanu Lügati't-Türk, Kaşgarlı Mahmud'un Türk dili, edebiyatı ve coğrafyası hakkında bilgi ve harita içeren ilk kapsamlı Türkçe sözlüğüdür.",
+    "hint": "İpucu: İlk Türkçe sözlük olma özelliği taşıyan ve içinde ilk Türk dünyası haritası bulunan eseri arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T22-S09",
+    "prompt": "Türkiye'de Akdeniz Bölgesi'nde dağların kıyı çizgisine paralel uzanması, kıyı ile iç kesimler arasındaki karayolu ulaşımını güçleştirmekte ve ulaşımın yalnızca belirli doğal geçitler üzerinden sağlanmasına yol açmaktadır.\n\nBuna göre, Çukurova'yı İç Anadolu'ya bağlayan ve Toros Dağları üzerinde yer alan önemli doğal geçit aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zigana Geçidi",
+      "Kop Geçidi",
+      "Gülek Geçidi",
+      "Ilgaz Geçidi"
+    ],
+    "correct": 2,
+    "explanation": "Gülek Geçidi, Akdeniz Bölgesi'nde Adana/Çukurova yöresini İç Anadolu Bölgesi'ne bağlayan tarihî ve stratejik bir geçittir.",
+    "hint": "İpucu: Adana ile İç Anadolu arasındaki bağlantıyı sağlayan ünlü Toros geçidini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T22-S10",
+    "prompt": "Deprem sarsıntısı başladığı anda bina içinde bulunan bir kişinin panik yapmadan doğru davranışlar sergilemesi can güvenliği açısından hayati önem taşır.\n\nBuna göre, deprem sarsıntısı sırasında bina içinde bulunan birinin yapması gereken en doğru davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Asansöre binerek hızla binayı terk etmek",
+      "Pencerelere veya balkona doğru koşmak",
+      "Merdivenleri kullanarak dışarı çıkmaya çalışmak",
+      "Sağlam bir eşyanın yanında çök-kapan-tutun yapmak"
+    ],
+    "correct": 3,
+    "explanation": "Deprem sarsıntısı sırasında merdivenler, asansörler, balkonlar ve pencere kenarları yıkılma ve düşme riski en yüksek alanlardır. Sarsıntı anında sağlam bir eşyanın (koltuk, masa vb.) yanında 'çök-kapan-tutun' pozisyonu alarak hayat üçgeni oluşturmak en güvenli davranıştır.",
+    "hint": "İpucu: Sarsıntı anında kaçmaya çalışmak yerine düşen nesnelerden korunmak ve ezilme riskini en aza indirmek için korunaklı bir alanda sabit durmak gerekir."
+  },
+  {
+    "id": "COGRAFYA4-T23-S01",
+    "prompt": "Okyanus ve deniz diplerinde meydana gelen deprem, volkanizma ve deniz altı heyelanları sonucunda oluşan dev dalgalara tsunami denir.\n\nBuna göre, aşağıdaki ülkelerin hangisinde tsunami afeti yaşanma riski diğerlerine göre daha fazladır?",
+    "choices": [
+      "Moğolistan",
+      "Macaristan",
+      "Endonezya",
+      "Çekya"
+    ],
+    "correct": 2,
+    "explanation": "Endonezya, okyanus kıyısında ve sismik açıdan son derece aktif olan Pasifik Ateş Çemberi'nde yer aldığı için tsunami riski çok yüksektir. Diğer ülkelerin ise denize kıyısı bulunmamaktadır.",
+    "hint": "İpucu: Okyanusa kıyısı olan ve levha sınırında bulunan ada ülkesini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T23-S02",
+    "prompt": "İnsanlara doğrudan hizmet sunulan, ürünün fiziki bir madde olarak üretilmediği faaliyetler üçüncül ekonomik sektör içerisinde yer alır.\n\nBuna göre, aşağıdakilerden hangisi üçüncül ekonomik faaliyet alanında çalışan bir meslek grubuna örnek değildir?",
+    "choices": [
+      "Turizm rehberi",
+      "Demir-çelik fabrikası işçisi",
+      "Banka memuru",
+      "Şehirler arası otobüs şoförü"
+    ],
+    "correct": 1,
+    "explanation": "Demir-çelik fabrikasında çalışan bir işçi ham maddeyi işleyerek sanayi üretimi yaptığı için ikincil ekonomik sektörde yer alır.",
+    "hint": "İpucu: Hizmet sektörü yerine ham maddenin fabrikada işlenmesine dayalı sanayi kolunu arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T23-S03",
+    "prompt": "11. yüzyılda Yusuf Has Hacib tarafından kaleme alınan, devlet yönetimi, adalet ve toplum düzeni konularında öğütler veren, Türk-İslam edebiyatının ilk siyasetnamesi niteliğindeki eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Manas Destanı",
+      "Dede Korkut Hikâyeleri",
+      "Kutadgu Bilig",
+      "Göktürk Kitabeleri"
+    ],
+    "correct": 2,
+    "explanation": "Yusuf Has Hacib tarafından Karahanlılar döneminde yazılan ve mutluluk veren bilgi anlamına gelen Kutadgu Bilig, Türk-İslam kültürünün ilk yazılı siyasetnamesidir.",
+    "hint": "İpucu: Adı 'kutlu/mutluluk veren bilgi' anlamına gelen Karahanlı dönemi eserini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T23-S04",
+    "prompt": "Yeryüzünde kutuplar çevresi ve tundralar nüfusun en seyrek olduğu alanlar arasındadır.\n\nBu alanlarda yerleşme ve nüfusun son derece kısıtlı olmasında etkili olan temel faktör aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yıllık yağış miktarının aşırı yüksek olması",
+      "Dağlık ve engebeli arazilerin yaygınlığı",
+      "Sık ve gür orman örtüsünün bulunması",
+      "Düşük sıcaklıklar ve donmuş topraklar"
+    ],
+    "correct": 3,
+    "explanation": "Kutup çevrelerinde sıcaklıkların yıl boyu donma noktasının altında olması ve toprakların donmuş olması (permafrost) tarımı ve yerleşmeyi neredeyse imkânsız kılar.",
+    "hint": "İpucu: Kutup bölgelerindeki en belirleyici iklim elemanını dikkate alınız."
+  },
+  {
+    "id": "COGRAFYA4-T23-S05",
+    "prompt": "Bir ülkede yapılan nüfus sayımları sonucunda, toplam nüfus içinde 65 yaş ve üzeri grubun oranının belirgin bir şekilde arttığı tespit edilmiştir.\n\nBu durum söz konusu ülke için aşağıdakilerden hangisinin bir göstergesidir?",
+    "choices": [
+      "Ortalama yaşam süresinin uzadığının",
+      "Bebek ölüm oranlarının yükseldiğinin",
+      "Tarımda çalışan nüfus oranının arttığının",
+      "Nüfus artış hızının aniden yükseldiğinin"
+    ],
+    "correct": 0,
+    "explanation": "Gelişmiş ülkelerde sağlık, beslenme ve yaşam standartlarının iyileşmesiyle yaşlı nüfus oranı artar ve ortalama ömür uzar.",
+    "hint": "İpucu: Yaşlı nüfus oranının artması sağlık şartlarının ve hayat kalitesinin gelişimiyle ilişkilidir."
+  },
+  {
+    "id": "COGRAFYA4-T23-S06",
+    "prompt": "Doğal afetlerin yol açabileceği can ve mal kayıplarını en aza indirmek amacıyla afet öncesi, sırası ve sonrasında çeşitli çalışmalar yürütülür.\n\nAşağıdakilerden hangisi afet öncesinde alınması gereken risk azaltıcı önlemlerden biridir?",
+    "choices": [
+      "Enkaz kaldırma çalışmalarının başlatılması",
+      "Afetzedeler için sahra hastanelerinin kurulması",
+      "Binaların deprem riskine karşı dayanıklı inşa edilmesi",
+      "Geçici barınma alanlarının kurulması"
+    ],
+    "correct": 2,
+    "explanation": "Binaların afet yönetmeliklerine uygun ve dayanıklı inşa edilmesi afetten önce yapılan bir önleme ve zarar azaltma çalışmasıdır. Diğerleri afet sonrasındaki müdahale faaliyetleridir.",
+    "hint": "İpucu: Afet henüz gerçekleşmeden önce yapılan yapısal tedbiri belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T23-S07",
+    "prompt": "Kırsal kesimden kentlere doğru yaşanan hızlı göçler, göç veren kırsal alanlarda da birtakım mekânsal ve ekonomik sonuçlara yol açmaktadır.\n\nAşağıdakilerden hangisi göç veren kırsal yerleşmelerde ortaya çıkan durumlardan biridir?",
+    "choices": [
+      "Yeni okul ve hastane ihtiyacının artması",
+      "Şehir içi trafik sıkışıklığının artması",
+      "Sanayi yatırımlarının hızlanması",
+      "Tarım arazilerinin boş kalması ve ekilememesi"
+    ],
+    "correct": 3,
+    "explanation": "Kırsal alandan genç ve üretici nüfus ayrıldığında tarımsal iş gücü azalır; bunun sonucunda tarım alanları boş kalır ve üretim düşer.",
+    "hint": "İpucu: İnsanların terk ettiği köylerde arazilerin kullanım durumunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T23-S08",
+    "prompt": "Görüş mesafesini ciddi oranda düşürerek seferlerin gecikmesine veya iptal edilmesine yol açan sis afeti, en çok hangi ulaşım türünün faaliyetlerini aksatmaktadır?",
+    "choices": [
+      "Demir yolu ulaşımı",
+      "Hava yolu ulaşımı",
+      "Boru hattı ulaşımı",
+      "Kara yolu ulaşımı"
+    ],
+    "correct": 1,
+    "explanation": "Sis nedeniyle görüş mesafesinin yetersiz kalması, uçakların iniş ve kalkış güvenliğini doğrudan engellediği için en çok hava yolu ulaşımını olumsuz etkiler.",
+    "hint": "İpucu: İniş ve kalkışlarda pist görüş mesafesinin hayati önem taşıdığı ulaşım türünü göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T23-S09",
+    "prompt": "Türk-İslam medeniyetinde önemli bir bilim ve kültür merkezi olan, bünyesindeki rasathane ve medrese ile astronomi çalışmalarına öncülük eden, Semerkant'ta yer alan tarihi eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "Uluğ Bey Medresesi",
+      "Mostar Köprüsü",
+      "Selimiye Camii",
+      "Tac Mahal"
+    ],
+    "correct": 0,
+    "explanation": "Timur Devleti döneminde Semerkant'ta astronomi ve matematik bilgini Uluğ Bey tarafından yaptırılan Uluğ Bey Medresesi, Türk dünyasının ortak kültür miraslarındandır.",
+    "hint": "İpucu: Semerkant'ta rasathanesiyle ünlü Türk hükümdarı ve gök bilimcinin adını taşıyan yapıyı arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T23-S10",
+    "prompt": "1914 yılında ulaşıma açılarak Atlas Okyanusu ile Büyük Okyanus arasındaki deniz yolu mesafesini önemli ölçüde kısaltan ve Macellan Boğazı'nın ticari önemini yitirmesine neden olan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Panama Kanalı",
+      "Süveyş Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 0,
+    "explanation": "Panama Kanalı, Orta Amerika'da yer alarak Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlamış ve gemilerin Güney Amerika'nın güneyini (Macellan Boğazı) dolaşma zorunluluğunu ortadan kaldırmıştır.",
+    "hint": "İpucu: Orta Amerika'da yer alan ve gemilerin Güney Amerika kıtasını boydan boya dolaşmasını engelleyen yapay su yolunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T24-S01",
+    "prompt": "Günümüzde teknolojinin ve internet ağlarının hızla gelişmesiyle birlikte bilgi toplama, bilgiyi işleme, yazılım geliştirme ve AR-GE çalışmaları gibi alanlar ayrı bir ekonomik sektör olarak tanımlanmaya başlanmıştır.\n\nBuna göre, aşağıdakilerden hangisi dördüncül ekonomik faaliyet grubu içerisinde yer alır?",
+    "choices": [
+      "Yazılım mühendisi",
+      "Maden işçisi",
+      "Otobüs şoförü",
+      "Tarım işçisi"
+    ],
+    "correct": 0,
+    "explanation": "Dördüncül ekonomik faaliyetler bilgi teknolojileri, yazılım, veri analizi ve AR-GE gibi bilgi odaklı hizmetleri kapsar.",
+    "hint": "İpucu: Bilgisayar, bilişim ve araştırma-geliştirme süreçleriyle doğrudan ilişkili mesleği düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T24-S02",
+    "prompt": "Türkiye'de eğimin fazla olduğu, killi toprak yapısının yaygın bulunduğu ve bol yağış alan sahalarda kütle hareketleri riski oldukça yüksektir.\n\nBuna göre, arazide heyelan riskini daha da artıran beşerî faaliyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yamaç dengesini bozan derin yol kazılarının yapılması",
+      "Yamaçlara taraçalama ve ağaçlandırma yapılması",
+      "Eğimli arazilerde akarsu yataklarının ıslah edilmesi",
+      "Riskli alanlarda erken uyarı sistemlerinin kurulması"
+    ],
+    "correct": 0,
+    "explanation": "Yamaçların alt kısımlarının yol yapımı veya inşaat amacıyla kazılması yamaç dengesini bozarak heyelanın meydana gelmesini kolaylaştırır.",
+    "hint": "İpucu: Yamacın doğal eğim dengesini tahrip eden ve toprak kaymasını tetikleyen müdahaleyi arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T24-S03",
+    "prompt": "Dünya petrol ticaretinde stratejik bir konuma sahip olan ve Basra Körfezi'ni Umman Denizi üzerinden Hint Okyanusu'na bağlayan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Malakka Boğazı",
+      "Hürmüz Boğazı",
+      "Babülmendep Boğazı",
+      "Süveyş Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "Hürmüz Boğazı, Basra Körfezi'ndeki petrol üreticisi ülkelerin açık denizlere ulaşmasını sağlayan en önemli stratejik su yoludur.",
+    "hint": "İpucu: Orta Doğu'daki petrol tankerlerinin Basra Körfezi'nden çıkış yaparken kullandığı tek boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T24-S04",
+    "prompt": "Yer şekillerinin sade olduğu, tarım arazilerinin geniş yer kapladığı ve su kaynaklarının kısıtlı bulunduğu kurak ve yarı kurak bölgelerde evler genellikle birbirine yakın inşa edilir.\n\nBu tür kırsal alanlarda görülen yerleşme dokusu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dağınık yerleşme",
+      "Toplu yerleşme",
+      "Çizgisel yerleşme",
+      "Dairesel yerleşme"
+    ],
+    "correct": 1,
+    "explanation": "Su kaynaklarının yetersiz olduğu düz arazilerde insanlar su kaynakları çevresinde bir arada toplanarak toplu yerleşmeleri meydana getirir.",
+    "hint": "İpucu: Sınırlı su kaynakları ve kuyu çevrelerinde evlerin bir araya kümelenmesiyle oluşan yerleşme tipini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T24-S05",
+    "prompt": "Gelişmiş ülkelerde çalışan nüfusun sektörel dağılımı ile az gelişmiş ülkelerdeki dağılım birbirinden belirgin farklılıklar gösterir.\n\nBuna göre, gelişmiş bir ülkede çalışan nüfusun ekonomik sektörlere dağılımı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "choices": [
+      "Birincil ekonomik sektörde çalışanların oranı en yüksektir.",
+      "Hizmet sektöründe çalışan nüfus oranı sanayi ve tarımdan fazladır.",
+      "Tarım sektöründe çalışanların oranı yüzde ellinin üzerindedir.",
+      "Nüfusun büyük bölümü geçimini hayvancılıkla sağlamaktadır."
+    ],
+    "correct": 1,
+    "explanation": "Gelişmiş ülkelerde çalışan nüfusun büyük çoğunluğu hizmet (üçüncül) sektöründe istihdam edilirken tarım sektöründeki istihdam oranı oldukça düşüktür.",
+    "hint": "İpucu: Sanayileşmiş ve kişi başına düşen millî geliri yüksek ülkelerde istihdamın büyük bölümünün hangi sektörde toplandığını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T24-S06",
+    "prompt": "1960'lı yıllardan itibaren Türkiye ile bazı Avrupa ülkeleri arasında iş gücü anlaşmaları imzalanmış ve çok sayıda Türk vatandaşı çalışmak amacıyla yurt dışına gitmiştir.\n\nBu göç hareketinde Türkiye'den en fazla işçi göçü alan Avrupa ülkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Almanya",
+      "İspanya",
+      "Portekiz",
+      "Yunanistan"
+    ],
+    "correct": 0,
+    "explanation": "1961 yılında imzalanan iş gücü anlaşması ile Türkiye'den en yoğun dış göç Almanya'ya gerçekleşmiştir.",
+    "hint": "İpucu: İkinci Dünya Savaşı sonrasında sanayi hamlesiyle yoğun iş gücüne ihtiyaç duyan ve Türk göçmenlerin en çok yerleştiği Orta Avrupa ülkesini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T24-S07",
+    "prompt": "Akarsu havzalarında ani ve şiddetli yağışlar ile hızlı kar erimeleri sonucunda su seviyesinin yükselerek çevre arazilere yayılması sel ve taşkınlara yol açar.\n\nAşağıdakilerden hangisi sel ve taşkınların zararlarını azaltmaya yönelik uygulamalardan biri değildir?",
+    "choices": [
+      "Akarsu yataklarının yerleşime ve sanayiye açılması",
+      "Havza genelinde ağaçlandırma çalışmalarının yapılması",
+      "Akarsu yataklarının temizlenerek ıslah edilmesi",
+      "Su taşkınlarını kontrol etmek için bentler yapılması"
+    ],
+    "correct": 0,
+    "explanation": "Akarsu yataklarının yerleşime veya sanayiye açılması sel durumunda can ve mal kayıplarını artıran tehlikeli bir durumdur.",
+    "hint": "İpucu: Doğal taşkın sahalarına bina yapmanın taşkın zararlarını önlemek yerine daha da büyüteceğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA4-T24-S08",
+    "prompt": "Okyanus veya deniz tabanında meydana gelen tektonik depremler, deniz altı volkanizması veya heyelanlar kıyılarda büyük yıkımlara neden olan dev dalgalar oluşturur.\n\nBu afet türünün aşağıdaki deniz veya okyanus kıyılarının hangisinde görülme olasılığı diğerlerine göre daha azdır?",
+    "choices": [
+      "Büyük Okyanus kıyıları",
+      "Hint Okyanusu kıyıları",
+      "Baltık Denizi kıyıları",
+      "Japon Denizi kıyıları"
+    ],
+    "correct": 2,
+    "explanation": "Baltık Denizi, levha sınırlarından ve aktif fay hatlarından uzak durağan bir iç deniz olduğu için tsunami oluşma olasılığı son derece düşüktür.",
+    "hint": "İpucu: Levha sınırlarında ve Pasifik Deprem Kuşağı'nda yer almayan, sismik açıdan sakin olan iç deniz bölgesini arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T24-S09",
+    "prompt": "Konargöçer Türk kültürünün ortaya çıkmasında ve şekillenmesinde Orta Asya'nın coğrafi koşulları belirleyici olmuştur.\n\nBuna göre, aşağıdakilerden hangisi geleneksel konargöçer Türk kültürünün temel özellikleri arasında yer almaz?",
+    "choices": [
+      "Taşınabilir çadır (yurt) mimarisi",
+      "Bozkır hayatında atın evcilleştirilmesi",
+      "Taştan büyük saray ve kalelerin yaygınlığı",
+      "Hayvancılığa dayalı bir ekonomik yapı"
+    ],
+    "correct": 2,
+    "explanation": "Konargöçer yaşam tarzında yaylak-kışlak döngüsü olduğundan kalıcı, anıtsal taş saray ve kaleler yerleşik hayata geçildikten sonra görülmeye başlanmıştır.",
+    "hint": "İpucu: Mevsimlere göre sürekli yer değiştiren bir toplumun kalıcı ve taşınamaz yapılar inşa edip edemeyeceğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T24-S10",
+    "prompt": "Demir yolu ulaşımı; tek seferde yüksek miktarda yük ve yolcu taşınabilmesi, kara yolu taşımacılığına kıyasla daha güvenli ve ekonomik olması bakımından önemli bir ulaşım türüdür.\n\nBuna göre, bir bölgede demir yolu yapım maliyetlerinin artmasında aşağıdakilerden hangisi en belirleyici doğal faktördür?",
+    "choices": [
+      "İklimin kurak ve yarı kurak olması",
+      "Arazinin engebeli ve dağlık olması",
+      "Bitki örtüsünün bozkırlardan oluşması",
+      "Nüfus yoğunluğunun seyrek olması"
+    ],
+    "correct": 1,
+    "explanation": "Dağlık ve engebeli arazilerde tünel, viyadük ve köprü yapımı zorunlu hale geldiğinden demir yolu inşaat maliyetleri önemli ölçüde artar.",
+    "hint": "İpucu: Güzergâh boyunca tünel ve viyadük yapımını gerektiren yeryüzü şekli özelliğini değerlendiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S01",
+    "prompt": "İnsanlık tarihinde avcı ve toplayıcı göçebe yaşamdan yerleşik hayata geçilmesinde etkili olan en önemli gelişme tarımsal faaliyetlerin başlamasıdır. Bu dönemde ilk yerleşmeler genellikle belirli coğrafi koşullara sahip alanlarda kurulmuştur.\n\nBuna göre, dünyadaki ilk yerleşmelerin kurulduğu alanların ortak özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sık orman örtüsüyle kaplı olmaları",
+      "Su kaynaklarına ve verimli topraklara yakın olmaları",
+      "Yüksek ve engebeli dağ platolarında yer almaları",
+      "Zengin yer altı maden rezervlerine sahip olmaları"
+    ],
+    "correct": 1,
+    "explanation": "İlk yerleşmeler tarımsal üretime uygun, su kaynaklarının bol ve toprakların verimli olduğu ılıman akarsu vadilerinde (Nil, Mezopotamya, İndus, Sarıırmak vb.) kurulmuştur.",
+    "hint": "İpucu: Tarımsal faaliyetleri sürdürebilmek için insanların öncelikli olarak nelere ihtiyaç duyduğunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S02",
+    "prompt": "Kırsal alanlardan kent merkezlerine doğru yaşanan iç göçlerde hem kırsalın itici faktörleri hem de kentin çekici faktörleri belirleyici olmaktadır.\n\nAşağıdakilerden hangisi göçe neden olan kırsal alana ait itici faktörlerden biri değildir?",
+    "choices": [
+      "Tarımda makineleşmeyle insan gücüne duyulan ihtiyacın azalması",
+      "Miras yoluyla tarım arazilerinin küçük parçalara bölünmesi",
+      "Şehirlerde eğitim ve sağlık hizmetlerinin daha gelişmiş olması",
+      "Kuraklık ve erozyon gibi etkenlerle tarımsal verimin düşmesi"
+    ],
+    "correct": 2,
+    "explanation": "Şehirlerdeki eğitim ve sağlık hizmetlerinin gelişmiş olması kentin çekici faktörüdür; kırsal alanın itici faktörleri arasında yer almaz.",
+    "hint": "İpucu: Göç alan şehrin sunduğu olanaklar ile kırsalda yaşanan sıkıntıları birbirinden ayırt ediniz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S03",
+    "prompt": "Türkiye'de 1940-1945 yılları arasında yıllık nüfus artış hızının belirgin bir şekilde düşerek binde 10,6'ya kadar gerilediği görülmektedir.\n\nBu dönemde nüfus artış hızının düşmesindeki temel neden aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yurt dışına yönelik yoğun işçi göçlerinin başlaması",
+      "Şehirleşme oranının aniden ve hızla yükselmesi",
+      "İkinci Dünya Savaşı nedeniyle erkek nüfusun askere alınması",
+      "Aile planlamasını teşvik edici politikaların uygulanması"
+    ],
+    "correct": 2,
+    "explanation": "1940-1945 yıllarında İkinci Dünya Savaşı'nın getirdiği seferberlik şartları gereği çalışma çağındaki erkek nüfusun uzun süre silah altına alınması, evlilik ve doğum oranlarını düşürmüştür.",
+    "hint": "İpucu: 1939-1945 yılları arasında dünya genelinde etkili olan büyük siyasi ve askeri olayı göz önünde bulundurunuz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S04",
+    "prompt": "Doğrudan doğadan ham madde temin etmeyen veya ham maddeyi işleyerek yeni bir mamul maddeye dönüştürmeyen; insanlara çeşitli hizmetler sunarak gelir elde edilen faaliyetler üçüncül ekonomik faaliyetler grubunda yer alır.\n\nBuna göre, aşağıdakilerden hangisi üçüncül ekonomik faaliyet alanında çalışan bir meslek grubudur?",
+    "choices": [
+      "Madenciler",
+      "Öğretmenler",
+      "Çiftçiler",
+      "Balıkçılar"
+    ],
+    "correct": 1,
+    "explanation": "Madencilik, çiftçilik ve balıkçılık doğrudan doğal ortama bağlı birincil ekonomik faaliyet iken; öğretmenlik hizmet sektörünü kapsayan üçüncül ekonomik faaliyettir.",
+    "hint": "İpucu: Hizmet sektörü çatısı altında doğrudan topluma hizmet üreten mesleği belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S05",
+    "prompt": "Ekonomik bakımdan gelişmiş ülkelerde çalışan nüfusun büyük bir kısmı üçüncül (hizmet) ve ikincil (sanayi) sektörlerde istihdam edilirken, birincil (tarım) sektörde çalışanların oranı oldukça düşüktür.\n\nBuna göre, çalışan nüfusunun sektörel dağılımında birincil sektör oranı çok düşük olan gelişmiş bir ülke için aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Kişi başına düşen millî gelir yüksektir.",
+      "Ortalama yaşam süresi uzundur.",
+      "Nüfusun çoğunluğu kırsal kesimde yaşar.",
+      "Eğitim ve sağlık hizmetleri ileri düzeydedir."
+    ],
+    "correct": 2,
+    "explanation": "Gelişmiş ülkelerde kırsal nüfus oranı oldukça düşük, kentsel nüfus oranı ise oldukça yüksektir.",
+    "hint": "İpucu: Sanayileşmiş ve gelir seviyesi yüksek ülkelerde nüfusun nerede toplandığını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T25-S06",
+    "prompt": "Kızıldeniz'i Akdeniz'e bağlayan su yoludur. 1869 yılında hizmete açılmasıyla birlikte Avrupa ile Güney ve Güneydoğu Asya arasındaki deniz ulaşımı binlerce kilometre kısalmış, Ümit Burnu'nun küresel ticaretteki eski önemi azalmıştır.\n\nParçada sözü edilen bu önemli su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Panama Kanalı",
+      "Süveyş Kanalı",
+      "Kiel Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 1,
+    "explanation": "1869 yılında Mısır'da açılan Süveyş Kanalı, Akdeniz ile Kızıldeniz'i birbirine bağlayarak deniz ticaretinde Ümit Burnu güzergâhının önemini azaltmıştır.",
+    "hint": "İpucu: Akdeniz'i doğrudan Kızıldeniz üzerinden Hint Okyanusu'na bağlayan yapay su yolunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S07",
+    "prompt": "Doğal afetler oluşum kökenlerine göre jeolojik-jeomorfolojik ve klimatik-hidrolojik afetler olmak üzere sınıflandırılmaktadır.\n\nBuna göre, aşağıdaki afetlerden hangisi doğrudan yer kabuğunun yapısı ve yer hareketlerine bağlı olan jeolojik afetler arasında yer alır?",
+    "choices": [
+      "Deprem",
+      "Kuraklık",
+      "Fırtına",
+      "Aşırı sıcaklar"
+    ],
+    "correct": 0,
+    "explanation": "Deprem yer kabuğundaki fay hatlarının kırılmasıyla meydana gelen jeolojik kökenli bir afettir; fırtına, kuraklık ve aşırı sıcaklar ise atmosfer/iklim kökenlidir.",
+    "hint": "İpucu: Yerin derinliklerindeki tektonik hareketlerden kaynaklanan afeti arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T25-S08",
+    "prompt": "Gelişmekte olan ülkelerde şehirlerin plansız ve kontrolsüz büyümesi, doğal drenaj sistemlerini tahrip etmekte ve afet risklerini artırmaktadır.\n\nBuna göre, kentsel alanlarda şiddetli yağışlar sonrasında meydana gelen su baskınlarının artmasında aşağıdakilerden hangisinin etkisi bulunmaz?",
+    "choices": [
+      "Doğal zeminlerin asfalt ve betonla kaplanarak sızmanın azaltılması",
+      "Akarsu ve dere yataklarının daraltılarak çevresine binalar yapılması",
+      "Yetersiz altyapı ve yağmur suyu tahliye hatlarının tıkanması",
+      "Şehir merkezlerinde park ve yeşil alanların oranının artırılması"
+    ],
+    "correct": 3,
+    "explanation": "Park ve yeşil alanların artırılması yağmur suyunun toprağa sızmasını sağlayarak su baskını riskini azaltıcı yönde olumlu bir etki yapar.",
+    "hint": "İpucu: Suyun toprak tarafından emilmesini kolaylaştırıp yüzey akışını yavaşlatan seçeneği bulunuz."
+  },
+  {
+    "id": "COGRAFYA4-T25-S09",
+    "prompt": "Dünya genelinde depremlerin ve volkanik faaliyetlerin yoğunlaştığı sahalar genellikle levha sınırlarıyla örtüşmektedir. Bu sahalardan biri de Akdeniz havzasından başlayıp Türkiye, İran ve Hindistan'ın kuzeyi üzerinden Endonezya'ya kadar uzanan kuşaktır.\n\nBu deprem ve orojenez kuşağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pasifik Ateş Çemberi",
+      "Alp-Himalaya Kuşağı",
+      "Doğu Afrika Kırık Hattı",
+      "Atlantik Sırtı Kuşağı"
+    ],
+    "correct": 1,
+    "explanation": "Avrupa'daki Alpler'den başlayıp Türkiye ve İran üzerinden Himalaya Dağları'na kadar uzanan hat Alp-Himalaya deprem kuşağıdır.",
+    "hint": "İpucu: Türkiye'nin de içinde bulunduğu, Avrupa'dan Asya'ya uzanan dağ ve deprem kuşağının adını hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T25-S10",
+    "prompt": "Orta Asya'nın geniş bozkırlarında şekillenen konargöçer Türk kültüründe, toplumun yaşam biçimi coğrafi koşullarla doğrudan bağlantılı olmuştur.\n\nAşağıdakilerden hangisi Orta Asya konargöçer Türk kültürünü yansıtan unsurlardan biri değildir?",
+    "choices": [
+      "Hızlı hareket etmeye uygun atlı kültürün gelişmesi",
+      "Kolay taşınabilir ve sökülebilir keçe çadırların (yurt) kullanılması",
+      "Geniş tarım arazilerinin etrafına yüksek taş surlar inşa edilmesi",
+      "Hayvan sürülerinin otlatılmasına dayalı hayvancılık faaliyetleri"
+    ],
+    "correct": 2,
+    "explanation": "Taş surlar ve geniş tarım arazileri yerleşik kültürlerin özelliğidir. Konargöçer Türk kültüründe yaylak-kışlak hayatı, çadırlar ve atlı hayvancılık hâkimdir.",
+    "hint": "İpucu: Göçebe bir yaşam süren toplumların yapamayacağı kalıcı ve yerleşik yapıları göz önüne getiriniz."
+  },
+  {
+    "id": "COGRAFYA4-T26-S01",
+    "prompt": "Aşağıdaki alanların hangisinde nüfusun seyrek olmasında aşırı düşük sıcaklıklar ve buzullarla kaplı zemin koşulları temel etkendir?",
+    "choices": [
+      "Grönland’ın iç kesimleri",
+      "Sahra Çölü çevresi",
+      "Amazon Havzası tabanı",
+      "Güneydoğu Asya kıyıları"
+    ],
+    "correct": 0,
+    "explanation": "Grönland'ın iç kesimleri kutup altı iklim koşulları ve kalın buzul örtüsü nedeniyle yerleşmeye elverişsiz olup nüfusun çok seyrek olduğu bir alandır.",
+    "hint": "İpucu: Kutup çevresinde yer alan ve yıl boyunca donmuş toprak ya da buzullarla kaplı olan bölgeyi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T26-S02",
+    "prompt": "Bilişim teknolojilerinin hızla gelişmesiyle birlikte bilgi toplama, bilgiyi işleme, yazılım geliştirme ve ağ yönetimi gibi araştırma ve geliştirme odaklı hizmetler ayrı bir sektör olarak değerlendirilmeye başlanmıştır.\n\nBu parçada sözü edilen faaliyetler aşağıdaki ekonomik sektörlerden hangisi içinde yer alır?",
+    "choices": [
+      "Birincil",
+      "İkincil",
+      "Üçüncül",
+      "Dördüncül"
+    ],
+    "correct": 3,
+    "explanation": "Bilgisayar yazılımı, bilgi işleme, AR-GE faaliyetleri ve ağ yönetimi gibi ileri bilgi teknolojilerini kapsayan alanlar dördüncül ekonomik faaliyetler grubunda yer alır.",
+    "hint": "İpucu: Geleneksel hizmet sektöründen ayrılarak bilgi teknolojileri ve yazılım gibi uzmanlık alanlarını içine alan sektörü hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T26-S03",
+    "prompt": "Sürekli dışarıya göç veren kırsal bir yerleşmede zaman içinde çeşitli mekânsal ve demografik değişimler ortaya çıkar.\n\nAşağıdakilerden hangisi bu yerleşmelerde ortaya çıkabilecek durumlardan biridir?",
+    "choices": [
+      "İşlenebilir tarım arazilerinin boş kalması",
+      "Yeni okul ve hastane ihtiyacının artması",
+      "Şehir içi ulaşımda trafik sorunu yaşanması",
+      "Çalışma çağındaki genç nüfus oranının artması"
+    ],
+    "correct": 0,
+    "explanation": "Dışarıya göç veren kırsal bölgelerde iş gücü azalır; bu durum tarım arazilerinin işlenememesine ve arazilerin boş kalmasına yol açar.",
+    "hint": "İpucu: Göç veren yerlerde genç nüfus azaldığı için üretim ve tarımsal faaliyetlerin nasıl etkileneceğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T26-S04",
+    "prompt": "Eğimli yamaçlarda yer alan toprak ve kaya tabakalarının yer çekiminin etkisiyle aşağıya doğru hareket etmesi sonucu heyelan meydana gelir.\n\nBuna göre, aşağıdakilerden hangisi bir bölgede heyelan riskini artıran etkenlerden biri değildir?",
+    "choices": [
+      "Arazinin dik ve engebeli yapıda olması",
+      "Kaya tabakalarının yamaca paralel uzanması",
+      "Killi ve su tutma kapasitesi yüksek toprakların bulunması",
+      "Arazideki bitki ve orman örtüsünün korunması"
+    ],
+    "correct": 3,
+    "explanation": "Bitki ve orman örtüsünün korunması kök sistemleri sayesinde toprağı tutarak erozyon ve yamaç kaymalarını azaltıcı etki yapar, riski artırmaz.",
+    "hint": "İpucu: Yamaç stabilitesini artıran ve toprağın kaymasını engelleyen olumlu faktörü belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T26-S05",
+    "prompt": "Sanayileşme ve göç hareketlerine bağlı olarak plansız bir şekilde hızla büyüyen şehirlerde çeşitli kentsel problemler yaşanmaktadır.\n\nAşağıdakilerden hangisi bu kentsel alanlarda ortaya çıkan sorunlardan biri olamaz?",
+    "choices": [
+      "Kişi başına düşen yeşil alan miktarının artması",
+      "Ulaşım ağlarında yoğun trafik tıkanıklıklarının yaşanması",
+      "Katı atık ve kanalizasyon altyapısının yetersiz kalması",
+      "Dere yataklarında kaçak ve çarpık yapılaşmanın görülmesi"
+    ],
+    "correct": 0,
+    "explanation": "Hızlı ve plansız kentleşmenin yaşandığı yerlerde yeşil alanlar betonlaşma nedeniyle azalır, artmaz.",
+    "hint": "İpucu: Hızlı ve düzensiz büyümenin çevre kalitesi ve rekreasyon alanları üzerindeki olumsuz etkisini göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T26-S06",
+    "prompt": "Depremlerin can ve mal kayıplarına yol açmasını engellemek veya bu zararları en aza indirmek için afetten önce çeşitli tedbirler alınmalıdır.\n\nAşağıdakilerden hangisi deprem öncesinde yapılması gereken hazırlıklar arasında yer alır?",
+    "choices": [
+      "Sarsıntı esnasında asansörleri kullanarak binayı terk etmek",
+      "Hasar görmüş binalara girip kıymetli eşyaları aramak",
+      "Acil durum toplanma alanlarını ve tahliye planını önceden belirlemek",
+      "Tesisat vanalarını kapatmak için sarsıntının tamamen bitmesini beklemek"
+    ],
+    "correct": 2,
+    "explanation": "Afet öncesi hazırlık sürecinde güvenli toplanma alanlarının öğrenilmesi ve tahliye planlarının hazırlanması hayati öneme sahiptir.",
+    "hint": "İpucu: Henüz sarsıntı yaşanmadan önce planlanması gereken bilinçlendirme ve hazırlık adımını seçiniz."
+  },
+  {
+    "id": "COGRAFYA4-T26-S07",
+    "prompt": "Karahanlılar Dönemi'nde Yusuf Has Hacib tarafından kaleme alınan, devlet yönetimi ve insan ilişkileri konusunda öğütler içeren ve Türk-İslam edebiyatının ilk yazılı eserleri arasında kabul edilen çalışma aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kutadgu Bilig",
+      "Manas Destanı",
+      "Orhun Kitabeleri",
+      "Dede Korkut Hikâyeleri"
+    ],
+    "correct": 0,
+    "explanation": "Yusuf Has Hacib tarafından yazılan ve 'mutluluk veren bilgi' anlamına gelen Kutadgu Bilig, Türk-İslam kültürünün ilk yazılı siyasetname ve edebiyat eserlerindendir.",
+    "hint": "İpucu: 'Kut' ve 'bilig' kavramlarından türeyen, mutluluk veren bilgi anlamına gelen eseri hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T26-S08",
+    "prompt": "Sağanak yağışlar ve ani kar erimeleri sonucu akarsuların taşıdığı su miktarının havza kapasitesini aşmasıyla sel ve taşkınlar meydana gelmektedir.\n\nBuna göre, sel ve taşkınların yol açacağı zararları önlemek amacıyla aşağıdakilerden hangisinin yapılması yanlış bir uygulamadır?",
+    "choices": [
+      "Akarsu taşkın yataklarının yerleşime ve sanayiye açılması",
+      "Dere yataklarının düzenli olarak temizlenip ıslah edilmesi",
+      "Akarsu havzasındaki eğimli yamaçların ağaçlandırılması",
+      "Akarsu akışını dengelemek amacıyla taşkın bentleri yapılması"
+    ],
+    "correct": 0,
+    "explanation": "Akarsu taşkın yataklarının imara ve yerleşime açılması, olası bir taşkında can ve mal kaybını büyük oranda artıracağından yanlış ve tehlikeli bir uygulamadır.",
+    "hint": "İpucu: Doğal su yollarının yapılaşmaya maruz kalmasının afet riskini nasıl değiştireceğini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T26-S09",
+    "prompt": "Yer şekillerinin düz veya az eğimli, su kaynaklarının ise kısıtlı olduğu kurak ve yarı kurak bölgelerde meskenler su kaynaklarının çevresinde toplanarak toplu dokulu kır yerleşmelerini oluşturur.\n\nBuna göre, Türkiye’nin coğrafi özellikleri dikkate alındığında aşağıdaki alanların hangisinde toplu dokulu yerleşmelerin daha yaygın olması beklenir?",
+    "choices": [
+      "Doğu Karadeniz kıyıları",
+      "İç Anadolu platoları",
+      "Menteşe Yöresi",
+      "Yıldız Dağları bölümü"
+    ],
+    "correct": 1,
+    "explanation": "İç Anadolu platolarında yer şekillerinin sade olması ve su kaynaklarının yetersizliği nedeniyle insanlar belirli su kaynaklarının çevresinde toplanmış ve toplu dokulu yerleşmeler ortaya çıkmıştır. Engebeli ve bol su kaynaklarına sahip Karadeniz veya Menteşe gibi yerlerde ise dağınık yerleşmeler yaygındır.",
+    "hint": "İpucu: Su kaynaklarının yetersiz ve yer şekillerinin genel olarak düzlüklerden oluştuğu iç bölgelerimizi göz önüne alınız."
+  },
+  {
+    "id": "COGRAFYA4-T26-S10",
+    "prompt": "Büyük Okyanus ile Atlas Okyanusu arasında doğrudan geçiş sağlayarak gemilerin Güney Amerika’nın güneyindeki Macellan Boğazı’nı dolaşma zorunluluğunu ortadan kaldıran su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Panama Kanalı",
+      "Kiel Kanalı",
+      "Süveyş Kanalı",
+      "Korint Kanalı"
+    ],
+    "correct": 0,
+    "explanation": "Panama Kanalı, Orta Amerika'da açılarak Atlas Okyanusu ile Büyük Okyanus'u (Pasifik) birbirine bağlamış, deniz yolu ulaşımında Macellan Boğazı'nın ve Güney Amerika kıtasını dolaşma rotasının önemini azaltmıştır.",
+    "hint": "İpucu: Orta Amerika kıstağında inşa edilmiş ve deniz ticaretinde kıtalar arası mesafeyi ciddi oranda kısaltmış olan kanalı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S01",
+    "prompt": "Doğrudan ham madde üretmeyen ya da ürün imal etmeyip insanlara ve diğer sektörlere çeşitli hizmetler sunmaya dayalı olan ekonomik faaliyetler üçüncül sektör olarak adlandırılır.\n\nBuna göre, aşağıdakilerden hangisi üçüncül ekonomik faaliyet kollarında çalışan bir meslek grubuna örnektir?",
+    "choices": [
+      "Açık deniz balıkçısı",
+      "Kömür ocağı işçisi",
+      "Otel ve konaklama personeli",
+      "Pamuklu dokuma fabrikası ustası"
+    ],
+    "correct": 2,
+    "explanation": "Hizmet sektöründe (eğitim, sağlık, turizm, bankacılık, ulaşım vb.) yer alan meslekler üçüncül ekonomik faaliyet olarak değerlendirilir. Otel personeli turizm/hizmet sektöründedir.",
+    "hint": "İpucu: Doğadan doğrudan kaynak çıkarmayan ya da fabrikada imalat yapmayıp insanlara doğrudan hizmet veren faaliyeti düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S02",
+    "prompt": "Basra Körfezi'nden çıkarılan ham petrolün tankerlerle dünya pazarlarına ulaştırılmasında tek çıkış noktası olan ve Basra Körfezi'ni Umman Denizi'ne bağlayan stratejik su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hürmüz Boğazı",
+      "Babülmendep Boğazı",
+      "Malakka Boğazı",
+      "Cebelitarık Boğazı"
+    ],
+    "correct": 0,
+    "explanation": "Basra Körfezi'ni Umman Denizi ve Hint Okyanusu'na bağlayan ve küresel petrol taşımacılığında hayati öneme sahip olan boğaz Hürmüz Boğazı'dır.",
+    "hint": "İpucu: Basra Körfezi'ndeki petrolün Hint Okyanusu'na açıldığı tek dar geçidi hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T27-S03",
+    "prompt": "Eğimli ve bol yağış alan yamaçlarda yerleşim birimlerine ve yollara büyük zararlar veren heyelan tehlikesine karşı çeşitli tedbirler alınmaktadır.\n\nBuna göre, aşağıdakilerden hangisi heyelan tehlikesini önlemeye veya zararlarını azaltmaya yönelik doğru bir uygulama değildir?",
+    "choices": [
+      "Eğimli yamaçların etek kısımlarının kazılarak yerleşime açılması",
+      "Heyelan riski taşıyan yamaçlara istinat duvarlarının örülmesi",
+      "Arazideki fazla yüzey suyunun drenaj kanalları ile uzaklaştırılması",
+      "Riskli yamaçların ağaçlandırılarak kök sisteminin güçlendirilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Yamaç eteklerinin yol ya da inşaat amacıyla kazılması yamacın dengesini bozar ve heyelan riskini daha da artırır.",
+    "hint": "İpucu: Yamacın alt dengesini bozarak kütlenin kaymasını kolaylaştıracak müdahaleyi tespit ediniz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S04",
+    "prompt": "Türkiye'de yer şekillerinin çok engebeli ve dağlık olduğu, kış mevsiminin sert geçtiği yüksek kesimlerde tarım arazilerinin kısıtlı ve ulaşımın zor olması nüfusun seyrek olmasına yol açmıştır.\n\nAşağıdaki yörelerin hangisinde nüfusun seyrek olması öncelikle bu durumla açıklanabilir?",
+    "choices": [
+      "Çukurova",
+      "Hakkâri Yöresi",
+      "Çatalca-Kocaeli Platosu",
+      "Gediz Ovası"
+    ],
+    "correct": 1,
+    "explanation": "Hakkâri Yöresi yüksek, dağlık ve engebeli yer şekilleri ile sert karasal iklim koşulları sebebiyle Türkiye'de nüfusun en seyrek olduğu alanlardan biridir.",
+    "hint": "İpucu: Doğu Anadolu'nun engebeli ve iklimi oldukça sert olan dağlık yöresini düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S05",
+    "prompt": "11. yüzyılda Kaşgarlı Mahmud tarafından kaleme alınan, Türk dilinin zenginliğini ortaya koymak ve Araplara Türkçeyi öğretmek amacıyla hazırlanan, aynı zamanda Türk dünyasına ait bir harita içeren ilk Türkçe sözlük aşağıdakilerden hangisidir?",
+    "choices": [
+      "Divanu Lügati't-Türk",
+      "Atabetü'l-Hakayık",
+      "Kutadgu Bilig",
+      "Şecere-i Terâkime"
+    ],
+    "correct": 0,
+    "explanation": "Kaşgarlı Mahmud tarafından yazılan ve ilk Türkçe sözlük kabul edilen eser Divanu Lügati't-Türk'tür.",
+    "hint": "İpucu: Adı 'Türk Dillerinin Sözlüğü' anlamına gelen ve Kaşgarlı Mahmud tarafından yazılan eseri hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T27-S06",
+    "prompt": "Tropikal okyanuslar üzerinde su sıcaklığının yüksek olduğu dönemlerde oluşan, saatteki hızı yüzlerce kilometreye ulaşarak kıyılarda büyük yıkımlara ve su baskınlarına yol açan fırtınalara tropikal siklon (kasırga, tayfun) adı verilir.\n\nBuna göre, coğrafi konumu düşünüldüğünde aşağıdaki ülkelerin hangisinde bu afetin görülme olasılığı diğerlerine göre daha düşüktür?",
+    "choices": [
+      "Küba",
+      "Filipinler",
+      "Norveç",
+      "Meksika"
+    ],
+    "correct": 2,
+    "explanation": "Norveç kutup dairesine yakın soğuk kuşakta yer aldığından tropikal kuşakta oluşan kasırga veya tayfun gibi tropikal fırtınalar burada görülmez.",
+    "hint": "İpucu: Tropikal kuşakta değil, İskandinavya'da yüksek enlemlerde yer alan ülkeyi bulunuz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S07",
+    "prompt": "Depremlerin neden olabileceği can ve mal kayıplarını en aza indirmek için afetten önce, afet anında ve afetten sonra yapılması gereken uygulamalar bulunmaktadır.\n\nAşağıdakilerden hangisi bir depremin zararlarını azaltmak amacıyla afetten önce yapılması gereken uygulamalardan biri değildir?",
+    "choices": [
+      "Zemin etütleri yapılarak riskli arazilerin imara kapatılması",
+      "Mevcut binaların deprem yönetmeliklerine uygun olarak güçlendirilmesi",
+      "Arama-kurtarma ve enkaz kaldırma çalışmalarının koordine edilmesi",
+      "Aile bireyleriyle birlikte afet acil durum planının hazırlanması"
+    ],
+    "correct": 2,
+    "explanation": "Arama-kurtarma ve enkaz kaldırma çalışmaları afetin meydana gelmesinden sonra yürütülen müdahale faaliyetleridir; afet öncesi hazırlık önlemi değildir.",
+    "hint": "İpucu: Deprem meydana gelmeden önce değil, sarsıntı yaşandıktan sonra devreye giren müdahaleyi belirleyiniz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S08",
+    "prompt": "Hindistan'ın Agra kentinde 17. yüzyılda Babür Hükümdarı Şah Cihan tarafından vefat eden eşi Mümtaz Mahal anısına beyaz mermerden inşa ettirilen, Türk-İslam mimarisinin şaheserlerinden kabul edilen anıt yapı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tac Mahal",
+      "Mostar Köprüsü",
+      "Şirvanşahlar Sarayı",
+      "Uluğbey Medresesi"
+    ],
+    "correct": 0,
+    "explanation": "Hindistan'ın Agra şehrinde Şah Cihan tarafından inşa ettirilen ünlü anıt mezar Tac Mahal'dir.",
+    "hint": "İpucu: Babür İmparatorluğu döneminde Hindistan'da inşa edilmiş dünyaca ünlü beyaz mermer anıt mezarı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T27-S09",
+    "prompt": "Günümüzde bilginin toplanması, işlenmesi, yayılması ve araştırma-geliştirme süreçlerine dayanan bilişim sektörü hızla gelişmiştir.\n\nBuna göre; yazılım uzmanlığı, ağ yöneticiliği, veri tabanı analistliği ve web tasarımı gibi meslekler aşağıdaki ekonomik faaliyet kollarından hangisinde yer alır?",
+    "choices": [
+      "İkincil",
+      "Üçüncül",
+      "Dördüncül",
+      "Beşincil"
+    ],
+    "correct": 2,
+    "explanation": "Bilgi teknolojileri, yazılım geliştirme, veri tabanı yönetimi, araştırma ve geliştirme (Ar-Ge) gibi doğrudan bilgi işlemeye dayalı meslekler dördüncül ekonomik faaliyetler içinde yer alır.",
+    "hint": "İpucu: Geleneksel hizmetlerden farklı olarak günümüzün bilişim ve bilgi işlem teknolojilerine dayalı faaliyet grubunu düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T27-S10",
+    "prompt": "Yeryüzünde meydana gelen depremlerin ve aktif volkanların çok büyük bir kısmı belirli levha sınırlarında toplanmıştır. Şili'den başlayıp Kuzey Amerika'nın batı kıyıları, Japonya, Filipinler ve Yeni Zelanda'yı içine alan bu alan \"Ateş Çemberi\" olarak da adlandırılır.\n\nSözü edilen bu alan aşağıdaki deprem kuşaklarından hangisidir?",
+    "choices": [
+      "Alp-Himalaya Kuşağı",
+      "Büyük Okyanus (Pasifik) Kuşağı",
+      "Atlas Okyanusu Sırtı Kuşağı",
+      "Doğu Afrika Kırık Kuşağı"
+    ],
+    "correct": 1,
+    "explanation": "Büyük Okyanus kıyıları boyunca uzanan ve dünyadaki depremler ile volkanik faaliyetlerin büyük kısmının gerçekleştiği kuşak Büyük Okyanus (Pasifik) Kuşağı olup 'Ateş Çemberi' adıyla bilinir.",
+    "hint": "İpucu: Dünyanın en büyük okyanusunun kıyıları boyunca uzanan levha sınırlarını düşününüz."
   }
 ]
