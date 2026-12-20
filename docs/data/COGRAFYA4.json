@@ -1168,5 +1168,135 @@
     "correct": 1,
     "explanation": "Panama Kanalı, Orta Amerika'da yer alarak Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlamış, deniz yolu mesafelerini ciddi oranda kısaltarak Güney Amerika'nın güneyindeki Macellan Boğazı'nın stratejik ve ticari önemini azaltmıştır.",
     "hint": "İpucu: Orta Amerika'da yer alan ve gemilerin Güney Amerika kıtasını boydan boya dolaşmasını engelleyen yapay su yolunu hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T10-S01",
+    "prompt": "İç kesimlerde yer alan ve yer şekillerinin düz, su kaynaklarının kısıtlı olduğu kırsal alanlarda evler genellikle su kuyusu veya çeşme etrafında birbirine yakın inşa edilir.\n\nBu tür alanlarda görülen yerleşme dokusu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dağınık yerleşme",
+      "Toplu yerleşme",
+      "Kıyı boyu yerleşme",
+      "Çizgisel yerleşme"
+    ],
+    "correct": 1,
+    "explanation": "Su kaynaklarının sınırlı ve arazinin engebesiz olduğu yerlerde evlerin su kaynakları çevresinde birbirine yakın kurulmasıyla toplu yerleşmeler oluşur.",
+    "hint": "İpucu: Su kaynaklarının yetersiz olduğu düz arazilerde evlerin bir araya toplanmasını düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T10-S02",
+    "prompt": "Gelişmiş ülkelerde iyi eğitim almış, nitelikli bilim insanı, doktor, mühendis ve araştırmacıların çalışma imkânlarının yetersiz olduğu ülkelerden ayrılıp daha gelişmiş ülkelere gitmesi bir göç türüdür.\n\nTanımı yapılan bu göç türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mübadele göçü",
+      "Mevsimlik göç",
+      "Beyin göçü",
+      "İşçi göçü"
+    ],
+    "correct": 2,
+    "explanation": "Nitelikli ve iyi eğitimli bireylerin kendi ülkelerinden daha gelişmiş ülkelere yaptıkları göçler 'beyin göçü' olarak tanımlanır.",
+    "hint": "İpucu: Yüksek eğitimli ve uzman kişilerin araştırma ve iş olanakları için göç etmesine verilen adı düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T10-S03",
+    "prompt": "Ham maddelerin işlenerek yeni ürünlere dönüştürüldüğü sanayi faaliyetleri ikincil ekonomik sektör olarak kabul edilir.\n\nBuna göre, aşağıdakilerden hangisinde çalışan bir kişi ikincil ekonomik sektör içinde yer alır?",
+    "choices": [
+      "Tekstil fabrikasında çalışan dokuma ustası",
+      "Tarlada pamuk toplayan tarım işçisi",
+      "Ürünleri mağazaya taşıyan kamyon şoförü",
+      "Bankada müşteri işlemlerini yürüten memur"
+    ],
+    "correct": 0,
+    "explanation": "Ham maddenin fabrikada işlenerek mamul maddeye dönüştürülmesi imalat/sanayi yani ikincil sektördür. Tekstil fabrikası işçisi ikincil faaliyettedir.",
+    "hint": "İpucu: Ham maddenin fabrikada işlenip yeni bir mamul eşyaya dönüştürüldüğü faaliyeti arayınız."
+  },
+  {
+    "id": "COGRAFYA4-T10-S04",
+    "prompt": "Türkiye'de 1960-1980 yılları arasındaki dönemde nüfus hareketleri açısından öne çıkan en belirgin gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mübadele sonucunda Balkanlar'dan yoğun nüfus gelmesi",
+      "İş gücü ihtiyacını karşılamak için Batı Avrupa ülkelerine dış göç verilmesi",
+      "Salgın hastalıklar nedeniyle genel nüfus miktarının azalması",
+      "Nüfus artışını teşvik etmek amacıyla çok çocuklu ailelere madalya verilmesi"
+    ],
+    "correct": 1,
+    "explanation": "1960'lı yıllardan itibaren Türkiye'den özellikle Almanya başta olmak üzere Batı Avrupa ülkelerine yoğun işçi göçü yaşanmıştır.",
+    "hint": "İpucu: 1960'lı yıllarda özellikle Almanya gibi ülkelere giden Türk işçilerini hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T10-S05",
+    "prompt": "Gelişmekte olan veya az gelişmiş bir ülkede aşağıdakilerden hangisinin gerçekleşmesi durumunda gelişmişlik düzeyinin arttığı söylenemez?",
+    "choices": [
+      "Bebek ölüm oranlarının azalması",
+      "Ortalama yaşam süresinin uzaması",
+      "Hizmet sektöründe çalışanların oranının yükselmesi",
+      "Tarım sektöründe çalışan nüfus oranının artması"
+    ],
+    "correct": 3,
+    "explanation": "Gelişen ülkelerde tarım sektöründe çalışanların oranı azalırken, sanayi ve hizmet sektörlerinde çalışanların oranı artar.",
+    "hint": "İpucu: Gelişmiş ülkelerde birincil (tarım) sektörde çalışan nüfus oranı oldukça düşüktür."
+  },
+  {
+    "id": "COGRAFYA4-T10-S06",
+    "prompt": "Akdeniz'i Kızıldeniz üzerinden Hint Okyanusu'na bağlayan deniz ticaret yolunun en kritik noktalarından biri olan ve Yemen ile Cibuti arasında bulunan su yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Babülmendep Boğazı",
+      "Malakka Boğazı",
+      "Macellan Boğazı",
+      "Bering Boğazı"
+    ],
+    "correct": 0,
+    "explanation": "Kızıldeniz'in Hint Okyanusu'na (Umman Denizi) açılan güney kapısı Babülmendep Boğazı'dır.",
+    "hint": "İpucu: Kızıldeniz'in güney çıkışında yer alan boğazı hatırlayınız."
+  },
+  {
+    "id": "COGRAFYA4-T10-S07",
+    "prompt": "Deprem öncesinde alınabilecek hazırlık çalışmaları can ve mal kayıplarını en aza indirmede büyük önem taşır.\n\nBuna göre, aşağıdakilerden hangisi deprem öncesinde yapılması gereken hazırlıklardan biri değildir?",
+    "choices": [
+      "Afet ve acil durum çantasının hazırlanması",
+      "Yüksek ve ağır mobilyaların duvara sabitlenmesi",
+      "Aile afet planının oluşturulması",
+      "Binaların elektrik ve doğal gaz vanalarının kapatılması"
+    ],
+    "correct": 3,
+    "explanation": "Elektrik ve doğal gaz vanalarının kapatılması deprem anı geçtikten hemen sonra (deprem sonrası) yapılması gereken bir uygulamadır.",
+    "hint": "İpucu: Sarsıntı bitip ev tahliye edilirken yapılan eylemi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T10-S08",
+    "prompt": "Dik yamaçlarda biriken kalın kar örtüsünün çeşitli etkenlerle dengesini kaybederek yamaç boyunca hızla aşağıya doğru kaymasıyla oluşan doğal afettir.\n\nBuna göre, Türkiye'de bu afetin en fazla görüldüğü bölge aşağıdakilerden hangisidir?",
+    "choices": [
+      "Güneydoğu Anadolu",
+      "Doğu Anadolu",
+      "Ege",
+      "Marmara"
+    ],
+    "correct": 1,
+    "explanation": "Çığ afeti dik ve engebeli yamaçlar ile yoğun kar yağışının olduğu yerlerde görülür; Türkiye'de en çok Doğu Anadolu Bölgesi'nde yaşanır.",
+    "hint": "İpucu: Yükseltinin en fazla, kış mevsiminin en sert ve kar yağışlı geçtiği coğrafi bölgemizi düşününüz."
+  },
+  {
+    "id": "COGRAFYA4-T10-S09",
+    "prompt": "İslamiyet öncesi Orta Asya Türk kültüründe yaşam tarzını ve toplumsal yapıyı şekillendiren en önemli unsurlar arasında aşağıdakilerden hangisi yer almaz?",
+    "choices": [
+      "Atın evcilleştirilerek binek ve yük hayvanı olarak kullanılması",
+      "Taşınabilir keçeden yapılan çadırların (yurt) kullanılması",
+      "Taştan büyük kervansaray ve medreselerin inşa edilmesi",
+      "Hayvancılığa bağlı olarak yaylak-kışlak hayatının sürdürülmesi"
+    ],
+    "correct": 2,
+    "explanation": "Kervansaray ve medrese gibi anıtsal taş yapılar, İslamiyet'in kabulünden ve yerleşik hayata geçildikten sonra inşa edilen eserlerdir.",
+    "hint": "İpucu: Konargöçer yaşam tarzında kalıcı büyük taş binalar yapılamaz."
+  },
+  {
+    "id": "COGRAFYA4-T10-S10",
+    "prompt": "Sanayileşmeye bağlı olarak kırsal alanlardan şehirlere doğru yaşanan hızlı ve plansız göçler beraberinde çeşitli çevre ve yerleşme problemleri getirmektedir.\n\nBuna göre, aşağıdakilerden hangisi bu durumun bir sonucu olarak değerlendirilemez?",
+    "choices": [
+      "Tarımsal arazilerin ve ormanlık alanların yerleşime açılması",
+      "Kişi başına düşen yeşil alan miktarının hızla artması",
+      "Şehir içi ulaşımda trafik sıkışıklığının yaşanması",
+      "Hava, su ve gürültü kirliliğinde artış görülmesi"
+    ],
+    "correct": 1,
+    "explanation": "Hızlı ve çarpık kentleşme yaşanan şehirlerde yeşil alanlar hızla betonlaşır, kişi başına düşen yeşil alan miktarı artmaz aksine azalır.",
+    "hint": "İpucu: Yoğun yapılaşma ve düzensiz nüfus artışının yeşil alanları nasıl etkilediğini düşününüz."
   }
 ]
