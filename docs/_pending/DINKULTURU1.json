@@ -89,5 +89,31 @@
     "correct": 2,
     "explanation": "Hesap günü, amellerin tartılması ve mutlak adaletin gerçekleşmesi ahiret inancının temel unsurlarıdır.",
     "hint": "İpucu: Ölümden sonraki ebedî diriliş ve hesap dönemini ifade eden inanç esasına odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S08",
+    "prompt": "Kişinin İslam’ın inanç esaslarını delillere, araştırmaya ve bilgiye dayandırarak kavraması ve tereddüt duymadan benimsemesine - - - - iman denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "tahkikî",
+      "taklidî",
+      "fıtrî",
+      "amelî"
+    ],
+    "correct": 0,
+    "explanation": "Araştırmaya, bilgiye ve delillere dayalı olarak elde edilen, şüphelerden uzak ve bilinçli inanca tahkikî iman denir.",
+    "hint": "İpucu: Kavramın kökü hakikati aramak, araştırıp doğrulamak anlamına gelen kelimeyle ilişkilidir."
+  },
+  {
+    "id": "DINKULTURU1-T07-S09",
+    "prompt": "İslam’da bir ibadetin geçerli sayılabilmesi için sadece iyi niyetle yapılması yeterli görülmemiş; o ibadetin Hz. Muhammed’in (sav) öğrettiği ve uyguladığı biçimde yerine getirilmesi şart koşulmuştur.\n\nBu açıklama, ibadetlerin ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Sünnete uygunluk",
+      "Vaktinde eda etme",
+      "Gösterişten kaçınma",
+      "İbadette kolaylık"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin Hz. Peygamber’in gösterdiği ve öğrettiği biçimde uygulanması ilkesine sünnete uygunluk denir.",
+    "hint": "İpucu: İbadetlerin edasında Hz. Peygamber’in örnekliğini ve uygulamalarını esas alan ilkeyi düşününüz."
   }
 ]
