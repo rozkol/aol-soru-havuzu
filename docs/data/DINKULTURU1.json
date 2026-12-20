@@ -778,5 +778,1825 @@
     "correct": 0,
     "explanation": "Kalpte bulunan inancın dil ile söylenmesi, sözlü olarak açığa vurulup ikrar edilmesine 'ikrar' denir. Kalbin onaylaması tasdik, dilin bunu ifade etmesi ise ikrardır.",
     "hint": "İpucu: Kalpte yer alan inancı dille söyleyip onaylama ve dışa vurma anlamına gelen kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S01",
+    "prompt": "İnsanın doğuştan getirdiği, yaratılışında var olan temiz inanç, doğruyu bulma ve tek bir yaratıcıya yönelme kabiliyetine ne ad verilir?",
+    "choices": [
+      "Fıtrat",
+      "Kader",
+      "Marifet",
+      "Tevazu"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat; insanın yaratılışında var olan, hakkı ve doğruyu bulma, Allah'ın varlığını ve birliğini kabul etme yeteneği ve yatkınlığıdır.",
+    "hint": "İpucu: İnsanın özünde bulunan doğuştan gelen yaratılış özelliklerini niteleyen terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S02",
+    "prompt": "“Şüphesiz Allah, her şeye hakkıyla gücü yetendir.”\n(Bakara suresi, 20. ayet)\n\nBu ayette Allah’ın sübûtî sıfatlarından hangisi vurgulanmaktadır?",
+    "choices": [
+      "İlim",
+      "Semî",
+      "Kelam",
+      "Kudret"
+    ],
+    "correct": 3,
+    "explanation": "Kudret sıfatı, Allah'ın her şeye gücünün yetmesi, dilediğini dilediği biçimde yaratmaya ve yok etmeye muktedir olmasıdır.",
+    "hint": "İpucu: Ayette yer alan 'gücü yeten' ifadesinin Arapça kökenli sıfat karşılığına dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU1-T07-S03",
+    "prompt": "Bir ibadetin geçerli sayılabilmesi ve Allah katında kabul görmesi için, kişinin o ibadeti ne amaçla yaptığının bilincinde olması ve ibadete yalnızca Allah'ın rızasını gözeterek yönelmesi şarttır.\n\nBu açıklamada bahsedilen ibadet ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Niyet",
+      "Kolaylık",
+      "İtidal",
+      "Süreklilik"
+    ],
+    "correct": 0,
+    "explanation": "Niyet, yapılan bir ibadetin bilinçli olarak ve sırf Allah rızası için yapıldığını kalben belirlemektir.",
+    "hint": "İpucu: İbadetlerin başında kalben veya lafzen yapılan başlangıç kararına odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S04",
+    "prompt": "“…Şüphesiz namaz, insanı hayâsızlıktan ve kötülükten alıkoyar…”\n(Ankebût suresi, 45. ayet)\n\nBu ayette ibadetlerin aşağıdaki faydalarından hangisi vurgulanmaktadır?",
+    "choices": [
+      "Toplumsal dayanışmayı güçlendirmesi",
+      "İnsanın ahlakını güzelleştirmesi",
+      "Maddi kazanç elde edilmesini sağlaması",
+      "Fiziksel sağlığı doğrudan koruması"
+    ],
+    "correct": 1,
+    "explanation": "Namazın kişiyi çirkin, kötü ve hayâsız davranışlardan koruması, ibadetin ahlaki olgunluk kazandırma yönüne işaret eder.",
+    "hint": "İpucu: Ayette yer alan kötülüklerden uzak durma durumunun insan karakteriyle ilişkisini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T07-S05",
+    "prompt": "Kur’an-ı Kerim’de, “Ey iman edenler! Samimi bir tövbe ile Allah’a dönün…” (Tahrîm suresi, 8. ayet) buyrulmaktadır.\n\nBuna göre bir kimsenin tövbesinde samimi olması için aşağıdakilerden hangisini yapması beklenmez?",
+    "choices": [
+      "İşlediği hatadan ötürü kalben pişmanlık duyması",
+      "Aynı günahı bir daha işlememeye kesin karar vermesi",
+      "Tövbesini gösteriş amacıyla insanların içinde yapması",
+      "Varsa haksızlık ettiği kişilerden helallik alması"
+    ],
+    "correct": 2,
+    "explanation": "Tövbenin samimi (nasuh) olabilmesi için riyadan uzak ve sırf Allah rızası için yapılması gerekir; insanların görmesi için gösterişle yapılması tövbenin özüne aykırıdır.",
+    "hint": "İpucu: Samimiyetin (ihlasın) karşıtı olan riya ve gösteriş içeren tutumu arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S06",
+    "prompt": "İslam düşüncesinde iman bir ağacın köküne, ibadet ve güzel davranışlar ise o ağacın meyvelerine benzetilir. Kökü sağlam olmayan bir ağacın meyve vermesi mümkün olmadığı gibi, meyve vermeyen bir ağaç da verimli sayılamaz.\n\nBu benzetmeyle anlatılmak istenen temel düşünce aşağıdakilerden hangisidir?",
+    "choices": [
+      "İman ve amelin birbirini tamamladığı",
+      "İmanın sadece amellerle ölçülebileceği",
+      "Amel olmadan imanın yok sayılacağı",
+      "İbadetlerin dünyalık fayda için yapıldığı"
+    ],
+    "correct": 0,
+    "explanation": "Kök ile meyve ilişkisi, iman ile amelin ayrılmaz bir bütün oluşturduğunu ve amellerin imanı besleyip olgunlaştırdığını gösterir.",
+    "hint": "İpucu: İnanç ile bu inancın davranışa dönüşmesi arasındaki uyumlu ilişkiyi göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S07",
+    "prompt": "Dünyada yapılan hiçbir iyiliğin ve kötülüğün karşılıksız kalmayacağına, mutlak adaletin hesap gününde tecelli edeceğine olan inanç aşağıdaki iman esaslarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Kitaplara iman",
+      "Meleklere iman",
+      "Ahirete iman",
+      "Peygamberlere iman"
+    ],
+    "correct": 2,
+    "explanation": "Hesap günü, amellerin tartılması ve mutlak adaletin gerçekleşmesi ahiret inancının temel unsurlarıdır.",
+    "hint": "İpucu: Ölümden sonraki ebedî diriliş ve hesap dönemini ifade eden inanç esasına odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T07-S08",
+    "prompt": "Kişinin İslam’ın inanç esaslarını delillere, araştırmaya ve bilgiye dayandırarak kavraması ve tereddüt duymadan benimsemesine - - - - iman denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "tahkikî",
+      "taklidî",
+      "fıtrî",
+      "amelî"
+    ],
+    "correct": 0,
+    "explanation": "Araştırmaya, bilgiye ve delillere dayalı olarak elde edilen, şüphelerden uzak ve bilinçli inanca tahkikî iman denir.",
+    "hint": "İpucu: Kavramın kökü hakikati aramak, araştırıp doğrulamak anlamına gelen kelimeyle ilişkilidir."
+  },
+  {
+    "id": "DINKULTURU1-T07-S09",
+    "prompt": "İslam’da bir ibadetin geçerli sayılabilmesi için sadece iyi niyetle yapılması yeterli görülmemiş; o ibadetin Hz. Muhammed’in (sav) öğrettiği ve uyguladığı biçimde yerine getirilmesi şart koşulmuştur.\n\nBu açıklama, ibadetlerin ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Sünnete uygunluk",
+      "Vaktinde eda etme",
+      "Gösterişten kaçınma",
+      "İbadette kolaylık"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin Hz. Peygamber’in gösterdiği ve öğrettiği biçimde uygulanması ilkesine sünnete uygunluk denir.",
+    "hint": "İpucu: İbadetlerin edasında Hz. Peygamber’in örnekliğini ve uygulamalarını esas alan ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T07-S10",
+    "prompt": "“Yeryüzünde bulunan her canlı yok olacaktır. Ancak azamet ve ikram sahibi Rabbinin zatı baki kalacaktır.”\n(Rahmân suresi, 26 ve 27. ayetler)\n\nBu ayette Allah’ın zâtî sıfatlarından hangisi vurgulanmaktadır?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vücud",
+      "Muhalefetün lilhavadis"
+    ],
+    "correct": 1,
+    "explanation": "Beka sıfatı, Allah'ın varlığının sonunun olmaması ve ebedî olması anlamına gelir. Ayette geçen 'zatı baki kalacaktır' ifadesi doğrudan bu sıfata işaret etmektedir.",
+    "hint": "İpucu: Ayette geçen 'baki kalacaktır' ifadesi, Allah'ın varlığının sonunun olmadığını ve ebedîliğini ifade eden kavramı düşünmenizi gerektirir."
+  },
+  {
+    "id": "DINKULTURU1-T08-S01",
+    "prompt": "Anne ve babasından gördüğü gibi inanan, inancının delillerini ve sebeplerini araştırmadan kabul eden bir kimsenin imanı aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Tahkikî iman",
+      "Taklidî iman",
+      "Naklî iman",
+      "Amelî iman"
+    ],
+    "correct": 1,
+    "explanation": "Araştırmaya ve delillere dayanmadan, başkalarından görülüp taklit edilerek benimsenen inanca taklidî iman denir.",
+    "hint": "İpucu: Bir başkasını örnek alarak, sorgulamadan benimseme davranışına karşılık gelen kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T08-S02",
+    "prompt": "Allah'ın varlığının kendinden olması, var olmak ve varlığını sürdürmek için başka hiçbir varlığa veya mekâna ihtiyaç duymaması anlamına gelen zâtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Kıyâm binafsihî",
+      "Vahdaniyet"
+    ],
+    "correct": 2,
+    "explanation": "Kıyâm binafsihî; Allah'ın varlığının kendinden olması, hiçbir varlığa ihtiyaç duymadan varlığını sürdürmesi demektir.",
+    "hint": "İpucu: Allah'ın var olmak için hiçbir kimseye veya nesneye muhtaç olmaması ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T08-S03",
+    "prompt": "İbadetlerin yalnızca Allah rızası gözetilerek yapılması, samimiyetle yerine getirilmesi ve içerisine gösteriş karıştırılmaması anlamına gelen temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "İtidal",
+      "İhlas",
+      "Süreklilik",
+      "Sünnete uygunluk"
+    ],
+    "correct": 1,
+    "explanation": "İhlas; ibadet ve amellerin yalnızca Allah'ın rızasını kazanmak amacıyla samimiyetle yapılmasıdır.",
+    "hint": "İpucu: İbadetlerde samimi ve içten olmayı, riyadan uzak durmayı ifade eden kavramı anımsayınız."
+  },
+  {
+    "id": "DINKULTURU1-T08-S04",
+    "prompt": "“Her kim zerre ağırlığınca bir iyilik yaparsa onun karşılığını görür. Her kim de zerre ağırlığınca bir kötülük yaparsa onun karşılığını görür.”\n(Zilzâl suresi, 7 ve 8. ayetler)\n\nBu ayetlerde vurgulanan temel düşünce aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dünyadaki tüm varlıklar insanın hizmetine sunulmuştur.",
+      "İnsan fıtratı gereği tek bir yaratıcıya inanmaya yatkındır.",
+      "Yaratılan her canlının rızkını veren yalnızca Allah'tır.",
+      "İnsanın yaptığı hiçbir davranış karşılıksız kalmayacaktır."
+    ],
+    "correct": 3,
+    "explanation": "Zilzâl suresindeki bu ayetler, dünyada yapılan en küçük iyilik veya kötülüğün ahirette adaletle karşılık bulacağını bildirmektedir.",
+    "hint": "İpucu: Ayette iyilik ve kötülüğün 'karşılığını görme' vurgusuna odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T08-S05",
+    "prompt": "Kelime-i şehadet getirerek inancını diliyle ifade eden bir kimsenin bu davranışı imanın aşağıdaki öğelerinden hangisiyle ilişkilidir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "İhlâs",
+      "İtidal"
+    ],
+    "correct": 1,
+    "explanation": "İmanın kalben doğrulanmasına tasdik, dil ile söylenip açıklanmasına ise ikrar denir.",
+    "hint": "İpucu: İnancın dil ile dile getirilip beyan edilmesi anlamına gelen terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T08-S06",
+    "prompt": "Hz. Peygamber (sav) bir hadisinde “Her doğan çocuk fıtrat üzere doğar…” buyurmuştur.\n\nBu hadiste geçen “fıtrat” kavramı ile anlatılmak istenen aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnsanın sonradan kazandığı toplumsal alışkanlıklar",
+      "İnsanın doğuştan sahip olduğu inanma ve iyiliğe meyil yeteneği",
+      "İnsanın dünyadaki sorumluluklarını yerine getirme biçimi",
+      "İbadetlerin vakitlerine uygun şekilde yapılması zorunluluğu"
+    ],
+    "correct": 1,
+    "explanation": "Fıtrat, insanın yaratılışında bulunan, doğuştan gelen temiz inanç ve Yaratıcıya yönelme kabiliyetidir.",
+    "hint": "İpucu: İnsanın doğuştan getirdiği öz ve yaratılış yapısını göz önüne getiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T08-S07",
+    "prompt": "İbadet eden bir kimse, yaratıcısına karşı sorumluluklarını yerine getirmenin huzurunu yaşar, iç dünyasında dinginliğe kavuşur ve hayatını anlamlandırır.\n\nBu açıklamada ibadetlerin hangi yönü vurgulanmaktadır?",
+    "choices": [
+      "Toplumsal dayanışmayı güçlendirmesi",
+      "Kişinin ruhsal ve ahlaki gelişimine katkısı",
+      "Dinî kuralların nesilden nesile aktarılması",
+      "İbadetlerde sünnete uygunluğun şart olması"
+    ],
+    "correct": 1,
+    "explanation": "Açıklamada ibadetin bireyin iç huzuruna, ruh haline ve kişisel gelişimine olan olumlu etkileri üzerinde durulmuştur.",
+    "hint": "İpucu: İç dünyadaki dinginlik ve huzur gibi bireysel kazanımları seçeneklerde arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T08-S08",
+    "prompt": "Yapılan bir hatanın ardından samimiyetle nedamet duyup Allah’a yönelerek bir daha aynı hataya dönmeme kararlılığı gösterilmesine samimi tövbe denir.\n\nBuna göre, aşağıdakilerden hangisi samimi bir tövbenin aşamalarından biri olamaz?",
+    "choices": [
+      "İşlenen günah ve hatadan pişmanlık duymak",
+      "Günahı terk edip bir daha işlememeye karar vermek",
+      "İbadetleri yalnızca başkalarına güzel görünmek için yapmak",
+      "Allah'tan bağışlanma ve af dileğinde bulunmak"
+    ],
+    "correct": 2,
+    "explanation": "İbadetleri başkalarına gösteriş amacıyla yapmak (riya), tövbe anlayışına ve samimiyete aykırıdır.",
+    "hint": "İpucu: Samimi tövbede pişmanlık ve kararlılık esasken, gösteriş (riya) olumsuz bir davranıştır."
+  },
+  {
+    "id": "DINKULTURU1-T08-S09",
+    "prompt": "• Kıdem: Allah’ın varlığının başlangıcının olmamasıdır.\n• Beka: Allah’ın varlığının sonunun olmaması, ebedî olmasıdır.\n• Vahdaniyet: Allah’ın eşi, benzeri ve ortağının bulunmamasıdır.\n\nAçıklaması verilen bu kavramlar Allah’ın aşağıdaki sıfat gruplarından hangisinde yer alır?",
+    "choices": [
+      "Zatî sıfatlar",
+      "Sübutî sıfatlar",
+      "Fiilî sıfatlar",
+      "Ahlakî sıfatlar"
+    ],
+    "correct": 0,
+    "explanation": "Kıdem, Beka ve Vahdaniyet sıfatları yalnızca Allah'ın zatına has olan ve yaratılmışlarda bulunmayan 'Zatî sıfatlar' grubuna girer.",
+    "hint": "İpucu: Yalnızca Yüce Allah'a özgü olan ve yaratılmışlardan herhangi birine verilmesi imkânsız olan sıfat grubunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T08-S10",
+    "prompt": "“Dünya hayatı ancak bir oyun ve eğlenceden ibarettir. Ahiret yurdu ise Allah’a karşı gelmekten sakınanlar için daha hayırlıdır. Hâlâ akıllanmayacak mısınız?”\n(En’âm suresi, 32. ayet)\n\nBu ayette vurgulanan temel mesaj aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahiret hayatının dünya hayatından daha üstün ve kalıcı olduğu",
+      "İnsanın dünya işlerinden tamamen el çekmesi gerektiği",
+      "Dünyadaki sıkıntıların ahirette son bulmayacağı",
+      "İbadetlerin yalnızca yaşlılık döneminde yapılması gerektiği"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, geçici olan dünya hayatı yerine kalıcı ve hayırlı olan ahiret yurdunun tercih edilmesi gerektiğini vurgulamaktadır.",
+    "hint": "İpucu: Ayette dünya hayatının geçiciliği ile ahiret yurdunun hayırlı oluşunun karşılaştırılmasına dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU1-T09-S01",
+    "prompt": "Kalp ile inanılan esasların dil ile ifade edilerek dış dünyaya duyurulmasına ne ad verilir?\n\nBu cümlede bahsedilen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "Amel",
+      "Teklif"
+    ],
+    "correct": 1,
+    "explanation": "Kalpteki inancın dil ile söylenip beyan edilmesine dinî literatürde 'ikrar' adı verilir.",
+    "hint": "İpucu: İnancın sözlü olarak dile getirilmesi ve beyan edilmesini ifade eden terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T09-S02",
+    "prompt": "Hz. Muhammed (sav) bir hadis-i şerifinde “Allah katında amellerin en makbulü, az da olsa devamlı olanıdır.” buyurmuştur.\n\nBu hadiste ibadetlerle ilgili vurgulanan temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhlas",
+      "Süreklilik",
+      "İtidal",
+      "Niyet"
+    ],
+    "correct": 1,
+    "explanation": "Hadiste ibadetlerin belirli bir düzen içinde, kesintisiz ve sürekli yapılması gerektiği vurgulanmaktadır.",
+    "hint": "İpucu: İbadetlerin hayat boyunca düzenli ve kararlı bir şekilde yürütülmesini ifade eden ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T09-S03",
+    "prompt": "Allah’a ve ahiret gününe samimiyetle inanan mümin bir kimseden aşağıdakilerden hangisini sergilemesi beklenmez?",
+    "choices": [
+      "Emanetlere sadakat göstermesi",
+      "Zorluklar karşısında karamsarlığa kapılması",
+      "Yoksul ve muhtaçlara yardım etmesi",
+      "Verdiği sözleri yerine getirmesi"
+    ],
+    "correct": 1,
+    "explanation": "İman eden bir insan Allah'a güvenir ve sabreder; bu nedenle zorluklar karşısında karamsarlığa kapılması beklenmez.",
+    "hint": "İpucu: Güçlü bir inanca ve tevekkül anlayışına sahip bir bireyin yapmayacağı olumsuz davranışı seçiniz."
+  },
+  {
+    "id": "DINKULTURU1-T09-S04",
+    "prompt": "İnsanın dinî inanç esaslarını delilleriyle araştırarak, bilerek ve kavrayarak benimsemesi sonucu ulaştığı sağlam inanca - - - - iman denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "taklidî",
+      "tahkikî",
+      "naklî",
+      "ameli"
+    ],
+    "correct": 1,
+    "explanation": "İnanç esaslarının delillere, bilgiye ve incelemeye dayalı olarak benimsenmesine 'tahkikî iman' denir.",
+    "hint": "İpucu: Hakikati araştırıp kavrayarak ulaşılan bilinçli inanç türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T09-S05",
+    "prompt": "İbadetlerin yalnız Allah’ın rızasını kazanmak amacıyla, gösterişten uzak ve içtenlikle yerine getirilmesi gerekir.\n\nBu açıklamada ibadetlerin aşağıdaki ilkelerinden hangisi vurgulanmıştır?",
+    "choices": [
+      "Taassup",
+      "İhlas",
+      "Riya",
+      "İkrar"
+    ],
+    "correct": 1,
+    "explanation": "İbadetin gösterişten uzak, tamamen sırf Allah rızası gözetilerek samimiyetle yapılmasına 'ihlas' adı verilir.",
+    "hint": "İpucu: Gösterişin zıttı olan ve ibadetteki samimiyeti ifade eden temel ilkeyi arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T09-S06",
+    "prompt": "Allah’ın her şeyi önceden bilmesi, gizli veya açık gerçekleşen tüm olaylardan haberdar olması O’nun sübûtî sıfatlarındandır.\n\nBu cümlede Allah’ın aşağıdaki sübûtî sıfatlarından hangisi tanımlanmaktadır?",
+    "choices": [
+      "Kudret",
+      "İrade",
+      "İlim",
+      "Basar"
+    ],
+    "correct": 2,
+    "explanation": "Allah'ın gizli ve açık her şeyi eksiksiz bilmesini ifade eden sübûtî sıfat 'İlim'dir.",
+    "hint": "İpucu: Yaratıcının sınırsız ve ezelî bilgi sahibi olmasını belirten sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T09-S07",
+    "prompt": "İslam dininde, dinî hükümleri yerine getirmekle yükümlü tutulan, akıl sağlığı yerinde ve ergenlik çağına ulaşmış bireylere ne ad verilir?",
+    "choices": [
+      "Mütefekkir",
+      "Mükellef",
+      "Müttaki",
+      "Münafık"
+    ],
+    "correct": 1,
+    "explanation": "Dinin emir ve yasaklarından sorumlu olan, akıllı ve ergen yaştaki kimselere 'mükellef' denir.",
+    "hint": "İpucu: Dinen sorumluluk ve yükümlülük taşıyan kişiyi ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T09-S08",
+    "prompt": "“De ki: O Allah tektir. Allah sameddir. O doğurmamış ve doğmamıştır. Onun hiçbir dengi yoktur.”\n(İhlâs suresi, 1-4. ayetler)\n\nBu surede vurgulanan temel inanç ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nübüvvet",
+      "Tevhit",
+      "Haşr",
+      "Ahiret"
+    ],
+    "correct": 1,
+    "explanation": "İhlas suresinde Allah'ın tek ve eşsiz olduğu vurgulanarak 'Tevhit' ilkesi işlenmektedir.",
+    "hint": "İpucu: Allah'ın birliği ve eşsizliği anlamına gelen temel İslam inancı ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T09-S09",
+    "prompt": "“O, karada ve denizde ne varsa bilir. Düşen bir yaprak bile yoktur ki O onu bilmesin…” \n(En’âm suresi, 59. ayet)\n\nBu ayet Allah’ın sübuti sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İlim",
+      "Sem’",
+      "Kelam",
+      "Hayat"
+    ],
+    "correct": 0,
+    "explanation": "Ayette geçen 'bilir' ve 'bilmesin' ifadeleri Allah'ın her şeyi kuşatan mutlak bilgisine işaret eder; bu durum Allah'ın İlim sıfatıyla doğrudan ilgilidir.",
+    "hint": "İpucu: Ayette geçen 'bilir' ve 'bilmesin' ifadeleri Allah'ın her şeyi kuşatan sonsuz bilgisine işaret etmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T09-S10",
+    "prompt": "İnsanın bir hedefe ulaşmak veya bir işi başarmak için üzerine düşen tüm sorumlulukları yerine getirip gerekli tedbirleri aldıktan sonra Allah’a güvenip O’na dayanmasına ne ad verilir?",
+    "choices": [
+      "Tevekkül",
+      "Tefekkür",
+      "Tevhit",
+      "Tövbe"
+    ],
+    "correct": 0,
+    "explanation": "Gerekli çabayı gösterip tedbirleri aldıktan sonra sonucu Allah'a bırakmaya ve O'na güvenip dayanmaya tevekkül denir.",
+    "hint": "İpucu: Gerekli gayreti gösterdikten sonra sonuca dair Allah'a teslim olup O'na güvenmeyi ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T10-S01",
+    "prompt": "“Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için gerçekten açık ibretler vardır.”\n(Âl-i İmrân suresi, 190. ayet)\n\nBu ayette vurgulanan ana düşünce ve teşvik edilen tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tefekkür ve ibret alma",
+      "İnfak ve cömertlik",
+      "Sabır ve tevekkül",
+      "Tövbe ve istiğfar"
+    ],
+    "correct": 0,
+    "explanation": "Ayette evrendeki ince düzen ve yaratılış delilleri üzerinde düşünülmesi, ders çıkarılması (tefekkür) vurgulanmaktadır.",
+    "hint": "İpucu: Evrendeki deliller üzerinde kafa yorma ve ibretle bakma kavramına odaklanmalısınız."
+  },
+  {
+    "id": "DINKULTURU1-T10-S02",
+    "prompt": "Yüce Allah’ın varlığına, birliğine, eşi ve benzeri bulunmadığına inanıp O’na hiçbir şeyi ortak koşmama ilkesine ne ad verilir?",
+    "choices": [
+      "Tevhit",
+      "İhlas",
+      "Tevekkül",
+      "İdrak"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın bir ve tek olduğuna inanılarak yalnızca O'na kulluk edilmesini ve şirkin reddedilmesini ifade eden ilke tevhittir.",
+    "hint": "İpucu: Allah'ın birliğini ifade eden ve İslam inancının temelini oluşturan kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T10-S03",
+    "prompt": "Ailesinden ve çevresinden gördüğü şekilde, herhangi bir delil araştırması yapmadan İslam dininin esaslarını kabul eden bir kişinin imanı aşağıdaki kavramlardan hangisiyle adlandırılır?",
+    "choices": [
+      "Tahkikî iman",
+      "Taklidî iman",
+      "Gaybî iman",
+      "Amelî iman"
+    ],
+    "correct": 1,
+    "explanation": "Bilgiye ve delile dayanmaksızın sırf taklit yoluyla veya çevrenin etkisiyle benimsenen inanca taklidî iman denir.",
+    "hint": "İpucu: Bir başkasını taklit ederek veya araştırmaksızın benimsenen inanç türünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T10-S04",
+    "prompt": "İslam’da iman esasları bir bütündür; birine inanıp diğerini reddetmek imanı geçerli kılmaz. Örneğin Allah’a inanıp peygamberlere inanmamak kabul edilemez.\n\nBu durum iman esaslarının aşağıdaki özelliklerinden hangisiyle açıklanır?",
+    "choices": [
+      "İnsan fıtratına uygun olması",
+      "Özgür iradeye dayanması",
+      "Bölünmez bir bütün olması",
+      "Zamana göre değişebilmesi"
+    ],
+    "correct": 2,
+    "explanation": "İman esasları bir bütündür, ayrıştırılamaz veya bir kısmı seçilip bir kısmı reddedilemez.",
+    "hint": "İpucu: İnanç esaslarının ayrılmaz bir yapı oluşturduğunu ifade eden seçeneğe odaklanmalısınız."
+  },
+  {
+    "id": "DINKULTURU1-T10-S05",
+    "prompt": "Yüce Allah’ın gizli veya açık, büyük ya da küçük her şeyi eksiksiz ve sınırsız bir şekilde görmesini ifade eden sübûtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sem’",
+      "Basar",
+      "İlim",
+      "Kelam"
+    ],
+    "correct": 1,
+    "explanation": "Allah'ın her şeyi görmesi anlamına gelen sübûtî sıfatı 'Basar'dır.",
+    "hint": "İpucu: Yüce Allah'ın yaratılmış her şeyi müşahede etmesini ve görmesini ifade eden sıfatı anımsayınız."
+  },
+  {
+    "id": "DINKULTURU1-T10-S06",
+    "prompt": "“Sana vahyedilen kitabı oku ve namazı kıl. Şüphesiz namaz, insanı hayasızlıktan ve kötülükten alıkoyar…”\n(Ankebût suresi, 45. ayet)\n\nBu ayetten hareketle ibadetler hakkında ulaşılabilecek en doğru yargı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbadetlerin belirli şartlara bağlı olduğu",
+      "İbadetlerin insan ahlakını güzelleştirdiği",
+      "İbadetlerin sadece camilerde yapıldığı",
+      "İbadetlerin insan gücünü aştığı"
+    ],
+    "correct": 1,
+    "explanation": "Ayette namazın insanı kötülüklerden uzak tutacağı belirtilerek ibadetlerin ahlak üzerindeki olumlu etkisi vurgulanmıştır.",
+    "hint": "İpucu: İbadetlerin kulun tutum, davranış ve kötülüklerden sakınma bilincine katkısını göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU1-T10-S07",
+    "prompt": "İslam inancına göre Yüce Allah’ın insanlara doğru yolu göstermek amacıyla peygamberleri aracılığıyla bildirdiği kesin ve güvenilir bilgilere ne ad verilir?",
+    "choices": [
+      "Salim duyu",
+      "Sadık haber",
+      "Sezgisel bilgi",
+      "Akıl yürütme"
+    ],
+    "correct": 1,
+    "explanation": "Vahiy ve peygamberlerin getirdiği dinî ilkeler İslam bilgi kaynaklarından 'sadık haber' kapsamında değerlendirilir.",
+    "hint": "İpucu: Peygamberlerin Allah'tan getirip ulaştırdığı ilahi mesajları içeren bilgi kaynağını düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T10-S08",
+    "prompt": "Kıyamet koptuktan sonra Allah’ın emriyle bütün insanların hesap vermek üzere yeniden diriltilmesini ifade eden ahiret kavramı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haşır",
+      "Ba's",
+      "Mizan",
+      "Sırat"
+    ],
+    "correct": 1,
+    "explanation": "Ölümden ve kıyametten sonra ölen insanların yeniden diriltilmesi olayına 'ba's' denir.",
+    "hint": "İpucu: İkinci kez sura üflenmesiyle evrensel yok oluştan sonra gerçekleşecek olan 'yeniden diriliş' terimini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T10-S09",
+    "prompt": "İslam inancına göre iman, özü itibarıyla kalbin doğrulamasıyla gerçekleşir. Ancak kişinin dış dünyada Müslüman olarak tanınması ve inancını açıklaması için kalbindeki bu kabulü diliyle ifade etmesi gerekir.\n\nBu parçada imanın dille söylenip ifade edilmesini belirten kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "Amel",
+      "İhsan"
+    ],
+    "correct": 1,
+    "explanation": "İmanın kalben benimsenip doğrulanmasına 'tasdik', bu inancın dil ile söylenip açıklanmasına ise 'ikrar' adı verilir.",
+    "hint": "İpucu: Kalpte var olan inancın sözlü olarak dile getirilmesi ve beyan edilmesini ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T10-S10",
+    "prompt": "Kişinin, İslam dininin inanç esaslarını delillere, araştırmaya ve bilgiye dayanarak bilerek ve kavrayarak benimsemesiyle oluşan imana - - - - iman denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "tahkikî",
+      "taklidî",
+      "naklî",
+      "aklî"
+    ],
+    "correct": 0,
+    "explanation": "İslam dininde inanç esaslarını araştırarak, bilgiye ve delillere dayanarak kavrayıp benimsemeye 'tahkikî iman' denir.",
+    "hint": "İpucu: Bu kavram, çevreden duyulanı incelemeden benimsemek yerine, araştırıp delilleriyle doğrulamaya dayanan sağlam inancı ifade eder."
+  },
+  {
+    "id": "DINKULTURU1-T11-S01",
+    "prompt": "“Göklerin ve yerin yaratılması, dillerinizin ve renklerinizin farklı olması da O’nun delillerindendir. Şüphesiz bunda bilenler için ibretler vardır.”\n(Rûm suresi, 22. ayet)\n\nBu ayette aşağıdakilerden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İbadetlerin belirli vakitlerde yapılması gerektiği",
+      "Evrendeki çeşitlilik ve düzenin Allah’ın varlığına delil olduğu",
+      "İnsanın dini sorumluluklarının yaşa göre değiştiği",
+      "İmanın sadece dil ile ifade edilmesinin yeterli olduğu"
+    ],
+    "correct": 1,
+    "explanation": "Ayette, evrendeki yaratılış ve insanlardaki dil ile renk çeşitliliğinin Allah'ın varlığı ile kudretinin kanıtı olduğu vurgulanmaktadır.",
+    "hint": "İpucu: Metindeki 'O'nun delillerindendir' ifadesine ve doğadaki işaretlere dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU1-T11-S02",
+    "prompt": "İnsanın kalbinde benimsediği inancını, diliyle beyan edip açıkça söylemesine ne ad verilir?",
+    "choices": [
+      "Amel",
+      "İkrar",
+      "Tefekkür",
+      "Taklid"
+    ],
+    "correct": 1,
+    "explanation": "Kalpte bulunan imanın dille söylenerek dışa aktarılmasına ikrar denir.",
+    "hint": "İpucu: Söz konusu kavram inancın dille dile getirilmesi anlamına gelmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T11-S03",
+    "prompt": "Bir Müslümanın, inanç esaslarını delillere, bilgiye, araştırma ve kavramaya dayanarak benimsemesi sonucu ulaştığı imana ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Amelî iman",
+      "Tahkikî iman",
+      "Naklî iman"
+    ],
+    "correct": 2,
+    "explanation": "Bilgi, delil ve incelemeye dayanarak bilerek ve kavrayarak elde edilen imana tahkikî iman denir.",
+    "hint": "İpucu: Araştırma ve delillere dayanan, şüphelerden uzak iman türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T11-S04",
+    "prompt": "İslam dininde inanç esasları bir bütündür. Kişi, iman esaslarından bir kısmına inanıp diğer bir kısmını reddederse imanı geçerli sayılmaz.\n\nBu durum, iman esaslarının aşağıdaki özelliklerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İnsan fıtratına uygun olması",
+      "Özgür iradeye dayanması",
+      "Bölünmez bir bütün olması",
+      "Evrensel ilkeler içermesi"
+    ],
+    "correct": 2,
+    "explanation": "İman esaslarının ayrım kabul etmemesi ve bir paket hâlinde benimsenmesi gerektiği 'bölünmez bir bütün olması' ilkesiyle açıklanır.",
+    "hint": "İpucu: İman ilkelerinin birbirinden ayrı düşünülemeyeceği kuralını dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU1-T11-S05",
+    "prompt": "Allah’ın sonradan yaratılmış olan hiçbir mahlukata, nesneye veya varlığa benzememesi anlamına gelen zâtî sıfatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vahdaniyet",
+      "Muhalefetün lil-havadis",
+      "Kıyam binefsihi",
+      "Kıdem"
+    ],
+    "correct": 1,
+    "explanation": "Muhalefetün lil-havadis, Yüce Allah'ın sonradan yaratılan varlıklara benzememesi demektir.",
+    "hint": "İpucu: 'Sonradan olan şeylere benzememek' anlamındaki zâtî sıfatı anımsayınız."
+  },
+  {
+    "id": "DINKULTURU1-T11-S06",
+    "prompt": "“Şüphesiz Allah, geceyi gündüze katar, gündüzü de geceye katar… Ve Allah hakkıyla işitendir, hakkıyla görendir.”\n(Hac suresi, 61. ayet)\n\nBu ayette geçen Allah’ın her şeyi görmesini ifade eden sübûtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Basar",
+      "Kelam",
+      "İlim",
+      "Tekvin"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın gizli veya açık her şeyi eksiksiz ve sınırsız bir şekilde görmesini ifade eden sıfat Basar'dır.",
+    "hint": "İpucu: Yüce Allah'ın görme sıfatını ifade eden terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T11-S07",
+    "prompt": "İslam inancında kişinin Allah’ı görüyormuş gibi ibadet etmesi ve O’nun her an kendisini gördüğü bilinciyle yaşaması aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "İhsan",
+      "İnfak",
+      "İkrar",
+      "İtidal"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ı görüyormuşçasına ibadet etmek ve iyilik üzere yaşamak 'ihsan' kavramı ile tanımlanır.",
+    "hint": "İpucu: Kullukta ve davranışlarda en yüksek samimiyet ile bilinç düzeyini ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T11-S08",
+    "prompt": "“De ki: Şüphesiz benim namazım, ibadetlerim, yaşamım ve ölümüm âlemlerin Rabbi olan Allah içindir.”\n(En’âm suresi, 162. ayet)\n\nBu ayette ibadetlerin yapılış amacı ve niyeti ile ilgili vurgulanan temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yalnızca Allah rızası için yapılması",
+      "Toplumda saygınlık kazanmak amacıyla icra edilmesi",
+      "Sadece zor zamanlarda başvurulan bir araç olması",
+      "Belirli bir yaş sınırından sonra yerine getirilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Ayette insanın tüm yaşamının ve ibadetlerinin sadece Allah'ın rızasına yönelik (ihlaslı) olması gerektiği belirtilmektedir.",
+    "hint": "İpucu: Ayette geçen 'âlemlerin Rabbi olan Allah içindir' vurgusunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU1-T11-S09",
+    "prompt": "İslam dininde akıl sağlığı yerinde olan, ergenlik çağına ulaşmış ve dinin emir ve yasaklarıyla yükümlü tutulan kişilere ne ad verilir?",
+    "choices": [
+      "Mütefekkir",
+      "Mükellef",
+      "Müttaki",
+      "Muhsin"
+    ],
+    "correct": 1,
+    "explanation": "Dini sorumlulukları yerine getirmekle yükümlü, akıllı ve ergenlik çağına girmiş kimselere mükellef denir.",
+    "hint": "İpucu: Dinin emirlerini yapma ve yasaklarından sakınma yükümlülüğü taşıyan bireye verilen ismi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T11-S10",
+    "prompt": "İslam dininde ibadetlerin belirli zamanlarda veya günlük hayatta az da olsa düzenli ve kararlı bir şekilde sürdürülmesi tavsiye edilmiştir. Hz. Muhammed (sav) bir hadisinde \"Allah katında amellerin en makbulü, az da olsa devamlı olanıdır.\" buyurarak ibadette bu özelliğe dikkat çekmiştir.\n\nBu açıklamada ibadetlerin aşağıdaki ilkelerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İhlas",
+      "İtidal",
+      "Süreklilik",
+      "Niyet"
+    ],
+    "correct": 2,
+    "explanation": "Hadis-i şerifte yer alan 'az da olsa devamlı olanı' ifadesi, ibadetlerin belirli zamanlarla sınırlı kalmayıp hayat boyu düzenli ve kesintisiz yapılması gerektiğini, yani süreklilik ilkesini vurgulamaktadır.",
+    "hint": "İpucu: Hadiste geçen 'devamlı olanıdır' ifadesi, ibadetlerin aksatılmadan ve kararlı bir biçimde sürdürülmesine işaret etmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T12-S01",
+    "prompt": "İnsanın doğuştan sahip olduğu, Allah’ı tanıma ve O’na inanma yatkınlığını ifade eden, yaratılıştan gelen öz ve kabiliyet anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mükellef",
+      "Fıtrat",
+      "Tefekkür",
+      "İbadet"
+    ],
+    "correct": 1,
+    "explanation": "Fıtrat, insanın yaratılıştan sahip olduğu hakikati kabul etme ve Allah'a inanma meylini ifade eden kavramdır.",
+    "hint": "İpucu: İnsanın doğuştan getirdiği, yapısında bulunan inanma eğilimi ve yaratılış yapısı kastedilmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T12-S02",
+    "prompt": "“Oysa onlara ancak, dini yalnız Allah’a has kılarak, hakka yönelen kimseler olarak O’na kulluk etmeleri, namazı kılmaları ve zekâtı vermeleri emredilmişti. İşte dosdoğru din budur.”\n(Beyyine suresi, 5. ayet)\n\nBu ayet ibadet ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Süreklilik",
+      "Kolaylık",
+      "İhlas",
+      "İtidal"
+    ],
+    "correct": 2,
+    "explanation": "Ayette kulluğun ve ibadetlerin yalnızca Allah'ın rızası gözetilerek yapılması emredilmektedir. Bu durum samimiyet ve sırf Allah rızası anlamına gelen ihlas ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: İbadetlerin gösterişten uzak, yalnızca Allah'ın rızasını gözeterek yapılması vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU1-T12-S03",
+    "prompt": "Allah’ın var olmak için hiçbir varlığa, mekâna veya sebebe ihtiyaç duymaması, varlığının kendinden olması anlamına gelen zâtî sıfatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kıyam bi-nefsihî",
+      "Vahdaniyet",
+      "Kıdem",
+      "Bekâ"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığı kendinden olup var olmak için başka hiçbir varlığa muhtaç olmaması 'Kıyam bi-nefsihî' sıfatıyla ifade edilir.",
+    "hint": "İpucu: Terim anlamı 'kendi kendine var olan, hiçbir şeye ihtiyaç duymayan' demektir."
+  },
+  {
+    "id": "DINKULTURU1-T12-S04",
+    "prompt": "İslam inancına göre bir kişinin mümin sayılabilmesi için dinin esaslarını kalbiyle tereddütsüz kabul edip onaylamasına ne ad verilir?",
+    "choices": [
+      "İkrar",
+      "Tasdik",
+      "Amel",
+      "Teklif"
+    ],
+    "correct": 1,
+    "explanation": "Kalbin tereddüt etmeksizin Allah'ın emir ve yasaklarını onaylaması ve gönülden benimsemesine tasdik denir.",
+    "hint": "İpucu: İnancın kalben doğrulanması ve benimsenmesi anlamına gelen kavramdır."
+  },
+  {
+    "id": "DINKULTURU1-T12-S05",
+    "prompt": "Öldükten sonra insanların Allah tarafından yeniden diriltilerek hayata döndürülmesi anlamına gelen ahiret kavramı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mahşer",
+      "Ba’s",
+      "Haşr",
+      "Mizan"
+    ],
+    "correct": 1,
+    "explanation": "Ba's, kıyamet koptuktan sonra insanların hesap vermek üzere Allah'ın emriyle yeniden diriltilmesini ifade eden terimdir.",
+    "hint": "İpucu: Kıyamet sonrası gerçekleşecek olan 'yeniden diriliş' olayını tanımlayan kavramdır."
+  },
+  {
+    "id": "DINKULTURU1-T12-S06",
+    "prompt": "İslam dininde inanç esasları bir bütün teşkil eder. Bir kimse bu esasların bir kısmına inanıp bir kısmını reddederse imanı geçerli sayılmaz.\n\nBu durum iman esaslarının aşağıdaki özelliklerinden hangisini açıklar?",
+    "choices": [
+      "Özgür iradeye dayanmasını",
+      "Bölünmez bir bütün olmasını",
+      "İnsan fıtratına uygun olmasını",
+      "Evrensel nitelikte olmasını"
+    ],
+    "correct": 1,
+    "explanation": "İslam inanç esasları ayrım kabul etmez; birine inanıp diğerini reddetmek imanı geçersiz kılar, yani bölünmez bir bütündür.",
+    "hint": "İpucu: İnanç ilkelerinin parça parça kabul edilmeyip hepsine birden inanılması gerektiğini gösterir."
+  },
+  {
+    "id": "DINKULTURU1-T12-S07",
+    "prompt": "“Bir şeyi dilediği zaman O’nun emri sadece ‘Ol!’ demektir, o da hemen oluverir.”\n(Yâsîn suresi, 82. ayet)\n\nBu ayet Allah’ın sübûtî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Semî",
+      "Basar",
+      "Tekvin",
+      "İlim"
+    ],
+    "correct": 2,
+    "explanation": "Yoktan var etme, dilediğini yaratma anlamına gelen 'Tekvin' sıfatı bu ayetin mesajıyla doğrudan ilişkilidir.",
+    "hint": "İpucu: Yaratmak, yoktan var etmek ve varlığa getirmek anlamına gelen sübûtî sıfattır."
+  },
+  {
+    "id": "DINKULTURU1-T12-S08",
+    "prompt": "Müslümanın Allah’ın rızasını kazanmak amacıyla sahip olduğu mallardan ihtiyaç sahiplerine yardım etmesi, hayır yolunda harcamada bulunması anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnfak",
+      "Kıraat",
+      "Taklid",
+      "İkrar"
+    ],
+    "correct": 0,
+    "explanation": "İnfak, Allah rızası gözetilerek yapılan her türlü maddi ve manevi harcama ile yardımı ifade eder.",
+    "hint": "İpucu: Kişinin malından Allah rızası için yoksullara pay vermesi ve hayra harcamasıdır."
+  },
+  {
+    "id": "DINKULTURU1-T12-S09",
+    "prompt": "Dinî esasları sadece çevresinden gördüğü şekliyle, herhangi bir delile ve araştırmaya dayanmadan benimseyen kişinin imanı taklidî iken; bilgi, delil ve incelemeye dayanarak bilerek ve kavrayarak ulaştığı imana - - - - iman denir. Bu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "tahkikî",
+      "naklî",
+      "ameli",
+      "icmalî"
+    ],
+    "correct": 0,
+    "explanation": "İslam inancında bilgi, araştırma ve akli delillere dayanarak elde edilen, kavranarak benimsenen imana 'tahkikî iman' denir.",
+    "hint": "İpucu: Kavramın kökeni, hakikatini araştırmak ve delilleri inceleyerek gerçeğe ulaşmakla ilgilidir."
+  },
+  {
+    "id": "DINKULTURU1-T12-S10",
+    "prompt": "İslam inanç esaslarını delillere, incelemeye ve araştırmaya dayanarak, bilgiye dayalı bir bilinçle kabul etmeye - - - - iman denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "taklidî",
+      "tahkikî",
+      "zarurî",
+      "naklî"
+    ],
+    "correct": 1,
+    "explanation": "Dinin esaslarını herhangi bir taklit olmaksızın delillere, bilgiye ve araştırmaya dayandırarak bilinçli şekilde benimsemeye tahkikî iman denir.",
+    "hint": "İpucu: Soru, araştırmaya ve delillere dayalı, şüphe barındırmayan bilinçli inanç türünü ifade etmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T13-S01",
+    "prompt": "“Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelmesinde akıl sahipleri için elbette deliller vardır.”\n(Âl-i İmran suresi, 190. ayet)\n\nBu ayette insan, evrendeki düzen ve yaratılış üzerinde aşağıdakilerden hangisini yapmaya teşvik edilmektedir?",
+    "choices": [
+      "Tefekkür",
+      "Tövbe",
+      "Taassup",
+      "Taklit"
+    ],
+    "correct": 0,
+    "explanation": "Ayette evrendeki düzen ve yaratılış delilleri üzerinde derinlemesine düşünmek, yani tefekkür etmek teşvik edilmektedir.",
+    "hint": "İpucu: Ayette geçen 'akıl sahipleri için deliller vardır' ifadesi, evren ve yaratılış üzerinde derinlemesine düşünmeyi işaret eder."
+  },
+  {
+    "id": "DINKULTURU1-T13-S02",
+    "prompt": "Bir müminin yaptığı bir günahtan dolayı derin pişmanlık duyarak af dilemesi ve bir daha aynı hatayı tekrarlamamaya karar vermesi aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Tevekkül",
+      "Tövbe",
+      "İnfak",
+      "Kıraat"
+    ],
+    "correct": 1,
+    "explanation": "Kişinin işlediği bir hatadan dolayı pişman olup Allah'tan bağışlanma dilemesine ve doğru yola dönme kararlılığına tövbe denir.",
+    "hint": "İpucu: Yapılan bir hatanın ardından pişmanlık duyup Allah'tan bağışlanma isteme eylemini temsil eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T13-S03",
+    "prompt": "“Hakka yönelen bir kimse olarak yüzünü dine çevir. Allah’ın insanları üzerinde yarattığı fıtrata uy…”\n(Rûm suresi, 30. ayet)\n\nBu ayetten hareketle insan ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "İnsanda doğuştan gelen bir inanma eğilimi vardır.",
+      "İnsanın dünya hayatındaki ömrü sınırsızdır.",
+      "İbadetler kişiden kişiye farklılık gösterir.",
+      "İman etmek insanın özgür iradesini engeller."
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat, insanın doğuştan getirdiği yaradılış özelliklerini ve Allah'a inanma kabiliyetini ifade etmektedir.",
+    "hint": "İpucu: 'Fıtrat' kelimesi insanın yaratılıştan sahip olduğu öz ve doğuştan gelen inanma eğilimi ile ilgilidir."
+  },
+  {
+    "id": "DINKULTURU1-T13-S04",
+    "prompt": "Kalpte bulunan inancın kelime-i şehadet gibi ifadelerle açıklanması, yani dil ile söylenip dışa vurulması aşağıdaki kavramlardan hangisidir?",
+    "choices": [
+      "İkrâr",
+      "Tasdik",
+      "Teklif",
+      "Tefekkür"
+    ],
+    "correct": 0,
+    "explanation": "İmanın kalp ile onaylanmasına tasdik, dil ile söylenip ifade edilmesine ise ikrâr denir.",
+    "hint": "İpucu: İmanın iki temel unsurundan biri kalp ile onaylamak (tasdik), diğeri ise dille beyan etmektir."
+  },
+  {
+    "id": "DINKULTURU1-T13-S05",
+    "prompt": "Bir kimsenin inanç esaslarını başkalarının taklidiyle değil; delillere, incelemeye ve araştırmaya dayanarak, bilgiye dayalı bir bilinçle kabul etmesine ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Amelî iman",
+      "Naklî iman"
+    ],
+    "correct": 1,
+    "explanation": "Delillere, bilgiye ve araştırmaya dayanarak elde edilen şüphesiz imana tahkikî iman denir.",
+    "hint": "İpucu: Araştırma, inceleme ve delillendirme sonucu elde edilen bilince dayalı iman türünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T13-S06",
+    "prompt": "Allah’ın yaratılmış varlıkların hiçbirine benzemediğini, O’nun zâtının ve niteliklerinin eşsiz olduğunu ifade eden zâtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vahdaniyet",
+      "Muhalefetün lil-havadis",
+      "Kıyambinefsihi",
+      "Tekvin"
+    ],
+    "correct": 1,
+    "explanation": "Muhalefetün lil-havadis sıfatı, Allah'ın sonradan yaratılan mahlukata ve varlıklara benzememesi anlamına gelir.",
+    "hint": "İpucu: Kavramın kelime anlamı 'sonradan yaratılanlara benzememek' şeklindedir."
+  },
+  {
+    "id": "DINKULTURU1-T13-S07",
+    "prompt": "“O, geceyi gündüze katar, gündüzü de geceye katar… Şüphesiz Allah hakkıyla işitendir, hakkıyla görendir.”\n(Hac suresi, 61. ayet)\n\nBu ayette geçen 'hakkıyla görendir' ifadesi Allah’ın aşağıdaki sübûtî sıfatlarından hangisiyle ilgilidir?",
+    "choices": [
+      "Basar",
+      "Sem'i",
+      "Kelam",
+      "İrade"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın her şeyi görmesini ifade eden sübûtî sıfatı 'Basar'dır.",
+    "hint": "İpucu: Allah'ın gizli veya açık her şeyi görme yeteneğini ifade eden sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T13-S08",
+    "prompt": "Yapılan ibadetlerin gösterişten uzak, sırf Allah’ın rızasını kazanmak amacıyla ve samimiyetle yerine getirilmesi ibadetlerin aşağıdaki ilkelerinden hangisiyle ifade edilir?",
+    "choices": [
+      "İhlas",
+      "İtidal",
+      "Süreklilik",
+      "Kolaylık"
+    ],
+    "correct": 0,
+    "explanation": "İbadet ve amellerin sırf Allah rızası gözetilerek samimiyetle yapılması ihlas ilkesiyle açıklanır.",
+    "hint": "İpucu: Samimiyet, içtenlik ve riyadan uzak durma anlamına gelen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T13-S09",
+    "prompt": "“Bilesiniz ki kalpler ancak Allah’ı anmakla huzur bulur.”\n(Ra'd suresi, 28. ayet)\n\nBu ayette imanın ve Allah’ı anmanın insan üzerindeki hangi olumlu etkisi vurgulanmaktadır?",
+    "choices": [
+      "Gönül huzuru ve iç barış sağlaması",
+      "Toplumsal statüyü yükseltmesi",
+      "Maddi kazanç elde ettirmesi",
+      "Dünyevi sorumlulukları sona erdirmesi"
+    ],
+    "correct": 0,
+    "explanation": "Allah'a inanmak ve O'nu anmak insan ruhuna sükûnet, iç barış ve huzur sağlar.",
+    "hint": "İpucu: Ayette geçen 'kalplerin huzur bulması' ifadesi psikolojik ve ruhi bir dinginliğe işaret eder."
+  },
+  {
+    "id": "DINKULTURU1-T13-S10",
+    "prompt": "“O; ilktir, sondur, zahirdir, batındır. O, her şeyi hakkıyla bilendir.” (Hadîd suresi, 3. ayet) Bu ayette yer alan “ilktir ve sondur” ifadeleri, Allah’ın zâtî sıfatlarından sırasıyla aşağıdakilerin hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Kıdem - Beka",
+      "Vücud - Vahdaniyet",
+      "Vahdaniyet - Kıdem",
+      "Beka - Vücud"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığının başlangıcının olmaması 'kıdem', varlığının sonunun olmaması ve ebedî kalması ise 'beka' sıfatı ile açıklanır. Bu nedenle ayette geçen 'ilktir ve sondur' ifadeleri sırasıyla kıdem ve beka sıfatlarına karşılık gelmektedir.",
+    "hint": "İpucu: Yaratıcının varlığının öncesinin olmaması ile sonunun bulunmayıp ebedî kalması ilkelerini yansıtan zâtî sıfatları düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T14-S01",
+    "prompt": "“Sen yüzünü hanîf olarak dine, Allah’ın insanları üzerinde yarattığı fıtrata çevir. Allah’ın yaratmasında hiçbir değiştirme yoktur…”\n(Rûm suresi, 30. ayet)\n\nBu ayette altı çizili kavramla insan hakkında vurgulanan temel husus aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğuştan inanma ve iyiliğe meyletme yeteneğine sahip olduğu",
+      "Bütün ihtiyaçlarını kendi çabasıyla karşılayabileceği",
+      "Sadece akıl yoluyla her bilgiye erişebileceği",
+      "Dünya hayatındaki ömrünün sınırlı olduğu"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat, insanın doğuştan getirdiği inanma kabiliyeti, temiz yaratılışı ve iyiliğe olan eğilimini ifade eder.",
+    "hint": "İpucu: Bu kavram, insanın yaratılıştan sahip olduğu inanma ve doğruya yönelme eğilimini ifade eder."
+  },
+  {
+    "id": "DINKULTURU1-T14-S02",
+    "prompt": "İbadetlerin geçerli sayılması ve Allah katında değer bulması için gösterişten uzak tutulması, sırf O’nun rızası gözetilerek samimiyetle yapılması şarttır.\n\nBu durum ibadetlerin ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Süreklilik",
+      "İhlas",
+      "İtidal",
+      "Niyet"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerin yalnızca Allah rızası için, samimiyetle ve gösterişten uzak yapılmasına ihlas denir.",
+    "hint": "İpucu: Gösterişin (riya) zıddı olan ve ibadetteki içtenliği ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T14-S03",
+    "prompt": "Allah’ın varlığının sonunun olmaması, ebedî olması ve varlığının asla son bulmayacağı anlamına gelen zâtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Vücud"
+    ],
+    "correct": 1,
+    "explanation": "Beka, Allah'ın varlığının sonunun olmaması, ebedî olması anlamına gelen zâtî sıfatıdır.",
+    "hint": "İpucu: Sonu olmamak, kalıcı ve ebedî olmak anlamına gelen sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T14-S04",
+    "prompt": "Ahmet Bey, dinî inanç esaslarını sadece çevresinden gördüğü şekliyle benimsememiş; Kur'an-ı Kerim'i inceleyerek, delillerini araştırarak ve bilerek inancını pekiştirmiştir.\n\nAhmet Bey'in bu tutumu aşağıdaki iman türlerinden hangisine örnektir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Amelî iman",
+      "Naklî iman"
+    ],
+    "correct": 1,
+    "explanation": "Bilgiye, araştırmaya ve delillere dayanarak elde edilen bilinçli imana \"tahkikî iman\" denir.",
+    "hint": "İpucu: Şüphelerden arınmış, araştırma ve delile dayalı bilinçli iman türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T14-S05",
+    "prompt": "İman, kalbin dinî hükümleri tereddütsüz kabul etmesi yani - - - - ile başlar; bu inancın dil ile ifade edilip dışa vurulması yani - - - - ile görünür hâle gelir.\n\nBu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "ikrar - tasdik",
+      "tasdik - ikrar",
+      "amel - teklif",
+      "tefekkür - tevil"
+    ],
+    "correct": 1,
+    "explanation": "İmanın kalben onaylanmasına \"tasdik\", bu inancın dil ile söylenmesine ise \"ikrar\" denir.",
+    "hint": "İpucu: Kalp ile onaylamak ilk boşluğa, dil ile söylemek ise ikinci boşluğa gelmelidir."
+  },
+  {
+    "id": "DINKULTURU1-T14-S06",
+    "prompt": "“Göklerde ve yerde ne varsa hepsi Allah’ı tesbih eder. O, mutlak güç sahibidir, hüküm ve hikmet sahibidir.”\n(Haşr suresi, 1. ayet)\n\nBu ayette geçen “mutlak güç sahibi” ifadesi Allah’ın aşağıdaki sübûtî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İlim",
+      "Kudret",
+      "Kelam",
+      "Hayat"
+    ],
+    "correct": 1,
+    "explanation": "Kudret sıfatı, Allah'ın her şeye gücünün yetmesi ve dilediğini yapabilme gücünü ifade eder.",
+    "hint": "İpucu: Sınırsız güce sahip olmak ve her şeye gücü yetmek anlamına gelen sübûtî sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T14-S07",
+    "prompt": "İslam’da inanç sisteminin temelini oluşturan, Allah’ın bir olduğunu, dengi ve ortağı bulunmadığını kabul edip her türlü ortak koşmayı (şirki) reddetme ilkesine ne ad verilir?",
+    "choices": [
+      "Tevhit",
+      "Tefekkür",
+      "Niyet",
+      "İbadet"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın bir ve tek olduğuna, eşi ve benzeri bulunmadığına inanmaya tevhit ilkesi denir.",
+    "hint": "İpucu: Allah'ın birliği ve tekliği ilkesini ifade eden temel inanç kavramıdır."
+  },
+  {
+    "id": "DINKULTURU1-T14-S08",
+    "prompt": "“Sevdiğiniz şeylerden Allah yolunda harcamadıkça gerçek iyiliğe ulaşamazsınız…”\n(Âl-i İmrân suresi, 92. ayet)\n\nBu ayette teşvik edilen dinî ve ahlaki kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tövbe",
+      "İnfak",
+      "İkrar",
+      "Kıraat"
+    ],
+    "correct": 1,
+    "explanation": "Allah'ın rızasını kazanmak için sahip olunan imkânlardan hayır yolunda harcamada bulunmaya \"infak\" denir.",
+    "hint": "İpucu: Allah rızası için harcama yapmak ve yardımda bulunmak anlamına gelen kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T14-S09",
+    "prompt": "Bir mümin, karşılaştığı zorluklarda elinden gelen çabayı gösterip gerekli tedbirleri aldıktan sonra sonucu Allah’a bırakır ve O’na güvenir.\n\nBu cümlede anlatılan tutum aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Tefekkür",
+      "Tevekkül",
+      "Taklit",
+      "Tasdik"
+    ],
+    "correct": 1,
+    "explanation": "Gerekli tedbirleri alıp elinden gelen gayreti gösterdikten sonra Allah'a dayanıp güvenmeye tevekkül denir.",
+    "hint": "İpucu: Üzerine düşen sorumluluğu yerine getirdikten sonra işin sonucunu Allah'a havale etme tutumudur."
+  },
+  {
+    "id": "DINKULTURU1-T14-S10",
+    "prompt": "İslam dini, kişinin dünya ile ahiret arasındaki dengeyi korumasını ister. İbadet ederken beden sağlığını ve günlük sorumluluklarını göz ardı edecek şekilde aşırılığa kaçılmasını onaylamaz.\n\nBu durum ibadetlerde gözetilmesi gereken aşağıdaki ilkelerden hangisine örnektir?",
+    "choices": [
+      "İhlas",
+      "İtidal",
+      "Süreklilik",
+      "Samimiyet"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerde ve hayatta aşırılıklardan uzak durup orta yolu tutmaya, dengeyi sağlamaya \"itidal\" denir.",
+    "hint": "İpucu: Ölçülü olmak, dengeli davranmak ve aşırılıktan kaçınmak anlamına gelen ilkeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T15-S01",
+    "prompt": "“Şüphesiz Allah, göklerin ve yerin gaybını bilir. Allah, yaptıklarınızı hakkıyla görendir.”\n(Hucurât suresi, 18. ayet)\n\nBu ayette Allah’ın sübûtî sıfatlarından hangilerine değinilmiştir?",
+    "choices": [
+      "İlim - Basar",
+      "Kudret - Tekvin",
+      "İrade - Kelam",
+      "Beka - Vahdaniyet"
+    ],
+    "correct": 0,
+    "explanation": "Ayet metninde geçen 'bilir' ifadesi Allah'ın her şeyi bilmesi anlamına gelen İlim sıfatına, 'görendir' ifadesi ise her şeyi görmesi anlamına gelen Basar sıfatına işaret etmektedir.",
+    "hint": "İpucu: Ayette geçen 'bilir' ve 'görendir' ifadelerinin ifade ettiği sübûtî sıfatları düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T15-S02",
+    "prompt": "Bir kimsenin, dinî inanç ilkelerini araştırıp delillerine dayanarak, bilerek ve kavrayarak benimsemesine ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Naklî iman",
+      "Amelî iman"
+    ],
+    "correct": 1,
+    "explanation": "Araştırmaya, delillere, bilgiye ve kavramaya dayalı olarak elde edilen imana tahkikî iman denir.",
+    "hint": "İpucu: Bilgiye, araştırmaya ve delile dayalı olarak ulaşılan sağlam iman türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T15-S03",
+    "prompt": "İbadetlerin yalnızca Allah’ın rızasını kazanmak amacıyla, samimiyetle yapılmasına \"ihlas\" denir.\n\nBuna göre ihlaslı bir müminden aşağıdakilerden hangisi beklenmez?",
+    "choices": [
+      "Gösteriş ve övgü beklentisiyle hareket etmesi",
+      "Yaptığı hayırları yalnızca Allah bilse dahi huzur duyması",
+      "İbadetlerinde sırf Rabbinin sevgisini gözetmesi",
+      "İyilik yaparken gösterişten ve riyadan kaçınması"
+    ],
+    "correct": 0,
+    "explanation": "İhlas samimiyettir; gösteriş ve insanlardan övgü beklentisiyle hareket etmek (riya) ihlas anlayışına aykırıdır.",
+    "hint": "İpucu: İhlas samimiyet demektir; seçeneklerde samimiyete uymayan olumsuz tutumu aramalısınız."
+  },
+  {
+    "id": "DINKULTURU1-T15-S04",
+    "prompt": "“Müminlerin iman bakımından en olgunu, ahlakı en güzel olanıdır.”\n(Hadis-i şerif)\n\nBu hadisten çıkarılabilecek temel mesaj aşağıdakilerden hangisidir?",
+    "choices": [
+      "İman ile güzel ahlak arasında doğrudan bir ilişki vardır.",
+      "İbadetler kişinin özgür iradesine bırakılmıştır.",
+      "İman sadece dil ile yapılan bir ikrardan ibarettir.",
+      "İnanç esasları zamana göre değişiklik gösterir."
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte imanın olgunluğunun güzel ahlak ile ölçüldüğü vurgulanarak iman ile ahlaki davranışlar arasındaki doğrudan bağ gösterilmektedir.",
+    "hint": "İpucu: Hadiste imanın olgunlaşması ile ahlakın güzelliği arasındaki bağa dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU1-T15-S05",
+    "prompt": "İmanın kalben kabul edilip doğrulanmasına ----, bu inancın dil ile söylenip ifade edilmesine ise ---- denir.\n\nBu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "ikrar - amel",
+      "tasdik - ikrar",
+      "teklif - tasdik",
+      "amel - ikrar"
+    ],
+    "correct": 1,
+    "explanation": "İmanın kalple onaylanması 'tasdik', bu onaylamanın dil ile ifade edilmesi ise 'ikrar' kavramıyla açıklanır.",
+    "hint": "İpucu: İlki kalbin onaylaması, ikincisi ise dilin telaffuz etmesi kavramıdır."
+  },
+  {
+    "id": "DINKULTURU1-T15-S06",
+    "prompt": "İslam dininde Allah’ın varlığına, birliğine, O’ndan başka ilah olmadığına ve O’na hiçbir şeyin ortak koşulamayacağına inanılması inanç sisteminin temelidir.\n\nBu durum iman esaslarının aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Özgür iradeye dayanması",
+      "İnsan fıtratına uygun olması",
+      "Tevhit ilkesine dayanması",
+      "İbadetlerle tamamlanması"
+    ],
+    "correct": 2,
+    "explanation": "Allah'ın birliği, eşi ve benzerinin olmaması esasına tevhit ilkesi adı verilir.",
+    "hint": "İpucu: Allah'ın bir ve tek oluşunu, şirkin reddini ifade eden temel kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T15-S07",
+    "prompt": "“Onlar ayakta dururken, otururken, yanları üzerine yatarken Allah'ı anarlar; göklerin ve yerin yaratılışı hakkında derin derin düşünürler...”\n(Âl-i İmrân suresi, 191. ayet)\n\nBu ayette övülen tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tefekkür",
+      "İnfak",
+      "Kıraat",
+      "Tövbe"
+    ],
+    "correct": 0,
+    "explanation": "Ayette geçen göklerin ve yerin yaratılışı üzerinde 'derin derin düşünmek' ifadesi tefekkür kavramını tanımlamaktadır.",
+    "hint": "İpucu: Allah'ın yarattığı varlıklar ve evrendeki düzen üzerine derinlemesine düşünme kavramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T15-S08",
+    "prompt": "Dinimiz İslam, ibadetler yerine getirilirken kişinin beden sağlığını, ailesini ve günlük sorumluluklarını tamamen ihmal etmesini onaylamaz; her konuda dengeli olunmasını ister.\n\nBu anlayış ibadetlerin hangi ilkesini vurgulamaktadır?",
+    "choices": [
+      "Süreklilik",
+      "İtidal",
+      "Niyet",
+      "İhlas"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerde ve hayatın her alanında aşırılıktan kaçınıp dengeli ve ölçülü olma ilkesine itidal denir.",
+    "hint": "İpucu: İbadetlerde ve yaşamda aşırılıktan uzak durarak ölçülü ve dengeli hareket etme ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T15-S09",
+    "prompt": "İnsanın doğuştan getirdiği, inanmaya ve iyiliğe yatkın yaratılış özelliğine verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıtrat",
+      "İmtihan",
+      "Mükellef",
+      "Marifet"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın doğuştan getirdiği temiz, inanca ve iyiliğe yatkın doğal yaratılış yapısına fıtrat denir.",
+    "hint": "İpucu: İnsanın yapısında var olan doğal, temiz yaratılış kabiliyetini ifade eden kavramı seçiniz."
+  },
+  {
+    "id": "DINKULTURU1-T15-S10",
+    "prompt": "Allah’ın varlığının başlangıcının olmaması, O’nun sonradan meydana gelmiş bir varlık olmadığını ve ezelî olduğunu ifade eder.\n\nBu cümlede Allah’ın zati sıfatlarından hangisi açıklanmaktadır?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Vücud"
+    ],
+    "correct": 0,
+    "explanation": "Kıdem sıfatı, Allah'ın varlığının başlangıcının bulunmaması ve ezelî olması anlamına gelir.",
+    "hint": "İpucu: Söz konusu sıfat, başlangıcı olmama ve ezelî olma durumunu ifade eder."
+  },
+  {
+    "id": "DINKULTURU1-T16-S01",
+    "prompt": "İslam’a göre akıl ve irade sahibi olan insan, dinî emirleri yerine getirmek ve yasaklardan kaçınmakla yükümlü tutulmuştur.\n\nBu cümlede dinî yükümlülükleri yerine getirmekle sorumlu tutulan kişi için kullanılan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mükellef",
+      "Müstahap",
+      "Müttaki",
+      "Münafık"
+    ],
+    "correct": 0,
+    "explanation": "Dinin emir ve yasaklarıyla sorumlu tutulan, akıllı ve ergenlik çağına ulaşmış kişiye 'mükellef' denir.",
+    "hint": "İpucu: Dinî emirlere muhatap olan ve bu emirleri yerine getirmekle yükümlü kılınan kimseyi ifade eden kavramı düşünün."
+  },
+  {
+    "id": "DINKULTURU1-T16-S02",
+    "prompt": "“Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için gerçekten açık ibretler vardır.”\n(Al-i İmran suresi, 190. ayet)\n\nBu ayet aşağıdaki tutum ve davranışlardan hangisine doğrudan teşvik etmektedir?",
+    "choices": [
+      "Tefekkür etmeye",
+      "İnfakta bulunmaya",
+      "Tövbe etmeye",
+      "İkrar etmeye"
+    ],
+    "correct": 0,
+    "explanation": "Ayette evrendeki düzen ve yaratılış üzerinde düşünerek ders çıkarmak yani 'tefekkür etmek' teşvik edilmektedir.",
+    "hint": "İpucu: Ayette varlıklar üzerindeki incelikleri ve yaratılış delillerini düşünüp ders çıkarmayı ifade eden kavrama yönelin."
+  },
+  {
+    "id": "DINKULTURU1-T16-S03",
+    "prompt": "Kişinin Allah’ı görüyormuşçasına yaşaması, O’na ibadet etmesi ve tüm işlerini samimiyetle en güzel şekilde yapmaya çalışması dinî literatürde aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "İhsan",
+      "İkrar",
+      "İnfak",
+      "İtidal"
+    ],
+    "correct": 0,
+    "explanation": "İhsan, kişinin Allah'ı görüyormuş gibi ibadet etmesi ve her işini samimiyetle ve en güzel biçimde yapması demektir.",
+    "hint": "İpucu: Peygamberimizin Cebrail hadisinde 'Allah'ı görüyormuş gibi kulluk etmek' şeklinde tanımladığı kavramı hatırlayın."
+  },
+  {
+    "id": "DINKULTURU1-T16-S04",
+    "prompt": "Kişinin İslam’ın inanç esaslarını delillerine, bilgiye, araştırma ve kavramaya dayanarak gönülden kabul etmesiyle oluşan imana ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Naklî iman",
+      "Aklî iman"
+    ],
+    "correct": 1,
+    "explanation": "Delillere, bilgiye ve araştırmaya dayanarak elde edilen sağlam imana 'tahkikî iman' denir.",
+    "hint": "İpucu: 'Araştırmak, delille doğrulamak ve bilgiye dayanarak inanmak' anlamına gelen kavramı arayın."
+  },
+  {
+    "id": "DINKULTURU1-T16-S05",
+    "prompt": "İslam dininde iman esasları bir bütündür; birine inanıp diğerini reddetmek imanın geçerliliğini ortadan kaldırır. Mümin, inanç esaslarının tamamını ayırt etmeksizin kabul etmek durumundadır.\n\nBu durum iman esaslarının aşağıdaki özelliklerinden hangisiyle açıklanır?",
+    "choices": [
+      "İnsan fıtratına uygun olması",
+      "Özgür iradeye dayanması",
+      "Bölünmez bir bütün olması",
+      "Tevhit ilkesini esas alması"
+    ],
+    "correct": 2,
+    "explanation": "İman esasları bir bütündür, parçalanamaz. Bir kısmına inanıp bir kısmını reddetmek imanı geçersiz kılar.",
+    "hint": "İpucu: İnanç esaslarının kabulünde parça parça ayrım yapılamayacağını ifade eden seçeneği seçin."
+  },
+  {
+    "id": "DINKULTURU1-T16-S06",
+    "prompt": "“Şüphesiz Allah, insanların gizlediklerini de açığa vurduklarını da hakkıyla bilir. O, kalplerde olanı bilendir.”\n(Hûd suresi, 5. ayet)\n\nBu ayette Allah’ın sübutî sıfatlarından hangisine doğrudan vurgu yapılmaktadır?",
+    "choices": [
+      "Basar",
+      "Sem’",
+      "Kudret",
+      "İlim"
+    ],
+    "correct": 3,
+    "explanation": "Ayette geçen 'hakkıyla bilir' ve 'kalplerde olanı bilendir' ifadeleri Allah'ın 'İlim' sıfatıyla ilgilidir.",
+    "hint": "İpucu: Ayette Allah'ın her şeyi bilmesi ve gizli açık her bilgiye vakıf olması üzerinde durulmaktadır."
+  },
+  {
+    "id": "DINKULTURU1-T16-S07",
+    "prompt": "“Ancak tövbe eden, iman eden ve salih amel işleyenler başka; Allah onların kötülüklerini iyiliklere çevirir. Allah çok bağışlayandır, çok merhamet edendir.”\n(Furkân suresi, 70. ayet)\n\nBu ayete göre Allah’ın bağışlamasına ve rızasına ulaşmak için aşağıdakilerden hangisi şart koşulmamıştır?",
+    "choices": [
+      "Hatalardan pişmanlık duyup tövbe etmek",
+      "İnanç esaslarına yürekten inanmak",
+      "Güzel ve hayırlı davranışlarda bulunmak",
+      "Maddi zenginliğe ve yüksek statüye sahip olmak"
+    ],
+    "correct": 3,
+    "explanation": "Ayette tövbe etmek, iman etmek ve salih amel işlemek sayılmıştır; maddi zenginlik veya mevki bağışlanma şartı değildir.",
+    "hint": "İpucu: Ayette geçen şartları inceleyin; dünya malı ve makamının Allah katında bir şart olarak anılıp anılmadığına bakın."
+  },
+  {
+    "id": "DINKULTURU1-T16-S08",
+    "prompt": "İnançlı bir insan, karşılaştığı olumsuzluklar ve zorluklar karşısında direncini kaybetmez; elinden gelen çabayı gösterdikten sonra Yüce Allah’ın yardımına ve takdirine güvenir.\n\nBu durumu ifade eden temel dinî kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevekkül",
+      "Tefekkür",
+      "Tevhit",
+      "Teklif"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın üzerine düşen çabayı harcadıktan sonra sonuncu Allah'a bırakıp O'na güvenmesine 'tevekkül' denir.",
+    "hint": "İpucu: Gerekli önlem ve gayreti gösterdikten sonra sonucu Allah'a havale edip O'na sığınma anlamına gelen kavrama odaklanın."
+  },
+  {
+    "id": "DINKULTURU1-T16-S09",
+    "prompt": "“Yeryüzünde bulunan her canlı fânidir. Ancak azamet ve ikram sahibi Rabbinin zâtı bâkî kalacaktır.”\n(Rahmân suresi, 26 ve 27. ayetler)\n\nBu ayette Allah’ın tenzihî (zâtî) sıfatlarından hangisine doğrudan vurgu yapılmaktadır?",
+    "choices": [
+      "Vahdaniyet",
+      "Beka",
+      "Kıdem",
+      "Vücud"
+    ],
+    "correct": 1,
+    "explanation": "Ayette geçen 'Rabbinin zâtı bâkî kalacaktır' ifadesi Allah'ın varlığının sonunun olmadığını ve ebedî olduğunu belirten Beka sıfatını ifade eder.",
+    "hint": "İpucu: Ayette geçen 'bâkî kalacaktır' ifadesi, Allah'ın varlığının sonunun olmaması anlamına gelen kavramı işaret etmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T16-S10",
+    "prompt": "İslam’da yapılan ibadetlerin Allah katında geçerli olması ve değer kazanması için gösterişten uzak, sırf Allah rızası gözetilerek samimiyetle yerine getirilmesi gerekir.\n\nBu açıklamada ibadetlerin aşağıdaki ilkelerinden hangisine vurgu yapılmaktadır?",
+    "choices": [
+      "Süreklilik",
+      "İhlas",
+      "İtidal",
+      "Kolaylık"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerin hiçbir çıkar ve gösteriş gayesi gütmeden, yalnızca Allah'ın rızasını kazanmak amacıyla içtenlikle yapılması 'ihlas' ilkesidir.",
+    "hint": "İpucu: Metinde gösterişten uzak durarak yalnızca Allah rızasını gözetme ve samimi olma durumu üzerinde durulmaktadır."
+  },
+  {
+    "id": "DINKULTURU1-T17-S01",
+    "prompt": "İslam dininde bir kimsenin kalben benimsediği inanç esaslarını diliyle ifade edip açıklamasına verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "Tefekkür",
+      "Mükellef"
+    ],
+    "correct": 1,
+    "explanation": "Kalpteki inancın dil ile beyan edilip açıklanmasına ikrar denir.",
+    "hint": "İpucu: Bu kavram inancın sözlü olarak ifade edilmesini tanımlar."
+  },
+  {
+    "id": "DINKULTURU1-T17-S02",
+    "prompt": "“O ki, birbiriyle ahenk içinde yedi göğü yaratmıştır. Rahmân’ın yaratmasında hiçbir düzensizlik göremezsin. Gözünü çevir de bak, bir aksaklık görebiliyor musun?” (Mülk suresi, 3. ayet)\n\nBu ayette vurgulanan temel düşünce aşağıdakilerden hangisidir?",
+    "choices": [
+      "Evrende mükemmel bir düzen ve ölçü bulunmaktadır.",
+      "İnsanın ibadet etmekle yükümlü kılındığı anlatılmaktadır.",
+      "Ölümden sonraki hayatın varlığı kanıtlanmaktadır.",
+      "İbadetlerin vaktinde yapılması gerektiği hatırlatılmaktadır."
+    ],
+    "correct": 0,
+    "explanation": "Ayet, evrendeki kusursuz düzene ve ahenge dikkat çekerek Allah'ın yaratma gücüne vurgu yapmaktadır.",
+    "hint": "İpucu: Ayetteki 'ahenk' ve 'düzensizlik göremezsin' ifadelerine odaklanmalısınız."
+  },
+  {
+    "id": "DINKULTURU1-T17-S03",
+    "prompt": "İslam dinine göre akıl sağlığı yerinde olan ve ergenlik çağına ermiş, dinî emir ve yasakları yerine getirmekle yükümlü kişiye verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mükellef",
+      "Müstahap",
+      "Mümin",
+      "Mütalaa"
+    ],
+    "correct": 0,
+    "explanation": "Dinî emir ve yasaklarla yükümlü tutulan akil baliğ kimselere mükellef denir.",
+    "hint": "İpucu: Yükümlü kılınan, sorumluluk taşıyan kişi anlamına gelen kavramı düşünmelisiniz."
+  },
+  {
+    "id": "DINKULTURU1-T17-S04",
+    "prompt": "Allah'ın her şeyi görmesi, hiçbir şeyin O'ndan gizli kalmaması anlamına gelen sübûtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sem'i",
+      "Basar",
+      "Kelam",
+      "Tekvin"
+    ],
+    "correct": 1,
+    "explanation": "Allah'ın her şeyi görmesi sübûtî sıfatlardan 'Basar' kavramı ile ifade edilir.",
+    "hint": "İpucu: Görmekle ilgili olan sübûtî sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T17-S05",
+    "prompt": "Görünürde dine inanmış gibi davranan fakat kalben inanmayan kimsedir. Bu kimseler inançlarında samimi olmadıkları için ibadetlerini de gösteriş amacıyla yaparlar.\n\nBu metinde tanımı yapılan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mümin",
+      "Müşrik",
+      "Münafık",
+      "Kâfir"
+    ],
+    "correct": 2,
+    "explanation": "Kalben inanmadığı hâlde diliyle inandığını söyleyen ve iki yüzlü davranan kişiye münafık denir.",
+    "hint": "İpucu: Kalbi ile dili bir olmayan, inancını gösterişten ibaret tutan kişiyi tanımlayan terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T17-S06",
+    "prompt": "İslam dininde kişinin ibadetini başkalarının övgüsünü kazanmak veya gösteriş yapmak amacıyla değil, sadece Allah'ın rızasını gözeterek yapmasına ne ad verilir?",
+    "choices": [
+      "İhlas",
+      "Riya",
+      "Tevhit",
+      "Tefekkür"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin sırf Allah rızası için, samimiyetle yapılmasına ihlas denir.",
+    "hint": "İpucu: Samimiyet, içtenlik ve sırf Allah rızasını gözetme anlamına gelen kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T17-S07",
+    "prompt": "Allah’ın bir şeyin var olmasını veya yok olmasını dilemesi, dilediği şekilde tercih etmesi anlamına gelen sübûtî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "İrade",
+      "Sem'",
+      "Kelam",
+      "Kudret"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın bir şeyin olması ya da olmaması yönünde dileyip tercihte bulunması İrade sıfatıdır.",
+    "hint": "İpucu: Allah'ın dilediği şeyi seçmesi ve istemesi anlamına gelen sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T17-S08",
+    "prompt": "Aşağıdaki ayetlerden hangisi insanın doğuştan inanma kabiliyetine (fıtrata) sahip olduğuna doğrudan işaret etmektedir?",
+    "choices": [
+      "“Sen yüzünü hanîf olarak dine, Allah’ın insanları üzerinde yarattığı fıtrata çevir...” (Rûm suresi, 30. ayet)",
+      "“O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır...” (Mülk suresi, 2. ayet)",
+      "“Namazı kılın, zekâtı verin. Rükû edenlerle birlikte rükû edin.” (Bakara suresi, 43. ayet)",
+      "“O ki, birbiriyle ahenk içinde yedi göğü yaratmıştır...” (Mülk suresi, 3. ayet)"
+    ],
+    "correct": 0,
+    "explanation": "Rûm suresi 30. ayette insanın yaratılıştan gelen inanma eğilimine yani fıtrata vurgu yapılmaktadır.",
+    "hint": "İpucu: Metninde doğrudan fıtrat kelimesi geçen ve yaratılıştaki özü belirten ayeti seçiniz."
+  },
+  {
+    "id": "DINKULTURU1-T17-S09",
+    "prompt": "Allah’ın; evrendeki her şeyi, gizli ya da açık fark etmeksizin, zamandan ve mekândan bağımsız olarak tam ve eksiksiz bilmesini ifade eden sübutî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "İlim",
+      "Kudret",
+      "Tekvin",
+      "İrade"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın her şeyi, gizli ve açık tüm detaylarıyla bilmesi sübutî sıfatlardan olan 'İlim' sıfatıyla ifade edilir.",
+    "hint": "İpucu: Kelime anlamı 'bilmek' olan ve Allah'ın evrendeki her şeyden haberdar olmasını açıklayan kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T17-S10",
+    "prompt": "“Hakka yönelen bir kimse olarak yüzünü dine çevir; Allah’ın insanları üzerinde yarattığı fıtrata uygun davran. Allah’ın yaratmasında hiçbir değiştirme olamaz…” \n(Rûm suresi, 30. ayet)\n\nBu ayette insan ile ilgili asıl vurgulanan husus aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğuştan inanma kabiliyetine sahip olduğu",
+      "Dünyadaki sorumluluklarının sınırsız olduğu",
+      "Toplumsal bir varlık olarak yaşaması gerektiği",
+      "İbadetlerinde itidal yolunu seçmek zorunda olduğu"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, insanın doğuştan Allah'a inanmaya yatkın bir yaratılışla (fıtrat üzere) dünyaya geldiğini belirtmektedir.",
+    "hint": "İpucu: Ayette geçen 'fıtrat' kavramının insanın doğuştan getirdiği dinî ve ahlaki yatkınlığı ifade ettiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU1-T18-S01",
+    "prompt": "Kişinin kalbiyle benimsediği inanç esaslarını diliyle ifade etmesi, inancını dış dünyaya beyan etmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "İhlas",
+      "Tefekkür"
+    ],
+    "correct": 1,
+    "explanation": "İman esaslarını dille ifade etmeye 'ikrar' denir. Kalp ile onaylamaya ise 'tasdik' adı verilir.",
+    "hint": "İpucu: Kalpteki inancın sözlü olarak dile getirilmesini ifade eden terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T18-S02",
+    "prompt": "Kişinin dinî esasları delillere, araştırmaya ve bilgiye dayandırarak, kavrayarak benimsemesiyle oluşan imana ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Gaybî iman",
+      "Amelî iman"
+    ],
+    "correct": 1,
+    "explanation": "Delillere, bilgi ve araştırmaya dayanarak elde edilen köklü ve bilinçli imana 'tahkikî iman' denir.",
+    "hint": "İpucu: Çevreden görerek değil, inceleyip araştırarak elde edilen iman türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T18-S03",
+    "prompt": "Yüce Allah’ın insanı doğuştan inanma, iyiliğe yönelme ve Hakk’ı kabul etme yatkınlığında yaratmasına ne ad verilir?",
+    "choices": [
+      "Mükellefiyet",
+      "Fıtrat",
+      "Tevhit",
+      "Kader"
+    ],
+    "correct": 1,
+    "explanation": "İnsanın doğuştan sahip olduğu yaratılış özelliğine, inanma ve iyiliğe meyil potansiyeline 'fıtrat' denir.",
+    "hint": "İpucu: İnsanın yaratılıştan gelen temiz doğasını ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T18-S04",
+    "prompt": "“Biz her şeyi bir ölçüye göre yarattık.”\n(Kamer suresi, 49. ayet)\n\nBu ayet iman esaslarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Meleklere iman",
+      "Kitaplara iman",
+      "Kader ve kazaya iman",
+      "Ahirete iman"
+    ],
+    "correct": 2,
+    "explanation": "Evrendeki her şeyin bir ölçü, düzen ve plan dâhilinde yaratılması kader ve kaza esası ile doğrudan ilişkilidir.",
+    "hint": "İpucu: Evrendeki ölçü, miktar ve ilahî plan kavramlarını ifade eden esas üzerine düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T18-S05",
+    "prompt": "İslam dininde imanın sadece zihinsel bir kabulden ibaret olmadığı, kişinin tutum ve davranışlarına olumlu yansıması gerektiği savunulur.\n\nBuna göre aşağıdakilerden hangisi imanın insan ahlakına etkisine örnek gösterilemez?",
+    "choices": [
+      "Sözünde durmak ve güvenilir olmak",
+      "Haksızlıklar karşısında adaletli davranmak",
+      "İbadetleri başkalarına gösteriş için yapmak",
+      "Zorluklar karşısında sabır ve tevekkül göstermek"
+    ],
+    "correct": 2,
+    "explanation": "İbadetleri başkalarına gösteriş için yapmak (riya) olumsuz bir davranıştır ve imanın ahlaki olgunluğuna aykırıdır.",
+    "hint": "İpucu: Seçenekler arasında olumsuz ve samimiyetten uzak davranışı bulunuz."
+  },
+  {
+    "id": "DINKULTURU1-T18-S06",
+    "prompt": "İslam inancında Allah’ın varlığına, birliğine, eşi ve benzeri bulunmadığına inanıp ibadeti yalnızca O’na yapmaya ne ad verilir?",
+    "choices": [
+      "Tevhit",
+      "Nübüvvet",
+      "Ahiret",
+      "İhsan"
+    ],
+    "correct": 0,
+    "explanation": "Allah’ı birlemek, O’na hiçbir şeyi ortak koşmamak ve yalnızca O’na kulluk etmek 'tevhit' kavramı ile açıklanır.",
+    "hint": "İpucu: Allah'ın birliği ve tekliği ilkesini ifade eden temel kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T18-S07",
+    "prompt": "“Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri peşinden gelişinde akıl sahipleri için ibretler vardır.”\n(Al-i İmran suresi, 190. ayet)\n\nBu ayette insanlardan istenen temel tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Evrendeki düzen üzerinde düşünüp ders çıkarmak",
+      "Sadece maddi kazanç elde etmeye çalışmak",
+      "Geleneksel inançları sorgulamadan benimsemek",
+      "Dini sorumlulukları ertelemek"
+    ],
+    "correct": 0,
+    "explanation": "Ayette evrenin yaratılışı ve doğa olayları üzerinde düşünme (tefekkür) ve ibret alma teşvik edilmektedir.",
+    "hint": "İpucu: Ayette geçen 'akıl sahipleri için ibretler vardır' vurgusunun neyi teşvik ettiğini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T18-S08",
+    "prompt": "Allah’ın varlığının başlangıcı yoktur. O, var olmak için başka bir varlığa ihtiyaç duymadığı gibi varlığının sonradan başlamış olması da imkânsızdır.\n\nBu açıklamada Allah'ın zâtî sıfatlarından hangisi vurgulanmaktadır?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Vücud"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığının başlangıcının olmaması ve ezelî olması \"Kıdem\" sıfatı ile ifade edilir.",
+    "hint": "İpucu: Yüce Allah'ın ezelî olduğunu, varlığının bir başlangıcının bulunmadığını belirten zâtî sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T18-S09",
+    "prompt": "İslam dininde ibadetlerin geçerli ve makbul olması için belirli ilkeler bulunur. Bir kimsenin yapacağı ibadete başlamadan önce neyi, ne amaçla yaptığının bilincinde olması ve kalben o ibadete karar vermesine - - - - denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Niyet",
+      "İtidal",
+      "Süreklilik",
+      "İhlas"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlere başlarken neyi kimin için yaptığının bilincinde olarak kalben o işe yönelmeye niyet denir.",
+    "hint": "İpucu: İbadetlerin kabul şartlarından biri olan ve kalben yapılan bilinçli yönelişi ifade eden kavramı aramalısınız."
+  },
+  {
+    "id": "DINKULTURU1-T18-S10",
+    "prompt": "“Kararını verdiğin zaman artık Allah’a dayanıp güven. Şüphesiz Allah, kendisine dayanıp güvenenleri sever.”\n(Âl-i İmrân suresi, 159. ayet)\n\nBu ayette vurgulanan temel kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevekkül",
+      "Tefekkür",
+      "Tövbe",
+      "İhlas"
+    ],
+    "correct": 0,
+    "explanation": "Gerekli çabayı gösterdikten sonra Allah'a güvenip O'na sığınmak tevekkül kavramı ile ifade edilir.",
+    "hint": "İpucu: Bir konuda gerekli gayreti gösterdikten sonra sonucunu Allah'a bırakıp O'na güvenmeyi ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T19-S01",
+    "prompt": "Aşağıdaki kavramlardan hangisi insanın evren, canlılar ve yaratılış üzerindeki ilahi düzeni düşünüp derinlemesine incelemesini ifade eder?",
+    "choices": [
+      "Tefekkür",
+      "Tebliğ",
+      "Teveccüh",
+      "Tevil"
+    ],
+    "correct": 0,
+    "explanation": "Evrendeki varlıklar ve yaratılış hakkında derinlemesine düşünmeye tefekkür denir.",
+    "hint": "İpucu: Akıl yürüterek ibret alma ve Allah'ın eserleri üzerinde düşünme kavramını hatırla."
+  },
+  {
+    "id": "DINKULTURU1-T19-S02",
+    "prompt": "Kişinin yaptığı günahlardan dolayı pişmanlık duyup bağışlanma dilemesi ve Allah'a yönelmesi aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "İstiğfar",
+      "İnfak",
+      "İtidal",
+      "İhsan"
+    ],
+    "correct": 0,
+    "explanation": "Yaptığı hatalardan dolayı pişman olup Allah'tan bağışlanma dilemeye istiğfar denir.",
+    "hint": "İpucu: Günahlardan af dileme ve Allah'tan bağışlanma isteme anlamındaki söz ve eylemi düşün."
+  },
+  {
+    "id": "DINKULTURU1-T19-S03",
+    "prompt": "'O gün insanlar amellerinin kendilerine gösterilmesi için bölük bölük kabirlerinden çıkarlar. Kim zerre miktarı iyilik yapmışsa onu görür.' (Zilzal suresi, 6 ve 7. ayetler) Bu ayetler aşağıdaki iman esaslarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahiret gününe iman",
+      "Meleklere iman",
+      "Kitaplara iman",
+      "Peygamberlere iman"
+    ],
+    "correct": 0,
+    "explanation": "Yeniden diriliş ve amellerin karşılığının görüleceği günden bahsettiği için ahirete imanla ilgilidir.",
+    "hint": "İpucu: Ölümden sonra insanların hesaba çekileceği ve karşılık göreceği evreyi hatırla."
+  },
+  {
+    "id": "DINKULTURU1-T19-S04",
+    "prompt": "Bir kimseden inanç esaslarını sadece kalbiyle benimsemesi yetmez; bunu çevresindekilere dille beyan etmesi de beklenir. Bu cümlede bahsedilen, kalpteki inancın dille ifade edilmesi kavramı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İkrar",
+      "Tasdik",
+      "Amel",
+      "Tefekkür"
+    ],
+    "correct": 0,
+    "explanation": "İnancın dille söylenerek beyan edilmesine ikrar adı verilir.",
+    "hint": "İpucu: İnanç esaslarını dille söyleyerek açıklama kavramını hatırla."
+  },
+  {
+    "id": "DINKULTURU1-T19-S05",
+    "prompt": "Görgüye, taklide veya çevrenin yönlendirmesine dayanmadan; delillerle, araştırarak ve bilerek ulaşılan inanca ne ad verilir?",
+    "choices": [
+      "Tahkikî iman",
+      "Gaybî iman",
+      "Naklî iman",
+      "Amelî iman"
+    ],
+    "correct": 0,
+    "explanation": "Akıl ve delillere dayanarak inceleme sonucu ulaşılan imana tahkikî iman denir.",
+    "hint": "İpucu: Araştırıp delillerle kavrayarak elde edilen sağlam iman türünü düşün."
+  },
+  {
+    "id": "DINKULTURU1-T19-S06",
+    "prompt": "'O, karada ve denizde ne varsa hepsini bilir. O'nun bilgisi dışında bir yaprak bile düşmez...' (En'âm suresi, 59. ayet) Bu ayet Allah'ın sübûtî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İlim",
+      "Basar",
+      "Kelam",
+      "Tekvin"
+    ],
+    "correct": 0,
+    "explanation": "Ayette Allah'ın her şeyi eksiksiz bilmesi anlatıldığı için İlim sıfatı ile doğrudan ilgilidir.",
+    "hint": "İpucu: Allah'ın evrendeki her şeyden haberdar olması ve her şeyi bilmesi sıfatını hatırla."
+  },
+  {
+    "id": "DINKULTURU1-T19-S07",
+    "prompt": "İslam dininde kişinin ibadetlerini ve iyiliklerini Allah'ı görüyormuşçasına bir bilinçle ve samimiyetle yapmasına verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhsan",
+      "İnfak",
+      "İkrar",
+      "İtidal"
+    ],
+    "correct": 0,
+    "explanation": "İbadetleri Allah'ın huzurunda ve O'nu görüyormuş gibi samimiyetle yapmaya ihsan denir.",
+    "hint": "İpucu: Allah'ı görüyormuş gibi kulluk etme ve samimiyet durumunu belirten kavramı düşün."
+  },
+  {
+    "id": "DINKULTURU1-T19-S08",
+    "prompt": "İnsanın doğuştan getirdiği, Allah'ın varlığını ve birliğini kabul etmeye yatkın olan temiz ve saf yaratılışında var olan eğilime ne ad verilir?",
+    "choices": [
+      "Fıtrat",
+      "Mükellef",
+      "İmtihan",
+      "Tevhit"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın doğuştan getirdiği inanma kabiliyetine ve temiz yaratılış yapısına fıtrat denir.",
+    "hint": "İpucu: İnsanın yaratılışında var olan doğal inanma eğilimini ifade eden kelimeyi hatırla."
+  },
+  {
+    "id": "DINKULTURU1-T19-S09",
+    "prompt": "\"O, ilktir, sondur, zâhirdir, bâtındır. O, her şeyi hakkıyla bilendir.\"\n(Hadîd suresi, 3. ayet)\n\nBu ayette yer alan Allah’ın varlığının sonunun bulunmadığını ifade eden \"sondur\" kelimesi, Allah'ın aşağıdaki zâtî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Muhalefetün lil-havadis"
+    ],
+    "correct": 1,
+    "explanation": "Beka sıfatı, Allah’ın varlığının sonunun olmaması, ebedî olması anlamına gelir. Ayette geçen \"sondur\" ifadesi de O'nun varlığının son bulmayacağını yani Beka sıfatını vurgulamaktadır.",
+    "hint": "İpucu: Allah'ın varlığının sonunun olmaması ve varlığının ebedî olarak devam etmesi anlamına gelen zâtî sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T19-S10",
+    "prompt": "Akli dengesi yerinde olan ve ergenlik çağına ermiş, dinin emirlerini yerine getirmek ve yasaklarından kaçınmakla yükümlü tutulan kişilere İslam dininde ne ad verilir?",
+    "choices": [
+      "Mükellef",
+      "Müttaki",
+      "Mümin",
+      "Muhsin"
+    ],
+    "correct": 0,
+    "explanation": "İslam dininde ergenlik çağına girmiş ve akıl sağlığı yerinde olan, dinin emir ve yasaklarından sorumlu tutulan kişilere mükellef denir.",
+    "hint": "İpucu: Dinin buyruk ve yasaklarına muhatap olan, teklif ve sorumluluk altında bulunan kişiyi ifade eden terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T20-S01",
+    "prompt": "Göklerin ve yerin yaratılışındaki incelikleri, mevsimlerin ardı ardına gelişini ilahi bir sanat eseri olarak görüp bunlar üzerine zihinsel çaba harcamaya ve ibret almaya ne ad verilir?",
+    "choices": [
+      "Tefekkür",
+      "Kıraat",
+      "Tevekkül",
+      "İkrar"
+    ],
+    "correct": 0,
+    "explanation": "Tefekkür; Allah'ın yarattığı varlıklar ve evrendeki düzen üzerinde zihinsel olarak düşünmek, ibret almak ve hikmet aramaktır.",
+    "hint": "İpucu: Evrendeki varlıklar ve yaratılış düzeni üzerinde ibretle düşünmeyi ifade eden kavrama odaklanmalısınız."
+  },
+  {
+    "id": "DINKULTURU1-T20-S02",
+    "prompt": "İslam inanç esasları bir bütündür; kişi bu esasların tamamını kabul etmekle yükümlüdür. İnanılması gereken ilkelerden birini reddetmek, imanın bütünlüğünü zedeler.\n\nBu açıklamada iman esaslarının hangi özelliği vurgulanmaktadır?",
+    "choices": [
+      "Zamana ve mekâna göre değişkenlik göstermesi",
+      "Bölünmez bir bütün oluşturması",
+      "İnsan aklını tamamen aşan gizemler içermesi",
+      "Kişiden kişiye değişen göreceli ilkeler olması"
+    ],
+    "correct": 1,
+    "explanation": "İman esasları bölünmez bir bütündür; bir kısmına inanıp bir kısmını reddetmek İslam inanç sistemine uygun değildir.",
+    "hint": "İpucu: İnanç esaslarının parçalanamaz ve ayrıştırılamaz yapısını belirten ifadeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T20-S03",
+    "prompt": "“Mümin, insanların canları ve malları konusunda kendisinden emin olduğu kimsedir.”\n\nBu hadisten hareketle iman ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Kişinin toplumsal tutum ve davranışlarına olumlu yansıdığına",
+      "Sadece zihinsel bir kabulden ibaret kalması gerektiğine",
+      "Doğru bilgiye dayanmadan taklitle sürdürülebileceğine",
+      "Bireyin ibadet sorumluluklarını tamamen kaldırdığına"
+    ],
+    "correct": 0,
+    "explanation": "İman, müminin ahlakını ve çevresiyle olan ilişkilerini olumlu yönde etkileyerek onu güvenilir bir insan yapar.",
+    "hint": "İpucu: İmanın bireyin ahlaki tutumları ve çevresine verdiği güven üzerindeki etkisini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T20-S04",
+    "prompt": "İnsanın hata yapabilen bir varlık olduğu gerçeğinden hareketle; işlediği günahlardan vazgeçip Allah’tan af dilemesi ve doğru yola yönelmesi İslam inancında çok önemsenmiştir.\n\nBu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "İnfak",
+      "Tövbe",
+      "Tekvin",
+      "İkrar"
+    ],
+    "correct": 1,
+    "explanation": "Tövbe; yapılan bir hatadan pişmanlık duyarak Allah'tan bağışlanma dilemek ve bir daha o hataya dönmemeye karar vermektir.",
+    "hint": "İpucu: Günahlardan pişmanlık duyarak Allah'a sığınma ve bağışlanma isteme eylemini hatırla."
+  },
+  {
+    "id": "DINKULTURU1-T20-S05",
+    "prompt": "Bir kimsenin kalbinde benimseyip onayladığı inancını diliyle beyan etmesi, ifade etmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "Amel",
+      "Tefekkür"
+    ],
+    "correct": 1,
+    "explanation": "İmanda kalp ile onaylamaya 'tasdik', bu inancı dil ile söyleyip dışa vurmaya ise 'ikrar' denir.",
+    "hint": "İpucu: Kalpteki inancın sözlü olarak ifade edilmesini ve dile getirilmesini karşılayan terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T20-S06",
+    "prompt": "Dünya hayatının geçici olduğunu, yapılan tüm eylemlerin hesabının verileceği ebedî bir âlemin bulunacağını kabul etmek İslam iman esaslarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Peygamberlere iman",
+      "Meleklere iman",
+      "Ahirete iman",
+      "Kitaplara iman"
+    ],
+    "correct": 2,
+    "explanation": "Ahirete iman; dünya yaşamından sonra başlayacak ebedî hayata, dirilmeye ve hesap gününe inanmayı kapsar.",
+    "hint": "İpucu: Öldükten sonra başlayacak olan ebedî yaşam ve hesap gününe inanmayı içeren esas üzerindedir."
+  },
+  {
+    "id": "DINKULTURU1-T20-S07",
+    "prompt": "İslam inancının temeli; Allah’ın varlığına, birliğine, O’ndan başka ilah bulunmadığına ve eşi ile benzerinin olmadığına inanmaya dayanır.\n\nBu durumu ifade eden temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevhit",
+      "Adalet",
+      "Kıraat",
+      "İbadet"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığına, birliğine ve O'ndan başka ilah bulunmadığına inanma ilkesine tevhit denir.",
+    "hint": "İpucu: Allah'ı birleme ve tek kabul etme anlamına gelen terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T20-S08",
+    "prompt": "“Sen yüzünü hanîf olarak dine, Allah’ın insanları üzerinde yarattığı fıtrata çevir. Allah’ın yaratmasında hiçbir değiştirme yoktur…”\n(Rûm suresi, 30. ayet)\n\nBu ayetten hareketle insan ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Yaratılışında inanma eğilimi taşıdığına",
+      "Sadece ibadet etmekle yükümlü olduğuna",
+      "Dünyada sonsuz bir ömre sahip olduğuna",
+      "Geleceği bilme yeteneğinin bulunduğuna"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat, insanın doğuştan getirdiği ve Allah'ın varlığını kabul etmeye yatkın olan temiz ve doğal yaratılış yapısıdır.",
+    "hint": "İpucu: Ayette geçen 'fıtrat' kavramının insanın doğuştan getirdiği inanç yatkınlığıyla bağını düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T20-S09",
+    "prompt": "“Şüphesiz Allah, adaleti, iyilik yapmayı, yakınlara yardım etmeyi emreder; hayasızlığı, fenalığı ve azgınlığı da yasaklar. O, düşünüp tutasınız diye size öğüt veriyor.”\n(Nahl suresi, 90. ayet)\n\nBu ayette aşağıdakilerden hangisinin önemi vurgulanmaktadır?",
+    "choices": [
+      "İnancın güzel ahlak ve davranışlara yansımasının",
+      "İbadetlerin sadece belli zamanlarda yapılmasının",
+      "İman esaslarının kişiye göre değişiklik göstermesinin",
+      "Bilgiye ulaşırken yalnızca duyulardan yararlanılmasının"
+    ],
+    "correct": 0,
+    "explanation": "Ayette adalet, iyilik ve kötülükten sakınma emredilerek inancın güzel ahlaka ve hayırlı amellere dönüştürülmesinin önemi vurgulanmaktadır.",
+    "hint": "İpucu: Ayette emredilen ve yasaklanan tutumların bireyin günlük yaşamındaki davranışlarıyla ilişkisini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T20-S10",
+    "prompt": "“De ki: Şüphesiz benim namazım, ibadetlerim, hayatım ve ölümüm hepsi âlemlerin Rabbi olan Allah içindir.” (En’âm suresi, 162. ayet) Bu ayet, ibadetlerin aşağıdaki temel ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İhlas",
+      "İtidal",
+      "Süreklilik",
+      "Kolaylık"
+    ],
+    "correct": 0,
+    "explanation": "Ayette geçen eylemlerin yalnızca Allah rızası için yapılması gerektiği vurgusu, ibadetlerin samimiyetle ve sırf Allah'ın rızası gözetilerek yerine getirilmesini ifade eden ihlas ilkesiyle ilgilidir.",
+    "hint": "İpucu: İbadetlerin her türlü gösterişten uzak, yalnızca Allah'ın rızasını kazanmak amacıyla samimiyetle yapılmasını ifade eden ilkeyi düşününüz."
   }
 ]
