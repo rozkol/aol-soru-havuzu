@@ -1,0 +1,132 @@
+[
+  {
+    "id": "DINKULTURU1-T01-S01",
+    "prompt": "İnsanın doğuştan getirdiği, kendisini yaratan yüce bir güce inanma, güvenme ve O'na sığınma eğilimi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Fıtrat",
+      "İkrar",
+      "Teklif",
+      "Marifet"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat; insanın yaratılışında var olan, inanmaya ve iyiliğe yatkın temel yaratılış özellikleridir.",
+    "hint": "İpucu: İnsanın özünde bulunan doğal ve doğuştan gelen yapıyı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T01-S02",
+    "prompt": "Kişinin dinî inançlarını anne babasından veya çevresinden görerek değil; araştırma, inceleme ve delillere dayanarak bilinçli bir şekilde benimsemesine ne ad verilir?",
+    "choices": [
+      "Taklidî iman",
+      "Tahkikî iman",
+      "Amelî iman",
+      "Fıtrî iman"
+    ],
+    "correct": 1,
+    "explanation": "Araştırmaya, bilgiye ve akli delillere dayanarak ulaşılan şuurlu imana 'tahkikî iman' denir.",
+    "hint": "İpucu: Gerçeği delilleriyle araştırıp doğrulama anlamına gelen kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T01-S03",
+    "prompt": "Allah’ın varlığının bir başlangıcının olmaması, ezeli olması anlamına gelen zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Vücud"
+    ],
+    "correct": 0,
+    "explanation": "Kıdem; Allah'ın varlığının başlangıcının olmaması, ezeli olması anlamına gelen zatî bir sıfattır.",
+    "hint": "İpucu: Sonu olmamak (beka) ile başlangıcı olmamak arasındaki farkı gözetiniz."
+  },
+  {
+    "id": "DINKULTURU1-T01-S04",
+    "prompt": "Bir kimsenin ibadet ve hayırlarını yalnızca Allah’ın rızasını kazanmak amacıyla, samimiyetle ve gösterişten uzak kalarak yerine getirmesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "İhlas",
+      "İtidal",
+      "Kıraat",
+      "Tecvid"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin sırf Allah rızası gözetilerek, riyadan ve gösterişten uzak, içtenlikle yapılmasına ihlas denir.",
+    "hint": "İpucu: Gösteriş (riya) kavramının zıddı olan samimiyeti ifade eden terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T01-S05",
+    "prompt": "“Dinde zorlama yoktur. Artık doğrulukla eğrilik birbirinden ayrılmıştır...”\n(Bakara suresi, 256. ayet)\n\nBu ayet, iman ile ilgili aşağıdaki ilkelerden hangisine doğrudan işaret etmektedir?",
+    "choices": [
+      "İbadetlerde şekle öncelik verilmesine",
+      "İmanın soy veya neseple aktarılmasına",
+      "Özgür irade ve hür tercihe dayanmasına",
+      "Yalnızca akıl yürüterek elde edilmesine"
+    ],
+    "correct": 2,
+    "explanation": "Dinde zorlamanın olmaması, imanın baskıyla değil bireyin kendi hür iradesi ve tercihi ile gerçekleşmesi gerektiğini belirtir.",
+    "hint": "İpucu: Zorlamanın olmaması, kişinin kararını verirken baskı altında olmaması durumunu işaret eder."
+  },
+  {
+    "id": "DINKULTURU1-T01-S06",
+    "prompt": "“O, göklerde ve yerde olan her şeyi bilir. Gizlediklerinizi de açığa vurduklarınızı da bilir...”\n(Teğabün suresi, 4. ayet)\n\nBu ayet Allah’ın sübûtî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Basar",
+      "İlim",
+      "Tekvin",
+      "Kudret"
+    ],
+    "correct": 1,
+    "explanation": "Ayette geçen 'her şeyi bilir' ifadesi, Allah'ın her şeyi eksiksiz bilmesi anlamına gelen 'ilim' sıfatını anlatmaktadır.",
+    "hint": "İpucu: Ayet metninde sıklıkla vurgulanan 'bilmek' eylemine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T01-S07",
+    "prompt": "İslam dininde kıyametin kopmasından sonra Allah’ın bütün insanları hesaba çekmek üzere yeniden diriltmesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Mizan",
+      "Ba's",
+      "Berzah",
+      "Sırat"
+    ],
+    "correct": 1,
+    "explanation": "Öldükten sonra hesap vermek üzere yeniden diriltilmeye 'ba's' adı verilir.",
+    "hint": "İpucu: Kabir hayatı (berzah) ile amellerin tartılması (mizan) dışındaki yeniden dirilme terimini seçiniz."
+  },
+  {
+    "id": "DINKULTURU1-T01-S08",
+    "prompt": "“Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için nice deliller vardır.”\n(Al-i İmran suresi, 190. ayet)\n\nBu ayette müminlerden beklenen temel tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kâinattaki düzen ve yaratılış üzerinde tefekkür etmek",
+      "İbadetleri yalnızca belirli zamanlarda yerine getirmek",
+      "İbadet ve hayırları insanlara gösteriş için yapmak",
+      "Geçmiş kavimlerin adetlerini sorgulamadan sürdürmek"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, akıl sahiplerini evrenin yaratılışındaki delilleri düşünüp kavramaya, yani tefekküre davet etmektedir.",
+    "hint": "İpucu: 'Akıl sahipleri için deliller vardır' ifadesi derinlemesine düşünmeyi çağrıştırır."
+  },
+  {
+    "id": "DINKULTURU1-T01-S09",
+    "prompt": "İslam dini ibadet hayatında ölçülü ve dengeli olmayı emretmiş; kişinin ibadet etme gerekçesiyle sağlığını, ailesini ve dünyevi görevlerini ihmal etmesini doğru bulmamıştır.\n\nBu durum ibadetlerin aşağıdaki ilkelerinden hangisiyle açıklanır?",
+    "choices": [
+      "Niyet",
+      "İtidal",
+      "İhlas",
+      "Şiar"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerde aşırılıktan uzak durup dengeyi gözetmeye ve ölçülü davranmaya 'itidal' denir.",
+    "hint": "İpucu: Aşırılıkların zıddı olan denge ve ölçülülük kavramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T01-S10",
+    "prompt": "“... O’nun benzeri hiçbir şey yoktur. O, hakkıyla işitendir, hakkıyla görendir.”\n(Şûra suresi, 11. ayet)\n\nBu ayet, Allah’ın zatî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Kıyambinefsihi",
+      "Muhalefetün lilhavadis",
+      "Vahdaniyet",
+      "Beka"
+    ],
+    "correct": 1,
+    "explanation": "Muhalefetün lilhavadis, Allah’ın sonradan yaratılmış olan hiçbir varlığa benzememesi anlamına gelen zatî sıfatıdır. Ayetteki 'O'nun benzeri hiçbir şey yoktur.' ifadesi bu sıfatı doğrudan açıklar.",
+    "hint": "İpucu: Allah'ın yaratılmışlara ve sonradan var olan şeylere hiçbir bakımdan benzemediğini bildiren kavramı düşününüz."
+  }
+]
