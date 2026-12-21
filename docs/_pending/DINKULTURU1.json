@@ -1,0 +1,67 @@
+[
+  {
+    "id": "DINKULTURU1-T29-S01",
+    "prompt": "İslam bilginlerine göre imanın asıl esası ve vazgeçilmez şartı, kişinin vahiy yoluyla bildirilen gerçekleri kalbiyle onaylamasıdır.\n\nBu durum dinî kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "İhsan",
+      "Teklif"
+    ],
+    "correct": 0,
+    "explanation": "İmanın kalben onaylanması ve doğrulanması 'tasdik' kavramı ile ifade edilir.",
+    "hint": "İpucu: İmanın dil ile söylenmesine ikrar denirken, kalple onaylanmasına verilen ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S02",
+    "prompt": "Hz. Peygamber, \"Beni namazı nasıl kılarken gördüyseniz siz de öyle kılın.\" buyurmuştur.\n\nBu hadis, ibadetlerin temel ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Sünnete uygunluk",
+      "İhlas ve samimiyet",
+      "Devamlılık ve kararlılık",
+      "Kolaylık ve denge"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin kabul olması için Hz. Peygamber'in öğrettiği ve uyguladığı şekle uygun yapılması, yani sünnete uygun olması gerekir.",
+    "hint": "İpucu: Hz. Peygamber'in söz, fiil ve uygulamalarını örnek alma ilkesini göz önüne getiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S03",
+    "prompt": "İslam dininde ergenlik çağına girmiş, akıl sağlığı yerinde olan ve dinin emir ve yasaklarından sorumlu tutulan kimseye ne ad verilir?",
+    "choices": [
+      "Müttaki",
+      "Muhsin",
+      "Mücahit",
+      "Mükellef"
+    ],
+    "correct": 3,
+    "explanation": "Dinin emirlerini yerine getirmek ve yasaklarından kaçınmakla yükümlü olan kişiye 'mükellef' denir.",
+    "hint": "İpucu: İlahi tekliflere muhatap ve yükümlü kılınan kimseyi anlatan kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T29-S04",
+    "prompt": "İslam inanç sisteminde yer alan iman esasları birbirinden ayrılamaz. Kişi meleklerin varlığına inanıp ahiret gününü inkâr ederse imanı geçerli sayılmaz.\n\nBu durum, iman esaslarının aşağıdaki özelliklerinden hangisiyle açıklanır?",
+    "choices": [
+      "Açık ve sade mahiyette olması",
+      "İnsan iradesine ve tercihine dayanması",
+      "Bölünme kabul etmez bir bütün olması",
+      "Akıl yürütmeye ve araştırmaya kapalı olması"
+    ],
+    "correct": 2,
+    "explanation": "İslam'ın inanç esasları bir bütündür; birine inanıp diğerini inkâr etmek imanı geçersiz kılar, bu da iman esaslarının bölünmezliğini gösterir.",
+    "hint": "İpucu: İnanç esaslarının bir kısmını kabul edip bir kısmını reddetmenin mümkün olmadığını vurgulayan ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S05",
+    "prompt": "\"Mümin, insanların canları ve malları konusunda kendisinden emin olduğu kimsedir.\"\n(Hadis-i Şerif)\n\nBu hadisten hareketle \"iman\" kavramı ile ilgili çıkarılabilecek en kapsamlı sonuç aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmanın soyut bir inançtan ibaret olup toplum hayatını etkilemediği",
+      "Gerçek imanın ahlaki erdemler ve güven duygusuyla somutlaştığı",
+      "İman etmenin tek şartının ibadetleri eksiksiz uygulamak olduğu",
+      "Toplumdaki inanç farklılıklarının güven duygusunu yok ettiği"
+    ],
+    "correct": 1,
+    "explanation": "İman, kişinin sadece kalbinde kalan bir duygu değil; çevresine güven veren, güzel ahlak ve tutumlarla somutlaşan bir değerdir.",
+    "hint": "İpucu: İnanan kişinin karakterine, güvenilirliğine ve insan ilişkilerine yansımasına odaklanınız."
+  }
+]
