@@ -3508,5 +3508,135 @@
     "correct": 0,
     "explanation": "İslam'da dinin emir ve yasaklarını yerine getirmekle yükümlü olan, akıl sağlığı yerinde ve ergenlik çağına ulaşmış kişilere 'mükellef' denir.",
     "hint": "İpucu: Kişiye yüklenen sorumluluk (teklif) ile aynı kökten türeyen ve 'sorumlu tutulan kişi' anlamına gelen kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T28-S01",
+    "prompt": "İslam inancına göre bir kimse iman esaslarının tamamını kabul etmekle yükümlüdür. Meleklerin ve ahiretin varlığını kabul ettiği hâlde peygamberlerden birini veya ilahi kitapları inkâr eden kimse iman etmiş sayılmaz.\n\nBu durum iman esaslarının aşağıdaki özelliklerinden hangisiyle açıklanır?",
+    "choices": [
+      "Tevhit ilkesine dayanmasıyla",
+      "Bölünmez bir bütün olmasıyla",
+      "İnsan aklıyla sınırlı olmasıyla",
+      "Baskı ve zorlamaya dayanmasıyla"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da inanç esasları bir bütündür; bir kısmına inanıp bir kısmını inkâr etmek kişiyi imandan çıkarır. Bu durum iman esaslarının bölünmez bir bütün olduğunu gösterir.",
+    "hint": "İpucu: İnanç esaslarının parçalanamaz ve seçmece kabul edilemez oluşunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU1-T28-S02",
+    "prompt": "Hz. Peygamber, “Ameller niyetlere göredir. Herkes sadece niyet ettiğinin karşılığını alır...” buyurmuştur.\n\nBuna göre ibadette “niyet” kavramının temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yapılan ibadeti gösterişten arındırıp sırf Allah rızası için yöneltmek",
+      "İbadetleri toplumun kabul ettiği geleneksel alışkanlıklara uydurmak",
+      "Dini sorumlulukları erteleyip vakti geldiğinde topluca yerine getirmek",
+      "İbadetlerin miktarını artırarak insanların övgüsünü kazanmak"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerde niyetin temel amacı, yapılan amelin ne maksatla yapıldığını belirlemek ve onu gösterişten uzaklaştırıp yalnızca Allah rızasına tahsis etmektir.",
+    "hint": "İpucu: Bir ibadetin geçerli olması için kalpten sadece Allah'ın hoşnutluğunu hedeflemeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T28-S03",
+    "prompt": "Kalpte var olan imanın sözlü olarak dışa aktarılması, kişinin Müslüman olduğunun toplum tarafından bilinmesi ve dünyevi hükümlerin buna göre uygulanması için şarttır.\n\nBu metinde kalpteki inancın sözle açıklanmasını ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Amel",
+      "İkrar",
+      "Taklit",
+      "İhsan"
+    ],
+    "correct": 1,
+    "explanation": "İkrar; kalpte tasdik edilen imanın dil ile söylenmesi, açıkça ifade edilmesi anlamına gelir.",
+    "hint": "İpucu: İmanın tanımında 'kalp ile tasdik'ten sonra gelen ve dille yapılan beyanı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T28-S04",
+    "prompt": "Hz. Peygamber, ibadetlerin yapılışıyla ilgili bir soruya karşılık “Allah katında amellerin en sevimlisi, az da olsa devamlı olanıdır.” buyurmuştur.\n\nBu hadis-i şerifte ibadetlerin aşağıdaki ilkelerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "Gizlilik",
+      "Süreklilik",
+      "İhlas",
+      "Kıraat"
+    ],
+    "correct": 1,
+    "explanation": "Hadiste geçen 'az da olsa devamlı olanı' ifadesi, ibadetlerin hayat boyu kesintiye uğramadan sürdürülmesi yani süreklilik ilkesiyle ilgilidir.",
+    "hint": "İpucu: Hadisteki 'devamlı olanıdır' ifadesinin işaret ettiği ilkeyi değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T28-S05",
+    "prompt": "Öldükten sonra dirilmeye ve dünyada yaptıklarının hesabını Allah’a vereceğine kesin olarak inanan bir kimseden aşağıdaki davranışlardan hangisi beklenmez?",
+    "choices": [
+      "Kul hakkına girmekten ve haksız kazançtan titizlikle kaçınması",
+      "Kendi menfaati söz konusu olduğunda adaletten taviz vermesi",
+      "Sıkıntı ve imtihanlar karşısında sabredip ümidini koruması",
+      "İmkanları ölçüsünde ihtiyaç sahiplerine yardım etmesi"
+    ],
+    "correct": 1,
+    "explanation": "Ahirete ve hesap gününe inanan bir kimse, menfaati uğruna haksızlık yapmaz ve adaletten asla ödün vermez.",
+    "hint": "İpucu: Ahiret ve hesap bilinci taşıyan bir müminin ahlaki duyarlılığıyla çelişen olumsuz durumu bulunuz."
+  },
+  {
+    "id": "DINKULTURU1-T28-S06",
+    "prompt": "İslam dini insanı; evrendeki kusursuz intizamı, gece ile gündüzün ardı ardına gelişini ve canlıların yaratılışındaki harikalıkları derinlemesine düşünmeye ve bunlardan ibret almaya teşvik eder.\n\nBu metinde sözü edilen düşünme ve ibret alma eylemi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Tefekkür",
+      "Tevekkül",
+      "Tecvit",
+      "Teşbih"
+    ],
+    "correct": 0,
+    "explanation": "Tefekkür; Allah'ın yarattığı varlıklar, kâinattaki düzen ve olaylar üzerinde derinlemesine düşünmek, bunlardan ibret alarak hakikate ulaşmaya çalışmaktır.",
+    "hint": "İpucu: Evrenin yaratılışı ve ayetler üzerinde akıl yürütüp derin düşünmeyi anlatan kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T28-S07",
+    "prompt": "Hz. Peygamber, kendisine yöneltilen bir soru üzerine “İhsan; Allah’ı görüyormuş gibi O’na ibadet etmendir. Sen O’nu görmesen de O seni görmektedir.” buyurmuştur.\n\nBuna göre “ihsan” bilincine sahip bir müminde aşağıdaki tutumlardan hangisinin gelişmesi beklenir?",
+    "choices": [
+      "Yalnız kaldığı anlarda bile ilahi gözetim altında olduğunun şuurunda olması",
+      "İbadetlerini yalnızca başkalarının takdirini kazanmak amacıyla yapması",
+      "Dini sorumluluklarını sadece dünyevi çıkar sağladığı sürece yerine getirmesi",
+      "Hayatın meşru zevklerinden tamamen uzaklaşarak inzivaya çekilmesi"
+    ],
+    "correct": 0,
+    "explanation": "İhsan bilinci, Allah'ın her an her yerde kendisini gördüğünü bilmek ve hem açıkta hem de gizlide bu sorumlulukla hareket etmektir.",
+    "hint": "İpucu: Allah'ın her şeyi ve herkesi daima gördüğü bilinciyle yaşamanın insana kazandırdığı iç denetimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T28-S08",
+    "prompt": "“Yeryüzünde bulunan her canlı yok olacaktır. Ancak azamet ve ikram sahibi Rabbinin zatı baki kalacaktır.”\n(Rahmân suresi, 26 ve 27. ayetler)\n\nBu ayette Allah’ın aşağıdaki zatî sıfatlarından hangisi vurgulanmaktadır?",
+    "choices": [
+      "Vücut",
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet"
+    ],
+    "correct": 2,
+    "explanation": "Beka, Allah Teâlâ'nın varlığının sonunun olmaması, ebedî olması anlamına gelen zatî sıfatıdır.",
+    "hint": "İpucu: Ayette geçen 'baki kalacaktır' ifadesi, varlığının ebedi oluşunu ve sonunun bulunmadığını niteleyen sıfata işaret eder."
+  },
+  {
+    "id": "DINKULTURU1-T28-S09",
+    "prompt": "İslam dininde bir ibadetin Allah katında makbul sayılması için yalnızca niyetin samimi olması yeterli değildir. İbadetin biçimi, vakti ve uygulanış tarzı konusunda da Hz. Peygamber’in gösterdiği ölçülere bağlı kalınması şarttır.\n\nBu metinde ibadetlerle ilgili aşağıdaki ilkelerden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İtidal",
+      "Sünnete uygunluk",
+      "Süreklilik",
+      "Kolaylık"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerin geçerli olabilmesi için Kur'an ve Hz. Peygamber'in öğrettiği şekil ve uygulamalara yani sünnete uygun olarak yapılması gerekir.",
+    "hint": "İpucu: Metin, ibadetlerin Hz. Peygamber'in örnekliği ve uygulamalarına göre eda edilmesi gerekliliğine dikkat çekmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T28-S10",
+    "prompt": "Kişinin İslam’ın inanç esaslarını araştırmaya, bilgiye ve akli delillere dayandırarak içselleştirmesine ve bilinçli olarak benimsemesine - - - - iman denir.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "taklidî",
+      "tahkikî",
+      "amelî",
+      "zahirî"
+    ],
+    "correct": 1,
+    "explanation": "Kişinin inanç esaslarını çevresinden görerek körü körüne değil; delil, bilgi, araştırma ve tefekküre dayandırarak şüphesiz biçimde kavramasına ve benimsemesine 'tahkikî iman' denir.",
+    "hint": "İpucu: Araştırma, sorgulama ve kesin delillere dayalı olarak elde edilen sağlam imanı ifade eden kavramı düşününüz."
   }
 ]
