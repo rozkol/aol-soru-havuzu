@@ -3638,5 +3638,135 @@
     "correct": 1,
     "explanation": "Kişinin inanç esaslarını çevresinden görerek körü körüne değil; delil, bilgi, araştırma ve tefekküre dayandırarak şüphesiz biçimde kavramasına ve benimsemesine 'tahkikî iman' denir.",
     "hint": "İpucu: Araştırma, sorgulama ve kesin delillere dayalı olarak elde edilen sağlam imanı ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S01",
+    "prompt": "İslam bilginlerine göre imanın asıl esası ve vazgeçilmez şartı, kişinin vahiy yoluyla bildirilen gerçekleri kalbiyle onaylamasıdır.\n\nBu durum dinî kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Tasdik",
+      "İkrar",
+      "İhsan",
+      "Teklif"
+    ],
+    "correct": 0,
+    "explanation": "İmanın kalben onaylanması ve doğrulanması 'tasdik' kavramı ile ifade edilir.",
+    "hint": "İpucu: İmanın dil ile söylenmesine ikrar denirken, kalple onaylanmasına verilen ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S02",
+    "prompt": "Hz. Peygamber, \"Beni namazı nasıl kılarken gördüyseniz siz de öyle kılın.\" buyurmuştur.\n\nBu hadis, ibadetlerin temel ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Sünnete uygunluk",
+      "İhlas ve samimiyet",
+      "Devamlılık ve kararlılık",
+      "Kolaylık ve denge"
+    ],
+    "correct": 0,
+    "explanation": "İbadetlerin kabul olması için Hz. Peygamber'in öğrettiği ve uyguladığı şekle uygun yapılması, yani sünnete uygun olması gerekir.",
+    "hint": "İpucu: Hz. Peygamber'in söz, fiil ve uygulamalarını örnek alma ilkesini göz önüne getiriniz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S03",
+    "prompt": "İslam dininde ergenlik çağına girmiş, akıl sağlığı yerinde olan ve dinin emir ve yasaklarından sorumlu tutulan kimseye ne ad verilir?",
+    "choices": [
+      "Müttaki",
+      "Muhsin",
+      "Mücahit",
+      "Mükellef"
+    ],
+    "correct": 3,
+    "explanation": "Dinin emirlerini yerine getirmek ve yasaklarından kaçınmakla yükümlü olan kişiye 'mükellef' denir.",
+    "hint": "İpucu: İlahi tekliflere muhatap ve yükümlü kılınan kimseyi anlatan kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T29-S04",
+    "prompt": "İslam inanç sisteminde yer alan iman esasları birbirinden ayrılamaz. Kişi meleklerin varlığına inanıp ahiret gününü inkâr ederse imanı geçerli sayılmaz.\n\nBu durum, iman esaslarının aşağıdaki özelliklerinden hangisiyle açıklanır?",
+    "choices": [
+      "Açık ve sade mahiyette olması",
+      "İnsan iradesine ve tercihine dayanması",
+      "Bölünme kabul etmez bir bütün olması",
+      "Akıl yürütmeye ve araştırmaya kapalı olması"
+    ],
+    "correct": 2,
+    "explanation": "İslam'ın inanç esasları bir bütündür; birine inanıp diğerini inkâr etmek imanı geçersiz kılar, bu da iman esaslarının bölünmezliğini gösterir.",
+    "hint": "İpucu: İnanç esaslarının bir kısmını kabul edip bir kısmını reddetmenin mümkün olmadığını vurgulayan ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU1-T29-S05",
+    "prompt": "\"Mümin, insanların canları ve malları konusunda kendisinden emin olduğu kimsedir.\"\n(Hadis-i Şerif)\n\nBu hadisten hareketle \"iman\" kavramı ile ilgili çıkarılabilecek en kapsamlı sonuç aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmanın soyut bir inançtan ibaret olup toplum hayatını etkilemediği",
+      "Gerçek imanın ahlaki erdemler ve güven duygusuyla somutlaştığı",
+      "İman etmenin tek şartının ibadetleri eksiksiz uygulamak olduğu",
+      "Toplumdaki inanç farklılıklarının güven duygusunu yok ettiği"
+    ],
+    "correct": 1,
+    "explanation": "İman, kişinin sadece kalbinde kalan bir duygu değil; çevresine güven veren, güzel ahlak ve tutumlarla somutlaşan bir değerdir.",
+    "hint": "İpucu: İnanan kişinin karakterine, güvenilirliğine ve insan ilişkilerine yansımasına odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T29-S06",
+    "prompt": "Kulun tüm samimiyetiyle Yüce Allah’a yönelmesi, O’nun yüceliği karşısında kendi acziyetini kabul ederek istek ve ihtiyaçlarını O’na iletmesi, af ve yardım talep etmesidir.\n\nBu tanım aşağıdaki kavramlardan hangisine aittir?",
+    "choices": [
+      "İnfak",
+      "Kıraat",
+      "Dua",
+      "Teyemmüm"
+    ],
+    "correct": 2,
+    "explanation": "Dua; kulun aczini anlayarak Allah'ın yüceliği karşısında O'na sığınması, dilek ve bağışlanma talep etmesi anlamına gelir.",
+    "hint": "İpucu: Yaratıcı ile doğrudan irtibat kurarak O'na seslenmeyi ve O'ndan istekte bulunmayı ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T29-S07",
+    "prompt": "“…Üç kişi gizlice konuşsa dördüncüleri mutlaka O’dur; beş kişi gizlice konuşsa altıncıları mutlaka O’dur. Bunlardan az veya çok olsunlar… nerede olurlarsa olsunlar O, mutlaka onlarla beraberdir…”\n(Mücâdele suresi, 7. ayet)\n\nBu ayet Allah’ın sübûtî sıfatlarından hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İlim",
+      "Hayat",
+      "Tekvin",
+      "İrade"
+    ],
+    "correct": 0,
+    "explanation": "Mücâdele suresi 7. ayette Allah'ın her gizli konuşmayı, her nerede olursa olsun bilip haberdar olduğu vurgulanmaktadır. Bu da O'nun her şeyi bilmesi anlamına gelen İlim sıfatıyla ilgilidir.",
+    "hint": "İpucu: Yüce Allah'ın gizli veya açık her şeyi eksiksiz ve tam olarak bilmesini ifade eden sübûtî sıfatı göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU1-T29-S08",
+    "prompt": "“Şüphesiz biz ona doğru yolu gösterdik; ister şükredici olsun ister nankör.”\n(İnsan suresi, 3. ayet)\n\nBu ayette insanın aşağıdaki özelliklerinden hangisi ön plana çıkarılmaktadır?",
+    "choices": [
+      "Ömrünün sınırlı ve geçici bir süreyle belirlenmiş olması",
+      "Kendi tercihini yapabilecek özgür bir iradeye sahip olması",
+      "Doğuştan getirdiği fıtratının zamanla tamamen değişmesi",
+      "Yaratılmış diğer varlıklara göre bedensel bakımdan zayıf olması"
+    ],
+    "correct": 1,
+    "explanation": "Ayette insana doğru yolun bildirildiği, ancak 'şükredici veya nankör olma' tercihinin insanın kendi iradesine ve seçimine bırakıldığı belirtilmektedir.",
+    "hint": "İpucu: Ayette geçen 'ister şükredici ister nankör olma' ifadesi, insanın seçim hakkına ve iradesine işaret etmektedir."
+  },
+  {
+    "id": "DINKULTURU1-T29-S09",
+    "prompt": "İbadetlerin geçerli sayılması için kişinin yaptığı davranışı hangi amaçla yerine getirdiğinin bilincinde olması ve ibadete zihnen veya kalben yönelmesi şarttır.\n\nBu açıklamada ibadetlerin temel ilkelerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İtidal",
+      "Süreklilik",
+      "Niyet",
+      "İhlas"
+    ],
+    "correct": 2,
+    "explanation": "Bir ibadete başlarken neyin ne amaçla yapıldığını kalben bilmek ve karar vermek 'niyet' ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: İbadete başlamadan önce kişinin ne için yöneldiğini kalbinde belirlemesi ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T29-S10",
+    "prompt": "“Şüphesiz ki ben, tek olan Allah’ım; benden başka ilah yoktur. Öyleyse yalnız bana kulluk et ve beni anmak için namaz kıl.”\n(Tâhâ suresi, 14. ayet)\n\nBu ayette İslam inancının aşağıdaki ilkelerinden hangisi doğrudan vurgulanmaktadır?",
+    "choices": [
+      "İbadetlerde kolaylık esasının benimsenmesi",
+      "Tevhit ilkesi ve Allah’a kulluk bilinci",
+      "İnsan iradesinin sınırsız kabul edilmesi",
+      "Ahiret hayatının dünyadan üstün tutulması"
+    ],
+    "correct": 1,
+    "explanation": "Ayette Allah'ın tekliğine (tevhit) vurgu yapılmakta ve kulluğun yalnızca O'na yöneltilmesi gerektiği belirtilmektedir.",
+    "hint": "İpucu: Ayette Allah'ın bir ve tek oluşu ile yalnızca O'na ibadet edilmesi emrine odaklanmalısınız."
   }
 ]
