@@ -1,0 +1,119 @@
+[
+  {
+    "id": "DINKULTURU1-T27-S01",
+    "prompt": "Bir kimsenin, bir amaca ulaşmak veya bir tehlikeden korunmak için elinden gelen bütün maddi ve manevi çabayı gösterdikten sonra sonucunu Allah’a bırakıp O’na güvenmesine ne ad verilir?",
+    "choices": [
+      "Tevekkül",
+      "Tefekkür",
+      "İbadet",
+      "Tövbe"
+    ],
+    "correct": 0,
+    "explanation": "Gerekli tedbirleri aldıktan ve üzerine düşeni yaptıktan sonra neticeyi Allah'a bırakıp O'na güvenme durumuna tevekkül denir.",
+    "hint": "İpucu: Kelime anlamı olarak 'vekil tutmak, güvenip dayanmak' manalarına gelen bir teslimiyet kavramıdır."
+  },
+  {
+    "id": "DINKULTURU1-T27-S02",
+    "prompt": "Hz. Peygamber, geceleri hiç uyumadan namaz kılmak, aralıksız oruç tutmak ve dünyadan tamamen el etek çekmek isteyen bazı sahabeleri uyararak ibadetlerde ölçülü olmayı ve aşırılıktan kaçınmayı öğütlemiştir.\n\nBu durum “ibadetlerin temel ilkeleri”nden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İhlas",
+      "İtidal",
+      "Niyet",
+      "Süreklilik"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerde aşırılıktan, ifrat ve tefritten uzak durup dengeyi ve orta yolu koruma esasına 'itidal' ilkesi denir.",
+    "hint": "İpucu: Aşırılıkların zıddı olan orta yol ve dengeyi ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T27-S03",
+    "prompt": "Kalbiyle inanmadığı hâlde, kişisel menfaat veya çevresinden çekinmesi sebebiyle diliyle inandığını söyleyen ve mümin gibi davranan kimselere İslam literatüründe ne ad verilir?",
+    "choices": [
+      "Müşrik",
+      "Münafık",
+      "Fasık",
+      "Kâfir"
+    ],
+    "correct": 1,
+    "explanation": "Kalben inanmadığı halde dışarıdan inançlıymış gibi görünen iki yüzlü kimselere 'münafık' denir.",
+    "hint": "İpucu: İçi ile dışı bir olmayan, inancında iki yüzlülük sergileyen kişi için kullanılan terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T27-S04",
+    "prompt": "İslam’ın inanç esasları karmaşık felsefi tartışmalardan uzak; her seviyedeki insanın rahatlıkla anlayabileceği, aklın ve fıtratın kolayca benimseyeceği bir yapıya sahiptir.\n\nBu açıklama iman esaslarının aşağıdaki özelliklerinden hangisini ifade eder?",
+    "choices": [
+      "Bir bütün olup bölünme kabul etmemesini",
+      "Zorlama olmadan hür iradeye dayanmasını",
+      "Açık, yalın ve anlaşılır mahiyette olmasını",
+      "Yalnızca vahiy kaynaklı delillere dayanmasını"
+    ],
+    "correct": 2,
+    "explanation": "İman esaslarının girift ve gizemli olmaması, insanın rahatça kavrayabilmesi açık, yalın ve anlaşılır olma özelliğiyle açıklanır.",
+    "hint": "İpucu: Metindeki 'karmaşık olmama' ve 'kolayca benimsenme' ifadelerine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU1-T27-S05",
+    "prompt": "“Şüphesiz namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.”\n(Ankebût suresi, 45. ayet)\n\nBu ayetten ibadetler ile ilgili çıkarılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbadetler sadece belirli vakitlerde yerine getirilmelidir.",
+      "İbadetlerin insanın ahlaki gelişimine olumlu etkisi vardır.",
+      "Kişi kötülük işlese dahi ibadetleri tam kabul edilir.",
+      "İbadetler yalnızca ahiret hayatını kurtarmak içindir."
+    ],
+    "correct": 1,
+    "explanation": "Ayet, namaz ibadetinin bireyi çirkin ve kötü fiillerden uzak tuttuğunu belirterek ibadetlerin ahlaki yöndeki olumlu tesirini vurgular.",
+    "hint": "İpucu: Ayette ibadetin, insan davranışlarını ve kötülükten sakınmayı nasıl yönlendirdiği anlatılmaktadır."
+  },
+  {
+    "id": "DINKULTURU1-T27-S06",
+    "prompt": "Bir kişinin dini bilgileri doğru öğrenmesi tek başına iman sayılmaz. İmanın gerçekleşmesi için kişinin öğrendiği bu hakikatleri içtenlikle benimsemesi ve yürekten onaylaması şarttır.\n\nBu metinde imanın hangi boyutu vurgulanmaktadır?",
+    "choices": [
+      "İkrar",
+      "Tasdik",
+      "Amel",
+      "Tefekkür"
+    ],
+    "correct": 1,
+    "explanation": "Dini hakikatlerin kalben kabul edilip yürekten onaylanması ve tereddütsüz benimsenmesi 'tasdik' kavramı ile ifade edilir.",
+    "hint": "İpucu: Bilgiyi kalben kabullenme ve onaylama anlamına gelen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU1-T27-S07",
+    "prompt": "“Göklerin ve yerin hükümranlığı yalnız Allah’ındır. Allah, her şeye hakkıyla gücü yetendir.” (Âl-i İmrân suresi, 189. ayet) Bu ayette Allah’ın sübutî sıfatlarından hangisi vurgulanmaktadır?",
+    "choices": [
+      "Kudret",
+      "İrade",
+      "Basar",
+      "Kelam"
+    ],
+    "correct": 0,
+    "explanation": "Ayet parçasında Allah'ın her şeye gücünün yettiği ifade edilmektedir. Allah'ın her şeye gücünün yetmesi 'Kudret' sıfatı ile ilgilidir.",
+    "hint": "İpucu: Allah'ın sınırsız güç ve kuvvet sahibi olmasını ifade eden sübuti sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU1-T27-S08",
+    "prompt": "“Sizden biriniz, kendisi için istediğini Müslüman kardeşi için de istemedikçe tam iman etmiş olmaz.” (Hadis-i Şerif) Bu hadisten hareketle iman ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Zamana göre değişen kurallar içerdiği",
+      "Ahlaki tutum ve davranışlara yansıdığı",
+      "Sadece ibadetlerle güçlendirilebildiği",
+      "Kişinin bilgi seviyesiyle sınırlı kaldığı"
+    ],
+    "correct": 1,
+    "explanation": "Hadiste imanın olgunlaşması ile müminin başkalarına karşı sergilediği güzel ahlak ve tutum arasında doğrudan bir bağ kurulmuştur.",
+    "hint": "İpucu: Hadis-i şerifte müminin çevresine karşı beslediği samimi duygular ve ahlaki duruş ön plana çıkarılmaktadır."
+  },
+  {
+    "id": "DINKULTURU1-T27-S09",
+    "prompt": "Bir ibadetin Allah katında değer kazanması, o ibadetin gösterişten uzak, yalnızca Allah’ın rızasını kazanmak amacıyla ve samimiyetle yapılmasına bağlıdır. Bu açıklamada ibadetlerin kabul ilkelerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İtidal",
+      "İhlas",
+      "Süreklilik",
+      "Kolaylık"
+    ],
+    "correct": 1,
+    "explanation": "İbadetlerin gösteriş ve çıkardan uzak, sırf Allah rızası ve samimiyetle yapılması ihlas ilkesi ile açıklanır.",
+    "hint": "İpucu: Dini yalnızca Allah'a has kılmak ve samimi olmak anlamına gelen kavrama odaklanınız."
+  }
+]
