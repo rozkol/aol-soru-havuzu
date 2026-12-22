@@ -1428,5 +1428,135 @@
     "correct": 1,
     "explanation": "Kitre gibi maddelerle kıvamı artırılmış su yüzeyinde özel boyalarla desenler oluşturup bunu kâğıda geçirme sanatına ebru adı verilir.",
     "hint": "İpucu: Su yüzeyinde meydana getirilen desenlerin kâğıda geçirilmesiyle yapılan geleneksel bir süsleme sanatıdır."
+  },
+  {
+    "id": "DINKULTURU3-T12-S01",
+    "prompt": "İslam bilgi anlayışında; ön yargılardan, aşırı istek ve bencil tutkulardan arınmış, doğruyu yanlıştan, iyiyi kötüden ayırt edebilme yetisine sahip akıl türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Selim akıl",
+      "Taklidi akıl",
+      "Heva ve heves",
+      "Zahiri akıl"
+    ],
+    "correct": 0,
+    "explanation": "İslam'da sağlam ve yanılgısız düşünme yetisini ifade eden, fıtri saflığını koruyarak hakkı batıldan ayıran akla 'selim akıl' denir.",
+    "hint": "İpucu: Kelime anlamı 'kusursuz, temiz, doğru hüküm veren ve yanıltıcı duygulardan uzak' olan kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T12-S02",
+    "prompt": "Allah’ın zâtî sıfatları yalnızca O'na özgüdür ve yaratılmışlarda bulunmaz.\n\nBuna göre, Allah’ın varlığının başlangıcının olmaması ve ezelî olması anlamına gelen sıfatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beka",
+      "Kıdem",
+      "Vahdaniyet",
+      "Kıyam bi-nefsihî"
+    ],
+    "correct": 1,
+    "explanation": "Kıdem sıfatı, Allah'ın varlığının bir başlangıcının olmaması, ezeli olması demektir. Varlığının sonunun olmaması ise Beka'dır.",
+    "hint": "İpucu: Varlığın başlangıcının bulunmaması ve ezeliyet anlamı taşıyan zâtî sıfata odaklanınız."
+  },
+  {
+    "id": "DINKULTURU3-T12-S03",
+    "prompt": "Allah’ın her şeyi işittiğine (Semi’) ve her şeyi gördüğüne (Basar) gönülden inanan bir müminden aşağıdaki davranışlardan hangisi beklenmez?",
+    "choices": [
+      "Yalnız kaldığı anlarda da ahlaki ilkelere bağlı kalması",
+      "İnsanların görmediği yerlerde gizlice haksızlık yapması",
+      "Söz ve konuşmalarında yalandan ve dedikodudan sakınması",
+      "İçinde taşıdığı duygu ve niyetlerin dürüst olmasına özen göstermesi"
+    ],
+    "correct": 1,
+    "explanation": "Allah'ın her an her şeyi gördüğünü ve işittiğini bilen bir kimse, başkaları görmese dahi gizlice haksızlık yapmaktan ve kötülük işlemekten sakınır.",
+    "hint": "İpucu: Yaratıcının her yerde ve her an kendisini murakabe ettiğinin bilincinde olan kişinin sakınacağı davranışı belirleyiniz."
+  },
+  {
+    "id": "DINKULTURU3-T12-S04",
+    "prompt": "Evrendeki her şeyin bir amaç doğrultusunda, birbiriyle uyum ve mükemmel bir ölçü içerisinde yaratıldığını gözlemleyerek Allah’ın varlığına ve birliğine ulaşmayı temel alan delil aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gaye ve nizam delili",
+      "Dinî tecrübe delili",
+      "Ontolojik delil",
+      "Ahlak delili"
+    ],
+    "correct": 0,
+    "explanation": "Evrendeki düzen, ahenk, ölçü ve maksatlı yaratılışı inceleyerek Yaratıcıya ulaşmayı hedefleyen delil 'gaye ve nizam delili'dir.",
+    "hint": "İpucu: Kâinattaki düzen, amaç ve işleyiş uyumunu vurgulayan delil ismine dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU3-T12-S05",
+    "prompt": "Cami mimarisinde, cemaatle namaz kılınırken imamın durduğu, kıble yönündeki duvarın ortasında bulunan girintili ve özel süslemeli bölüme ne ad verilir?",
+    "choices": [
+      "Minber",
+      "Mihrap",
+      "Vaaz kürsüsü",
+      "Şadırvan"
+    ],
+    "correct": 1,
+    "explanation": "Camilerde imamın cemaate namaz kıldırırken durduğu kıble yönündeki girintili yere mihrap denir.",
+    "hint": "İpucu: Hutbe okunan basamaklı yüksek yer olan minber ile namaz kıldırılan girintili alanı ayırt ediniz."
+  },
+  {
+    "id": "DINKULTURU3-T12-S06",
+    "prompt": "Kur’an-ı Kerim’de, oğlu ile birlikte Kâbe’nin temellerini yükseltip “Rabbimiz! Bizden bunu kabul buyur; şüphesiz sen işitensin, bilensin.” diye dua ettiği bildirilen tevhit önderi peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. Nuh",
+      "Hz. Musa",
+      "Hz. Davud"
+    ],
+    "correct": 0,
+    "explanation": "Kur'an-ı Kerim'de bildirildiğine göre Kâbe'nin temellerini oğlu Hz. İsmail ile beraber inşa edip yükselten peygamber Hz. İbrahim'dir.",
+    "hint": "İpucu: Oğlu Hz. İsmail ile birlikte Kâbe'yi inşa eden ulu'l-azm peygamberi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T12-S07",
+    "prompt": "İslam’ın ilk yıllarında efendisinin ağır işkencelerine rağmen “Ahad, Ahad” (Allah birdir) diyerek tevhit inancından vazgeçmeyen ve daha sonra İslam toplumunun ilk müezzini olan sahabî aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilal-i Habeşî",
+      "Ammar bin Yâsir",
+      "Selmân-ı Fârisî",
+      "Zeyd bin Hârise"
+    ],
+    "correct": 0,
+    "explanation": "Tevhit inancını işkencelere rağmen cesurca haykıran ve güzel sesiyle ilk ezanı okuyarak ilk müezzin olan sahabi Hz. Bilal-i Habeşî'dir.",
+    "hint": "İpucu: İslam tarihinde ilk ezanı okuyan ve Kâbe'nin üzerinde ezan okumasıyla bilinen sahabeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T12-S08",
+    "prompt": "İslam dininde aklın kullanılmasını, araştırmayı ve doğru bilgiye ulaşmayı engelleyen; delile dayanmaksızın bir görüşe körü körüne bağlanma durumuna ne ad verilir?",
+    "choices": [
+      "Tefekkür",
+      "İçtihat",
+      "Taassup",
+      "Marifet"
+    ],
+    "correct": 2,
+    "explanation": "Bir fikre, inanca veya geleneğe araştırmadan ve delilsizce körü körüne bağlanıp diğer doğrulara kapalı olmaya 'taassup' (bağnazlık) denir.",
+    "hint": "İpucu: 'Bağnazlık' ve körü körüne taklitçilik anlamlarına gelen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T12-S09",
+    "prompt": "I. el-Hâlık: Her şeyi yoktan yaratan\nII. el-Muhyî: Canlılara hayat veren, dirilten\nIII. el-Mümît: Canlıların hayatını sonlandıran\nIV. el-Kuddûs: Çok bağışlayan ve affeden\n\nNumaralanmış Allah’ın isimlerinden hangisinin anlamı yanlış verilmiştir?",
+    "choices": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "correct": 3,
+    "explanation": "el-Kuddûs, her türlü eksiklik ve kusurdan uzak, mukaddes ve tertemiz anlamına gelir. Çok bağışlayan ve affeden ise el-Gaffâr veya el-Afüvv isimleridir.",
+    "hint": "İpucu: Arınmışlık ve noksanlıklardan münezzeh olma anlamına gelen ismi gözden geçiriniz."
+  },
+  {
+    "id": "DINKULTURU3-T12-S10",
+    "prompt": "İslam bilgi anlayışında; peygamberlerin Allah’tan getirdiği vahyi ve yalan üzerinde birleşmeleri aklen imkânsız olan bir topluluğun aktardığı haberleri kapsayan bilgi kaynağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Selim akıl",
+      "Sadık haber",
+      "Salim duyular",
+      "İlham ve keşif"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da güvenilir bilgi kaynaklarından biri olan sadık haber; vahiy (peygamberlerin Allah'tan getirdiği kesin bildirimler) ve mütevatir haber (yalan üzere birleşmesi aklen mümkün olmayan bir topluluğun verdiği haber) olmak üzere ikiye ayrılır.",
+    "hint": "İpucu: Peygamberlerin tebliğ ettiği vahiy ile yalan söylemesi imkânsız toplulukların rivayetlerini içeren güvenilir haber türünü düşününüz."
   }
 ]
