@@ -1,0 +1,119 @@
+[
+  {
+    "id": "DINKULTURU3-T08-S01",
+    "prompt": "İslam düşüncesine göre kesin bilgi kaynaklarından biri olan \"sadık haber\"; yalan üzere birleşmeleri aklen mümkün olmayan bir topluluğun rivayet ettiği mütevatir haber ile peygamberlerin Allah'tan alıp insanlara tebliğ ettiği vahiyden oluşur.\n\nBuna göre, aşağıdakilerden hangisi doğrudan \"sadık haber\" yoluyla elde edilen bir bilgidir?",
+    "choices": [
+      "Metallerin ısıyla genleşmesi",
+      "Ahirette cennet ve cehennemin varlığı",
+      "Su dolu bardaktaki kalemin kırık görünmesi",
+      "Bir matematik probleminin akıl yürütülerek çözülmesi"
+    ],
+    "correct": 1,
+    "explanation": "Cennet, cehennem ve ahiret hayatı gayb âlemine dair konulardır; duyu organları veya salt akılla ulaşılamaz, yalnızca peygamberlerin bildirdiği vahiy (sadık haber) yoluyla kesin olarak bilinir.",
+    "hint": "İpucu: Duyu organlarıyla gözlemlenemeyen ve gayb âlemine dair kesin bilgileri bize ulaştıran kaynağı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T08-S02",
+    "prompt": "\"O’nun benzeri hiçbir şey yoktur. O, her şeyi işitendir, her şeyi görendir.\"\n(Şûra suresi, 11. ayet)\n\nBu ayette geçen \"O’nun benzeri hiçbir şey yoktur\" ifadesi, Allah’ın aşağıdaki zatî sıfatlarından hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Muhalefetün lil-havâdis",
+      "Vahdaniyet",
+      "Kıdem",
+      "Vücud"
+    ],
+    "correct": 0,
+    "explanation": "Muhalefetün lil-havâdis, Allah'ın sonradan yaratılmış olan hiçbir varlığa benzememesi anlamına gelen zatî sıfatıdır.",
+    "hint": "İpucu: Allah'ın yaratılmış varlıklardan tamamen farklı ve eşsiz olduğunu belirten zatî sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T08-S03",
+    "prompt": "İslam kelamcılarının Allah’ın varlığını ispatlamak için kullandıkları delillerden birine göre; evren sonradan meydana gelmiştir (hâdistir). Sonradan var olan her varlığın mutlaka bir başlatıcıya ve yaratıcıya (muhdis) ihtiyacı vardır. Dolayısıyla evreni yoktan var eden kadim bir yaratıcı, yani Yüce Allah vardır.\n\nBu metinde açıklanan delil aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ekmel varlık delili",
+      "Dinî tecrübe delili",
+      "Hudûs delili",
+      "Ahlak delili"
+    ],
+    "correct": 2,
+    "explanation": "Evrenin sonradan yaratılmış (hâdis) olmasından hareketle bir yaratıcının (muhdis) varlığını temellendiren delile hudûs delili adı verilir.",
+    "hint": "İpucu: Evrenin ezelî olmadığını ve sonradan var edildiği gerçeğini merkeze alan kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T08-S04",
+    "prompt": "Karanlık ve aydınlık, gizli veya açık hiçbir şey kendisinden gizli kalmayan Yüce Allah; kâinattaki tüm fısıltıları, yakarışları ve sözleri eksiksiz işitir; en küçük hareketleri ve varlıkları dahi eksiksiz görür.\n\nBu metinde Yüce Allah'ın hangi iki sıfatı vurgulanmıştır?",
+    "choices": [
+      "Semî - Basîr",
+      "Kudret - İlim",
+      "Kelam - İrade",
+      "Tekvin - Hayat"
+    ],
+    "correct": 0,
+    "explanation": "Yüce Allah'ın her şeyi işitmesi \"Semî\", gizli ve açık her şeyi görmesi ise \"Basîr\" sıfatıyla ifade edilir.",
+    "hint": "İpucu: Yüce Allah'ın işitme ve görme yetkinliğini ifade eden kavram çiftini arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T08-S05",
+    "prompt": "Kur’an-ı Kerim nüshalarının, levhaların ve el yazması kıymetli eserlerin kenarlarını altın tozu ve çeşitli doğal boyalarla süsleme sanatıdır. Sözlükte \"altınlamak, yaldızlamak\" anlamına gelen bu geleneksel İslam sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Minyatür",
+      "Tezhip",
+      "Hüsnühat",
+      "Oymacılık"
+    ],
+    "correct": 1,
+    "explanation": "Tezhip sanatı; Kur'an sayfalarını ve el yazması eserleri altın tozu ve boyalarla ince motiflerle bezeme, altınlama sanatıdır.",
+    "hint": "İpucu: Sözlük anlamı 'altınla süsleme ve yaldızlama' olan geleneksel el sanatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T08-S06",
+    "prompt": "Birinci Akabe Biatı’ndan sonra Hz. Muhammed (sav) tarafından Medineli Müslümanlara Kur’an-ı Kerim’i ve İslam’ın temel esaslarını öğretmek amacıyla Medine’ye gönderilen, bu görevi sebebiyle İslam tarihindeki ilk öğretmen (muallim) kabul edilen sahabi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musab bin Umeyr",
+      "Enes bin Mâlik",
+      "Zeyd bin Sabit",
+      "Usame bin Zeyd"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Peygamber tarafından Medine'ye İslam'ı öğretmek üzere görevlendirilen ve ilk muallim olarak anılan sahabi Musab bin Umeyr'dir.",
+    "hint": "İpucu: Hicretten önce Medine'ye tebliğ göreviyle gönderilen ve Uhud Savaşı'nda sancaktarlık yapan genç sahabiyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T08-S07",
+    "prompt": "Kur’an-ı Kerim’de malını, evlatlarını ve sağlığını kaybetmesine rağmen hiçbir zaman isyan etmeyip gösterdiği büyük metanet ve teslimiyetle müminlere örnek gösterilen; \"Gerçekten biz onu sabırlı bulduk. O ne güzel bir kuldu! Daima Allah’a yönelirdi.\" (Sâd suresi, 44. ayet) şeklinde övülen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Musa",
+      "Hz. Eyüp",
+      "Hz. Harun",
+      "Hz. Zekeriya"
+    ],
+    "correct": 1,
+    "explanation": "Ağır hastalık ve sıkıntılara karşı gösterdiği sabırla anılan ve sabrın timsali kabul edilen peygamber Hz. Eyüp'tür.",
+    "hint": "İpucu: İslam geleneğinde sabır denildiğinde ilk akla gelen ve Kur'an'da sabrıyla övülen peygamberi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T08-S08",
+    "prompt": "İslam dini akrabalık bağlarının korunmasına, aile fertlerinin gözetilmesine büyük önem verir. Akrabaları arayıp sormak, ziyaret etmek, sevinç ve hüzünlerini paylaşarak maddi ve manevi destekte bulunmak dinî bir sorumluluk sayılmıştır.\n\nMetinde bahsedilen bu kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadaka-i cariye",
+      "Sıla-i rahim",
+      "Beytülmal",
+      "Emr-i bi'l-maruf"
+    ],
+    "correct": 1,
+    "explanation": "Sıla-i rahim, akrabalık bağlarını canlı tutmak, akrabaları ziyaret etmek ve onlara iyilikte bulunmak anlamına gelir.",
+    "hint": "İpucu: Akrabalık bağlarını gözetmeyi ve yakınları ziyaret etmeyi ifade eden iki kelimelik terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T08-S09",
+    "prompt": "İnsanın günlük hayatında deneme-yanılma yoluyla ve tecrübelerine dayanarak elde ettiği, sistemli veya bilimsel bir yönteme dayanmayan, pratik fayda sağlayan bilgi türüdür. Örneğin ıhlamur çayının soğuk algınlığına iyi geldiğini bilmek bu türdendir.\n\nBu metinde tanımlanan bilgi türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gündelik bilgi",
+      "Bilimsel bilgi",
+      "Felsefi bilgi",
+      "Teknik bilgi"
+    ],
+    "correct": 0,
+    "explanation": "Sistemli bir yönteme dayanmayan, günlük pratik tecrübeler ve deneme yanılma ile elde edilen bilgilere gündelik bilgi denir.",
+    "hint": "İpucu: Günlük yaşam deneyimleri ve pratik tecrübelerle oluşan bilgi türünü göz önüne alınız."
+  }
+]
