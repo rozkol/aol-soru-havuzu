@@ -1558,5 +1558,2345 @@
     "correct": 1,
     "explanation": "İslam'da güvenilir bilgi kaynaklarından biri olan sadık haber; vahiy (peygamberlerin Allah'tan getirdiği kesin bildirimler) ve mütevatir haber (yalan üzere birleşmesi aklen mümkün olmayan bir topluluğun verdiği haber) olmak üzere ikiye ayrılır.",
     "hint": "İpucu: Peygamberlerin tebliğ ettiği vahiy ile yalan söylemesi imkânsız toplulukların rivayetlerini içeren güvenilir haber türünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T13-S01",
+    "prompt": "İslam bilgi anlayışında herhangi bir eksikliği veya kusuru bulunmayan görme, işitme, tatma, dokunma ve koklama yetileriyle dış dünyadan elde edilen bilgi kaynağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Selim akıl",
+      "Salim duyular",
+      "Mütevatir haber",
+      "Sadık rüya"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da dış dünyayı algılamaya yarayan, sağlıklı ve yanıltıcı etkilerden uzak beş duyu organı 'salim duyular' olarak adlandırılır.",
+    "hint": "İpucu: Beş duyu organının sağlıklı ve kusursuz işlemesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T13-S02",
+    "prompt": "Allah’ın var olmak için hiçbir şeye, mekâna veya zamana muhtaç olmaması ve varlığının kendinden olması anlamına gelen zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vücud",
+      "Kıdem",
+      "Beka",
+      "Kıyam bi-nefsihi"
+    ],
+    "correct": 3,
+    "explanation": "Kıyam bi-nefsihi; Allah’ın varlığının kendinden olması, varlığını sürdürmek için başka bir varlığa, mekâna veya sebebe ihtiyaç duymaması demektir.",
+    "hint": "İpucu: Kelime anlamı 'kendi kendine ayakta durmak, başkasına muhtaç olmamak' olan sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T13-S03",
+    "prompt": "Kâinatın sonradan meydana geldiğini (hâdis olduğunu), dolayısıyla sonradan var olan her şeyin mutlaka onu meydana getiren bir yaratıcısının olması gerektiğini savunan delil aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hudûs delili",
+      "Ekmel varlık delili",
+      "Dinî tecrübe delili",
+      "Fıtrat delili"
+    ],
+    "correct": 0,
+    "explanation": "Hudûs 'sonradan meydana gelme' anlamına gelir. Evrenin sonradan yaratılmış olmasından hareketle bir yaratıcının varlığına ulaşan delile 'hudûs delili' denir.",
+    "hint": "İpucu: 'Sonradan var olan' anlamına gelen hâdis kelimesiyle aynı kökten türeyen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T13-S04",
+    "prompt": "“Ey iman edenler! Zannın çoğundan sakının; çünkü bazı zanlar günahtır. Gizlilikleri araştırmayın (tecessüs etmeyin), birbirinizin gıybetini yapmayın...”\n(Hucurât suresi, 12. ayet)\n\nBu ayette doğru ve ahlaki bilgiye ulaşma konusunda aşağıdakilerden hangisi yasaklanmıştır?",
+    "choices": [
+      "Güvenilir kaynaklardan araştırma yapmak",
+      "Şüphe duyulan bilginin doğruluğunu teyit etmek",
+      "İnsanların özel hayatlarını ve gizli kusurlarını araştırmak",
+      "Bilimsel gözlem ve deney sonuçlarından yararlanmak"
+    ],
+    "correct": 2,
+    "explanation": "Hucurât suresi 12. ayette geçen 'tecessüs' kavramı, insanların gizli hâllerini ve mahremiyetlerini araştırmayı ifade eder ve kesin bir şekilde yasaklanmıştır.",
+    "hint": "İpucu: Ayette geçen 'gizlilikleri araştırmayın' ifadesinin ne anlama geldiğine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU3-T13-S05",
+    "prompt": "Allah’ın “el-Gaffâr” (günahları çokça bağışlayan) ve “el-Afüv” (affı bol olan) isimlerini hayatında ilke edinen bir müminin aşağıdaki davranışlardan hangisini sergilemesi beklenir?",
+    "choices": [
+      "Kendisine yapılan haksızlıkları hoşgörüyle karşılayıp affetmesi",
+      "Çalıştırdığı kişilere taşıyamayacağı ağır sorumluluklar yüklemesi",
+      "Harcamalarında tutumlu davranmayıp gösterişe yönelmesi",
+      "İbadetlerini toplumun beğenisini kazanmak amacıyla yerine getirmesi"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın bağışlayıcı ve affedici isimlerini ahlak edinen bir kimseden, insanlara karşı kin gütmemesi ve bağışlayıcı olması beklenir.",
+    "hint": "İpucu: Bağışlama, örtme ve hoşgörü anlamı taşıyan ilahi isimlerin bireyin ahlakındaki yansımasını düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T13-S06",
+    "prompt": "İslam sanatında Kur’an-ı Kerim sayfalarının kenarlarını, el yazması dinî eserleri ve hüsnühat levhalarını altın tozu ve çeşitli boyalarla zarif ve ince motiflerle süsleme sanatına ne ad verilir?",
+    "choices": [
+      "Kündekâri",
+      "Tezhip",
+      "Minyatür",
+      "Çini"
+    ],
+    "correct": 1,
+    "explanation": "Tezhip, kelime anlamı olarak 'altınlamak' demektir ve hat eserleri ile yazma kitap sayfalarının altın tozu ve boyalarla süslenmesi sanatıdır.",
+    "hint": "İpucu: Kelime kökü 'zeheb' (altın) olan ve kitap bezeme sanatını ifade eden terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T13-S07",
+    "prompt": "İslam dininin işçi ve işveren ahlakına getirdiği ilkeler dikkate alındığında, bir işverenin çalışanlarına karşı sergilemesi gereken en uygun tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "İş güvenliği tedbirlerini ek maliyet görerek almaktan kaçınmak",
+      "Emeğin karşılığı olan ücreti geciktirmeden hakkaniyetle ödemek",
+      "Çalışanın dinlenme ve ibadet haklarını tamamen kısıtlamak",
+      "Çalışanlar arasında liyakat yerine kayırmacılığı esas almak"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Peygamber'in 'İşçinin ücretini teri kurumadan veriniz.' hadisi gereğince, işveren emeğin karşılığını zamanında ve eksiksiz ödemelidir.",
+    "hint": "İpucu: Hadislerde çalışan emeğinin zamanında verilmesine yapılan vurguyu anımsayınız."
+  },
+  {
+    "id": "DINKULTURU3-T13-S08",
+    "prompt": "Habeşistan’a hicret eden Müslümanların sözcüsü olarak Kral Necaşi’nin huzurunda Meryem suresini okuyup İslam inancını ve Hz. İsa’nın hakiki konumunu cesaretle açıklayan sahabi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cafer bin Ebu Talib",
+      "Zeyd bin Harise",
+      "Bilal-i Habeşi",
+      "Musab bin Umeyr"
+    ],
+    "correct": 0,
+    "explanation": "Habeşistan'a giden hicret kafilesinin sözcüsü Hz. Ali'nin ağabeyi Hz. Cafer bin Ebu Talib'dir; Necaşi'ye Meryem suresini okuyarak İslam'ı tebliğ etmiştir.",
+    "hint": "İpucu: Necaşi huzurundaki tarihi konuşmayı yapan ve Hz. Ali'nin ağabeyi olan sahabiyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T13-S09",
+    "prompt": "Kur’an-ı Kerim’de uğradığı ağır hastalıklara, dert ve sıkıntılara rağmen Allah’a isyan etmeyip daima şükreden, sabır ve teslimiyet örneği olarak gösterilen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Yunus",
+      "Hz. Eyüp",
+      "Hz. Yahya",
+      "Hz. Şuayb"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Eyüp, Kur'an'da ve İslam geleneğinde sabır timsali olarak övülen, ağır sıkıntılara rağmen tevekkülünden ödün vermeyen peygamberdir.",
+    "hint": "İpucu: Türkçede de 'sabır' kavramıyla birlikte darbımesel olarak anılan peygamberi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T13-S10",
+    "prompt": "Kâinattaki her varlığın bir amaca yönelik olarak var edildiğini, gök cisimlerinin hareketlerinden canlıların yapısına kadar her şeyde kusursuz bir ölçü, uyum ve dengenin bulunduğunu; bu düzenin ancak sonsuz ilim ve güç sahibi bir yaratıcı tarafından kurulabileceğini savunan delil aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hudûs delili",
+      "Gaye ve nizam delili",
+      "Dinî tecrübe delili",
+      "Ekmel (mükemmel) varlık delili"
+    ],
+    "correct": 1,
+    "explanation": "Evrende görülen mükemmel düzen, ahenk, ölçü ve her varlığın belirli bir amaca (gayeye) hizmet etmesinden yola çıkarak Allah'ın varlığını ve birliğini ispatlayan delile 'gaye ve nizam delili' (inayet ve ihtira delili) denir.",
+    "hint": "İpucu: Evrendeki varlıkların amaçsız olmadığını, belirli bir denge ve ölçü içerisinde kusursuz bir düzenle işlediğini temel alan delili düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T14-S01",
+    "prompt": "Yalan üzerine birleşmeleri aklen imkânsız olan kalabalık bir topluluğun nesilden nesile aktardığı haberlere mütevatir haber denir. Peygamberlerin Allah'tan getirdiği vahiyler ile mütevatir haberler İslam düşüncesinde hangi bilgi kaynağı kategorisinde değerlendirilir?",
+    "choices": [
+      "Salim duyular",
+      "Selim akıl",
+      "Sadık haber",
+      "Dinî tecrübe"
+    ],
+    "correct": 2,
+    "explanation": "İslam bilgi anlayışında peygamberlerin getirdiği vahiy ve mütevatir haberler 'sadık haber' başlığı altında kesin ve bağlayıcı bilgi kaynağı kabul edilir.",
+    "hint": "İpucu: Peygamberlerin vahiy yoluyla ilettiği veya güvenilir toplulukların aktardığı doğru haber türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T14-S02",
+    "prompt": "“Ey iman edenler! Zannın çoğundan sakının; çünkü bazı zanlar günahtır. Gizlilikleri araştırmayın...” (Hucurât suresi, 12. ayet)\n\nBu ayette aşağıdaki olumsuz davranışlardan hangisi doğrudan yasaklanmaktadır?",
+    "choices": [
+      "İnsanların özel hayatını ve gizli kalmış durumlarını kurcalamak",
+      "Tabiat olaylarını bilimsel yöntemlerle incelemek",
+      "Bilmediği konularda uzman kişilere danışmak",
+      "Toplumsal dayanışma faaliyetlerine katılmamak"
+    ],
+    "correct": 0,
+    "explanation": "Ayette geçen 'gizlilikleri araştırmayın' emri, insanların mahremiyetini ve kusurlarını araştırmayı ifade eden tecessüs kavramını yasaklamaktadır.",
+    "hint": "İpucu: Ayette geçen 'gizlilikleri araştırmayın' ifadesinin ahlaki karşılığını değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU3-T14-S03",
+    "prompt": "Evrendeki tüm canlıların yaşamlarını sürdürmeleri için gerekli rızık ve imkânları yaratan, onların ihtiyaçlarını kesintisiz karşılayan Allah’ın bu tecellisi Esmayıhüsna’dan hangi isimle ifade edilir?",
+    "choices": [
+      "el-Gaffâr",
+      "er-Rezzâk",
+      "el-Kuddûs",
+      "el-Hakîm"
+    ],
+    "correct": 1,
+    "explanation": "'er-Rezzâk' ismi, bütün varlıklara bedenî ve manevi rızık veren, onların geçimini sağlayan anlamına gelmektedir.",
+    "hint": "İpucu: Canlılara verilen nimetler ve beslenme ihtiyacının karşılanması ile ilgili ilahi ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T14-S04",
+    "prompt": "Kur'an-ı Kerim metinlerinin ve hüsnühat levhalarının kenarlarını altın tozu ve çeşitli renklerle ince ince işleyerek süsleme esasına dayanan geleneksel İslam sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ebru",
+      "Tezhip",
+      "Minyatür",
+      "Musiki"
+    ],
+    "correct": 1,
+    "explanation": "El yazması eserleri ve hat levhalarını altın tozu ve motiflerle süsleme sanatına 'tezhip' denir.",
+    "hint": "İpucu: Kelime anlamı 'altınlamak' olan ve dinî metinlerin estetik süslemesinde kullanılan sanatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T14-S05",
+    "prompt": "Kur’an-ı Kerim’de gök cisimlerini inceleyerek onların batıp yok olduğunu gözlemleyen ve 'Ben batıp gidenleri sevmem' diyerek tek olan Allah'a yönelen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Nuh"
+    ],
+    "correct": 0,
+    "explanation": "En'âm suresinde geçen Yıldız, Ay ve Güneş'in gözlemlenmesi yoluyla tevhit inancına ulaşma kıssası Hz. İbrahim'e aittir.",
+    "hint": "İpucu: Akıl yürüterek batan ve yok olan varlıkların ilah olamayacağını vurgulayan tevhit önderini hatırla."
+  },
+  {
+    "id": "DINKULTURU3-T14-S06",
+    "prompt": "İslam bilgi anlayışında; ön yargılardan, benliğin olumsuz arzularından arınmış, insanı doğru bilgiye ve doğru karara ulaştıran sağlıklı akla verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Salim duyu",
+      "Selim akıl",
+      "Mütevatir haber",
+      "İlham ve keşif"
+    ],
+    "correct": 1,
+    "explanation": "İnsanı yanıltıcı duygulardan uzak tutan, doğruyu yanlıştan ayırt edebilen yapıcı ve sağlıklı akla 'selim akıl' denir.",
+    "hint": "İpucu: Sağlam, tarafsız ve kusursuz düşünme kapasitesini ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T14-S07",
+    "prompt": "İnsanın kendisine verilen maddi ve manevi nimetleri lüzumsuz yere harcamaktan sakınması, ihtiyacı kadarını dengeli biçimde kullanması İslam ahlakında nasıl adlandırılır?",
+    "choices": [
+      "İsraf",
+      "Tecessüs",
+      "Tasarruf",
+      "Gıybet"
+    ],
+    "correct": 2,
+    "explanation": "Nimet ve kaynakların gereksiz yere harcanmayıp ölçülü ve idareli kullanılması 'tasarruf' kavramı ile ifade edilir.",
+    "hint": "İpucu: İsrafın zıddı olan, harcamalarda ve kaynak kullanımında dengeli olma tutumudur."
+  },
+  {
+    "id": "DINKULTURU3-T14-S08",
+    "prompt": "Hz. Peygamber’in (sav) Mekke’den Medine’ye hicreti esnasında müşrikleri oyalamak ve kendisine bırakılan emanetleri sahiplerine teslim etmek amacıyla peygamberin yatağına yatan sahabi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Ebu Bekir",
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ömer"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Ali, hicret gecesinde Hz. Peygamber'in yatağına yatarak emanetlerin teslimi ve hicretin gizliliği görevini üstlenmiştir.",
+    "hint": "İpucu: Hicret gecesi kendi canını tehlikeye atarak Peygamberin yatağına giren genç sahabiyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T14-S09",
+    "prompt": "İslam bilgi anlayışında; akıl, duyular ve vahiy herkes için bağlayıcı olan nesnel bilgi kaynakları kabul edilirken bazı kişisel tecrübeler sadece o kişiyi ilgilendirir ve genel bir hüküm kaynağı sayılmaz. Buna göre aşağıdakilerden hangisi İslam dininde herkes için bağlayıcı olan temel bilgi kaynaklarından biri değildir?",
+    "choices": [
+      "Salim duyular",
+      "Selim akıl",
+      "Sadık haber",
+      "Rüya ve ilham"
+    ],
+    "correct": 3,
+    "explanation": "İslam bilgi anlayışında salim duyular, selim akıl ve sadık haber (vahiy ve mütevatir haber) herkes için geçerli olan temel bilgi kaynaklarıdır. Rüya, ilham ve keşif gibi yollar ise kişiye özel olduğundan bağlayıcı ve genel bir bilgi kaynağı olarak kabul edilmez.",
+    "hint": "İpucu: Herkes için geçerli ve nesnel olan kaynaklar ile kişisel ve öznel olan tecrübe yollarını ayrıştırmalısın."
+  },
+  {
+    "id": "DINKULTURU3-T14-S10",
+    "prompt": "Allah’ın varlığının bir başlangıcının olmaması, yani zamandan münezzeh olarak ezelî bulunması O’nun zatî sıfatlarından biridir. Bu tanım Allah’ın aşağıdaki sıfatlarından hangisiyle ifade edilir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Muhalefetün lil-havadis"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığının başlangıcının olmaması ve ezelî olması 'Kıdem' sıfatıdır. Varlığının sonunun olmaması 'Beka', bir ve tek olması 'Vahdaniyet', sonradan yaratılanlara benzememesi ise 'Muhalefetün lil-havadis' sıfatıdır.",
+    "hint": "İpucu: 'Ezelî olmak' kavramı başlangıcı bulunmama durumu ile ifade edilir."
+  },
+  {
+    "id": "DINKULTURU3-T15-S01",
+    "prompt": "İslam bilgi anlayışında; insanın ön yargılardan, benliğin olumsuz arzularından arınarak doğru karar vermesini ve hakikate ulaşmasını sağlayan akıl türüne ne ad verilir?",
+    "choices": [
+      "Selim akıl",
+      "Mütevatir haber",
+      "Salim duyu",
+      "İlham ve keşif"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın kötü arzulardan ve ön yargılardan uzak durarak doğruya ulaşmasını sağlayan sağlıklı akla 'selim akıl' denir.",
+    "hint": "İpucu: Terim anlamı 'sağlıklı, kusursuz ve insanı doğruya yönlendiren akıl' demektir."
+  },
+  {
+    "id": "DINKULTURU3-T15-S02",
+    "prompt": "Allah’ın dilediği her şeyi yaratma, var etme ve yoktan meydana getirme gücüne sahip olmasını ifade eden sübuti sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tekvin",
+      "Beka",
+      "Kıdem",
+      "Vahdaniyet"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın yaratması ve var etmesi anlamına gelen sübuti sıfatı 'tekvin'dir.",
+    "hint": "İpucu: Kökü 'kevn' kelimesine dayanır ve yoktan var etmek anlamına gelir."
+  },
+  {
+    "id": "DINKULTURU3-T15-S03",
+    "prompt": "Hz. İbrahim’in gök cisimlerini inceleyerek onların doğup batmasını gözlemlemesi ve batıp gidenlerin ilah olamayacağı sonucuna varması Kur'an-ı Kerim'de anlatılır.\n\nBu durum Hz. İbrahim’in Allah'ın birliğine ulaşmada aşağıdakilerden hangisinden yararlandığını gösterir?",
+    "choices": [
+      "Akıl yürütme ve tefekkürden",
+      "Rüya ve sezgisel histen",
+      "Kavminin geleneksel kabullerinden",
+      "Gelecekten haber alma arzusundan"
+    ],
+    "correct": 0,
+    "explanation": "Hz. İbrahim evrendeki olayları gözlemleyerek mantıksal çıkarım ve tefekkür yoluyla yaratıcının birliğine ulaşmıştır.",
+    "hint": "İpucu: Evrendeki deliller üzerine düşünme ve mantık yürütme çabası vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU3-T15-S04",
+    "prompt": "“Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp bunların hepsi ondan sorumludur.”\n(İsra suresi, 36. ayet)\n\nAşağıdaki davranışlardan hangisi bu ayette verilen mesaja uygun bir tutumdur?",
+    "choices": [
+      "Doğruluğu kesinleşmemiş duyumları araştırmadan paylaşmamak",
+      "İnsanların gizli hallerini ve kusurlarını merak edip araştırmak",
+      "Kesin delil bulunmayan iddialara dayanarak hüküm vermek",
+      "Görgü şahidi olunmayan bir olayda kulaktan dolma bilgiye güvenmek"
+    ],
+    "correct": 0,
+    "explanation": "Ayet bilmediğimiz konuların peşine düşmememizi söyler; bu nedenle emin olunmayan bilgiyi yaymamak bu mesaja uygundur.",
+    "hint": "İpucu: Şüpheye ve zanna dayalı hareket etmekten kaçınmak bu ayetin gereğidir."
+  },
+  {
+    "id": "DINKULTURU3-T15-S05",
+    "prompt": "El yazması Kur'an-ı Kerim sayfalarının, hüsnühat levhalarının ve değerli dinî kitapların kenarlarını altın tozu ve çeşitli renklerle ince ince süsleme sanatına ne ad verilir?",
+    "choices": [
+      "Tezhip",
+      "Ebru",
+      "Minyatür",
+      "Musiki"
+    ],
+    "correct": 0,
+    "explanation": "Altınlamak ve bezemek anlamına gelen geleneksel kitap süsleme sanatına tezhip denir.",
+    "hint": "İpucu: Kelime anlamı 'altınla süslemek' olan klasik İslam sanatıdır."
+  },
+  {
+    "id": "DINKULTURU3-T15-S06",
+    "prompt": "İnsan aklının ve duyularının doğrudan algılayamayacağı melekler, cennet, cehennem ve ahiret gibi duyu ötesi konular gayb alanına girer.\n\nBu alan hakkında insanların doğru ve kesin bilgiye ulaşmasının temel kaynağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vahiy (Sadık haber)",
+      "Salim duyular",
+      "Deney ve gözlem",
+      "Toplumsal gelenekler"
+    ],
+    "correct": 0,
+    "explanation": "Gayb âlemine dair duyu ötesi bilgilerin tek ve kesin kaynağı Allah'ın peygamberlerine bildirdiği vahiydir.",
+    "hint": "İpucu: Yüce Allah'ın peygamberleri aracılığıyla insanlara ulaştırdığı ilahî bildirimlerdir."
+  },
+  {
+    "id": "DINKULTURU3-T15-S07",
+    "prompt": "İslam bilgi anlayışında sadık haber; peygamberlerden gelen vahiy ve yalan üzere birleşmeleri aklen mümkün olmayan toplulukların aktardığı haberler olarak ikiye ayrılır.\n\nBu metinde söz edilen \"yalan üzere birleşmeleri imkânsız toplulukların aktardığı haber\" türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mütevatir haber",
+      "İlham ve keşif",
+      "Selim akıl",
+      "Salim duyu"
+    ],
+    "correct": 0,
+    "explanation": "Yalan üzerine birleşmeleri aklen ve adeten mümkün olmayan toplulukların ilettiği nesnel ve kesin bilgi sağlayan habere mütevatir haber denir.",
+    "hint": "İpucu: Nesilden nesile kesintisiz ve kalabalık topluluklarca aktarılan güvenilir haber türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T15-S08",
+    "prompt": "Zatî sıfatlar yalnızca Allah’a özgü olan, yaratılmışların hiçbirinde bulunması mümkün olmayan niteliklerdir.\n\nBuna göre aşağıdakilerden hangisi Allah’ın zatî sıfatlarından biridir?",
+    "choices": [
+      "Kudret",
+      "Beka",
+      "İlim",
+      "Sem'"
+    ],
+    "correct": 1,
+    "explanation": "Beka sıfatı Allah'ın varlığının sonunun olmaması anlamına gelir ve yalnızca Allah'a özgü olan zatî sıfatlardandır. İlim, kudret ve sem' ise sübuti sıfatlardır.",
+    "hint": "İpucu: Varlığının sonu olmamak, ebedî olmak anlamına gelen ve yaratılmışlarda bulunmayan sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T15-S09",
+    "prompt": "İslam medeniyetinde Kur'an-ı Kerim ayetlerini ve hikmetli sözleri estetik bir anlayışla ve belirli ölçülere uyarak güzel yazma sanatına ne ad verilir?",
+    "choices": [
+      "Tezhip",
+      "Minyatür",
+      "Hat",
+      "Ebru"
+    ],
+    "correct": 2,
+    "explanation": "Arap harfleriyle estetik ve ölçülü güzel yazı yazma sanatına hat sanatı denir.",
+    "hint": "İpucu: Yazı sanatı denildiğinde akla gelen geleneksel İslam sanatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T15-S10",
+    "prompt": "“İşçinin ücretini teri kurumadan önce veriniz.”\n(Hadis-i Şerif)\n\nBu hadiste vurgulanan temel davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Çalışanın emeğinin karşılığını zamanında ödemek",
+      "İşçiye taşıyamayacağı kadar ağır görev yüklememek",
+      "Çalışanların iş güvenliğini öncelikli hale getirmek",
+      "İş yerinde çalışanlar arasında eşitlik sağlamak"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte işçinin hakkı olan ücretin geciktirilmeden, zamanında ödenmesi gerektiği vurgulanmaktadır.",
+    "hint": "İpucu: Hadisteki 'teri kurumadan' ifadesinin zamanlama ilkesine işaret ettiğini dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S01",
+    "prompt": "Peygamberler aracılığıyla Allah’tan gelen, insanlara dünya ve ahiret mutluluğunu kazanma yollarını gösteren ilahi bilgilere \"vahiy\" denir. İslam bilgi anlayışında vahiy, herkes için bağlayıcı ve kesin bir bilgi kaynağı olarak kabul edilir.\n\nBuna göre vahiy, aşağıdaki bilgi kaynaklarından hangisinin kapsamında değerlendirilir?",
+    "choices": [
+      "Salim duyular",
+      "Selim akıl",
+      "Sadık haber",
+      "Keşif ve ilham"
+    ],
+    "correct": 2,
+    "explanation": "Vahiy, peygamberler vasıtasıyla ulaştırılan ilahi bildirimler olduğundan sadık haber kategorisinde yer alır.",
+    "hint": "İpucu: Peygamberlerin ilettiği ve yalan üzerinde birleşmesi imkânsız toplulukların aktardığı doğru haber türünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T16-S02",
+    "prompt": "“O’nun benzeri hiçbir şey yoktur. O, her şeyi işitendir, her şeyi görendir.”\n(Şûra suresi, 11. ayet)\n\nBu ayette vurgulanan, Allah’ın yaratılmışlara benzemediğini ifade eden zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Muhalefetün lil-havadis",
+      "Kıyam bi-nefsihî",
+      "Vahdaniyet",
+      "Kıdem"
+    ],
+    "correct": 0,
+    "explanation": "Muhalefetün lil-havadis, Allah'ın sonradan yaratılan mahlukata hiçbir yönden benzememesi anlamına gelen zatî sıfatıdır.",
+    "hint": "İpucu: Kelime anlamı olarak \"sonradan yaratılanlara benzememek\" anlamına gelen sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T16-S03",
+    "prompt": "İnsanın kâinattaki mükemmel düzeni, canlılardaki estetiği ve hassas dengeleri gözlemleyerek yaratıcının varlığına ve birliğine ulaşması İslam düşüncesinde teşvik edilen bir yöntemdir.\n\nBu durum aşağıdaki kavramlardan hangisiyle doğrudan ifade edilir?",
+    "choices": [
+      "Taklit",
+      "Taassup",
+      "Tefekkür",
+      "Tevatür"
+    ],
+    "correct": 2,
+    "explanation": "Evrenin yaratılışı ve işleyişi üzerine derinlemesine düşünerek ibret alma ve Allah'ın varlığına ulaşma çabasına tefekkür denir.",
+    "hint": "İpucu: Yaratanın eserlerini inceleyip derinlemesine düşünme ve ibret alma eylemini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S04",
+    "prompt": "“Yeryüzünde hiçbir canlı yoktur ki, rızkı Allah’a ait olmasın...”\n(Hûd suresi, 6. ayet)\n\nBu ayet Allah’ın aşağıdaki isimlerinden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Er-Rezzak",
+      "El-Halık",
+      "El-Alîm",
+      "Es-Semî"
+    ],
+    "correct": 0,
+    "explanation": "Er-Rezzak ismi, yaratılmış olan bütün canlıların rızkını veren ve karşılayan anlamına gelir.",
+    "hint": "İpucu: Bütün canlıların beslenme ve yaşam ihtiyaçlarını sağlayan ilahi ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T16-S05",
+    "prompt": "Geleneksel Türk-İslam sanatlarından biridir. Özel olarak hazırlanmış kıvamlı suyun üzerine boyaların serpiştirilmesi ve bu desenlerin kâğıda aktarılması esasına dayanır.\n\nHakkında bilgi verilen bu sanat dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tezhip",
+      "Ebru",
+      "Hat",
+      "Minyatür"
+    ],
+    "correct": 1,
+    "explanation": "Suyun yüzeyinde boyalarla şekiller oluşturulup kâğıda geçirilmesiyle yapılan geleneksel sanat ebru sanatıdır.",
+    "hint": "İpucu: \"Su üstünde resim yapma sanatı\" olarak da bilinen geleneksel görsel sanatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S06",
+    "prompt": "Hz. Peygamber tarafından Birinci Akabe Biatı'ndan sonra Medine'ye İslam'ı anlatmak ve Kur'an öğretmek amacıyla ilk öğretmen olarak gönderilen sahabidir. Uhud Savaşı'nda şehit düşmüştür.\n\nBu metinde bahsedilen sahabe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musab bin Umeyr",
+      "Zeyd bin Harise",
+      "Bilal-i Habeşi",
+      "Ammar bin Yasir"
+    ],
+    "correct": 0,
+    "explanation": "Medine'ye gönderilen ilk öğretmen ve Uhud Savaşı'nda sancaktarlık yaparken şehit olan sahabi Musab bin Umeyr'dir.",
+    "hint": "İpucu: Medine'nin İslamlaşmasında büyük rol oynayan genç öğretmen sahabeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S07",
+    "prompt": "İslam dininde dürüstlük, hak ve adalet kavramları çalışma hayatının temel ilkelerindendir. İşverenin çalışanına karşı yükümlülükleri olduğu gibi işçinin de işverene ve yaptığı işe karşı sorumlulukları bulunmaktadır.\n\nAşağıdakilerden hangisi bir işçinin uyması gereken ahlaki sorumluluklardan biridir?",
+    "choices": [
+      "İş yerindeki araç gereçleri kendi malı gibi korumak",
+      "Çalışanın can güvenliğini sağlayıcı tedbirler almak",
+      "Hak edilen ücreti zamanında ve eksiksiz ödemek",
+      "İşçilerin dinlenme ve izin haklarını gözetmek"
+    ],
+    "correct": 0,
+    "explanation": "İşçinin görev aldığı iş yerindeki malzemeleri özenle koruması emanete riayet ilkesidir. Diğer şıklar işverenin görevlerindendir.",
+    "hint": "İpucu: Soruda işverenin değil, çalışan kişinin üstlenmesi gereken görevi arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S08",
+    "prompt": "İslam, tam ve kesin bilgiye dayanmayan iddiaların peşine takılmayı, insanları temelsiz ithamlarla yargılamayı ve delilsiz karar vermeyi doğru bulmaz.\n\nAşağıdakilerden hangisi bu yaklaşımın toplumda önlemeyi hedeflediği olumsuz durumlardan biridir?",
+    "choices": [
+      "İlim öğrenmeyi yaygınlaştırmak",
+      "Suizan ve haksız ithamları engellemek",
+      "Yardımlaşma bilincini geliştirmek",
+      "Eleştirel düşünmeyi teşvik etmek"
+    ],
+    "correct": 1,
+    "explanation": "Kesin bilgiye dayanmadan yargıda bulunmak suizana ve haksız ithamlara sebep olur. İslam bunu engellemeyi amaçlar.",
+    "hint": "İpucu: Kesinleşmemiş duyumlarla başkaları hakkında kötü düşünme ve olumsuz yargıda bulunma tutumunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S09",
+    "prompt": "Evrende yaratılmış olan tüm varlıkların bir başlangıcı vardır. Ancak Yüce Allah’ın varlığının başlangıcı yoktur; O, ezellerden beri vardır ve O’nun varlığı için bir başlangıç anından söz edilemez.\n\nBu metinde Allah’ın zatî sıfatlarından hangisi açıklanmaktadır?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vücud",
+      "Vahdaniyet"
+    ],
+    "correct": 0,
+    "explanation": "Allah’ın varlığının başlangıcının olmaması O'nun ezeli olduğunu gösteren 'Kıdem' sıfatı ile ifade edilir. Beka ise varlığının sonunun olmaması demektir.",
+    "hint": "İpucu: Allah'ın zamandan münezzeh bir şekilde varlığının ilki ve başlangıcı bulunmaması anlamına gelen zatî sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T16-S10",
+    "prompt": "“Akrabaya, yoksula ve yolda kalmışa hakkını ver. Fakat saçıp savurma! Çünkü saçıp savuranlar şeytanların kardeşleridir...”\n(İsrâ suresi, 26 ve 27. ayetler)\n\nBu ayetlerde tutum ve davranış olarak aşağıdakilerden hangisi açıkça yasaklanmaktadır?",
+    "choices": [
+      "Cömertlik",
+      "Kanaat",
+      "İsraf",
+      "Tasarruf"
+    ],
+    "correct": 2,
+    "explanation": "Ayet metninde yer alan 'saçıp savurma' ifadesi, imkânların ölçüsüz ve gereksiz harcanması anlamına gelen 'israf' davranışını yasaklamaktadır.",
+    "hint": "İpucu: Ayette 'saçıp savurmak' olarak tanımlanan ve malın lüzumsuz yere harcanmasını ifade eden olumsuz davranışı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T17-S01",
+    "prompt": "İslam anlayışına göre doğru ile yanlışı, iyi ile kötüyü ayırt etmeyi sağlayan tutarlı ve sağlıklı düşünme yetisine selim akıl denir. Buna göre aşağıdakilerden hangisi selim aklın işlevlerinden biri değildir?",
+    "choices": [
+      "Kâinattaki düzeni inceleyerek Yaratıcı'nın varlığına ulaşmak",
+      "İnsanın sorumluluk taşıyan bir varlık olduğunu kavramak",
+      "Duyu organlarının algılayamadığı gayb âlemine dair ayrıntılı hükümler koymak",
+      "İlahi vahiylerin getirdiği mesajları anlamlandırıp hayata geçirmek"
+    ],
+    "correct": 2,
+    "explanation": "Selim akıl gayb âlemine dair duyular ötesi bilgilerin ayrıntılarını tek başına belirleyemez; bu alandaki kesin bilgiler vahiy (sadık haber) yoluyla öğrenilir.",
+    "hint": "İpucu: Aklın sınırlarını ve gayb âlemine ait bilgilerin asıl kaynağını düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T17-S02",
+    "prompt": "İslam düşüncesinde bilme ve kavrama süreçlerini ifade etmek için çeşitli kavramlar kullanılmıştır. Bir şeyin hakikatini derinlemesine kavrama, tefekkür ve tecrübe yoluyla elde edilen köklü bilgi anlamında kullanılan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Marifet",
+      "Zan",
+      "Şüphe",
+      "Taklit"
+    ],
+    "correct": 0,
+    "explanation": "Marifet, İslam âlimlerince bir şeyi derinlemesine tanıma, tefekkür ve tecrübe yoluyla elde edilen içselleştirilmiş bilgi anlamında kullanılmıştır.",
+    "hint": "İpucu: Derin kavrayış ve Yaratıcı'yı gönülden tanıma anlamında kullanılan kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T17-S03",
+    "prompt": "İslam inancında Allah'ın varlığının sonunun olmaması, sonsuz ve ebedî olması anlamına gelen zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beka",
+      "Kıdem",
+      "Vahdaniyet",
+      "Kıyam binefsihî"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığının sonunun olmaması, ebedî ve baki olması Beka sıfatı ile ifade edilir.",
+    "hint": "İpucu: Allah'ın sonsuzluğu ve varlığının sonunun bulunmaması ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T17-S04",
+    "prompt": "Hz. Peygamber bir hadis-i şerifinde 'Allah merhametlidir, merhametli olanları sever.' buyurmuştur. Bu hadis doğrultusunda hareket etmek isteyen bir kimseden aşağıdakilerden hangisi beklenir?",
+    "choices": [
+      "Çevresindeki canlılara şefkat gösterip muhtaçlara yardım etmesi",
+      "Bilmediği konularda araştırma yapmadan kesin kararlar vermesi",
+      "Sadece kendi çıkarlarını düşünerek birikim yapmaya çalışması",
+      "Toplumsal ilişkilerinde bağışlayıcı davranmaktan kaçınması"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın merhamet sahibi olması niteliğini davranışlarına yansıtan kimse, canlılara şefkat ve merhametle yaklaşır.",
+    "hint": "İpucu: Merhamet kavramının insan ilişkilerine ve toplumsal yardımlaşmaya nasıl yansıdığını düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T17-S05",
+    "prompt": "Kur'an-ı Kerim'de yer alan 'Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için ibretler vardır.' ayeti insanı aşağıdakilerden hangisine yönlendirmektedir?",
+    "choices": [
+      "Evrendeki düzen ve ölçü üzerinde tefekkür etmeye",
+      "Toplumsal kuralları tamamen yok sayarak yaşamaya",
+      "Sadece duyularla algılanan nesnel varlıklara inanmaya",
+      "Gelecekte yaşanacak olaylar hakkında kehanette bulunmaya"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, doğadaki ve göklerdeki mükemmel işleyişi inceleyip düşünerek (tefekkür ederek) Yaratıcı'nın varlığına ulaşmayı teşvik eder.",
+    "hint": "İpucu: Kâinattaki deliller üzerinde düşünüp ibret alma eylemini göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU3-T17-S06",
+    "prompt": "Yazma kitapların, levhaların veya dinî metinlerin etrafının altın tozu ve muhtelif renklerle ince ve zarif motiflerle süslenmesi sanatına ne ad verilir?",
+    "choices": [
+      "Tezhip",
+      "Ebru",
+      "Hüsn-i Hat",
+      "Minyatür"
+    ],
+    "correct": 0,
+    "explanation": "Altınlama ve renklendirme yoluyla yazma eserlerin ve levhaların kenarlarını süsleme sanatına tezhip denir.",
+    "hint": "İpucu: Altınlamak anlamına gelen ve el yazması eserlerin kenar süslemelerinde kullanılan geleneksel sanatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T17-S07",
+    "prompt": "Kur'an-ı Kerim'de ateşe atılmasına rağmen Allah'ın emriyle ateşin kendisini yakmadığı ve tevhit mücadelesiyle insanlara örnek olduğu bildirilen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. Nuh",
+      "Hz. İsa"
+    ],
+    "correct": 0,
+    "explanation": "Kur'an-ı Kerim'de Nemrut tarafından ateşe atılan ancak Allah'ın emriyle ateşin yakmadığı peygamber Hz. İbrahim'dir.",
+    "hint": "İpucu: Tevhit inancının önderlerinden olan ve ateşe atılma imtihanı ile bilinen peygamberi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T17-S08",
+    "prompt": "İslam dininde çalışma hayatına ve helal kazanca büyük önem verilmiştir. Buna göre aşağıdakilerden hangisi bir çalışanın işverene ve yaptığı işe karşı sorumluluklarından biri olamaz?",
+    "choices": [
+      "İş verimini düşürecek tutumlardan özenle kaçınmak",
+      "Kendisine verilen iş aletlerini koruyarak kullanmak",
+      "Üstlendiği işi dürüstlük ve gayretle yerine getirmek",
+      "İşvereni kasıtlı olarak maddi zarara uğratmak"
+    ],
+    "correct": 3,
+    "explanation": "Çalışanın görevi işini hakkıyla yapmak ve emanete sahip çıkmaktır; işvereni zarara uğratmak sorumluluk bilinciyle bağdaşmaz.",
+    "hint": "İpucu: Çalışanın üstlendiği sorumluluklar ile adalet ilkelerini göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU3-T17-S09",
+    "prompt": "Elimizdeki imkânları ve kaynakları gereksiz yere harcamaktan kaçınmak, ihtiyacımız kadar kullanıp aşırılıktan sakınmak İslam ahlakının temel ilkelerindendir. Bu tutumu ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tasarruf",
+      "İsraf",
+      "Cimrilik",
+      "Haset"
+    ],
+    "correct": 0,
+    "explanation": "Kaynakların ve imkânların lüzumsuz harcanmayıp ölçülü kullanılması tasarruf olarak adlandırılır.",
+    "hint": "İpucu: İsrafın zıttı olan ve kaynakları ölçülü kullanmayı ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T17-S10",
+    "prompt": "İnsanın iç dünyasında hissettiği yüce bir varlığa inanma, O'na sığınma ve niyazda bulunma arzusu, insanın doğuştan getirdiği bir özelliktir. İnsanın yaratılışında var olan bu doğal yatkınlık aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "Fıtrat",
+      "Taassup",
+      "Hurafe",
+      "Tecrit"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın doğuştan sahip olduğu inanma, sığınma ve Yaratıcı'yı arama potansiyeli fıtrat kavramı ile açıklanır.",
+    "hint": "İpucu: İnsanın doğuştan getirdiği inanma ve erdemli olmaya yatkın yaratılış yapısını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T18-S01",
+    "prompt": "Yalan üzere birleşmeleri aklen mümkün olmayan toplulukların vermiş olduğu haberlere mütevatir haber denir. Vahiy ve mütevatir haber, İslam'da 'sadık haber' kapsamında değerlendirilir. Buna göre aşağıdakilerden hangisi sadık haberin en temel özelliğidir?",
+    "choices": [
+      "Sezgisel tecrübelere dayanması",
+      "Kesin ve bağlayıcı bilgi ifade etmesi",
+      "Kişiden kişiye değişen öznel bir nitelik taşıması",
+      "Sadece duyu organlarının gözlemine dayanması"
+    ],
+    "correct": 1,
+    "explanation": "Sadık haber (vahiy ve mütevatir haber), inanç ve amel konusunda kesinlik ifade eden, şüphe barındırmayan ve bağlayıcı olan bilgi kaynağıdır.",
+    "hint": "İpucu: Sadık haber, doğruluğundan şüphe duyulmayan ve dinî konularda temel dayanak oluşturan bilgidir."
+  },
+  {
+    "id": "DINKULTURU3-T18-S02",
+    "prompt": "İslam'a göre dış dünyayı tanıma ve bilgi edinme araçlarından biri de salim duyulardır. Ancak duyu organları her koşulda mutlak ve doğru bilgiyi veremeyebilir. Aşağıdakilerden hangisi duyuların bilgi vermede yetersiz veya yanıltıcı kalabileceği durumlardan biridir?",
+    "choices": [
+      "Karanlık bir ortamda eşyaların renginin yanlış algılanması",
+      "Bir ilmi eserin okunarak kavramların öğrenilmesi",
+      "Akıl yürütme yoluyla bir problemin çözüme ulaştırılması",
+      "Vahiy yoluyla geleceğe dair haberlerin öğrenilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Duyu organlarının doğru algılama yapabilmesi için ortam şartlarının elverişli olması gerekir; yetersiz ışık gibi durumlar duyuların aldanmasına yol açabilir.",
+    "hint": "İpucu: Duyu organlarının doğru algılama yapabilmesi için fiziksel ortam şartlarının uygun olması gerekir."
+  },
+  {
+    "id": "DINKULTURU3-T18-S03",
+    "prompt": "Allah'ın dilediğini dilediği şekilde yapabilmesi ve her şeye gücünün yetmesi anlamına gelen sübutî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beka",
+      "Kudret",
+      "Kıdem",
+      "Vahdaniyet"
+    ],
+    "correct": 1,
+    "explanation": "Kudret, Allah'ın her şeye gücünün yetmesi anlamına gelen sübutî sıfatıdır. Beka, kıdem ve vahdaniyet ise zatî sıfatlardandır.",
+    "hint": "İpucu: Bu sıfat, Allah'ın sınırsız güç ve kuvvet sahibi olduğunu ifade eder."
+  },
+  {
+    "id": "DINKULTURU3-T18-S04",
+    "prompt": "'O, yaratan, yoktan var eden, varlıklara şekil veren Allah’tır. En güzel isimler O’nundur…' (Haşr suresi, 24. ayet) Bu ayette geçen varlıklara biçim ve suret verme anlamındaki Esma-i Hüsna aşağıdakilerden hangisidir?",
+    "choices": [
+      "El-Musavvir",
+      "Er-Rahman",
+      "El-Alîm",
+      "Es-Semî"
+    ],
+    "correct": 0,
+    "explanation": "El-Musavvir ismi, Allah'ın yaratmış olduğu varlıklara özel şekil, biçim ve özellikler vermesi anlamına gelmektedir.",
+    "hint": "İpucu: Tasvir etmek, suret ve şekil vermek kavramlarıyla aynı kökten gelir."
+  },
+  {
+    "id": "DINKULTURU3-T18-S05",
+    "prompt": "'Gece ile gündüzün birbiri ardınca gelmesinde, Allah’ın göklerde ve yerde yarattığı şeylerde sakınan bir toplum için elbette deliller vardır.' (Yûnus suresi, 6. ayet) Bu ayet insanı aşağıdakilerden hangisine doğrudan yönlendirmektedir?",
+    "choices": [
+      "Geçmiş milletlerin kıssalarını ezberlemeye",
+      "Evrendeki düzen üzerinde tefekkür etmeye",
+      "İbadetlerde belirli vakitleri beklemeye",
+      "Toplumsal kurallara titizlikle uymaya"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, evrendeki mükemmel işleyiş ve gece-gündüz değişimi üzerinde düşünerek (tefekkür ederek) Yaratıcı'nın varlığına ve gücüne ulaşmayı teşvik etmektedir.",
+    "hint": "İpucu: Ayet, doğadaki uyum ve gece-gündüz değişimini düşünerek Yaratıcı'nın varlığına ulaşmayı vurgular."
+  },
+  {
+    "id": "DINKULTURU3-T18-S06",
+    "prompt": "Geleneksel kitap el sanatlarından biri olan, özel hazırlanmış koyu kıvamlı su üzerine boyaların serpiştirilmesi ve kâğıda aktarılmasıyla yapılan süsleme sanatına ne ad verilir?",
+    "choices": [
+      "Hat",
+      "Ebru",
+      "Tezhip",
+      "Oyma"
+    ],
+    "correct": 1,
+    "explanation": "Suyun yüzeyinde özel boyalarla desenler oluşturup kâğıda aktarma sanatı Ebru sanatıdır.",
+    "hint": "İpucu: Sıvı bir zemin üzerinde renklerin ahenkle şekillendirilerek kâğıda aktarılması tekniğidir."
+  },
+  {
+    "id": "DINKULTURU3-T18-S07",
+    "prompt": "İslam dininde üretmek, helal rızık kazanmak ve geçimini kendi emeğiyle sağlamak büyük değer taşır. Buna göre aşağıdakilerden hangisi İslam'ın çalışma hayatında onaylamadığı tutumlardan biridir?",
+    "choices": [
+      "Ürettiği malın kusurunu alıcıya açıkça söylemek",
+      "İş akdine ve verilen sözlere sadık kalmak",
+      "Kısa yoldan haksız kazanç sağlamaya çalışmak",
+      "Çalışanların emeklerinin karşılığını adaletle vermek"
+    ],
+    "correct": 2,
+    "explanation": "İslam dininde haksız kazanç, aldatma, hile ve alnının teri olmadan el elde etmeye çalışmak kesinlikle yasaklanmıştır.",
+    "hint": "İpucu: İslam, emeğe dayalı helal kazancı savunurken haksız ve emek karşılığı olmayan yolları reddeder."
+  },
+  {
+    "id": "DINKULTURU3-T18-S08",
+    "prompt": "Hz. Peygamber’e (sav) olan sarsılmaz inancı, İsra ve Miraç olayında hiç tereddüt etmeden O’nu doğrulaması sebebiyle 'Sıddık' lakabını alan sahabe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Hz. Ebu Bekir",
+      "Hz. Osman"
+    ],
+    "correct": 2,
+    "explanation": "Hz. Ebu Bekir, Hz. Peygamber'in söylediği her şeyi tereddütsüz kabul edip doğruladığı için 'Sıddık' (son derece sadık ve doğrulayan) ünvanını almıştır.",
+    "hint": "İpucu: İlk Müslümanlardan olan ve Hz. Peygamber'in hicret arkadaşı olan sahabedir."
+  },
+  {
+    "id": "DINKULTURU3-T18-S09",
+    "prompt": "Kur'an-ı Kerim'de 'kıssaların en güzeli' (Ahsenü'l-Kısas) olarak adlandırılan ve sabır, iffet ile zindandan saraya uzanan hayat hikâyesi anlatılan peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Yusuf",
+      "Hz. İsa",
+      "Hz. Yunus",
+      "Hz. Nuh"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Yusuf'un başından geçen ibretli olaylar, Kur'an-ı Kerim'de Yusuf Suresi'nde 'Ahsenü'l-Kısas' (kıssaların en güzeli) olarak nitelemiştir.",
+    "hint": "İpucu: Kardeşleri tarafından kuyuya atılan ve iffetiyle Mısır'a yönetici olan peygamberdir."
+  },
+  {
+    "id": "DINKULTURU3-T18-S10",
+    "prompt": "İbadetleri ve hayırlı işleri gösterişten uzak, sırf Allah'ın rızasını gözeterek samimiyetle yerine getirmeye ne ad verilir?",
+    "choices": [
+      "İhlas",
+      "Tevekkül",
+      "Taassup",
+      "Riya"
+    ],
+    "correct": 0,
+    "explanation": "İhlas; samimiyet, kalbin temizliği ve ibadetlerin gösterişten uzak sırf Allah rızası için yapılmasıdır.",
+    "hint": "İpucu: Dinî tutum ve davranışlarda samimiyeti ve riyadan uzak durmayı ifade eden kavramdır."
+  },
+  {
+    "id": "DINKULTURU3-T19-S01",
+    "prompt": "Sıcak bir yaz gününde asfalta bakıldığında ileride su birikintisi varmış gibi görünmesi (serap olayı), algılarımızın her zaman gerçeği olduğu gibi yansıtmayabileceğini gösterir.\n\nBu durum İslam bilgi anlayışında aşağıdakilerden hangisini destekler?",
+    "choices": [
+      "Salim duyuların tek başına kesin ve yanılmaz bilgi kaynağı olmadığını",
+      "Selim aklın duyu organlarının işlevini tamamen gereksiz kıldığını",
+      "Sadık haberin yalnızca gözleme dayalı bilgilerden oluştuğunu",
+      "Duyu organlarıyla elde edilen verilerin dinî konularda geçersiz sayıldığını"
+    ],
+    "correct": 0,
+    "explanation": "Duyu organları bazı fiziki şartlarda insanı yanıltabilir; bu nedenle salim duyular tek başına her zaman mutlak ve yanılmaz bilgi vermez.",
+    "hint": "İpucu: Fiziksel şartlar sebebiyle algıların gerçekle örtüşmemesi, ilgili bilgi vasıtasının sınırlarına işaret eder."
+  },
+  {
+    "id": "DINKULTURU3-T19-S02",
+    "prompt": "Allah'ın varlığının sonradan yaratılmış varlıklara benzememesi, O'nun yaratılmışların niteliklerinden ve sınırlılıklarından uzak olması anlamına gelen zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Muhalefetün lil-havadis",
+      "Kıyam binefsihi",
+      "Vahdaniyet",
+      "Kıdem"
+    ],
+    "correct": 0,
+    "explanation": "Muhalefetün lil-havadis, Allah'ın sonradan yaratılan varlıklara hiçbir şekilde benzememesi anlamına gelen zatî sıfatıdır.",
+    "hint": "İpucu: Bu kavram 'sonradan olanlara (varlıklara) benzememek' anlamına gelen zatî bir sıfattır."
+  },
+  {
+    "id": "DINKULTURU3-T19-S03",
+    "prompt": "Allah'ın 'El-Gaffar' (günahları örten, çok bağışlayan) ismini öğrenen ve bu ismin anlamına inanan bir Müslümandan aşağıdakilerden hangisini yapması beklenmez?",
+    "choices": [
+      "Kendisine karşı işlenen hatalarda affedici olmak",
+      "İnsanların kusurlarını ve ayıplarını araştırmamak",
+      "Hatalarından dolayı Allah'tan af ve mağfiret dilemek",
+      "Kendi günahlarını küçümseyerek hatalarında ısrar etmek"
+    ],
+    "correct": 3,
+    "explanation": "Gaffar ismini benimseyen bir insan tövbe eder ve bağışlayıcı olur; günahları hafife alıp hatalarında ısrar etmesi beklenen bir tutum değildir.",
+    "hint": "İpucu: Bağışlayıcı ve örtücü bir Rabb'e inanan kişi günahlarda ısrarcı ve vurdumduymaz olmaz."
+  },
+  {
+    "id": "DINKULTURU3-T19-S04",
+    "prompt": "İslam dininde doğru bilgiye ulaşmak esas iken zanna, tahminlere ve teyit edilmemiş duyumlara dayanarak hüküm vermek ve hareket etmek uygun görülmemiştir.\n\nBuna göre aşağıdakilerden hangisi İslam'ın onayladığı bilgi edinme tutumudur?",
+    "choices": [
+      "Doğruluğu kanıtlanmamış haberleri hemen paylaşmak",
+      "İncelenen konuyu delillere ve araştırmaya dayandırmak",
+      "Kulaktan dolma bilgilerle insanlar hakkında yargıda bulunmak",
+      "Şüphe ve önyargılarla hareket ederek kararlar almak"
+    ],
+    "correct": 1,
+    "explanation": "İslam dini bilginin sağlam delillere, doğrulamaya ve araştırmaya dayanmasını emreder.",
+    "hint": "İpucu: İslam, kesin bilgiye dayanmayı ve delille hareket etmeyi teşvik eder."
+  },
+  {
+    "id": "DINKULTURU3-T19-S05",
+    "prompt": "Kur'an-ı Kerim'de batıp kaybolan yıldız, Ay ve Güneş'i gözlemleyip 'Ben batıp gidenleri sevmem' diyerek sonsuz ve tek olan Yaratıcı'ya yönelen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Nuh"
+    ],
+    "correct": 0,
+    "explanation": "En'am suresinde gök cisimlerini tefekkür ederek varlıkların geçiciliğini anlayan ve tek olan Allah'a yönelen peygamber Hz. İbrahim'dir.",
+    "hint": "İpucu: Akıl yürüterek ve gök cisimlerinin geçiciliğini görerek tek olan Allah'a yönelen tevhit önderini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T19-S06",
+    "prompt": "İslam çalışma ahlakına göre hem işverenin hem de çalışan işçinin karşılıklı uyması gereken temel ilkeler vardır.\n\nBuna göre aşağıdakilerden hangisi işverene düşen ahlaki bir sorumluluktur?",
+    "choices": [
+      "İşçinin emeğinin karşılığını adaletle ve vaktinde ödemek",
+      "İşçiden kapasitesinin çok üzerinde performans talep etmek",
+      "Üretim maliyetini düşürmek için güvenlik önlemlerini aksatmak",
+      "Çalışanlar arasında sebepsiz yere ayrımcılık yapmak"
+    ],
+    "correct": 0,
+    "explanation": "İşverenin temel sorumluluğu çalışanına adil davranmak, güvenli çalışma ortamı sunmak ve emeğinin karşılığını zamanında ödemektir.",
+    "hint": "İpucu: Dinde alın terinin hakkının zamanında verilmesi ve adalet esas alınır."
+  },
+  {
+    "id": "DINKULTURU3-T19-S07",
+    "prompt": "İslam medeniyetinde Kur'an-ı Kerim ayetlerini estetik ve ölçülü bir şekilde güzel yazma sanatına 'hat' denir. Bu sanatı icra eden ustalara verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hattat",
+      "Mütezhip",
+      "Nakkaş",
+      "Ebruzen"
+    ],
+    "correct": 0,
+    "explanation": "Hat sanatını icra eden sanatçılara 'hattat' unvanı verilir.",
+    "hint": "İpucu: Güzel yazı yazma sanatı olan 'hat' kökünden türeyen unvanı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T19-S08",
+    "prompt": "Peygamber Efendimiz (sav) Medine'ye hicret ederken, kendisine bırakılan emanetleri sahiplerine teslim etmek ve müşrikleri oyalamak amacıyla Hz. Peygamber'in yatağına yatma cesaretini gösteren sahabe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Ali",
+      "Hz. Ebu Bekir",
+      "Hz. Ömer",
+      "Hz. Osman"
+    ],
+    "correct": 0,
+    "explanation": "Hicret gecesi Hz. Peygamber'in yatağına yatarak emanetleri teslim etme görevini üstlenen sahabe Hz. Ali'dir.",
+    "hint": "İpucu: Hz. Peygamber'in amcasının oğlu ve dördüncü halife olan sahabedir."
+  },
+  {
+    "id": "DINKULTURU3-T19-S09",
+    "prompt": "İnsanın doğuştan getirdiği, Yaratıcı'ya inanma, O'na sığınma ve yönelme eğilimine 'fıtrat' denir. İnsanın zor durumlarda Yüce bir varlıktan yardım istemesi de bu duygunun bir yansımasıdır.\n\nBu durum aşağıdakilerden hangisini doğrudan gösterir?",
+    "choices": [
+      "İnanma duygusunun insanın özünde var olduğunu",
+      "Dinî sorumlulukların yaşlandıkça başladığını",
+      "İbadetlerin yalnızca sıkıntılı zamanlarda yapılacağını",
+      "İnsanın kendi kendine yeterli bir varlık olduğunu"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat, insanın yaradılışında doğuştan var olan inanma ve sığınma potansiyelini ifade eder.",
+    "hint": "İpucu: Metinde insanın doğuştan gelen inanma ve sığınma eğiliminden bahsedilmektedir."
+  },
+  {
+    "id": "DINKULTURU3-T19-S10",
+    "prompt": "İslam'da bilgi kaynaklarından biri olan 'sadık haber', iki kısma ayrılır: Peygamberlere Allah tarafından iletilen 'vahiy' ve yalan üzere birleşmeleri imkânsız topluluklarca aktarılan 'mütevatir haber'.\n\nBuna göre mütevatir haberin en belirgin özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Güvenilir kalabalık bir topluluk tarafından nakledilmiş olması",
+      "Kişisel sezgilere ve rüyalara dayanması",
+      "Yalnızca tek bir kişi aracılığıyla aktarılmış olması",
+      "Duyu organlarının gözlem alanının dışında kalması"
+    ],
+    "correct": 0,
+    "explanation": "Mütevatir haber, yalan üzerine anlaşmaları aklen mümkün olmayan kalabalık toplulukların aktardığı kesin bilgidir.",
+    "hint": "İpucu: Tanımda 'yalan üzere birleşmesi imkânsız topluluklar' vurgusuna dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU3-T20-S01",
+    "prompt": "Yalan söylemek üzere bir araya gelmesi aklen mümkün olmayan kalabalık bir topluluğun her nesilde birbirine aktardığı haberlere \"mütevatir haber\" denir. İslam inancında mütevatir haberler ile peygamberlerin vahiyle getirdiği haberler \"sadık haber\" başlığı altında incelenir.\n\nBuna göre sadık haber ile ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Kişisel sezgi ve rüyalara dayanan öznel bilgilerdir.",
+      "İnsana bağlayıcı ve kesin bilgi sağlayan güvenilir kaynaktır.",
+      "Yalnızca laboratuvar deneyleriyle kanıtlanan olgulardır.",
+      "İnsanın tek başına aklıyla ürettiği felsefi düşüncelerdir."
+    ],
+    "correct": 1,
+    "explanation": "Sadık haber (mütevatir haber ve vahiy), İslam bilgi anlayışında insanlara şüphe barındırmayan kesin ve bağlayıcı bilgi sağlayan temel kaynaklardan biridir.",
+    "hint": "İpucu: İslam'da vahiy ve yalan üzere birleşmeyen toplulukların ilettiği haberler şüphe taşımayan kesin bilginin kaynağıdır."
+  },
+  {
+    "id": "DINKULTURU3-T20-S02",
+    "prompt": "Allah’ın zatî sıfatları yalnızca O’nun zatına has olan, yaratılmış hiçbir varlıkta benzeri veya örneği bulunmayan niteliklerdir.\n\nAşağıdakilerden hangisi Allah’ın zatî sıfatlarından biridir?",
+    "choices": [
+      "İlim",
+      "Kıdem",
+      "Kudret",
+      "Kelam"
+    ],
+    "correct": 1,
+    "explanation": "Kıdem (varlığının başlangıcının olmaması) Allah'ın zatî sıfatlarındandır. İlim, Kudret ve Kelam ise sübuti sıfatlar arasında yer alır.",
+    "hint": "İpucu: Allah'ın başlangıcının olmaması anlamına gelen ve sadece O'na özgü olan sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T20-S03",
+    "prompt": "Tabiattaki her canlı türünün kendine özgü renklere, biçimlere ve mükemmel bir estetiğe sahip olması, Yüce Allah’ın varlıklara benzersiz bir şekil verdiğini gösterir.\n\nBu metinde Allah’ın aşağıdaki isimlerinden hangisi vurgulanmıştır?",
+    "choices": [
+      "Musavvir",
+      "Tevvab",
+      "Semî",
+      "Kuddûs"
+    ],
+    "correct": 0,
+    "explanation": "El-Musavvir, varlıklara biçim, suret ve şekil veren anlamına gelen Allah'ın güzel isimlerinden (Esmayıhüsna) biridir.",
+    "hint": "İpucu: Varlıklara tasarım, biçim ve tasvir kazandıran anlama gelen ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T20-S04",
+    "prompt": "“Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için elbette ibretler vardır.”\n(Âl-i İmrân suresi, 190. ayet)\n\nBu ayette insanlardan beklenen temel tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Geleceğe dair kesin tahminlerde bulunmak",
+      "Kâinattaki düzen ve yaratılış üzerinde tefekkür etmek",
+      "Sadece maddi kazanç elde etmeye odaklanmak",
+      "Hakkında bilgi sahibi olunmayan duyumlara uymak"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, evrendeki mükemmel düzeni ve gece-gündüz değişimini inceleyerek yaratıcının varlığını düşünmeyi (tefekkür etmeyi) teşvik eder.",
+    "hint": "İpucu: Evrendeki delilleri inceleyip derinlemesine düşünme eylemini göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU3-T20-S05",
+    "prompt": "I. Harcamalarda aşırılıktan kaçınıp dengeli tutum sergilemek\nII. İhtiyaçtan fazlasını sorumsuzca tüketip savurmak\nIII. Sahip olunan imkânlarla yetinip açgözlülük yapmamak\n\nNumaralanmış davranışlardan hangileri İslam dininin teşvik ettiği \"tasarruf\" ve \"kanaatkârlık\" ilkeleriyle ilgilidir?",
+    "choices": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correct": 1,
+    "explanation": "I. öncül tasarrufu, III. öncül ise kanaatkârlığı ifade eder. II. öncül ise İslam'ın yasakladığı israf davranışıdır.",
+    "hint": "İpucu: Dinen övülen tutumları ararken aşırı tüketim ve savurganlığı hariç tutmalısınız."
+  },
+  {
+    "id": "DINKULTURU3-T20-S06",
+    "prompt": "Kur’an-ı Kerim’de iffeti, samimi ibadeti ve Yüce Allah'a olan teslimiyetiyle örnek gösterilen, kendisine mucizevi bir şekilde evlat lütfedilen ve \"İmrân’ın kızı\" olarak anılan şahsiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Hacer",
+      "Hz. Asiye",
+      "Hz. Meryem",
+      "Hz. Hatice"
+    ],
+    "correct": 2,
+    "explanation": "Kur'an-ı Kerim'de Hz. Meryem, İmrân'ın kızı ve Hz. İsa'nın annesi olarak iffet ve adanmışlığıyla övülmektedir.",
+    "hint": "İpucu: Hz. İsa'nın annesi olan ve Kur'an'da adı bir sureye verilen şahsiyeti hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T20-S07",
+    "prompt": "İslam medeniyetinde Kur'an-ı Kerim sayfalarının, levhaların ve kıymetli el yazması kitapların kenarlarını altın tozu ve natüralist motiflerle süsleme sanatına verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tezhip",
+      "Minyatür",
+      "Musiki",
+      "Mimari"
+    ],
+    "correct": 0,
+    "explanation": "Tezhip sanatı, kelime anlamı olarak 'altınlama' demektir ve yazma eserleri altın tozu ve sulu boya ile süsleme sanatıdır.",
+    "hint": "İpucu: Yazma kitapların yaldız ve ince motiflerle süslenmesi anlamına gelen geleneksel el sanatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T20-S08",
+    "prompt": "İnsanlığın ilk dönemlerinden itibaren farklı coğrafyalarda yaşayan toplumlarda, bir Yaratıcıya sığınma ve O'na ibadet etme ihtiyacının evrensel olarak var olduğu görülmüştür.\n\nBu durum insan ile ilgili aşağıdakilerden hangisinin bir göstergesidir?",
+    "choices": [
+      "İnanma duygusunun doğuştan gelen fıtri bir ihtiyaç olduğunun",
+      "İnancın yalnızca bilimsel gelişmeler sonucu ortaya çıktığının",
+      "Dinin sadece belli bir döneme özgü toplumsal kural olduğunun",
+      "İbadetlerin insan iradesi dışında zorla yaptırıldığının"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın bir Yaratıcıya inanma ve sığınma gereksinimi duyması, din duygusunun insanın özünde (fıtratında) bulunduğunu gösterir.",
+    "hint": "İpucu: İnsanın doğuştan getirdiği inanma ve sığınma eğilimine ne ad verildiğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T20-S09",
+    "prompt": "Hz. Peygamber’e (sav) olan sarsılmaz inancı, O'nun söylediği her şeyi hiç tereddütsüz onaylaması sebebiyle \"Sıddık\" unvanını alan ve Hicret yolculuğunda Peygamberimizle birlikte Sevr Mağarası'nda bulunan sahabe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ebu Bekir",
+      "Hz. Hamza"
+    ],
+    "correct": 2,
+    "explanation": "Hz. Ebu Bekir, Hz. Peygamber'e olan bağlılığı ve doğruluğu sebebiyle 'Sıddık' lakabını almış ve Hicret arkadaşı olmuştur.",
+    "hint": "İpucu: İlk halife olan ve İsra/Miraç olayında Peygamberimizi tereddütsüz doğrulayan sahabeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T20-S10",
+    "prompt": "İnsan, uzaktaki yüksek bir dağı küçük bir tepe gibi görebilir veya su dolu bir bardağa batırılan düz çubuğu kırılmış gibi algılayabilir.\n\nBu durum, İslam'da bilgi kaynaklarından biri sayılan \"salim duyular\" ile ilgili aşağıdakilerden hangisini gösterir?",
+    "choices": [
+      "Duyuların her zaman ve her şartta yanılmaz bilgi sunduğunu",
+      "Duyusal verilerin bazen insanı yanıltabileceğini ve akılla denetlenmesi gerektiğini",
+      "Duyu organlarıyla elde edilen hiçbir bilginin güvenilir olmadığını",
+      "İnsanın duyularını kullanmadan da tüm nesnel bilgilere ulaşabileceğini"
+    ],
+    "correct": 1,
+    "explanation": "Göz aldanması gibi durumlar duyuların sınırlı olduğunu ve bazen insanı yanıltabileceğini, bu nedenle aklın ve doğru değerlendirmenin gerekli olduğunu gösterir.",
+    "hint": "İpucu: Duyu organlarının algı yanılmalarına açık bir yapıda olduğunu dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU3-T21-S01",
+    "prompt": "Yüce Allah’ın sıfatlarından bazıları sadece O’nun zatına has olup yaratılmışlarda bulunmazken; bazı sıfatlarının ise insanlarda sınırlı ve tecelli şeklinde benzerleri bulunabilir.\n\nBuna göre aşağıdakilerden hangisi Allah’ın sınırlı olarak diğer varlıklarda da tecellisi bulunan sübutî sıfatlarından biridir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Basar"
+    ],
+    "correct": 3,
+    "explanation": "Basar (görmek) Allah'ın sübutî sıfatlarındandır. Kıdem, Beka ve Vahdaniyet ise sadece Allah'a özgü olan zatî sıfatlardandır.",
+    "hint": "İpucu: Görmek anlamına gelen ve insanlarda da sınırlı şekilde tecelli eden sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T21-S02",
+    "prompt": "Yaşamını sürdürebilmesi için her canlıya muhtaç olduğu gıdayı ve imkânları veren, bütün mahlukatın beslenmesini sağlayan Yüce Allah’ın ismi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rezzak",
+      "Kuddûs",
+      "Halim",
+      "Selam"
+    ],
+    "correct": 0,
+    "explanation": "Rezzak ismi, Yüce Allah'ın bütün yaratılmışlara rızık veren ve onların beslenmesini sağlayan anlamına gelir.",
+    "hint": "İpucu: Bütün varlıklara rızık veren, ihtiyaçlarını karşılayan isim anlamına gelmektedir."
+  },
+  {
+    "id": "DINKULTURU3-T21-S03",
+    "prompt": "İslam dinine göre çalışmak ve helal kazanç elde etmek esastır. Bu süreçte hem işverenin hem de çalışanın birbirine karşı sorumlulukları bulunur.\n\nBuna göre aşağıdakilerden hangisi bir çalışandan beklenen ahlaki davranışlardan biridir?",
+    "choices": [
+      "İşverenden gücünün üzerinde bir ücret talep etmek",
+      "Kendisine verilen görevi en iyi ve özenli şekilde yerine getirmek",
+      "Kendi kişisel menfaatini iş güvenliğinin önüne koymak",
+      "Üretimde kaliteden ziyade yalnızca hıza önem vermek"
+    ],
+    "correct": 1,
+    "explanation": "Çalışanın üzerine düşen işi özenle, dürüstçe ve hakkını vererek yapması İslam çalışma ahlakının temel ilkelerindendir.",
+    "hint": "İpucu: İş ahlakı; emanete riayet etmeyi ve üstlenilen görevi titizlikle yapmayı gerektirir."
+  },
+  {
+    "id": "DINKULTURU3-T21-S04",
+    "prompt": "Kur’an-ı Kerim’de sabrı, iffeti ve karşılaştığı zorluklar karşısında Allah’a sığınmasıyla öne çıkan, kendisine rüyaları yorumlama ilmi verilen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Musa",
+      "Hz. Yusuf",
+      "Hz. İbrahim",
+      "Hz. İsmail"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Yusuf (as), iffeti, sabrı ve rüyaları yorumlama yeteneğiyle öne çıkan peygamberdir.",
+    "hint": "İpucu: Zindanda rüyaları yorumlayan ve iffetiyle örnek gösterilen peygamberi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T21-S05",
+    "prompt": "İslam medeniyetinde Kur'an-ı Kerim nüshalarını, dinî metinleri ve hat yazılarını altın tozu ve çeşitli renkli boyalar kullanarak süsleme sanatına ne ad verilir?",
+    "choices": [
+      "Tezhip",
+      "Ebru",
+      "Minyatür",
+      "Musiki"
+    ],
+    "correct": 0,
+    "explanation": "Kitap süsleme sanatı olan tezhip, altın tozu ve boyalar kullanılarak hat eserlerinin ve Kur'an sayfalarının kenarlarının bezenmesidir.",
+    "hint": "İpucu: Kelime anlamı altınlamak veya yaldızlamak olan el yazması süsleme sanatıdır."
+  },
+  {
+    "id": "DINKULTURU3-T21-S06",
+    "prompt": "Kişinin elindeki imkânları gereksiz yere harcamayıp ihtiyacı kadar kullanması, açgözlülükten uzak durarak sahip olduklarıyla yetinmeyi bilmesi İslam ahlakında övülen davranışlardandır.\n\nBu durum aşağıdaki kavram çiftlerinden hangileriyle açıklanır?",
+    "choices": [
+      "İsraf - Cimrilik",
+      "Kanaatkârlık - Tasarruf",
+      "Kibir - Haset",
+      "Gıybet - Suizan"
+    ],
+    "correct": 1,
+    "explanation": "Kanaatkârlık eldekiyle yetinmeyi, tasarruf ise kaynakları dengeli ve tutumlu kullanmayı ifade eder; ikisi de İslam ahlakında övülen niteliklerdendir.",
+    "hint": "İpucu: Elindekine rıza göstermek ve eldeki kaynakları tutumlu kullanmakla ilgili olumlu kavramları arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T21-S07",
+    "prompt": "İnsanın iç dünyasında var olan yüce bir varlığa inanma, O'na dua etme ve sığınma duygusu doğuştan gelen bir özelliktir.\n\nBu metinde bahsedilen insanın doğuştan getirdiği inanma eğilimi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Taassup",
+      "Fıtrat",
+      "Tevil",
+      "Hurafe"
+    ],
+    "correct": 1,
+    "explanation": "Fıtrat, insanın doğuştan getirdiği, Yaratıcıyı tanıma ve inanma eğilimi ile manevi yapısını tanımlayan kavramdır.",
+    "hint": "İpucu: İnsanın yaradılıştan gelen, Hakka yönelme ve inanma potansiyelini ifade eden temel kavramdır."
+  },
+  {
+    "id": "DINKULTURU3-T21-S08",
+    "prompt": "İslam âlimleri bilgiyi elde etme yollarını incelerken herkes için geçerli ve bağlayıcı olan nesnel bilgi kaynakları ile kişiye özel durumları birbirinden ayırmışlardır.\n\nBuna göre aşağıdakilerden hangisi İslam’a göre herkes için geçerli ve bağlayıcı olan temel bilgi kaynaklarından biri değildir?",
+    "choices": [
+      "Selim akıl",
+      "Salim duyular",
+      "Sadık haber",
+      "Rüya ve ilham"
+    ],
+    "correct": 3,
+    "explanation": "İslam dininde selim akıl, salim duyular ve sadık haber (vahiy ve mütevatir haber) herkes için geçerli ve bağlayıcı bilgi kaynaklarıdır. Rüya, keşif ve ilham ise kişisel ve öznel tecrübeler olduğu için genelgeçer ve bağlayıcı bir bilgi kaynağı olarak kabul edilmez.",
+    "hint": "İpucu: Nesnel ve herkes için bağlayıcı olan üç temel bilgi kaynağı dışında kalan kişisel tecrübeleri düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T21-S09",
+    "prompt": "İslam dininde çalışma hayatına ve helal kazanca büyük önem verilmiş, hem işverenin hem de çalışanın uyması gereken ahlaki kurallar belirlenmiştir.\n\nBuna göre aşağıdakilerden hangisi işverenin çalışanına karşı yerine getirmesi gereken sorumluluklardan biridir?",
+    "choices": [
+      "İşçiye taşıyamayacağı ağır sorumluluklar yüklemek",
+      "Çalışanın emeğinin karşılığını zamanında ödemek",
+      "İşçinin kendi güvenliğini ihmal etmesini istemek",
+      "Üretim maliyetini azaltmak için tedbirleri kısıtlamak"
+    ],
+    "correct": 1,
+    "explanation": "İslam iş ahlakına göre işverenin en temel sorumluluklarından biri çalışanının emeğinin karşılığını hak ettiği şekilde ve zamanında ödemektir.",
+    "hint": "İpucu: 'İşçinin ücretini teri kurumadan veriniz' hadis-i şerifini ve kul hakkı duyarlılığını dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU3-T21-S10",
+    "prompt": "İslam düşüncesinde bilgi edinme yolları incelenirken tüm insanlar için geçerli, nesnel ve bağlayıcı olan kaynaklar ile yalnızca kişiyi ilgilendiren özel bilgi yolları birbirinden ayırt edilmiştir.\n\nBuna göre aşağıdakilerden hangisi İslam dininde herkes için geçerli ve bağlayıcı olan temel bilgi kaynaklarından biri değildir?",
+    "choices": [
+      "Salim duyular",
+      "Selim akıl",
+      "Sadık haber",
+      "İlham ve rüya"
+    ],
+    "correct": 3,
+    "explanation": "İslam bilgi anlayışında herkes için geçerli ve bağlayıcı olan temel bilgi kaynakları salim duyular, selim akıl ve sadık haberdir. İlham, rüya, sezgi ve keşif gibi yollar ise kişisel tecrübelere dayandığı için genelgeçer ve bağlayıcı bir bilgi kaynağı kabul edilmez.",
+    "hint": "İpucu: Kişinin iç dünyasında hissettiği veya uykusunda tecrübe ettiği durumlar nesnel ve kanıtlanabilir bir bilgi kaynağı sayılmaz."
+  },
+  {
+    "id": "DINKULTURU3-T22-S01",
+    "prompt": "İslam düşüncesinde insanın doğru bilgiye ulaşmasını sağlayan bağlayıcı kaynaklardan biri de duyulardır. Ancak yanılma ihtimaline karşı duyuların sağlıklı işlemesi ve zihnin bunları doğru değerlendirmesi gerekir.\n\nBuna göre akıl yürütme kabiliyetini bozan durumlar dışında, insanın nesnel ve doğru bilgi elde etmesini sağlayan duyulara ne ad verilir?",
+    "choices": [
+      "Salim duyular",
+      "Sadık haber",
+      "Mütevatir haber",
+      "Selim akıl"
+    ],
+    "correct": 0,
+    "explanation": "Sağlam ve herhangi bir eksikliği bulunmayan duyu organlarına İslam düşüncesinde 'salim duyular' denir ve bu duyular bilgi edinme kaynaklarındandır.",
+    "hint": "İpucu: Sağlam, yanılmayan ve algılama bozukluğu bulunmayan organları tanımlayan kavramı aramalısınız."
+  },
+  {
+    "id": "DINKULTURU3-T22-S02",
+    "prompt": "Allah’ın zâtına has olan, yaratılmış varlıklarda benzeri veya örneği bulunmayan sıfatlara \"zatî sıfatlar\" denir.\n\nBuna göre aşağıdakilerden hangisi Allah’ın zatî sıfatlarından biridir?",
+    "choices": [
+      "Kudret",
+      "Tekvin",
+      "Kıdem",
+      "İlim"
+    ],
+    "correct": 2,
+    "explanation": "Kıdem (varlığının başlangıcı olmaması) Allah'ın zatî sıfatlarındandır. İlim, kudret ve tekvin ise sübutî sıfatlar arasında yer alır.",
+    "hint": "İpucu: Sadece Allah'a özgü olan ve yaratılmış varlıklarda tecelli etmeyen sıfatı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T22-S03",
+    "prompt": "“Gece ile gündüzün yer değiştirmesinde, Allah’ın göklerde ve yerde yarattığı şeylerde, O’na karşı gelmekten sakınan bir toplum için elbette deliller vardır.”\n(Yûnus suresi, 6. ayet)\n\nBu ayette insanlardan aşağıdakilerden hangisini yapması istenmektedir?",
+    "choices": [
+      "Geçmiş kavimlerin helak nedenlerini araştırması",
+      "Evrendeki düzen üzerine tefekkür etmesi",
+      "Sadece duyu organlarına güvenerek karar vermesi",
+      "İbadet saatlerini kendi isteğine göre düzenlemesi"
+    ],
+    "correct": 1,
+    "explanation": "Aayette gece ile gündüzün değişmesi ve göklerdeki/yerdeki yaratılış delillerine dikkat çekilerek evrendeki nizam üzerine derinlemesine düşünme (tefekkür) teşvik edilmektedir.",
+    "hint": "İpucu: Gökyüzü ve yeryüzündeki varlıkların uyumunu düşünüp bir Yaratıcıya ulaşma sürecine odaklanmalısınız."
+  },
+  {
+    "id": "DINKULTURU3-T22-S04",
+    "prompt": "İslam tarihinin dönüm noktalarından biri olan Hicret yolculuğu esnasında Hz. Peygamber’e (sav) eşlik eden, Sevr Mağarası'nda O'nunla birlikte bulunan ve İslam'ın ilk halifesi olan sahabi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Ömer",
+      "Hz. Ebu Bekir",
+      "Hz. Osman",
+      "Hz. Hamza"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Peygamber'in (sav) Hicret sırasındaki yol arkadaşı ve Sevr Mağarası'ndaki dostu Hz. Ebu Bekir'dir.",
+    "hint": "İpucu: Peygamberimizin en yakın dostu olan ve 'Sıddık' unvanıyla anılan sahabiyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T22-S05",
+    "prompt": "İslam dini, insanın gerek bireysel gerekse toplumsal hayatında ölçülü olmasını emreder. Sahip olunan imkânları lüzumsuz yere harcama ve gereksiz tüketim yapma durumu İslam dininde olumsuz karşılanmış ve kınanmıştır.\n\nBu metinde bahsi geçen olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kanaatkârlık",
+      "İsraf",
+      "Cömertlik",
+      "İhsan"
+    ],
+    "correct": 1,
+    "explanation": "Malı veya imkânları gereksiz yere, aşırıca ve ölçüsüzce harcamaya 'israf' denir ve İslam'da yasaklanmıştır.",
+    "hint": "İpucu: İhtiyaçtan fazla harcama yapmayı ifade eden ve dengeli yaşamın zıddı olan kavramı seçiniz."
+  },
+  {
+    "id": "DINKULTURU3-T22-S06",
+    "prompt": "İslam medeniyetinde gelişen sanat dallarından biri de su yüzeyinde yapılan görsel düzenlemelerle ilgilidir. Geleneksel olarak kıvamlaştırılmış suyun üzerine özel boyaların damlatılıp şekil verilmesi ve bunun kâğıda aktarılmasıyla icra edilir.\n\nBu metinde tanıtılan geleneksel İslam sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hat",
+      "Ebru",
+      "Minyatür",
+      "Çini"
+    ],
+    "correct": 1,
+    "explanation": "Su üzerine damlatılan boyaların kâğıda geçirilmesi esasına dayanan geleneksel süsleme sanatı 'ebru' sanatıdır.",
+    "hint": "İpucu: Su teknesi ve özel boyalar kullanılarak yapılan kâğıt süsleme sanatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T22-S07",
+    "prompt": "Gök cisimlerini inceleyerek Yıldızların, Ay’ın ve Güneş’in batıp kaybolduğunu gören; sonrasında \"Ben batıp gidenleri sevmem.\" diyerek tek ve gerçek Yaratıcıya yönelen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Nuh"
+    ],
+    "correct": 0,
+    "explanation": "En'am suresinde anlatıldığı üzere gök cisimlerinin batışını gözlemleyerek akıl yürütme yoluyla Allah'ın birliğine ulaşan ve kavmine tevhidi anlatan peygamber Hz. İbrahim'dir.",
+    "hint": "İpucu: Hanif dininin önderi kabul edilen ve gökyüzü gözlemleriyle tefekkür eden peygamberi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T22-S08",
+    "prompt": "Yalan üzere birleşmeleri aklen ve adeten mümkün olmayan çok sayıda topluluğun aktardığı, kuşku barındırmayan ve kesin bilgi ifade eden haberlere ne ad verilir?",
+    "choices": [
+      "Sezgi",
+      "İlham",
+      "Mütevatir haber",
+      "Rüya"
+    ],
+    "correct": 2,
+    "explanation": "Yalan üzerinde anlaşmaları imkânsız olan kalabalık bir topluluk tarafından iletilen bağlayıcı ve kesin haberlere 'mütevatir haber' adı verilir.",
+    "hint": "İpucu: Sadık haberin iki türünden biri olan ve kalabalık toplulukların aktarımıyla oluşan kaynağı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T22-S09",
+    "prompt": "Allah’ın esmayıhüsnasında yer alan ve \"her şeyi hakkıyla gören, hiçbir şey ve hiçbir eylem kendisinden gizlenemeyen\" anlamına gelen ismi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Basir",
+      "Semi",
+      "Kadir",
+      "Alim"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın her şeyi görmesi sıfatı ve ismi 'Basir'dir. Semi işitmeyi, Alim bilmeyi, Kadir ise güç yetirmeyi ifade eder.",
+    "hint": "İpucu: Görme duyusuna karşılık gelen ve Allah'ın her şeyi gördüğünü belirten ismi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T22-S10",
+    "prompt": "İslam’da çalışma hayatında dürüstlük, emanete riayet ve hakkaniyet temel ilkelerdir. İşverenin çalışanlarına karşı adil olması gerektiği gibi çalışanın da işverene ve üstlendiği işe karşı sorumlulukları bulunur.\n\nBuna göre aşağıdakilerden hangisi bir çalışanın uyması gereken ahlaki davranışlardandır?",
+    "choices": [
+      "Verilen görevi özenle ve hakkıyla yerine getirmek",
+      "Ücreti az bulduğunda işini bilerek aksatmak",
+      "Kendi ihmallerini çalışma arkadaşlarının üzerine atmak",
+      "İş yerindeki eşyaları şahsi amaçları için hoyratça kullanmak"
+    ],
+    "correct": 0,
+    "explanation": "İş ahlakına göre çalışan kimse işini en iyi şekilde, özenle ve emanete sadakat göstererek yapmalıdır.",
+    "hint": "İpucu: İş ahlakı ve sorumluluk bilincine uyan olumlu davranışı belirleyin."
+  },
+  {
+    "id": "DINKULTURU3-T23-S01",
+    "prompt": "İslam düşüncesinde bilgi kaynaklarından biri de \"sadık haber\"dir. Sadık haber; peygamberlerden gelen ilahi vahiyleri ve mütevatir haberleri kapsar.\n\nBuna göre aşağıdakilerden hangisi \"sadık haber\" kapsamı dışında kalır?",
+    "choices": [
+      "Peygamberlerin bildirdiği vahiy hükümleri",
+      "Yalan üzere birleşmesi imkânsız toplulukların aktardığı haberler",
+      "İnsanın kişisel rüya ve sezgileriyle elde ettiği bilgiler",
+      "Kur'an-ı Kerim'de yer alan inanç ilkeleri"
+    ],
+    "correct": 2,
+    "explanation": "İslam epistemolojisinde rüya, keşif ve sezgi gibi kişisel tecrübeler genel ve bağlayıcı bir bilgi kaynağı (sadık haber) sayılmaz.",
+    "hint": "İpucu: Herkes için geçerli ve nesnel olmayan, kişiden kişiye değişebilen öznel idrak yollarını düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T23-S02",
+    "prompt": "Allah’ın zâtına özgü olan ve O’ndan başka hiçbir varlık için düşünülmesi mümkün olmayan sıfatlara “zatî sıfatlar” denir.\n\nBuna göre Allah’ın varlığının sonunun olmaması anlamına gelen zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beka",
+      "Kıdem",
+      "Vahdaniyet",
+      "Vücud"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığının sonunun olmaması \"Beka\" sıfatıdır. Başlangıcının olmaması \"Kıdem\", bir olması \"Vahdaniyet\"tir.",
+    "hint": "İpucu: Sonu olmamak, ebedî ve baki olmak kavramıyla doğrudan ilişkilidir."
+  },
+  {
+    "id": "DINKULTURU3-T23-S03",
+    "prompt": "“O, gökleri ve yeri hak ve hikmete uygun olarak yaratmıştır. Sizi şekillendirmiş ve şekillerinizi de güzel yapmıştır. Dönüş de ancak O’nadır.”\n(Teğabün suresi, 3. ayet)\n\nBu ayette Allah’ın aşağıdaki isimlerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "Musavvir",
+      "Rezzak",
+      "Tevvab",
+      "Gaffar"
+    ],
+    "correct": 0,
+    "explanation": "Varlıklara en güzel biçim ve şekli veren anlamındaki esma \"Musavvir\"dir.",
+    "hint": "İpucu: Ayette geçen \"şekillendirmiş ve şekillerinizi güzel yapmıştır\" ifadesi tasvir etme ve biçim vermeye işaret eder."
+  },
+  {
+    "id": "DINKULTURU3-T23-S04",
+    "prompt": "Kur’an-ı Kerim’de pek çok ayette kâinattaki düzen, ölçü ve uyuma dikkat çekilerek insanın bu durum üzerine düşünmesi istenmektedir.\n\nBuna göre, kâinattaki mükemmel düzen ve uyumdan hareketle Allah’ın varlığına ve birliğine ulaşmayı ifade eden delil aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gaye ve nizam delili",
+      "Dinî tecrübe delili",
+      "Fıtrat delili",
+      "Ekmel varlık delili"
+    ],
+    "correct": 0,
+    "explanation": "Evrendeki düzen, ölçü ve amaçtan yola çıkarak Yaratıcı'nın varlığını temellendirme metoduna \"gaye ve nizam (düzen) delili\" denir.",
+    "hint": "İpucu: Evrendeki düzeni, ölçüyü ve yaratılış amacını temel alan düşünme yolunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T23-S05",
+    "prompt": "“Şüphesiz Allah, işitendir, görendir.”\n(Hac suresi, 61. ayet)\n\nBu ayette Allah’ın sübuti sıfatlarından hangilerine değinilmiştir?",
+    "choices": [
+      "Sem’ ve Basar",
+      "İlim ve İrade",
+      "Kudret ve Tekvin",
+      "Kelam ve Hayat"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın her şeyi işitmesi \"Sem'\", her şeyi görmesi \"Basar\" sıfatıdır.",
+    "hint": "İpucu: İşitme ve görme anlamına gelen sübuti sıfat terimlerini düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T23-S06",
+    "prompt": "İslam düşüncesinde doğrudan duyu organlarıyla veya akıl yürüterek ulaşılamayan, sadece peygamberler aracılığıyla bildirilen gayb bilgileri bulunur.\n\nBuna göre ahiret hayatı, melekler ve cennet-cehennem gibi konular hakkında kesin bilgi edinmenin temel kaynağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Duyusal deneyler",
+      "Sadık haber",
+      "Şahsi sezgiler",
+      "Felsefi çıkarımlar"
+    ],
+    "correct": 1,
+    "explanation": "Gayb âlemine dair bilgiler gözlem veya deneyle değil, peygamberlerin getirdiği sadık haber (vahiy) ile öğrenilir.",
+    "hint": "İpucu: Gayb alanına ait bilgilerin kaynağı peygamberlerin bildirdiği güvenilir haberdir."
+  },
+  {
+    "id": "DINKULTURU3-T23-S07",
+    "prompt": "Yazma kitapların, levhaların veya dinî mimari eserlerin kenarlarının altın tozu ve renkli boyalarla incelikle süslenmesi sanatıdır. İslam medeniyetinde Kur'an-ı Kerim ayetlerini ve dinî metinleri estetik bir biçimde bezediği için büyük saygı görmüştür.\n\nBu metinde tanıtılan geleneksel İslam sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ebru",
+      "Tezhip",
+      "Minyatür",
+      "Çini"
+    ],
+    "correct": 1,
+    "explanation": "Altınlama ve yaldızlama anlamına gelen tezhip, el yazması eserlerin kenarlarını süsleme sanatıdır.",
+    "hint": "İpucu: Kelime anlamı \"altınlamak\" olan ve yazma eserlerin kenar süslemelerinde kullanılan sanatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T23-S08",
+    "prompt": "“Tarafımızdan bir rahmet ve katımızdan bir ilim öğrettiğimiz kullarımızdan bir kul…”\n(Kehf suresi, 65. ayet)\n\nKur’an-ı Kerim’de Hz. Musa ile yaptığı yolculuk ve kendisine verilen özel ilim ile anlatılan şahsiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Hızır",
+      "Hz. Harun",
+      "Hz. Lokman",
+      "Hz. Yuşa"
+    ],
+    "correct": 0,
+    "explanation": "Kehf suresinde Hz. Musa'nın ilim öğrenmek üzere yolculuk yaptığı ve kendisine özel bir ilim verilen şahsiyet Hz. Hızır'dır.",
+    "hint": "İpucu: Kehf suresinde Hz. Musa'ya yol arkadaşlığı eden ve hikmetli ilim verilen şahsiyeti hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T23-S09",
+    "prompt": "İslam dini helal rızık kazanmayı teşvik ederken, iş hayatında dürüstlük ve hakkaniyeti esas alır.\n\nBuna göre aşağıdakilerden hangisi bir çalışanın veya işverenin İslam ahlakına uygun olmayan bir davranışıdır?",
+    "choices": [
+      "Üretilen malın kusurunu alıcıdan gizlemek",
+      "Çalışanın hakkı olan ücreti zamanında ödemek",
+      "İşini yaparken gerekli özeni ve itinayı göstermek",
+      "İş yerindeki araç ve gereçleri korumak"
+    ],
+    "correct": 0,
+    "explanation": "Satılan malın kusurunu gizlemek aldatma niteliğinde olup İslam ticaret ahlakına aykırıdır.",
+    "hint": "İpucu: Dürüstlük ve şeffaflık ilkelerine aykırı düşen seçeneği bulunuz."
+  },
+  {
+    "id": "DINKULTURU3-T23-S10",
+    "prompt": "İnsanın sahip olduğu imkânları ne saçıp savurarak israf etmesi ne de cimrilik yapıp esirgemesidir; orta yolu tutarak ölçülü ve dengeli yaşamasıdır.\n\nBu cümlede açıklanan ahlaki tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cömertlik",
+      "Tasarruf",
+      "İffet",
+      "Tevazu"
+    ],
+    "correct": 1,
+    "explanation": "İsraf ile cimrilik arasında denge kurarak imkânları tutumlu ve ölçülü kullanmaya tasarruf denir.",
+    "hint": "İpucu: İsraf ve cimrilik arasındaki dengeyi ve ölçülü kullanımı ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T24-S01",
+    "prompt": "İnsanın fıtratında var olan, herhangi bir olumsuz etki altında kalmadan doğru karar vermesini ve iyiyi kötüden ayırt etmesini sağlayan akla 'selim akıl' denir. Buna göre aşağıdakilerden hangisi selim aklın işlevlerinden biri olamaz?",
+    "choices": [
+      "İnsanın ahlaki sorumluluk üstlenmesine imkân tanımak",
+      "Varlıklar üzerindeki nizamı tefekkür ederek yaratıcıya ulaşmak",
+      "Duyu organlarının algılayamadığı gayb âlemine dair ayrıntılı bilgiler üretmek",
+      "Doğru ve yararlı bilgiyi yanlış ve zararlı olandan ayırt etmek"
+    ],
+    "correct": 2,
+    "explanation": "Gayb âlemine dair bilgiler akılla ulaşılabilecek nitelikte olmayıp ancak vahiy ve peygamberlerin bildirmesiyle (sadık haber) öğrenilebilir.",
+    "hint": "İpucu: Akıl gözlemlenebilen ve mantıksal olarak ulaşılan alanda çalışırken, gözle görülemeyen gayb alanındaki bilgiler vahye dayanır."
+  },
+  {
+    "id": "DINKULTURU3-T24-S02",
+    "prompt": "Bir Müslüman; kendisine karşı kusur işleyen birini bağışladığında ve ona karşı affedici davrandığında Allah'ın esmayıhüsnasından öncelikle hangisini davranışlarına yansıtmış olur?",
+    "choices": [
+      "er-Rezzak",
+      "el-Gaffâr",
+      "el-Alîm",
+      "el-Hâlık"
+    ],
+    "correct": 1,
+    "explanation": "el-Gaffâr ismi Allah'ın bağışlayıcı ve affedici olmasını ifade eder; bağışlayıcı olmak bu ismin ahlaka yansıtılmasıdır.",
+    "hint": "İpucu: Affedici ve bağışlayıcı olma anlamı taşıyan ilahi ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T24-S03",
+    "prompt": "'Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri peşinden gelişinde akıl sahipleri için ibretler vardır.' (Âl-i İmrân suresi, 190. ayet) Bu ayette insanlardan istenen temel tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Evrendeki düzen üzerine düşünüp ders çıkarmak",
+      "Gece ve gündüz saatlerine göre ibadet zamanlarını belirlemek",
+      "Gök cisimlerinin hareketlerini sadece astronomik olarak incelemek",
+      "Yalnızca geçmiş milletlerin başından geçen olayları araştırmak"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, evrendeki mükemmel yaratılış ve değişim üzerine tefekkür ederek ders ve ibret çıkarılması gerektiğini vurgular.",
+    "hint": "İpucu: Ayette yer alan 'ibretler vardır' ifadesi varlıklar üzerinde düşünmeyi (tefekkürü) öğütlemektedir."
+  },
+  {
+    "id": "DINKULTURU3-T24-S04",
+    "prompt": "Kur'an-ı Kerim'de gençlik çağında karşılaştığı olumsuz bir teklife karşı ahlakını ve iffetini koruyan, bu uğurda zindana girmeyi göze alan peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Yusuf",
+      "Hz. İbrahim",
+      "Hz. İsmail",
+      "Hz. Musa"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Yusuf, iffet mücadelesi ve zindana girmeyi göze alarak gösterdiği ahlaki duruşla Kur'an'da örnek gösterilen peygamberdir.",
+    "hint": "İpucu: Kur'an-ı Kerim'de kendisinden 'en güzel kıssa' olarak bahsedilen ve iffetiyle tanınan peygamberdir."
+  },
+  {
+    "id": "DINKULTURU3-T24-S05",
+    "prompt": "Kur'an-ı Kerim ayetlerini ve dinî metinleri estetik ve ölçülü kurallara uygun olarak güzel bir biçimde yazma sanatına ne ad verilir?",
+    "choices": [
+      "Tezhip",
+      "Hat",
+      "Ebru",
+      "Minyatür"
+    ],
+    "correct": 1,
+    "explanation": "Hat sanatı, İslam medeniyetinde Kur'an-ı Kerim ve diğer dinî metinlerin estetik bir anlayışla güzel yazılması sanatıdır.",
+    "hint": "İpucu: Hüsn-i hat olarak da adlandırılan ve güzel yazı yazma ilkesine dayanan İslam sanatıdır."
+  },
+  {
+    "id": "DINKULTURU3-T24-S06",
+    "prompt": "Mekke'nin zengin zümresine mensupken Müslüman olan, Medine'ye İslam'ı öğretmek amacıyla gönderilen ilk öğretmen ve Uhud Savaşı'nda şehit düşen sahabe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musab bin Umeyr",
+      "Zeyd bin Harise",
+      "Bilal-i Habeşi",
+      "Ammar bin Yasir"
+    ],
+    "correct": 0,
+    "explanation": "Musab bin Umeyr (r.a.), Medine'ye gönderilen ilk İslam öğretmenidir ve Uhud Savaşı'nda şehit olmuştur.",
+    "hint": "İpucu: Birinci Akabe Biatı sonrasında Medine halkına Kur'an ve din ilkelerini öğretmekle görevlendirilen sahabidir."
+  },
+  {
+    "id": "DINKULTURU3-T24-S07",
+    "prompt": "Aşağıdakilerden hangisi İslam dininin çalışma hayatında işverenden beklediği ahlaki ilkelerden biri olamaz?",
+    "choices": [
+      "Çalışanlarına gücünün üzerinde ağır sorumluluklar yüklememek",
+      "İşçinin emek karşılığını zamanında ve eksiksiz vermek",
+      "Çalışanlar arasında adalet ve hakkaniyeti esas almak",
+      "Kazancını artırmak amacıyla ürün kusurlarını tüketiciden gizlemek"
+    ],
+    "correct": 3,
+    "explanation": "Ürün kusurlarını gizlemek veya tüketiciyi aldatmak İslam iş etiğinde kesinlikle yasaklanmış hileli bir davranıştır.",
+    "hint": "İpucu: İslam dininde dürüstlük ve şeffaflık esastır; hile yapmak veya malın kusurunu gizlemek ahlaka aykırıdır."
+  },
+  {
+    "id": "DINKULTURU3-T24-S08",
+    "prompt": "Elindekine rıza gösterme, azla yetinme ve başkalarının sahip olduğu imkânlara göz dikmeme anlamına gelen, İslam dininin övdüğü tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "İsraf",
+      "Kanaatkârlık",
+      "Cimrilik",
+      "Gıybet"
+    ],
+    "correct": 1,
+    "explanation": "Kanaatkârlık, kişinin kendisine verilen rızka rıza gösterip açgözlülükten ve hırstan sakınması durumudur.",
+    "hint": "İpucu: Verilen imkânlarla yetinme ve açgözlü olmama tutumunu ifade eden kavramdır."
+  },
+  {
+    "id": "DINKULTURU3-T24-S09",
+    "prompt": "Allah’ın zatî sıfatları yalnızca O’nun yüce varlığına özgü olup yaratılmış varlıklardan hiçbirine nispet edilemez.\n\nBuna göre, Allah’ın varlığının sonunun olmadığını ve ebedî olduğunu ifade eden zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beka",
+      "İlim",
+      "Kudret",
+      "İrade"
+    ],
+    "correct": 0,
+    "explanation": "Beka; Allah'ın varlığının sonunun olmaması, ebedî olması anlamına gelen zatî sıfattır. İlim, kudret ve irade ise sübuti sıfatlar arasında yer alır.",
+    "hint": "İpucu: Sonradan yaratılan varlıkların aksine Allah'ın varlığının ilki ve sonu yoktur; sonunun olmaması anlamına gelen kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU3-T24-S10",
+    "prompt": "Hz. İbrahim, kâinattaki Güneş, Ay ve yıldızlar gibi varlıkların doğup battığını gözlemlemiş; geçici olan bu varlıkların ilah olamayacağı sonucuna vararak gökleri ve yeri yaratan tek Allah'a yönelmiştir.\n\nHz. İbrahim’in bu tutumu, doğru bilgiye ve inanca ulaşmada aşağıdakilerden hangisinin önemini vurgulamaktadır?",
+    "choices": [
+      "Akıl yürütme ve tefekkür etmenin",
+      "Geleneksel inançları aynen sürdürmenin",
+      "Duyum ve söylentilere göre hareket etmenin",
+      "Rüya ve keşif yoluyla karar vermenin"
+    ],
+    "correct": 0,
+    "explanation": "Hz. İbrahim'in evrendeki varlıkları gözlemleyip sorgulaması, akıl yürütme ve tefekkür yoluyla tek ve gerçek yaratıcıya ulaşmanın önemini gösterir.",
+    "hint": "İpucu: İnsanın çevresindeki olay ve varlıkları inceleyip derinlemesine düşünerek doğruya ulaşma çabasına ne ad verildiğini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T25-S01",
+    "prompt": "Yalan üzere birleşmeleri aklen ve adeten mümkün olmayan bir topluluğun her nesilde ilettiği, kesin bilgi ifade eden haberlere ne ad verilir?",
+    "choices": [
+      "Mütevatir haber",
+      "İlham ve keşif",
+      "Salim duyular",
+      "Tekniğe dayalı bilgi"
+    ],
+    "correct": 0,
+    "explanation": "Yalan üzere birleşmesi mümkün olmayan kalabalık toplulukların aktardığı ve kesinlik ifade eden habere mütevatir haber denir.",
+    "hint": "İpucu: Her nesilde kalabalık topluluklarca aktarılan ve şüphe barındırmayan kesin bilgi türünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T25-S02",
+    "prompt": "Allah'ın sonradan yaratılan hiçbir varlığa benzememesi, O'nun yüce zâtına özgü niteliklerinden biridir. Bu durum Allah'ın zâtî sıfatlarından hangisi ile ifade edilir?",
+    "choices": [
+      "Muhalefetün lil-havadis",
+      "Kıyam binefsihî",
+      "Vahdaniyet",
+      "Beka"
+    ],
+    "correct": 0,
+    "explanation": "Muhalefetün lil-havadis sıfatı, Allah'ın sonradan yaratılan mahlukata ve varlıklara hiçbir şekilde benzememesi demektir.",
+    "hint": "İpucu: 'Sonradan yaratılanlara benzememek' anlamına gelen zâtî sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T25-S03",
+    "prompt": "Allah'ın her şeyi yoktan var etmesi, dilediği biçimde yaratması ve yokluktan varlık alanına çıkarması anlamına gelen sübuti sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "İrade",
+      "Kudret",
+      "Tekvin",
+      "Kelam"
+    ],
+    "correct": 2,
+    "explanation": "Tekvin sıfatı, Allah'ın yaratma, yoktan var etme ve dilediği şeyleri varlık sahasına çıkarma gücünü ve fiilini ifade eder.",
+    "hint": "İpucu: Yaratma ve var etme fiilini ifade eden sübuti sıfata odaklanınız."
+  },
+  {
+    "id": "DINKULTURU3-T25-S04",
+    "prompt": "\"O, yaratan, yoktan var eden, şekil veren Allah'tır. En güzel isimler O'nundur.\" (Haşr suresi, 24. ayet) Bu ayette Allah'ın varlıklara biçim ve suret vermesini ifade eden hangi ismi vurgulanmaktadır?",
+    "choices": [
+      "Rezzak",
+      "Musavvir",
+      "Alîm",
+      "Tevvab"
+    ],
+    "correct": 1,
+    "explanation": "Musavvir ismi, Allah'ın yarattığı varlıklara dilediği şekli, biçimi ve sureti vermesi anlamına gelir.",
+    "hint": "İpucu: Varlıklara belirli bir biçim ve tasvir vermekle ilgili ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T25-S05",
+    "prompt": "Kâinattaki kusursuz düzeni, gezegenlerin yörüngelerinde hareket etmesini ve canlıların yapısındaki mükemmel dengeyi inceleyen bir insanın, buradan hareketle Yaratıcı'nın varlığına ulaşması İslam düşüncesinde aşağıdakilerden hangisiyle açıklanır?",
+    "choices": [
+      "Tefekkür ve selim akıl yürütme",
+      "Sezgiye dayalı rüya yorumlama",
+      "Sadece vahye sığınarak akla ihtiyaç duymama",
+      "Gündelik deneyimlerle yetinme"
+    ],
+    "correct": 0,
+    "explanation": "Evrendeki düzeni tefekkür etmek ve selim akıl yürüterek Yaratıcı'nın varlığına ulaşmak İslam'da teşvik edilen akli değerlendirmedir.",
+    "hint": "İpucu: Kâinattaki ayetleri derinlemesine düşünme ve akıl yürütme sürecini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T25-S06",
+    "prompt": "Kur'an-ı Kerim'de, kavmine karşı tevhit inancını savunurken gök cisimlerinin batıp kaybolmasını delil getirerek \"Ben batıp gidenleri sevmem.\" diyen ve Yaratıcı'nın sonsuz olması gerektiğini vurgulayan peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. İsa",
+      "Hz. Nuh",
+      "Hz. Süleyman"
+    ],
+    "correct": 0,
+    "explanation": "En'am suresinde belirtildiği üzere Ay, Güneş ve yıldızların batıp yok olduğunu gözlemleyerek gerçek ilahın batmayan ve ebedi olan Allah olduğunu vurgulayan peygamber Hz. İbrahim'dir.",
+    "hint": "İpucu: Yıldız, Ay ve Güneş'in batışından hareketle mantıksal sorgulama yapan tevhit önderini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T25-S07",
+    "prompt": "Su yüzeyinde özel boyalarla hazırlanan desenlerin kâğıda aktarılmasıyla yapılan, geleneksel Türk-İslam sanatlarından biri aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ebru",
+      "Tezhip",
+      "Minyatür",
+      "Musiki"
+    ],
+    "correct": 0,
+    "explanation": "Yoğunlaştırılmış su üzerine özel boyalarla desen yapılıp kâğıda geçirilmesiyle icra edilen geleneksel süsleme sanatı Ebrudur.",
+    "hint": "İpucu: Su üstünde renklerin dansı olarak da bilinen kâğıt süsleme sanatını düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T25-S08",
+    "prompt": "Hz. Muhammed'in (sav) Mekke'den Medine'ye hicreti sırasında O'nun yatağına yatarak canı pahasına müşrikleri oyalayan ve emanetleri sahiplerine teslim etmekle görevlendirilen sahabe kimdir?",
+    "choices": [
+      "Hz. Ali",
+      "Hz. Ebu Bekir",
+      "Hz. Osman",
+      "Hz. Ömer"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Ali, Hicret gecesi Peygamber Efendimizin yatağında yatarak müşrikleri oyalayıp emanetleri teslim etme görevini üstlenmiştir.",
+    "hint": "İpucu: Peygamberimizin genç yaştaki amcazadesi ve sadık takipçisini hatırınızda canlandırınız."
+  },
+  {
+    "id": "DINKULTURU3-T25-S09",
+    "prompt": "İslam dininde hem işverenin çalışanlarına karşı adil olması hem de çalışanın üstlendiği görevi en iyi şekilde yerine getirmesi istenir. Buna göre aşağıdakilerden hangisi bir çalışandan beklenen ahlaki davranışlardan biridir?",
+    "choices": [
+      "Görevini özenle ve emanet bilinciyle yürütmek",
+      "Sadece kendi kişisel çıkarını gözeterek hareket etmek",
+      "İş kalitesinden ödün verip zamanı boşa harcamak",
+      "Kendisine teslim edilen araç gereçleri hor kullanmak"
+    ],
+    "correct": 0,
+    "explanation": "Müslüman bir çalışan üstlendiği görevi bir sorumluluk ve emanet bilinciyle, özen göstererek ifa etmekle yükümlüdür.",
+    "hint": "İpucu: İş etiğine uygun, sorumluluk ve dürüstlük içeren davranışı seçiniz."
+  },
+  {
+    "id": "DINKULTURU3-T25-S10",
+    "prompt": "İnsanın dış dünyayı kavramasında duyular önemli bir araçtır. Ancak fiziki şartlar ve algı sınırlılıkları nedeniyle duyular bazen insanı yanıltabilir. Aşağıdakilerden hangisi bu duruma örnek oluşturur?",
+    "choices": [
+      "Sıcak suda bekletilen elin ılık suyu farklı algılaması",
+      "Akıl yürüterek matematiksel bir problemi çözmek",
+      "Mütevatir haber ile tarihî olayları öğrenmek",
+      "Vahiy yoluyla ibadet esaslarını kavramak"
+    ],
+    "correct": 0,
+    "explanation": "Fiziksel şartlar nedeniyle duyuların olduğundan farklı algılama yapması (örneğin sıcaklıktaki algı yanılması) duyuların sınırlılığına örnektir.",
+    "hint": "İpucu: Beş duyunun algısal yanılsamasına dair fiziksel bir örnek arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T26-S01",
+    "prompt": "İslam dininde bilginin güvenilir kaynaklarından biri de peygamberlerin Allah'tan getirdiği vahiyler ve mütevatir haberleri kapsayan \"sadık haber\"dir.\n\nBuna göre aşağıdakilerden hangisi sadık haber kapsamında değerlendirilemez?",
+    "choices": [
+      "Peygamberlerin vahiyle bildirdiği dinî esaslar",
+      "Yalan üzerine birleşmeleri imkânsız toplulukların aktardığı haberler",
+      "Kişinin rüya, keşif ve ilham gibi öznel yollarla elde ettiği bilgiler",
+      "Kur'an-ı Kerim'de yer alan ilahi buyruklar ve kıssalar"
+    ],
+    "correct": 2,
+    "explanation": "Rüya, keşif ve ilham gibi kişisel tecrübeler nesnel ve bağlayıcı bilgi kaynağı (sadık haber) sayılmaz.",
+    "hint": "İpucu: İslam'da herkes için geçerli ve kesin kabul edilen bilgi kaynakları ile kişiye özel, nesnel olmayan sezgisel tecrübeleri ayırt etmelisiniz."
+  },
+  {
+    "id": "DINKULTURU3-T26-S02",
+    "prompt": "\"O'nun benzeri hiçbir şey yoktur. O, hakkıyla işitendir, hakkıyla görendir.\"\n(Şûra suresi, 11. ayet)\n\nBu ayette vurgulanan ve Allah'ın sonradan yaratılan varlıklara benzemediğini ifade eden zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kıdem",
+      "Muhalefetün lil-havadis",
+      "Beka",
+      "Vahdaniyet"
+    ],
+    "correct": 1,
+    "explanation": "Muhalefetün lil-havadis, Allah'ın yaratılmış olan hiçbir varlığa benzememesi anlamına gelen zatî sıfattır.",
+    "hint": "İpucu: Tanımı verilen sıfat, Allah'ın yaratılan maddelerden ve varlıklardan tamamen farklı olduğunu belirtir."
+  },
+  {
+    "id": "DINKULTURU3-T26-S03",
+    "prompt": "Allah'ın dilediğini yoktan yaratması, bir şeyin var olmasını istediğinde onu varlık alanına çıkarması O'nun yaratma gücüyle ilgilidir.\n\nAşağıdaki sıfatlardan hangisi Allah'ın evrendeki varlıkları yoktan var etmesini ve biçimlendirmesini ifade eden sübuti sıfattır?",
+    "choices": [
+      "Kelam",
+      "Sem'i",
+      "Tekvin",
+      "Basar"
+    ],
+    "correct": 2,
+    "explanation": "Tekvin; yoktan yaratmak, var etmek anlamına gelen sübuti sıfattır.",
+    "hint": "İpucu: \"Yaratmak ve varlık kazandırmak\" anlamına gelen sübuti sıfatı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T26-S04",
+    "prompt": "\"Gece ile gündüzün birbiri ardınca gelmesinde, Allah'ın gökten rızık indirmesinde ve yeryüzünü ölümünden sonra onunla diriltmesinde aklını kullanan bir toplum için deliller vardır.\"\n(Câsiye suresi, 5. ayet)\n\nBu ayette insanlardan istenen temel tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maddi kazancı artırmak için ticaret yapmak",
+      "Evrendeki düzen üzerine tefekkür ederek Allah'ın varlığına ulaşmak",
+      "Geçmiş medeniyetlerin geleneklerini aynen sürdürmek",
+      "Toplumsal kuralları herhangi bir sorgulama yapmadan kabul etmek"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, doğadaki düzen ve değişimler üzerinde akıl yürütüp tefekkür ederek yaratıcının varlığını kavramayı teşvik etmektedir.",
+    "hint": "İpucu: Ayetteki \"aklını kullanan bir toplum için deliller vardır\" ifadesi düşünmeye ve araştırmaya yönlendirir."
+  },
+  {
+    "id": "DINKULTURU3-T26-S05",
+    "prompt": "Bir tüccarın dürüst davranarak kazancını helal yoldan sağlaması ve \"Her canlıya rızık veren yalnız Allah'tır, ben sadece bir aracıyım.\" diyerek ihtiyaç sahiplerine yardım etmesi Allah'ın hangi ismiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Kuddûs",
+      "Âlim",
+      "Hâlık",
+      "Rezzak"
+    ],
+    "correct": 3,
+    "explanation": "Rezzak, bütün canlıların rızkını kesintisiz veren ve karşılayan anlamına gelen esmayıhüsna ismidir.",
+    "hint": "İpucu: Canlıların beslenmesini, maddi-manevi ihtiyacını karşılayan ve rızık veren ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T26-S06",
+    "prompt": "Kur'an-ı Kerim'de iffeti, samimi ibadeti ve Allah'a olan derin teslimiyeti ile övülen, mucizevi bir şekilde Hz. İsa'yı dünyaya getiren mübarek şahsiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Hacer",
+      "Hz. Meryem",
+      "Hz. Asiye",
+      "Hz. Hatice"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Meryem, Kur'an-ı Kerim'de adıyla anılan ve iffetiyle örnek gösterilen Hz. İsa'nın annesidir.",
+    "hint": "İpucu: Kur'an-ı Kerim'de bir sureye de adı verilmiş olan seçkin hanımdır."
+  },
+  {
+    "id": "DINKULTURU3-T26-S07",
+    "prompt": "İslam medeniyetinde el yazması eserlerin ve Kur'an-ı Kerim sayfalarının kenarlarını altın tozu ve motife uygun boyalarla bezeme sanatına verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ebru",
+      "Hat",
+      "Tezhip",
+      "Çini"
+    ],
+    "correct": 2,
+    "explanation": "Tezhip, altınlama ve renklendirme yoluyla yazma kitapları süsleme sanatıdır.",
+    "hint": "İpucu: Kelime anlamı \"altınlamak\" olan ve kitap sayfalarının kenar süslemelerinde kullanılan geleneksel sanattır."
+  },
+  {
+    "id": "DINKULTURU3-T26-S08",
+    "prompt": "Bir Müslümanın harcamalarında aşırılıktan kaçınması, elindeki imkânları saçıp savurmadan ölçülü ve dengeli kullanması aşağıdaki tutumlardan hangisiyle ifade edilir?",
+    "choices": [
+      "İsraf",
+      "Cimrilik",
+      "Bencillik",
+      "Tasarruf"
+    ],
+    "correct": 3,
+    "explanation": "Tasarruf; kaynakları israf etmeden, ihtiyaca uygun ve dengeli biçimde kullanma tutumudur.",
+    "hint": "İpucu: Saçıp savurmanın zıddı olan, imkânları doğru kullanmayı ifade eden olumlu davranıştır."
+  },
+  {
+    "id": "DINKULTURU3-T26-S09",
+    "prompt": "\"Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur.\"\n(İsrâ suresi, 36. ayet)\n\nBu ayet doğrultusunda hareket eden bir kişiden aşağıdakilerden hangisini yapması beklenmez?",
+    "choices": [
+      "Doğruluğu kanıtlanmamış kulaktan dolma iddialara hemen inanması",
+      "Ulaştığı bilgilerin kaynağını ve doğruluğunu incelemesi",
+      "Zan ve tahmine dayalı olumsuz yargılardan uzak durması",
+      "Sorumluluk bilinciyle hareket edip doğruluktan ayrılmaması"
+    ],
+    "correct": 0,
+    "explanation": "Kesin bilgiye dayanmayan kulaktan dolma duyumlara araştırmadan inanmak bu ayette açıkça yasaklanan davranışlardandır.",
+    "hint": "İpucu: Ayet, araştırmadan ve delilsiz karar vermeyi yasaklar; seçeneklerde bu ilkeye uymayan olumsuz tutumu bulunuz."
+  },
+  {
+    "id": "DINKULTURU3-T26-S10",
+    "prompt": "\"Eğer gökte ve yerde Allah'tan başka ilahlar olsaydı, her ikisinin de düzeni bozulurdu.\"\n(Enbiyâ suresi, 22. ayet)\n\nBu ayet Allah'ın aşağıdaki zatî sıfatlarından hangisini doğrudan vurgulamaktadır?",
+    "choices": [
+      "Vücud",
+      "Kıdem",
+      "Vahdaniyet",
+      "Beka"
+    ],
+    "correct": 2,
+    "explanation": "Vahdaniyet, Allah'ın bir ve tek olması, ortağının ve eşinin bulunmamasıdır. Ayet, birden fazla ilah olması durumunda düzenin bozulacağını belirterek tevhit ve vahdaniyeti vurgular.",
+    "hint": "İpucu: Ayette yaratıcının tek ve bir olduğu, eşinin ve ortağının bulunmadığı düşüncesi öne çıkarılmaktadır."
+  },
+  {
+    "id": "DINKULTURU3-T27-S01",
+    "prompt": "Duyular insanın bilgi edinme yollarından biridir. Ancak dış şartlar veya organların sınırlılığı nedeniyle duyular insanı bazen yanıltabilir.\n\nAşağıdakilerden hangisi bu duruma örnek oluşturur?",
+    "choices": [
+      "Sıcak bir günde asfaltın üzerinde su birikintisi varmış gibi görünmesi",
+      "Geçmiş uygarlıklar hakkında yazılı kaynaklardan bilgi edinilmesi",
+      "Gökyüzündeki yıldızların teleskop kullanılarak incelenmesi",
+      "Bir öğrencinin deney yaparak bilimsel bir sonuca ulaşması"
+    ],
+    "correct": 0,
+    "explanation": "Sıcak havada ortaya çıkan illüzyon (serap) görüntüsü, duyuların fiziki şartlardan dolayı insanı yanıltabileceğine örnektir.",
+    "hint": "İpucu: Duyu organlarının algı yanılsaması yaşadığı fiziki bir durumu düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T27-S02",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde şöyle buyurmuştur: “İnsanlara merhamet etmeyene Allah da merhamet etmez.”\n\nBu hadis, Allah’ın aşağıdaki isimlerinden hangisinin insan davranışlarına yansıtılması gerektiğini vurgulamaktadır?",
+    "choices": [
+      "Rahman",
+      "Rezzak",
+      "Musavvir",
+      "Vahid"
+    ],
+    "correct": 0,
+    "explanation": "Rahman ismi Allah'ın sonsuz merhamet sahibi olduğunu ifade eder; Müslümanların da insanlara merhametle yaklaşması teşvik edilmektedir.",
+    "hint": "İpucu: Bağışlama, şefkat ve merhamet anlamı taşıyan esmayıhüsnayı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T27-S03",
+    "prompt": "İslam dini, insanın sahip olduğu maddi imkânları harcarken aşırılıktan kaçınmasını ve harcamalarında ölçülü davranmasını emreder. Aynı zamanda imkânlarını tamamen kısmayı da uygun görmez.\n\nBu metinde anlatılan tutumu benimseyen bir kişinin aşağıdaki davranışlardan hangisinden kaçındığı söylenebilir?",
+    "choices": [
+      "Tasarruf etmekten",
+      "Cömert davranmaktan",
+      "İsraf ve cimrilikten",
+      "Kanaatkâr olmaktan"
+    ],
+    "correct": 2,
+    "explanation": "İslam harcamada dengeyi emreder; gereksiz harcama olan israf ile harcamaktan kaçınma olan cimrilik yasaklanmıştır.",
+    "hint": "İpucu: Harcamada dengeyi bozan iki zıt olumsuz davranışı göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU3-T27-S04",
+    "prompt": "El yazması eserlerin ve Kur'an-ı Kerim sayfalarının kenarlarının altın tozu ve çeşitli boyalar kullanılarak ince motiflerle süslenmesi sanatıdır.\n\nHakkında bilgi verilen geleneksel İslam sanatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tezhip",
+      "Ebru",
+      "Musiki",
+      "Mimari"
+    ],
+    "correct": 0,
+    "explanation": "El yazması kitapların ve Kur'an sayfalarının altın tozu ve motiflerle süslenmesi tezhip sanatıdır.",
+    "hint": "İpucu: Kelime anlamı 'altınlama' veya 'altınla süsleme' olan kitap sanatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T27-S05",
+    "prompt": "Hz. Yusuf, Mısır'da karşılaştığı gayriahlaki teklif karşısında Allah'a sığınmış, dürüstlüğünden ve iffetinden taviz vermeyerek zindana girmeyi göze almıştır.\n\nBu metinde Hz. Yusuf’un aşağıdaki tutumlardan hangisine sahip olduğu vurgulanmaktadır?",
+    "choices": [
+      "Cömertlik ve hayırseverlik",
+      "İffet ve ahlaki temizlik",
+      "Çalışkanlık ve azim",
+      "Sabırsızlık ve acelecilik"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Yusuf'un çirkin teklifleri reddederek namusunu ve ahlakını koruması iffet erdemi ile açıklanır.",
+    "hint": "İpucu: Namus, ahlaki temizlik ve günah olan davranışlardan kaçınma anlamına gelen kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T27-S06",
+    "prompt": "İslam’da iş hayatı ile ilgili olarak hem işverenin çalışanına adil davranması ve emeğinin karşılığını zamanında vermesi hem de çalışanın işini dürüstlükle yapması istenmiştir.\n\nBuna göre aşağıdakilerden hangisi bir çalışanın sorumluluklarına uygun bir davranıştır?",
+    "choices": [
+      "Çalışanların ücretini geciktirerek ödemek",
+      "Üstlendiği görevi en iyi şekilde ve özenle yapmak",
+      "İş yerindeki güvenlik kurallarını göz ardı etmek",
+      "Çalışanlara taşıyamayacağı ağır sorumluluklar vermek"
+    ],
+    "correct": 1,
+    "explanation": "Çalışanın iş ahlakına uygun sorumluluğu, üstlendiği işi dürüstçe, özenle ve en iyi şekilde yapmaktır.",
+    "hint": "İpucu: Çalışanın işverene ve işine karşı kul hakkı ilkesi doğrultusunda yerine getirmesi gereken davranışı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T27-S07",
+    "prompt": "Yalan üzere birleşmeleri aklen mümkün olmayan kalabalık bir topluluğun aktardığı ve kesin bilgi ifade eden haberlere “mütevatir haber” denir.\n\nBuna göre mütevatir haberin en temel özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kişisel rüya ve sezgilere dayanması",
+      "Kesin ve güvenilir bilgi sağlaması",
+      "Tek bir kişinin rivayetiyle sınırlı olması",
+      "Zamanla doğruluğunu kaybetmesi"
+    ],
+    "correct": 1,
+    "explanation": "Mütevatir haber, yalan söylenmesi imkânsız bir topluluk tarafından nesilden nesile nakledildiği için şüphe içermeyen kesin ve güvenilir bir bilgi kaynağıdır.",
+    "hint": "İpucu: Çok sayıda insanın aktarımı sonucu bilginin taşıdığı kesinlik derecesini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU3-T27-S08",
+    "prompt": "“O, ilk ve sondur; zâhir ve bâtındır. O, her şeyi hakkıyla bilendir.”\n(Hadîd suresi, 3. ayet)\n\nBu ayette geçen Allah’ın “ilk ve son olması” ifadesi, aşağıda verilen zatî sıfat çiftlerinden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Kıdem - Beka",
+      "Vahdaniyet - Vücut",
+      "Muhalefetün lil-havadis - Kıdem",
+      "Kıyam bi-nefsihi - Vahdaniyet"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın başlangıcının olmaması 'Kıdem', sonunun olmaması ve varlığının daim olması ise 'Beka' sıfatıyla ifade edilir.",
+    "hint": "İpucu: Allah'ın varlığının bir başlangıcının olmaması ve sonunun bulunmaması anlamına gelen zatî sıfatları hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T27-S09",
+    "prompt": "Bir Müslümanın, Allah’ın kendisine takdir ettiği rızka ve imkânlara gönül rızasıyla razı olması, aşırı hırs ve tamahtan kaçınarak elindekinin kıymetini bilmesi İslam ahlakında övülen bir davranıştır.\n\nBu tutum ve davranış aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Cömertlik",
+      "Tasarruf",
+      "Kanaatkârlık",
+      "İffet"
+    ],
+    "correct": 2,
+    "explanation": "Kişinin kendisine verilene rıza gösterip hırstan uzak durması ve elindekiyle yetinmeyi bilmesi 'kanaatkârlık' olarak adlandırılır.",
+    "hint": "İpucu: Sahip olunanla yetinme ve nasibine razı olma erdemini belirten kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU3-T27-S10",
+    "prompt": "İnsanın önyargı, hırs ve kötü arzulardan arınarak doğruyu yanlıştan ayırt etmesini sağlayan ve İslam dininde bilginin temel kaynaklarından biri kabul edilen akıl türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Salim duyu",
+      "Selim akıl",
+      "Sadık haber",
+      "Mütevatir haber"
+    ],
+    "correct": 1,
+    "explanation": "Selim akıl, insanın her türlü olumsuz etken ve önyargıdan uzak durarak doğru bilgiye ve hakikate ulaşmasını sağlayan akıldır. İslam dininde bilgi edinme yollarından biri olarak kabul edilir.",
+    "hint": "İpucu: İnsanın fıtratındaki saflığı koruyan, sağduyulu davranarak doğru karar vermesini sağlayan yapıyı ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T28-S01",
+    "prompt": "İnsan duyuları aracılığıyla çevresindeki nesneleri algılar. Ancak bazı durumlarda dış etkenler nedeniyle duyular yanıltıcı bilgiler sunabilir; örneğin çok sıcak bir günde asfaltın üzerinde su birikintisi görmek (serap) buna bir örnektir. Bu nedenle duyular tek başına her zaman kesin bilgi kaynağı sayılamaz.\n\nBu metinden hareketle aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Salim duyular dinî konularda tek bilgi kaynağıdır.",
+      "Duyu organlarıyla elde edilen her bilgi mutlak ve değişmezdir.",
+      "Fiziksel şartlar duyuların doğru bilgi vermesini engelleyebilir.",
+      "İnsan, duyuları olmadan hiçbir konuda fikir sahibi olamaz."
+    ],
+    "correct": 2,
+    "explanation": "Metinde algı yanılmalarına (serap örneği) vurgu yapılarak外 etkenlerin ve fiziksel şartların duyuların doğru bilgi vermesini engelleyebileceği ifade edilmiştir.",
+    "hint": "İpucu: Asfalt üzerinde su görülmesinin dış etkenlerle ilgisini düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T28-S02",
+    "prompt": "İslam düşüncesinde bilginin derinleşerek insanın iç dünyasında bir kavrayışa dönüşmesi, Allah'ı ve hakikati tefekkürle tanıma düzeyine ulaşması kastedilir.\n\nİslam âlimleri tarafından bu şekilde derin kavrayış ve hakikati tanıma anlamında kullanılan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Marifet",
+      "Tevatür",
+      "Kelam",
+      "Fıtrat"
+    ],
+    "correct": 0,
+    "explanation": "İslam âlimleri Allah'ı ve hakikati derinlemesine tanıma, kavrama ve kavrayış elde etme anlamında 'marifet' (marifetullah) kavramını kullanmışlardır.",
+    "hint": "İpucu: 'Bilgi' anlamındaki ilimden farklı olarak kalbi kavrayış ve tanıma anlamına gelen terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T28-S03",
+    "prompt": "Allah'ın sonradan yaratılan hiçbir varlığa benzememesi, O'nun zatına özgü olan ve başka hiçbir varlıkta benzeri bulunmayan sıfatlarından biridir.\n\nBu açıklama Allah'ın aşağıdaki zatî sıfatlarından hangisiyle ilgilidir?",
+    "choices": [
+      "Beka",
+      "Muhalefetün lil-havadis",
+      "Kıyam binefsihi",
+      "Vahdaniyet"
+    ],
+    "correct": 1,
+    "explanation": "'Muhalefetün lil-havadis' sıfatı Allah'ın sonradan yaratılan yaratılmışlara (havadise) hiçbir şekilde benzememesi anlamına gelen zatî bir sıfattır.",
+    "hint": "İpucu: 'Sonradan olanlara benzememek' anlamına gelen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU3-T28-S04",
+    "prompt": "“O, geceyi ve gündüzü, Güneş’i ve Ay’ı sizin hizmetinize verdi. Yıldızlar da O’nun emriyle hareket etmektedir. Şüphesiz bunda aklını kullanan bir toplum için ibretler vardır.”\n(Nahl suresi, 12. ayet)\n\nBu ayette aşağıdakilerden hangisi doğrudan vurgulanmaktadır?",
+    "choices": [
+      "Evrendeki düzen üzerine düşünmenin önemi",
+      "İbadetlerin belirli vakitlerde yapılması gerektiği",
+      "Gece ve gündüzün insan psikolojisi üzerindeki etkisi",
+      "Ahiret hayatındaki mükafat ve cezaların niteliği"
+    ],
+    "correct": 0,
+    "explanation": "Ayet gök cisimleri ve gece-gündüz arasındaki hassas düzene dikkat çekerek insanların bu yapı üzerinde akıl yürütüp tefekkür etmelerini (ibret almalarını) vurgulamaktadır.",
+    "hint": "İpucu: Gök cisimlerinin intizamı ile 'akıl kullanma' arasındaki ilişkiye odaklanınız."
+  },
+  {
+    "id": "DINKULTURU3-T28-S05",
+    "prompt": "Bir Müslüman, Allah'ın 'Rezzak' ismine inandığında sadece kendi rızkının derdine düşmez; elindeki imkânları muhtaçlarla paylaşır ve rızkı verenin Allah olduğunu bilerek haksız kazançtan uzak durur.\n\nBu metinde Esmayıhüsna ile ilgili aşağıdakilerden hangisi vurgulanmaktadır?",
+    "choices": [
+      "İsimlerin Arapça telaffuzunun zorunluluğu",
+      "İsimlerin yazılışındaki estetik kurallar",
+      "İlahî isimlerin ahlaki tutumlara yansıması",
+      "İsimlerin sadece ibadet esnasında zikredilmesi"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Allah'ın Rezzak isminin insanın paylaşma ve haksız kazançtan kaçınma gibi ahlaki tutum ve davranışlarına etki ettiği vurgulanmıştır.",
+    "hint": "İpucu: İsimlere imanın günlük hayattaki tutum ve davranışlara katkısını göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU3-T28-S06",
+    "prompt": "Kur'an-ı Kerim'de mantıklı sorgulamalarıyla kavminin taptığı putların ve gök cisimlerinin acziyetini ortaya koyan, akıl yürütme yoluyla tek olan Yaratıcı'ya ulaşan ve tevhit mücadelesiyle öne çıkan peygamberdir.\n\nHakkında bilgi verilen bu peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. İsa",
+      "Hz. Musa",
+      "Hz. Nuh"
+    ],
+    "correct": 0,
+    "explanation": "Güneş, Ay ve yıldızları gözlemleyerek ve putların çaresizliğini göstererek kavmine tevhit inancını anlatan peygamber Hz. İbrahim'dir.",
+    "hint": "İpucu: Akıl yürütme yoluyla yıldız, Ay ve Güneş'i gözlemleyip tek Allah'a ulaşan peygamberi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T28-S07",
+    "prompt": "İslam dininde emek ve çalışma hakkına büyük önem verilir. Bu kapsamda hem işçinin hem de işverenin gözetmesi gereken sorumluluklar belirtilmiştir.\n\nAşağıdaki davranışlardan hangisi İslam dininin işverene yüklediği ahlaki sorumluluklardan biridir?",
+    "choices": [
+      "Çalışandan kapasitesinin üzerinde iş talep etmek",
+      "Çalışanın emeğinin karşılığını zamanında ve tam ödemek",
+      "Üretim sürecinde sadece kendi kişisel çıkarını gözetmek",
+      "Çalışanın iş güvenliği tedbirlerini almasını engellemek"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da işverenin en temel sorumluluklarından biri çalışanın emeğinin hakkını tam ve zamanında vermektir.",
+    "hint": "İpucu: 'İşçinin ücretini teri kurumadan veriniz' hadisindeki temel mesajı düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T28-S08",
+    "prompt": "Su üzerine damlatılan özel boyaların fırça ve biz yardımıyla desenler oluşturması ve bu desenlerin kâğıda aktarılması esasına dayanan geleneksel İslam sanatıdır.\n\nBu parçada tanıtılan sanat dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Minyatür",
+      "Tezhip",
+      "Ebru",
+      "Oymacılık"
+    ],
+    "correct": 2,
+    "explanation": "Kitre ile yoğunlaştırılmış su üzerine boyalarla yapılan ve kâğıda geçirilen geleneksel sanat ebru sanatıdır.",
+    "hint": "İpucu: Su yüzeyinde yapılan geleneksel süsleme sanatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T28-S09",
+    "prompt": "Hz. Muhammed (sav) tarafından Birinci Akabe Biatı'ndan sonra Medine'ye İslam'ı öğretmek amacıyla gönderilen ve buradaki ilk öğretmen olarak bilinen, daha sonra Uhud Savaşı'nda sancaktarlık yaparken şehit düşen genç sahabi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musab bin Umeyr",
+      "Zeyd bin Harise",
+      "Cafer bin Ebu Talib",
+      "Ammar bin Yasir"
+    ],
+    "correct": 0,
+    "explanation": "Medine'ye ilk öğretmen olarak gönderilen ve Uhud Savaşı'nda sancaktarken şehit olan genç sahabi Musab bin Umeyr'dir.",
+    "hint": "İpucu: Medine'nin İslamlaşmasında büyük rol oynayan genç ve zengin ailenin evladı olan sahabelerdendir."
+  },
+  {
+    "id": "DINKULTURU3-T28-S10",
+    "prompt": "İslam düşüncesinde bilginin bağlayıcı ve kesin kaynaklarından biri sadık haberdir. Sadık haber; mütevatir haber ve peygamberlerin getirdiği haberler (vahiy) olmak üzere iki ana kısma ayrılır.\n\nBuna göre aşağıdakilerden hangisi doğrudan \"sadık haber\" kapsamına giren bir bilgi kaynağıdır?",
+    "choices": [
+      "Bilimsel deney ve gözlemlerle elde edilen veriler",
+      "Duyu organlarıyla çevreden algılanan fiziki nesneler",
+      "Peygamberler aracılığıyla insanlığa ulaştırılan vahiy",
+      "Aklın tefekkür ve mantık yoluyla ulaştığı çıkarımlar"
+    ],
+    "correct": 2,
+    "explanation": "Sadık haber, peygamberlerin Allah'tan ulaştırdığı vahiy ile yalan üzere birleşmeleri imkânsız olan toplulukların aktardığı mütevatir haberleri kapsar. Bu nedenle vahiy doğrudan sadık haber kaynağıdır.",
+    "hint": "İpucu: Kaynağı doğrudan ilahî bildirime veya peygamberlerin ümmetlerine ulaştırdığı vahye dayanan bilgi türünü dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU3-T29-S01",
+    "prompt": "Yalan üzere birleşmeleri aklen ve adeten mümkün olmayan toplulukların naklettiği haberlere \"mütevatir haber\" adı verilir.\n\nBuna göre mütevatir haberin temel özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kişiden kişiye değişen öznel bir nitelik taşıması",
+      "Bilginin kesinlik ifade etmesi ve şüphe barındırmaması",
+      "Yalnızca laboratuvar ortamında sınanabilir olması",
+      "Kişisel rüya ve sezgilerle elde edilmiş olması"
+    ],
+    "correct": 1,
+    "explanation": "Mütevatir haber, yalan üzere birleşmeleri imkânsız bir topluluk tarafından aktarıldığı için kesin ve şüphe barındırmayan bilgi ifade eder.",
+    "hint": "İpucu: Mütevatir haberin aktarımında çok sayıda güvenilir râvi bulunduğu için ulaşılan bilginin doğruluğundan şüphe edilmez."
+  },
+  {
+    "id": "DINKULTURU3-T29-S02",
+    "prompt": "Allah'ın zati sıfatları yalnızca O'nun varlığına özgü olan ve yaratılmışlarda benzeri bulunmayan sıfatlardır.\n\nBuna göre aşağıdakilerden hangisi Allah'ın zati sıfatlarından biridir?",
+    "choices": [
+      "Hayat",
+      "İrade",
+      "Kıdem",
+      "Kudret"
+    ],
+    "correct": 2,
+    "explanation": "Kıdem, Allah'ın varlığının başlangıcının olmaması anlamına gelen zati bir sıfattır. Hayat, irade ve kudret ise sübuti sıfatlardandır.",
+    "hint": "İpucu: Allah'ın varlığının bir başlangıcının olmaması anlamına gelen sıfat zattır."
+  },
+  {
+    "id": "DINKULTURU3-T29-S03",
+    "prompt": "Evrendeki varlıkları şekillendiren, biçimlendiren ve her şeye en uygun tasarımı veren Allah'ın esmayıhüsnasından biri olan ismi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musavvir",
+      "Rezzak",
+      "Tevvab",
+      "Vahid"
+    ],
+    "correct": 0,
+    "explanation": "Musavvir ismi, Allah'ın varlıklara şekil ve suret veren yaratıcı gücünü ifade eder.",
+    "hint": "İpucu: Bu isim tasvir etme, biçim ve suret verme köküne dayanmaktadır."
+  },
+  {
+    "id": "DINKULTURU3-T29-S04",
+    "prompt": "Kur'an-ı Kerim'de güzel ahlakı, sabrı ve iffetiyle övülen; kardeşleri tarafından kuyuya atıldıktan sonra Mısır'da önemli bir yönetici konumuna gelen peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. Yusuf",
+      "Hz. İsa"
+    ],
+    "correct": 2,
+    "explanation": "Hz. Yusuf, kıssası Kur'an-ı Kerim'de 'ahsenü'l-kısas' (hikâyelerin en güzeli) olarak nitelenen, sabır ve iffet sembolü peygamberdir.",
+    "hint": "İpucu: Kardeşlerinin kıskançlığına uğramış ve Mısır'a aziz olarak getirilmiş peygamberdir."
+  },
+  {
+    "id": "DINKULTURU3-T29-S05",
+    "prompt": "İnsanın kendisine verilen nimet ve imkânları yerli yerinde kullanması, gereksiz harcamalardan kaçınarak ölçülü hareket etmesi aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "İsraf",
+      "Cimrilik",
+      "Tasarruf",
+      "Tamahkârlık"
+    ],
+    "correct": 2,
+    "explanation": "Tasarruf; kaynakların dengeli, bilinçli ve israf edilmeden kullanılması anlamına gelen olumlu bir tutumdur.",
+    "hint": "İpucu: İsrafın zıddı olan ve kaynakları doğru harcamayı kapsayan tutumdur."
+  },
+  {
+    "id": "DINKULTURU3-T29-S06",
+    "prompt": "Salim duyular İslam'da bilginin temel kaynaklarından biridir. Ancak dış etkenler sebebiyle duyular insanı yanıltabilir.\n\nAşağıdakilerden hangisi duyuların yanılabilirliğine örnek gösterilebilir?",
+    "choices": [
+      "Bir kitabı okuyup özümseyerek yeni bilgiler edinmek",
+      "Sıcak havada karayolunda ilerlerken serap görmek",
+      "Laboratuvarda gözlem ve ölçümle deneyi tamamlamak",
+      "Bir uzmanı dinleyerek teknik konuları öğrenmek"
+    ],
+    "correct": 1,
+    "explanation": "Serap görmek, göz organının optik bir kırılma nedeniyle yanıltıcı algı üretmesine örnektir.",
+    "hint": "İpucu: Algılanan nesnenin ortam şartları sebebiyle olduğundan farklı görülmesi durumu hedeflenmiştir."
+  },
+  {
+    "id": "DINKULTURU3-T29-S07",
+    "prompt": "İnsanın doğuştan getirdiği, yüce bir Yaratıcıya inanma, O'na sığınma ve ibadet etme yatkınlığı aşağıdakilerden hangi kavramla ifade edilir?",
+    "choices": [
+      "Fıtrat",
+      "Taassup",
+      "Hurafa",
+      "Gelenek"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat, insanın doğuştan getirdiği yaratılış yapısını ve Yaratıcıyı tanıma eğilimini ifade eder.",
+    "hint": "İpucu: İnsanın özünde bulunan yaratılış düzeni ve inanma meyli bu terimle anılır."
+  },
+  {
+    "id": "DINKULTURU3-T29-S08",
+    "prompt": "İslam dininde çalışmak ve helal kazanç sağlamak övülmüş, iş ilişkilerinde adalet ve dürüstlük ilkesi benimsenmiştir.\n\nBuna göre aşağıdakilerden hangisi İslam iş ahlakına aykırı bir davranıştır?",
+    "choices": [
+      "İşçinin üstlendiği görevi özenle yapması",
+      "İşverenin çalışanın ücretini zamanında ödemesi",
+      "Satılan malın gizli kusurunu müşteriden saklamak",
+      "Çalışma ortamında iş güvenliği kurallarına uymak"
+    ],
+    "correct": 2,
+    "explanation": "Malın ayıbını gizlemek aldatma ve haksız kazanç kapsamına girdiği için İslam iş ahlakına aykırıdır.",
+    "hint": "İpucu: Dürüstlük ilkeleriyle bağdaşmayan ve karşı tarafı yanıltan tutum hedeflenmektedir."
+  },
+  {
+    "id": "DINKULTURU3-T29-S09",
+    "prompt": "İslam düşüncesinde bilginin bağlayıcı ve nesnel olması esastır. Bu sebeple kişiden kişiye değişen sezgi, rüya ve keşif gibi yollar genelgeçer bir bilgi kaynağı sayılmaz.\n\nBuna göre aşağıdakilerden hangisi İslam'da herkes için geçerli olan temel bilgi kaynaklarından biridir?",
+    "choices": [
+      "Sezgi",
+      "Rüya",
+      "Selim akıl",
+      "Keşif"
+    ],
+    "correct": 2,
+    "explanation": "İslam'da herkes için geçerli ve bağlayıcı olan temel bilgi kaynakları salim duyular, selim akıl ve sadık haberdir. Rüya, sezgi ve keşif kişisel tecrübeler olduğu için nesnel bilgi kaynağı sayılmaz.",
+    "hint": "İpucu: İnsanın doğru ile yanlışı ayırmasını sağlayan ve önyargılardan uzak olan akıl türünü düşünmelisiniz."
+  },
+  {
+    "id": "DINKULTURU3-T29-S10",
+    "prompt": "Allah’ın varlığının sonunun bulunmaması, varlığının ebedî olması ve yokluğunun düşünülememesi anlamına gelen zatî sıfat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kıdem",
+      "Beka",
+      "Vahdaniyet",
+      "Vücud"
+    ],
+    "correct": 1,
+    "explanation": "Beka sıfatı, Allah'ın varlığının sonu olmaması ve ebedî olması anlamına gelir. Kıdem başlangıcının olmaması, Vahdaniyet bir olması, Vücud ise var olması demektir.",
+    "hint": "İpucu: Yaratılanların aksine Allah'ın varlığının ebedîliğini ve sonunun olmadığını ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU3-T30-S01",
+    "prompt": "Yalan üzerine birleşmeleri aklen ve adeten mümkün olmayan bir topluluğun ilettiği mütevatir haber ile peygamberlerin Allah’tan getirdiği vahiyler İslam düşüncesinde bağlayıcı ve kesin bilgi kaynaklarındandır.\n\nBu iki bilgi türünü kapsayan genel kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Salim duyu",
+      "Selim akıl",
+      "Sadık haber",
+      "İlham ve keşif"
+    ],
+    "correct": 2,
+    "explanation": "İslam bilgi anlayışında hem mütevatir haber hem de peygamberlerden gelen vahiy 'sadık haber' başlığı altında değerlendirilir.",
+    "hint": "İpucu: Peygamberlerin getirdiği doğru haberler ile güvenilir toplulukların aktardığı haberlerin ortak üst kavramını düşününüz."
+  },
+  {
+    "id": "DINKULTURU3-T30-S02",
+    "prompt": "Duyu organları insanın dış dünyayı kavramasında temel araçlardandır. Ancak bazı durumlarda dış etkenler sebebiyle duyular insanı yanıltabilir.\n\nAşağıdakilerden hangisi duyuların insanı yanıltabileceğine örnek bir durumdur?",
+    "choices": [
+      "Güneş'in ufukta batarken gerçekte olduğundan daha büyük görünmesi",
+      "Tarihî kaynaklar incelenerek geçmiş olaylar hakkında bilgi edinilmesi",
+      "Laboratuvarda yapılan deneylerle yeni maddelerin yapısının keşfedilmesi",
+      "Mantık kuralları kullanılarak matematiksel bir problemin çözülmesi"
+    ],
+    "correct": 0,
+    "explanation": "Güneş'in batarken kırılma gibi optik illüzyonlar nedeniyle daha büyük görünmesi, görme duyusunun dış etkenlerle yanılabileceğini gösterir.",
+    "hint": "İpucu: Algı yanılması veya fiziksel illüzyon içeren seçeneği aramalısınız."
+  },
+  {
+    "id": "DINKULTURU3-T30-S03",
+    "prompt": "Allah’ın zatî sıfatları yalnızca O’nun varlığına özgü olup diğer varlıklarda benzeri bulunmayan sıfatlardır. Sübuti sıfatlar ise sınırlı olarak diğer varlıklarda da tecelli edebilir.\n\nBuna göre aşağıdakilerden hangisi Allah’ın zatî sıfatlarından biridir?",
+    "choices": [
+      "İlim",
+      "Kudret",
+      "Kıdem",
+      "Basar"
+    ],
+    "correct": 2,
+    "explanation": "Kıdem (varlığının başlangıcının olmaması) Allah'a özgü zatî sıfatlardandır. İlim, kudret ve basar ise sübuti sıfatlardandır.",
+    "hint": "İpucu: Yaratılmışlarda hiçbir şekilde bulunmayan, ezeli olma durumuyla ilgili sıfatı aramalısınız."
+  },
+  {
+    "id": "DINKULTURU3-T30-S04",
+    "prompt": "Allah’ın \"Tevvab\" (tövbeleri çokça kabul eden) ve \"Gaffar\" (günahları bağışlayan) isimlerini öğrenen ve benimseyen bir Müslümandan aşağıdaki davranışlardan hangisini sergilemesi beklenir?",
+    "choices": [
+      "Kendisine karşı yapılan hataları affedip hoşgörüyle karşılamak",
+      "Gereksiz harcamalardan kaçınıp tasarruflu hareket etmek",
+      "Zamanı verimli kullanarak işlerini planlı yürütmek",
+      "Sahip olduğu bilgileri cömertçe başkalarıyla paylaşmak"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın bağışlayıcı ve affedici isimlerini ahlak edinen bir kimseden başkalarının kusurlarını affetmesi beklenir.",
+    "hint": "İpucu: Bağışlama ve affetme anlamı taşıyan isimlerin insandaki yansımasına odaklanın."
+  },
+  {
+    "id": "DINKULTURU3-T30-S05",
+    "prompt": "Kur'an-ı Kerim ayetlerinin ve dinî metinlerin yazıldığı sayfaların etrafını altın tozu ve çeşitli renkli boyalarla ince detaylar halinde süsleme sanatıdır.\n\nEl yazması eserlerde sıkça görülen bu traditional bezeme sanatına ne ad verilir?",
+    "choices": [
+      "Ebru",
+      "Tezhip",
+      "Minyatür",
+      "Musiki"
+    ],
+    "correct": 1,
+    "explanation": "Altın tozu ve boyalarla yapılan geleneksel kitap süsleme sanatına 'tezhip' denir.",
+    "hint": "İpucu: Kelime anlamı 'altınlamak' olan kitap süsleme sanatını düşünün."
+  },
+  {
+    "id": "DINKULTURU3-T30-S06",
+    "prompt": "İslam dininde çalışma hayatında adalet, dürüstlük ve hakkaniyet esas alınır. İş ilişkilerinde hem çalışanın hem de iş verenin sorumlulukları belirlenmiştir.\n\nBuna göre aşağıdakilerden hangisi doğrudan işverenin gözetmesi gereken sorumluluklardan biridir?",
+    "choices": [
+      "İş yerindeki araç ve gereçleri özenle korumak",
+      "Üretim sürecinde işini en iyi şekilde yapmak",
+      "Çalışanın emeğinin karşılığını zamanında ve eksiksiz ödemek",
+      "Mesai saatlerine ve iş yeri kurallarına riayet etmek"
+    ],
+    "correct": 2,
+    "explanation": "Çalışanın hak ettiği ücreti vaktinde ve eksiksiz vermek doğrudan işverenin yükümlülüğündedir.",
+    "hint": "İpucu: 'İşçinin hakkını teri kurumadan veriniz' hadisiyle doğrudan uyuşan görevi arayın."
+  },
+  {
+    "id": "DINKULTURU3-T30-S07",
+    "prompt": "Kur'an-ı Kerim'de \"Ahsenü'l-Kasas\" (Hikâyelerin En Güzeli) şeklinde nitelendirilen kıssanın sahibi olan; sabrı, iffeti ve rüya yorumlama ilmiyle öne çıkan peygamber aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hz. Musa",
+      "Hz. Yusuf",
+      "Hz. İbrahim",
+      "Hz. İsmail"
+    ],
+    "correct": 1,
+    "explanation": "Kur'an-ı Kerim'de kıssası 'en güzel hikaye' olarak anılan ve rüya tabiri yeteneği verilen peygamber Hz. Yusuf'tur.",
+    "hint": "İpucu: Kardeşleri tarafından kuyuya atılan ve Mısır'da yönetici olan peygamberi hatırlayın."
+  },
+  {
+    "id": "DINKULTURU3-T30-S08",
+    "prompt": "“Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur.”\n(İsrâ suresi, 36. ayet)\n\nBu ayete göre bir Müslümandan aşağıdakilerden hangisinden kaçınması beklenir?",
+    "choices": [
+      "Elde ettiği verileri inceleyip doğrulamaktan",
+      "Zan ve kulaktan dolma bilgilerle hüküm vermekten",
+      "Bilginin doğruluğunu araştırıp sorgulamaktan",
+      "Salim duyu organlarını doğru alanda kullanmaktan"
+    ],
+    "correct": 1,
+    "explanation": "Ayet kesin bilgiye dayanmayan iddia, zan ve kulaktan dolma bilgilerle hareket etmeyi yasaklamaktadır.",
+    "hint": "İpucu: Kesin olmayan bilgiye dayanarak hareket etme durumunu içeren olumsuz davranışı bulun."
+  },
+  {
+    "id": "DINKULTURU3-T30-S09",
+    "prompt": "Allah’ın tekliğini, samed (hiçbir şeye muhtaç olmaması) oluşunu, doğurmadığını ve doğurulmadığını bildiren, İslam'ın tevhit inancını en kısa ve net şekilde özetleyen sure aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fatiha suresi",
+      "İhlas suresi",
+      "Felak suresi",
+      "Nas suresi"
+    ],
+    "correct": 1,
+    "explanation": "İhlas suresi Allah'ın birliğini (tevhit), eşi ve benzeri olmadığını bildiren temel suredir.",
+    "hint": "İpucu: 'De ki: O Allah tektir...' ayetiyle başlayan sureyi hatırla."
+  },
+  {
+    "id": "DINKULTURU3-T30-S10",
+    "prompt": "İslam dininde insanın ön yargılardan, bencil arzulardan ve olumsuz duygulardan arınarak doğru karar vermesini ve hakikate ulaşmasını sağlayan akıl türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Selim akıl",
+      "Salim duyu",
+      "Mütevatir haber",
+      "Sadık haber"
+    ],
+    "correct": 0,
+    "explanation": "İslam düşüncesinde insanın nefsi arzuların ve ön yargıların etkisinde kalmadan doğru bilgiye ve ahlaki yargılara ulaşmasını sağlayan akla 'selim akıl' denir.",
+    "hint": "İpucu: Kötü duygulardan ve bencil arzuların baskısından uzak, insanı doğruya ve hakikate yönlendiren akıl yapısını düşünmelisiniz."
   }
 ]
