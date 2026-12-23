@@ -388,5 +388,135 @@
     "correct": 0,
     "explanation": "Dinî yorumlar ilahi vahiy gibi evrensel ve mutlak bağlayıcı değildir; zaman ve şartlara göre değişebilir, benimsenmesi ihtiyaridir.",
     "hint": "İpucu: Mezheplerin veya âlimlerin içtihatlarının dinin kendisiyle aynı kesinlik ve bağlayıcılıkta olup olmadığını değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T04-S01",
+    "prompt": "Fıkıh usulünün ilkelerini sistemli bir şekilde ele alan \"er-Risâle\" adlı eserin müellifidir. Hicaz fıkhı ile Irak fıkhının metotlarını sentezlemiş, ömrünün son döneminde Mısır'a giderek değişen şartlara göre bazı ictihatlarını güncellemiştir.\n\nBu metinde hakkında bilgi verilen fıkhi mezhep imamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahmed bin Hanbel",
+      "İmam Şâfiî",
+      "İmam Mâlik",
+      "Ebû Hanîfe"
+    ],
+    "correct": 1,
+    "explanation": "Fıkıh usulü alanında yazılmış ilk müstakil eser olan 'er-Risâle'nin yazarı ve Şâfiî mezhebinin kurucusu İmam Şâfiî'dir.",
+    "hint": "İpucu: Fıkıh usulü ilminin kurucusu sayılan ve Mısır'da 'kavl-i cedîd' (yeni görüşler) dönemini başlatan İslam âlimini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T04-S02",
+    "prompt": "İslam dininde insanların gizli hâllerini, kişisel sırlarını, ayıp ve kusurlarını rızaları olmaksızın merak edip araştırmak kesin olarak yasaklanmıştır.\n\nBu olumsuz tutum ve davranış aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Tecessüs",
+      "Kibir",
+      "Haset",
+      "Gıybet"
+    ],
+    "correct": 0,
+    "explanation": "İnsanların gizli hallerini ve mahremiyetini araştırma eylemi İslam ahlakında 'tecessüs' kavramıyla karşılanır.",
+    "hint": "İpucu: Hucurat suresinde 'Birbirinizin kusurlarını araştırmayın' uyarısıyla yasaklanan kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T04-S03",
+    "prompt": "Sıffîn Savaşı'nın ardından hakem olayına tepki göstererek Hz. Ali'nin ordusundan ayrılan ve büyük günah işleyen bir kimsenin dinden çıkarak kâfir olduğunu savunan itikadi-siyasi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eş'arilik",
+      "Mâtürîdîlik",
+      "Hâricîlik",
+      "Zeydiyye"
+    ],
+    "correct": 2,
+    "explanation": "Hz. Ali'nin ordusundan ayrılarak 'Hüküm yalnızca Allah'ındır' sloganıyla ortaya çıkan ve büyük günah işleyeni tekfir eden ilk fırka Hâricîliktir.",
+    "hint": "İpucu: Kelime anlamı olarak 'ayrılanlar, isyan edenler' manasına gelen fırkayı göz önüne getiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T04-S04",
+    "prompt": "Hz. Muhammed (sav), bir nehir kenarında abdest alırken suyu bolca kullanan Sa'd b. Ebî Vakkas'a \"Akan bir nehirde bile olsan suyu israf etme!\" ikazında bulunmuştur.\n\nBu hadiste İslam'ın çevreye yönelik ilkelerinden hangisi doğrudan vurgulanmaktadır?",
+    "choices": [
+      "Doğal kaynakların bilinçli ve tasarruflu kullanılması",
+      "Hayvan neslinin ve biyoçeşitliliğin korunması",
+      "Şehirleşmede yeşil alanların çoğaltılması",
+      "Tarımsal üretimin artırılması"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerif, su gibi tükenmez gibi görünen kaynakların dahi ölçülü, israftan uzak ve tasarruflu kullanılması gerektiğini belirtmektedir.",
+    "hint": "İpucu: Peygamberimizin nehir kenarında bile olsa aşırı su kullanımına getirdiği sınırlamayı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T04-S05",
+    "prompt": "Kul hakkı, insanların can, mal, namus ve kişilik haklarına yönelik her türlü haksızlığı ve adaletsizliği ifade eder.\n\nBuna göre aşağıdakilerden hangisi kul hakkı ihlaline örnek gösterilemez?",
+    "choices": [
+      "Sınavda kopya çekerek hak etmediği bir başarı elde etmek",
+      "Mazeretsiz olarak vaktinde kılınmayan farz namazları kaza etmek",
+      "Toplu taşıma araçlarında başkalarının sırasını gasp etmek",
+      "Kusurlu bir malı sağlam gibi göstererek alıcıyı yanıltmak"
+    ],
+    "correct": 1,
+    "explanation": "Farz namazları aksatmak veya kaza etmek doğrudan Allah hakkı kapsamında değerlendirilir; diğer şıklar insanların haklarını çiğnemektir.",
+    "hint": "İpucu: İnsanlar arası hak ve hukuku değil, doğrudan birey ile Allah arasındaki ibadet sorumluluğunu ilgilendiren seçeneğe odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T04-S06",
+    "prompt": "Hz. Peygamber'in vefatından sonra ortaya çıkan hilafet meselesi ve ardından yaşanan Cemel ve Sıffîn gibi olaylar, Müslümanlar arasında itikadi ve siyasi mezheplerin teşekkül etmesinde belirleyici olmuştur.\n\nBu durum dinî yorum farklılıklarının ortaya çıkmasında aşağıdaki sebeplerden hangisinin etkili olduğunu gösterir?",
+    "choices": [
+      "Coğrafi yapı",
+      "Siyasi sebepler",
+      "Kültürel unsurlar",
+      "İnsanın mizacı"
+    ],
+    "correct": 1,
+    "explanation": "Yönetim, liderlik (hilafet) ve devlet idaresi mücadeleleri 'siyasi sebepler' başlığı altında yer alır.",
+    "hint": "İpucu: Devlet yönetimi, halifelik tayini ve yaşanan iktidar mücadelelerinin hangi alanla ilgili olduğunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T04-S07",
+    "prompt": "Hz. Muhammed (sav) tarafından hazırlanan Medine Sözleşmesi'nde yer alan \"Müslümanlar ve gayrimüslimler kendi inançlarına göre özgürce yaşayacaklardır.\" maddesi aşağıdaki ilkelerden hangisine verilen önemi gösterir?",
+    "choices": [
+      "Din ve vicdan hürriyetine",
+      "Kabile üstünlüğünün devamına",
+      "Ticari tekellerin kurulmasına",
+      "Dışa kapalı bir toplum inşasına"
+    ],
+    "correct": 0,
+    "explanation": "Farklı inanç sahiplerinin dinlerini serbestçe yaşayabilmesi din ve vicdan özgürlüğünün temel bir göstergesidir.",
+    "hint": "İpucu: Kişinin kendi inancını serbestçe yerine getirebilmesi temel haklardan hangisiyle ilgilidir?"
+  },
+  {
+    "id": "DINKULTURU4-T04-S08",
+    "prompt": "İslam ahlakında kişinin sözlerinde, davranışlarında ve niyetinde gerçeğe bağlı kalması, içi ile dışının, özü ile sözünün bir olması şeklinde tanımlanan erdem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sıdk (Doğruluk)",
+      "Şecaat (Cesaret)",
+      "İffet (Nezaket)",
+      "Hikmet (Bilgelik)"
+    ],
+    "correct": 0,
+    "explanation": "Sıdk; doğruluk, dürüstlük ve sözün gerçeğe uygun olması anlamına gelen temel bir erdemdir.",
+    "hint": "İpucu: Peygamberlerin 'dosdoğru ve dürüst olmak' anlamına gelen temel sıfatını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T04-S09",
+    "prompt": "Şia'nın İmamiye ekolüne göre inanç esasları arasında sayılan; peygamberden sonra toplumu yönetme ve dinî hükümleri açıklama görevinin Hz. Ali ve onun soyundan gelen günahsız zatlara ait olduğunu kabul eden ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevhit",
+      "Nübüvvet",
+      "İmamet",
+      "Mead"
+    ],
+    "correct": 2,
+    "explanation": "Şia mezhebinde devlet başkanlığı ve dinî rehberliğin Hz. Ali ve soyundan gelen on iki imama ait olduğunu savunan inanç esası imamettir.",
+    "hint": "İpucu: On İki İmamın masumiyetine ve dini rehberliğine dayanan temel prensibi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T04-S10",
+    "prompt": "Din ile dinî yorum arasındaki ilişkiyle ilgili;\nI. Din vahye dayanır, dinî yorumlar ise insanların anlama ve kavrama biçimleridir.\nII. Dinin temel esasları evrensel ve değişmezdir, yorumlar zamana ve şartlara göre değişebilir.\nIII. Dinî yorumların her biri, tıpkı vahyin kendisi gibi tüm Müslümanlar için bağlayıcıdır.\nyargılarından hangileri doğrudur?",
+    "choices": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correct": 1,
+    "explanation": "Din vahye dayalı ve değişmezdir; dinî yorumlar insan ürünü olup şartlara göre değişebilir. Ancak mezhep veya dinî yorumlar tüm Müslümanlar için genel bir bağlayıcılık taşımaz; bağlayıcı olan vahyin kendisidir. Dolayısıyla III. öncül yanlıştır.",
+    "hint": "İpucu: Bir âlimin ya da mezhebin ictihadının tüm İslam âlemi için bağlayıcı olup olmadığını göz önüne alınız."
   }
 ]
