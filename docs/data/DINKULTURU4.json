@@ -258,5 +258,135 @@
     "correct": 0,
     "explanation": "Ayet doğrudan doğru yolda kalmayı, haktan sapmamayı, dürüstlük ve istikamet üzere bir yaşam sürmeyi emretmektedir.",
     "hint": "İpucu: 'Doğru olmak' ve haktan ayrılmamak anlamına gelen ahlaki erdemi arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T03-S01",
+    "prompt": "Bir kimsenin sahip olduğu maddi veya manevi imkânların, başarıların ya da güzelliklerin yok olmasını istemek ve onun bu durumundan rahatsızlık duymak şeklinde tanımlanan kötü tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kibir",
+      "Haset",
+      "Tecessüs",
+      "İsraf"
+    ],
+    "correct": 1,
+    "explanation": "Haset, başkasının elindeki nimeti kıskanıp onun yok olmasını temenni etmektir.",
+    "hint": "İpucu: Günlük dilde 'kıskançlık' veya başkasının iyi durumunu çekememe olarak bilinen ahlaki zaafı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T03-S02",
+    "prompt": "“Şüphesiz Allah size emanetleri ehline vermenizi ve insanlar arasında hükmettiğiniz zaman adaletle hükmetmenizi emreder…”\n(Nisâ suresi, 58. ayet)\n\nBu ayette adalet anlayışının gereği olarak aşağıdaki ilkelerden hangisi doğrudan vurgulanmaktadır?",
+    "choices": [
+      "Liyakat",
+      "Tasarruf",
+      "Şeffaflık",
+      "Hoşgörü"
+    ],
+    "correct": 0,
+    "explanation": "Ayetteki 'emanetleri ehline vermek' ifadesi, görev ve sorumlulukların layık olan, yeterli kimselere verilmesi yani liyakat ilkesiyle ilgilidir.",
+    "hint": "İpucu: Bir görevi, o işe en yetkin ve donanımlı kişiye teslim etme ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T03-S03",
+    "prompt": "Hz. Muhammed (sav), Medine ve çevresindeki bazı alanları koruma altına almış; buralardaki ağaçların kesilmesini, bitki örtüsünün tahrip edilmesini ve hayvanların avlanmasını kesin bir dille yasaklamıştır.\n\nHz. Peygamber’in bu uygulaması doğrudan aşağıdakilerden hangisini amaçlamaktadır?",
+    "choices": [
+      "Şehir savunmasını kolaylaştırmayı",
+      "Ticari gelirleri artırmayı",
+      "Doğal çevreyi ve canlı türlerini korumayı",
+      "Kabileler arası rekabeti sonlandırmayı"
+    ],
+    "correct": 2,
+    "explanation": "Ağaç kesmenin ve avlanmanın yasaklanması çevre ve biyoçeşitliliğin korunmasına yönelik bir çevre ahlakı uygulamasıdır.",
+    "hint": "İpucu: Ağaçların ve yaban hayatının tahrip edilmesini engellemenin doğa üzerindeki amacını göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU4-T03-S04",
+    "prompt": "Sosyal medyada bir arkadaşının kişisel yazışmalarını, gizli fotoğraflarını veya kişisel bilgilerini kendisinden izin almadan başkalarıyla paylaşan bir kişi, İslam ahlakındaki aşağıdaki temel hak ve ilkelerden hangisini ihlal etmiş olur?",
+    "choices": [
+      "Özel hayatın gizliliğini",
+      "Düşünce ve kanaat özgürlüğünü",
+      "İbadet ve inanç hürriyetini",
+      "Çalışma ve sözleşme hakkını"
+    ],
+    "correct": 0,
+    "explanation": "Kişinin rızası olmaksızın şahsi yazışma veya görsellerinin paylaşılması mahremiyetin ve özel hayatın gizliliğinin ihlalidir.",
+    "hint": "İpucu: Kişinin başkalarından saklı tutmak istediği mahrem alanına saygı duyulması ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T03-S05",
+    "prompt": "İslam dininin farklı coğrafyalara yayılmasıyla birlikte Müslümanlar; İran, Şam, Mısır ve Horasan gibi bölgelerde yaşayan halkların örf, adet ve yaşam biçimleriyle karşılaşmışlardır. İslam bilginleri, dinin temel esaslarına aykırı olmayan gelenekleri dikkate alarak fetvalar vermiş ve farklı içtihatlar geliştirmişlerdir.\n\nBu metin dinî yorum farklılıklarının sebeplerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Siyasi ortam",
+      "Kültürel etkenler",
+      "İnsanın fiziki yapısı",
+      "Metinlerin lafız özellikleri"
+    ],
+    "correct": 1,
+    "explanation": "Farklı toplumların örf, adet ve geleneklerinin yorumlara yansıması dinî yorum farklılıklarının kültürel sebepleri arasında yer alır.",
+    "hint": "İpucu: Toplumların nesilden nesile aktardığı gelenek, görenek ve hayat tarzlarının fıkhi hükümlere etkisine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T03-S06",
+    "prompt": "Fıkıh ilminde aklı ve ictihadı geniş ölçüde kullanan, henüz karşılaşılmamış olaylara da farazi çözümler üreten ve İslam dünyasında 'İmam-ı Azam' unvanıyla tanınan fıkhi yorum öncüsü aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Şafii",
+      "Ebu Hanife",
+      "İmam Malik",
+      "Ahmed bin Hanbel"
+    ],
+    "correct": 1,
+    "explanation": "Ebu Hanife, rey ehlinin öncüsü olup Hanefi mezhebinin kurucusudur ve 'Büyük İmam' anlamına gelen 'İmam-ı Azam' unvanıyla bilinir.",
+    "hint": "İpucu: Hanefi mezhebine adını veren büyük bilgini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T03-S07",
+    "prompt": "İslam düşüncesinde ortaya çıkan erken dönem itikadi fırkalardan biridir. Akla ve mantıksal çıkarımlara büyük önem vermiş; inanç esaslarını tevhid, adalet, va’d ve vaîd, el-menzile beyne’l-menzileteyn ve emr-i bi’l-maruf nehy-i ani’l-münker olmak üzere beş temel ilke (usûl-i hamse) çerçevesinde sistemleştirmiştir.\n\nBu metinde hakkında bilgi verilen itikadi ekol aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mutezile",
+      "Eş’arilik",
+      "Maturidilik",
+      "Haricilik"
+    ],
+    "correct": 0,
+    "explanation": "Beş temel ilke (usûl-i hamse) ve akılcı din söylemi Mutezile mezhebinin temel özelliğidir.",
+    "hint": "İpucu: 'Beş esas' (usûl-i hamse) anlayışını benimseyen akılcı itikadi fırkayı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T03-S08",
+    "prompt": "Hz. Peygamber, “Gıybet nedir, bilir misiniz?” diye sormuş; sahabiler “Allah ve Resûlü daha iyi bilir.” deyince de “Kardeşini hoşlanmadığı bir şey ile anmandır.” buyurmuştur.\n\nBuna göre aşağıdaki durumlardan hangisi gıybet kapsamında değerlendirilemez?",
+    "choices": [
+      "Kişinin bulunmadığı bir ortamda onun eksikliklerinden söz etmek",
+      "Arkadaşının kusurlarını arkasından konuşarak eğlence konusu yapmak",
+      "Bir kişinin fiziki kusurlarını o ortamda yokken taklit etmek",
+      "Haksızlığa uğrayan bir kimsenin hakkını aramak için yargıya başvurması"
+    ],
+    "correct": 3,
+    "explanation": "Hakkını aramak veya adaleti sağlamak amacıyla yetkili makamlara başvurarak şikâyette bulunmak gıybet sayılmaz.",
+    "hint": "İpucu: Kötü niyet içermeyen, adaletin tecellisi ve meşru hak arama amacıyla yapılan başvuruyu belirleyiniz."
+  },
+  {
+    "id": "DINKULTURU4-T03-S09",
+    "prompt": "İslam dininde cihat kavramı; kötülüğü engellemek, iyiliği yaymak, bireyin nefsiyle ve kötü arzularıyla mücadele etmesi gibi geniş bir gayreti kapsar.\n\nBuna göre aşağıdakilerden hangisi cihat kavramının ruhuna aykırı bir tutumdur?",
+    "choices": [
+      "Kişinin haram ve günahlardan korunmak için çaba sarf etmesi",
+      "İnancı zorla kabul ettirmek amacıyla insanlara baskı uygulanması",
+      "Toplumun refahı ve adaleti için ilim yoluyla hizmet üretilmesi",
+      "Mazlumları korumak ve haksız saldırıları defetmek için gayret edilmesi"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da dinde zorlama yoktur (Bakara, 256). İnancı yaymak için baskı ve zorbalık yapmak cihat ruhuyla bağdaşmaz.",
+    "hint": "İpucu: 'Dinde zorlama yoktur' ilkesini ihlal eden seçeneği bulunuz."
+  },
+  {
+    "id": "DINKULTURU4-T03-S10",
+    "prompt": "Din ilahidir, vahye dayanır ve değişmez temel kurallar içerir. Dinî yorum ise dinin anlaşılma ve uygulanma biçimidir.\n\nBuna göre “dinî yorumlar” (mezhepler) ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Tüm Müslümanlar için mutlak bağlayıcı kurallar içerir.",
+      "İnsan aklının ve ictihadının ürünü olduğu için görecelidir.",
+      "Zamanın ve şartların değişmesiyle yeni yorumlar ortaya çıkabilir.",
+      "İslam düşüncesinde bir zenginlik ve kolaylık olarak görülür."
+    ],
+    "correct": 0,
+    "explanation": "Dinî yorumlar ilahi vahiy gibi evrensel ve mutlak bağlayıcı değildir; zaman ve şartlara göre değişebilir, benimsenmesi ihtiyaridir.",
+    "hint": "İpucu: Mezheplerin veya âlimlerin içtihatlarının dinin kendisiyle aynı kesinlik ve bağlayıcılıkta olup olmadığını değerlendiriniz."
   }
 ]
