@@ -1168,5 +1168,2735 @@
     "correct": 2,
     "explanation": "Mezhepler dinin kendisi değil, dinin beşerî yorumlarıdır. Bu sebeple ortaya konan içtihatlar değişkenlik gösterebilir ve tüm Müslümanlar için evrensel bir bağlayıcılığı yoktur.",
     "hint": "İpucu: Mezheplerin dinin özü değil, insani birer anlama ve yorumlama faaliyeti olduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU4-T10-S01",
+    "prompt": "İslam düşüncesinde fıkıh usulünü sistemleştiren ve bu alanda günümüze ulaşan ilk müstakil eser olan \"er-Risâle\"yi kaleme alan İslam âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Şafii",
+      "İmam Malik",
+      "Ebu Hanife",
+      "Ahmed bin Hanbel"
+    ],
+    "correct": 0,
+    "explanation": "Fıkıh usulü ilminin kurucusu kabul edilen ve bu alanda günümüze ulaşan ilk metodoloji eseri olan \"er-Risâle\"yi yazan âlim İmam Şafii'dir.",
+    "hint": "İpucu: Mekke ve Medine'de tahsil görüp daha sonra Mısır'a yerleşen, kendi adıyla anılan fıkhi mezhebin önderidir."
+  },
+  {
+    "id": "DINKULTURU4-T10-S02",
+    "prompt": "Bir kimse hakkında kesin bilgi ve somut bir delil bulunmaksızın onun kötü niyetli olduğuna hükmetmek, hakkında asılsız tahmin ve şüpheler beslemek İslam ahlakında hoş karşılanmamıştır.\n\nBu metinde yerilen tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kibir",
+      "Sû-i zan",
+      "Haset",
+      "İsraf"
+    ],
+    "correct": 1,
+    "explanation": "Kişi hakkında somut delil olmadan olumsuz düşünce ve şüphe beslemek \"sû-i zan\" olarak tanımlanır.",
+    "hint": "İpucu: 'Zan' kavramının olumsuz ve kötüye yorulan türüdür."
+  },
+  {
+    "id": "DINKULTURU4-T10-S03",
+    "prompt": "İslam tarihinde Hz. Osman'ın şehit edilmesi, ardından yaşanan Cemel ve Sıffin savaşları ile Hakem Olayı gibi gelişmeler Müslümanlar arasında derin görüş ayrılıklarına yol açmış, zamanla bazı mezheplerin şekillenmesinde belirleyici olmuştur.\n\nBu metin, mezheplerin ortaya çıkışına zemin hazırlayan aşağıdaki sebeplerden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Coğrafi faktörler",
+      "Kültürel etkileşim",
+      "Siyasi gelişmeler",
+      "İnsanın yapısı"
+    ],
+    "correct": 2,
+    "explanation": "Hakem Olayı ve hilafet tartışmaları gibi olaylar itikadi ve siyasi mezheplerin doğuşundaki siyasi etkenlerdir.",
+    "hint": "İpucu: Devlet yönetimi, savaşlar ve iktidar mücadelelerini ifade eden alanı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T10-S04",
+    "prompt": "Hz. Muhammed (sav) ordusuyla sefere çıktığı sırada yol kenarında yeni doğum yapmış yavrularını emziren bir köpeği görmüş; bir sahabiyi o köpeğin ve yavrularının rahatsız edilmemesi için nöbetçi olarak görevlendirmiştir.\n\nBu olay İslam dininin aşağıdakilerden hangisine verdiği öneme örnektir?",
+    "choices": [
+      "Çevre ve canlı haklarına",
+      "Ticari dürüstlüğe",
+      "İbadetlerin vakitlerine",
+      "Bilgi güvenliğine"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Peygamber'in yavrularını emziren köpeği korumak için nöbetçi bırakması, İslam'ın hayvanlara ve çevreye verdiği şefkat ve koruma bilincini gösterir.",
+    "hint": "İpucu: Doğadaki canlıların korunması ve merhamet duygusuyla ilgilidir."
+  },
+  {
+    "id": "DINKULTURU4-T10-S05",
+    "prompt": "“Ey iman edenler! Allah için hakkı ayakta tutan, adaletle şahitlik eden kimseler olun. Bir topluluğa olan kininiz, sizi adaletsizliğe sevk etmesin. Âdil olun; bu, takvaya daha uygundur…”\n(Mâide suresi, 8. ayet)\n\nBu ayette yargı ve yönetimde adaletin aşağıdaki ilkelerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "Hesap verebilirlik",
+      "Objektiflik ve tarafsızlık",
+      "Liyakat",
+      "Gizlilik"
+    ],
+    "correct": 1,
+    "explanation": "Ayette kişisel kızgınlık ve nefretin dahi adaleti saptırmaması gerektiği bildirilerek tarafsızlık ve tarafsız adalet anlayışı emredilmektedir.",
+    "hint": "İpucu: Karar verirken duygulara, taraftarlığa ya da düşmanlığa kapılmamayı ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T10-S06",
+    "prompt": "İnternet ortamında ve sosyal paylaşım sitelerinde sahte profiller açarak bir kişinin itibarını zedelemek, onun hakkında asılsız iddialar yaymak veya tehditkâr iletiler göndermek gibi davranışlar sergilenmektedir.\n\nBu tür olumsuz durumlar bilişim ve teknoloji ahlakında aşağıdaki kavramlardan hangisiyle adlandırılır?",
+    "choices": [
+      "Siber zorbalık",
+      "Dijital okuryazarlık",
+      "Telif hakkı",
+      "Bilgi madenciliği"
+    ],
+    "correct": 0,
+    "explanation": "Sanal mecralarda bireylere hakaret etme, tehditte bulunma, küçük düşürücü içerikler paylaşma eylemlerine siber zorbalık adı verilir.",
+    "hint": "İpucu: Sanal dünyada başkalarını baskı altına alıp taciz eden davranış türüdür."
+  },
+  {
+    "id": "DINKULTURU4-T10-S07",
+    "prompt": "Bir kişinin işlemediği bir suçu, yapmadığı bir kötülüğü veya taşımadığı olumsuz bir vasfı ona isnat ederek toplum içinde küçük düşürülmesine ve haksız yere suçlanmasına neden olan davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "Haset",
+      "İftira",
+      "Riya"
+    ],
+    "correct": 2,
+    "explanation": "İftira; masum bir insana yapmadığı bir şeyi isnat etmek, onu asılsız yere suçlamaktır.",
+    "hint": "İpucu: Birine işlemediği bir suçu kasten yüklemek anlamına gelir."
+  },
+  {
+    "id": "DINKULTURU4-T10-S08",
+    "prompt": "Fıkhi ve itikadi görüşleriyle kendi adını taşıyan mezhebin kurucusu ve itikatta Şia’nın altıncı imamı kabul edilen İslam âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cafer es-Sadık",
+      "Ebu Mansur el-Matüridi",
+      "Hasan el-Basri",
+      "Ebu'l-Hasan el-Eş'ari"
+    ],
+    "correct": 0,
+    "explanation": "Caferilik mezhebine adını veren ve Şii İmamiye ekolünün altıncı imamı olan büyük İslam âlimi Cafer es-Sadık'tır.",
+    "hint": "İpucu: Adı Caferilik mezhebiyle özdeşleşen imamdır."
+  },
+  {
+    "id": "DINKULTURU4-T10-S09",
+    "prompt": "Ebu'l-Hasan el-Eş'ari'nin önderliğinde gelişen, nassı esas almakla birlikte itikadi meselelerin savunulmasında ve açıklanmasında akli delillere de yer veren Ehl-i Sünnet mezhebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mutezile",
+      "Eşarilik",
+      "Haricilik",
+      "Zeydiye"
+    ],
+    "correct": 1,
+    "explanation": "Ebu'l-Hasan el-Eş'ari tarafından kurulan ve kelami yöntemlerle Ehl-i Sünnet inancını savunan itikadi mezhep Eşariliktir.",
+    "hint": "İpucu: Kurucusunun ismiyle anılan Sünni itikadi mezheptir."
+  },
+  {
+    "id": "DINKULTURU4-T10-S10",
+    "prompt": "İslam dininde dinî yorum farklılıkları (mezhepler) ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Her coğrafya ve dönem için değişmez kanunlardır.",
+      "Dinin ana esasları gibi kesin ve bağlayıcı hükümlerdir.",
+      "Âlimlerin metinleri anlama ve hayata aktarma çabalarıdır.",
+      "Hz. Muhammed'in sağlığında sistemleşmiş kurumlardır."
+    ],
+    "correct": 2,
+    "explanation": "Mezhepler dinin kendisi değil; âlimlerin ayet ve hadisleri çağın şartlarına göre yorumlayıp insanlara yol gösterme çabalarının ürünü olan fikrî ekollerdir.",
+    "hint": "İpucu: Mezheplerin birer 'yorum' ve 'zenginlik' olduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU4-T11-S01",
+    "prompt": "İslam’ın temel esaslarından biri olan bu inanç; Allah’ın varlığına, birliğine, O’nun eşi ve benzeri bulunmadığına inanmayı ifade eder. Peygamberlerin tarihteki ortak mesajı da bu esasa dayanmaktadır.\n\nBu metinde bahsedilen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tebliğ",
+      "Tevhit",
+      "Hikmet",
+      "Sünnet"
+    ],
+    "correct": 1,
+    "explanation": "Tevhit; Allah’ın bir olduğuna, tek olduğuna ve eşi benzeri bulunmadığına inanmaktır. Bütün peygamberlerin ortak tebliğ esası tevhit inancıdır.",
+    "hint": "İpucu: Allah'ı birleme ve O'na hiçbir şeyi ortak koşmama esasına dayanan temel inanç ilkemizi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T11-S02",
+    "prompt": "Bir şirkette yeni açılan müdürlük kadrosu için yöneticiler; adayların akrabalık bağlarına veya kişisel yakınlıklarına değil, eğitim durumlarına, tecrübelerine ve işi yürütme kabiliyetlerine bakarak görevlendirme yapmışlardır.\n\nBu durum adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Şeffaflık",
+      "Liyakat",
+      "Hesap verebilirlik"
+    ],
+    "correct": 2,
+    "explanation": "İşi, o işe en layık ve ehil olan kişiye verme prensibi liyakat ilkesiyle açıklanır.",
+    "hint": "İpucu: Bir işin veya görevin hak edene, işin ehli olan kimseye verilmesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T11-S03",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde şöyle buyurmuştur:\n“Akan bir nehirde bile abdest alıyor olsanız suyu israf etmeyiniz.”\n\nBu hadiste vurgulanan temel anlayış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğal kaynakların bilinçli ve ölçülü kullanılması",
+      "İbadetlerin vaktinde yerine getirilmesi",
+      "Toplumsal dayanışmanın artırılması",
+      "Ticari hayatta dürüst olunması"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte, bol imkânlar içinde dahi olunsa kaynakların (suyun) israf edilmemesi gerektiği, doğanın bilinçli tüketilmesi vurgulanmaktadır.",
+    "hint": "İpucu: Nehir kıyısında bile olsa suyun gereksiz harcanmaması öğüdünün çevre kaynaklarıyla ilişkisini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T11-S04",
+    "prompt": "İnsanların gizli hallerini, ayıp ve kusurlarını, özel hayatlarının mahremiyetini araştırmak İslam ahlakında yasaklanmış olumsuz bir davranıştır.\n\nBu metinde açıklanan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "Haset",
+      "Tecessüs",
+      "İftira"
+    ],
+    "correct": 2,
+    "explanation": "İnsanların gizli durumlarını ve özel hayatlarını araştırma eylemine tecessüs denir ve Hucurat suresi 12. ayette sakınılması emredilmiştir.",
+    "hint": "İpucu: Başkalarının özel mahremiyetini ve gizli durumlarını merak edip kurcalamayı ifade eden terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T11-S05",
+    "prompt": "Ahmet, internette dolaşırken bir siyasetçi hakkında çıkan olumsuz bir haberi görmüş ancak “Bir konuda emin olmadan, olayın aslını araştırmadan hiç kimse hakkında kesin yargıda bulunmamalıyım.” diyerek haberi paylaşmamıştır.\n\nAhmet’in bu tutumu İslam ahlakındaki aşağıdaki ilkelerden hangisine uygun hareket ettiğini gösterir?",
+    "choices": [
+      "Gıybet etmekten kaçınma",
+      "Suizandan ve teyitsiz bilgiden sakınma",
+      "İnfüse ve hayra teşvik etme",
+      "Tutumlu ve iktisatlı olma"
+    ],
+    "correct": 1,
+    "explanation": "Hakkında kesin bilgi sahibi olunmayan haberlere hemen inanıp insanları suçlamak suizandır. Ahmet teyitsiz bilgiye güvenmeyerek doğru bir tutum sergilemiştir.",
+    "hint": "İpucu: Doğruluğundan emin olunmayan bilgiyle hareket etmemek ve insanlar hakkında asılsız kötü düşünceye kapılmamak kavramını düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T11-S06",
+    "prompt": "İslam coğrafyası genişledikçe farklı iklim, örf ve yaşam tarzlarına sahip toplumlar İslam dinini benimsemiştir. Âlimler, temel dinî esasları korumakla birlikte, kendi bölgelerinin coğrafi koşullarını ve toplumsal ihtiyaçlarını göz önünde bulundurarak bazı pratik konularda farklı çözümler üretmişlerdir.\n\nBu metin dinî yorum farklılıklarının ortaya çıkışındaki hangi sebeple ilgilidir?",
+    "choices": [
+      "İnsanın yapısı",
+      "Siyasi sebepler",
+      "Coğrafi ve kültürel etkenler",
+      "Dinî metinlerin yapısı"
+    ],
+    "correct": 2,
+    "explanation": "Farklı bölgelerin iklim, örf, gelenek ve coğrafi yapısı Âlimlerin içtihatlarını etkilemiş, yorum farklılıklarına yol açmıştır.",
+    "hint": "İpucu: Yaşanılan mekân, iklim ve toplumların yerel geleneklerinin dinî yorumlara etkisini dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T11-S07",
+    "prompt": "Medine halkının uygulamalarını (amel-i ehl-i Medine) önemli bir dinî delil sayan ve temel fıkıh kaynaklarından olan “el-Muvatta” adlı eseriyle bilinen mezhep imamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Şafii",
+      "İmam Malik bin Enes",
+      "Ebu Hanife",
+      "İmam Ahmed bin Hanbel"
+    ],
+    "correct": 1,
+    "explanation": "Maliki mezhebinin kurucusu olan İmam Malik bin Enes, Medine ehlinin uygulamasını delil kabul etmiş ve el-Muvatta eserini kaleme almıştır.",
+    "hint": "İpucu: Medine ekolünün temsilcisi olan ve el-Muvatta isimli eseriyle tanınan fıkıh âlimini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T11-S08",
+    "prompt": "Ebu Hanife’nin dinî anlayışı çerçevesinde oluşan; dinî konularda nakil ile akıl arasında denge kuran ve Türkler arasında oldukça yaygın olan itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridilik",
+      "Eşarilik",
+      "Mutezile",
+      "Zeydiye"
+    ],
+    "correct": 0,
+    "explanation": "İmam Matüridi tarafından sistemleştirilen Matüridilik, Ebu Hanife'nin çizgisini takip eder ve akıl-nakil dengesini korur.",
+    "hint": "İpucu: İmam Matüridi'nin kurduğu ve Hanefi çizgisini takip eden itikadi yorumu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T11-S09",
+    "prompt": "Aşağıdaki durumlardan hangisi doğrudan “kul hakkı” ihlaline örnek oluşturmaz?",
+    "choices": [
+      "Trafikte başkasının geçiş hakkını gasp etmek",
+      "Kişinin kendi sağlığına zarar verecek alışkanlıklar edinmesi",
+      "Sınavda kopya çekerek hak etmediği puanı almak",
+      "Kamuya ait bir malı kendi özel işlerinde kullanmak"
+    ],
+    "correct": 1,
+    "explanation": "Kişinin kendi sağlığına zarar vermesi öz ahlaki ve dinî bir sorumluluk ihlalidir ancak doğrudan bir başkasının hakkını (kul hakkını) gasp etmek anlamı taşımaz.",
+    "hint": "İpucu: Şıklardan hangisinde doğrudan ikinci bir şahsın veya toplumun hakkına girilmediğini belirleyiniz."
+  },
+  {
+    "id": "DINKULTURU4-T11-S10",
+    "prompt": "Caferilik mezhebine göre müminlerin yıllık gelirlerinden temel ihtiyaçları çıkarıldıktan sonra kalan miktarın 1/5’ini Dini/sosyal hizmetlerde kullanılmak üzere vermeleri şeklinde tanımlanan ibadet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Humus",
+      "Zekât",
+      "Fitre",
+      "Fidye"
+    ],
+    "correct": 0,
+    "explanation": "Şia/Caferilik fıkhında yıllık kazancın beşte bir oranında verilen paya 'humus' adı verilir.",
+    "hint": "İpucu: Sözlükte 'beşte bir' anlamına gelen ve Şia/Caferilik fıkhına özgü mali yükümlülüğü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T12-S01",
+    "prompt": "Peygamberlerin insanlığa ulaştırdığı ortak mesaj Allah'ın varlığı ve birliğidir. Allah'a ortak koşmayı kesin olarak reddeden ve sadece O'na kulluk edilmesini emreden bu inanç, İslam'ın temelini oluşturur.\n\nBu açıklamada vurgulanan temel dinî kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevhit",
+      "Tebliğ",
+      "İstişare",
+      "Ahde vefa"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın bir ve tek olduğuna, O'na hiçbir şeyi ortak koşmamaya \"tevhit\" denir.",
+    "hint": "İpucu: Kelime anlamı olarak birleme, Allah'ın birliğine inanma demektir."
+  },
+  {
+    "id": "DINKULTURU4-T12-S02",
+    "prompt": "Hz. Muhammed (sav) Veda Haccı'ndaki konuşmasında, \"Arap'ın Arap olmayana, Arap olmayanın da Arap'a bir üstünlüğü yoktur. Üstünlük ancak takva ildedir.\" diyerek insan hakları adına evrensel bir ilke koymuştur.\n\nBu hadis-i şerif adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Eşitlik",
+      "Şeffaflık",
+      "Liyakat"
+    ],
+    "correct": 1,
+    "explanation": "Hadiste soy, ırk ve renk farklılıklarının üstünlük sağlamayacağı vurgulanarak tüm insanların eşit olduğu ifade edilmiştir.",
+    "hint": "İpucu: İnsanlar arasında soy veya ırk ayrımı yapılmaksızın herkesin aynı değerde sayılmasını ifade eden ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T12-S03",
+    "prompt": "İslam dininde meşru bir hak arama, meşru savunma ve hakikati yaymak amacıyla mal, can ve fikirle yapılan her türlü üstün gayret \"cihat\" kavramı kapsamındadır.\n\nBuna göre aşağıdakilerden hangisi cihat kavramının amacı dışında kalır?",
+    "choices": [
+      "Vatan savunması için mücadele etmek",
+      "İlim öğrenerek topluma fayda sağlamak",
+      "Haksız kazanç ve ganimet için savaşmak",
+      "Kötülükleri engellemeye gayret etmek"
+    ],
+    "correct": 2,
+    "explanation": "Cihat meşru amaçlarla meşru yollardan yapılır. Haksız kazanç ve yağma gayesiyle yapılan mücadele cihat sayılamaz.",
+    "hint": "İpucu: Cihat, meşru hakları ve temel insan değerlerini korumak için gösterilen ahlaki mücadeledir."
+  },
+  {
+    "id": "DINKULTURU4-T12-S04",
+    "prompt": "Doğadaki canlı ve cansız varlıkların birbiriyle dengeli ve uyumlu bir düzen içinde yaratıldığı ifade edilir. İnsanın doğayı fütursuzca tüketmesi ve kirletmesi bu ilahi dengeyi bozmaktadır.\n\nBu durum aşağıdaki ayetlerden hangisiyle doğrudan ilişkilendirilebilir?",
+    "choices": [
+      "“…Yiyin için fakat israf etmeyin. Çünkü O, israf edenleri sevmez.” (A'râf suresi, 31. ayet)",
+      "“…Bilsin ki insan için kendi çalışmasından başka bir şey yoktur.” (Necm suresi, 39. ayet)",
+      "“…Namazı tam kılın, zekâtı verin…” (Bakara suresi, 43. ayet)",
+      "“…Bir işte karar verince artık Allah'a dayanıp güven.” (Âl-i İmrân suresi, 159. ayet)"
+    ],
+    "correct": 0,
+    "explanation": "Doğayı ölçüsüz tüketmek ve çevre kirliliğine sebep olmak israf kapsamındadır. A'râf suresi 31. ayet israfı yasaklayarak doğadaki dengeyi korumayı emreder.",
+    "hint": "İpucu: Doğadaki kaynakların ölçüsüzce tüketilmesini önleyen ilkeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T12-S05",
+    "prompt": "Bir sosyal medya kullanıcısı, bir arkadaşının haberi ve izni olmadan özel mesajlaşma kayıtlarının ekran görüntüsünü alıp internet ortamında paylaşmıştır.\n\nBu davranış teknoloji ahlakı açısından aşağıdaki ilkelerden hangisinin ihlaline örnektir?",
+    "choices": [
+      "Eşitlik ilkesi",
+      "Özel hayatın gizliliği",
+      "Fikir ve vicdan hürriyeti",
+      "Tüketici hakları"
+    ],
+    "correct": 1,
+    "explanation": "Kişilerin rızası olmadan gizli görüşmelerini veya özel durumlarını paylaşmak mahremiyetin ve özel hayatın gizliliğinin ihlalidir.",
+    "hint": "İpucu: Kişinin başkasına ait gizli kalması gereken bilgilerini rızası dışında ifşa etmesiyle ilgili ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T12-S06",
+    "prompt": "Muhammed bin İdris’in görüşleri etrafında şekillenmiş fıkıh mezhebidir. En önemli eserlerinden biri fıkıh usulü alanında kaleme alınan \"er-Risâle\" isimli kitaptır.\n\nBu metinde hakkında bilgi verilen fıkhi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanefilik",
+      "Şafiilik",
+      "Malikilik",
+      "Hanbelilik"
+    ],
+    "correct": 1,
+    "explanation": "Muhammed bin İdris eş-Şafiî tarafından kurulan ve fıkıh usulünü er-Risâle ile sistemleştiren mezhep Şafiilik'tir.",
+    "hint": "İpucu: er-Risâle adlı eseri kaleme alan büyük müctehidin adıyla anılan fıkıh ekolünü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T12-S07",
+    "prompt": "İslam düşüncesinde naklin yanında akla da yer veren, dinî inanç ilkelerini akli delillerle savunan ve özellikle Türk dünyasında yaygın kabul gören Ebu Mansur el-Matüridi'nin sistemleştirdiği itikadi ekoldür.\n\nBu metinde açıklanan itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridilik",
+      "Eşarilik",
+      "Mutezile",
+      "Haricilik"
+    ],
+    "correct": 0,
+    "explanation": "Ebu Mansur el-Matüridi'nin görüşleriyle biçimlenen ve akıl-nakil dengesini kuran itikadi mezhep Matüridilik'tir.",
+    "hint": "İpucu: Kurucusunun ismiyle anılan ve Türkler arasında oldukça yaygın olan itikadi ekolü seçiniz."
+  },
+  {
+    "id": "DINKULTURU4-T12-S08",
+    "prompt": "Bir kimse hakkında kesin bir bilgiye dayanmadan olumsuz yargıda bulunmak, onun kötü niyetle hareket ettiğini varsaymak İslam ahlakında kesin bir dille yasaklanmıştır.\n\nBu metinde sakınılması istenen tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haset",
+      "Gıybet",
+      "Suizan",
+      "Kibir"
+    ],
+    "correct": 2,
+    "explanation": "Bir insan hakkında delilsiz ve haksız bir şekilde olumsuz düşünceye sahip olmaya \"suizan\" denir.",
+    "hint": "İpucu: Hüsnüzan kavramının zıttı olan ve olumsuz tahmin yürütmeyi ifade eden terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T12-S09",
+    "prompt": "İmam Cafer-i Sadık’ın görüşlerine dayanan, Şia anlayışının fıkhi temsilcisi olan ve Hz. Ali soyundan gelen masum imamları dinî otorite kabul eden mezheptir.\n\nBu metinde bilgisi verilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Caferilik",
+      "Malikilik",
+      "Hanbelilik",
+      "Zeydiye"
+    ],
+    "correct": 0,
+    "explanation": "Cafer-i Sadık'ın içtihatlarına dayanan ve On İki İmam inancını benimseyen fıkhi yorum Caferilik'tir.",
+    "hint": "İpucu: Altıncı imam kabul edilen Cafer-i Sadık'ın ismiyle özdeşleşmiş fıkıh mezhebini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T12-S10",
+    "prompt": "Başkalarının özel hayatını, gizli kalmış kusurlarını ve mahremiyetini meşru bir neden olmaksızın merak edip araştırma tutumudur. Kur'an-ı Kerim'deki \"...birbirinizin gizli hâllerini araştırmayın...\" (Hucurat suresi, 12. ayet) buyruğu ile bu davranış yasaklanmıştır. Bu metinde bahsedilen olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "İftira",
+      "Tecessüs",
+      "Haset",
+      "Gıybet"
+    ],
+    "correct": 1,
+    "explanation": "Metinde tanımı yapılan ve Hucurat suresi 12. ayette sakınılması emredilen, insanların gizli hâl ve kusurlarını merak edip araştırma davranışı tecessüs kavramı ile ifade edilir.",
+    "hint": "İpucu: Özel hayatın gizliliğini ihlal ederek gizli kalması gereken durumları merak edip kurcalama anlamına gelen ahlaki terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T13-S01",
+    "prompt": "• Sözlükte \"birleme, tek kılma\" anlamına gelir.\n• Allah'ın zâtında, sıfatlarında ve fiillerinde tek olduğuna, eşi ve benzerinin bulunmadığına inanmaktır.\n• İslam dininin temel inanç esasını oluşturur.\n\nBu açıklamalar aşağıdaki kavramlardan hangisine aittir?",
+    "choices": [
+      "Tevhit",
+      "Tevazu",
+      "Tefekkür",
+      "Tevekkül"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığına, birliğine ve eşsizliğine inanmayı ifade eden temel kavram tevhit kavramıdır.",
+    "hint": "İpucu: Kelime anlamı 'bir kılmak, tek yapmak' olan ve Allah'ın birliğini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T13-S02",
+    "prompt": "Kamu kurumunda yönetici olan Selim Bey, kurumdaki terfi süreçlerinde kişisel yakınlıkları veya akrabalık bağlarını değil; çalışanların mesleki becerilerini, bilgi birikimlerini ve iş disiplinlerini esas almaktadır.\n\nSelim Bey'in bu tutumu adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Şeffaflık",
+      "Kıdem"
+    ],
+    "correct": 1,
+    "explanation": "Görev ve sorumlulukların işe en uygun ve yetkin kişilere verilmesi ilkesine liyakat denir.",
+    "hint": "İpucu: İşin ehline verilmesi ve kişinin göreve yetkinliğine göre getirilmesi ilkesine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T13-S03",
+    "prompt": "“Göğü O yükseltti ve ölçüyü (dengeyi) O koydu. Sakın dengeyi bozmayın.”\n(Rahmân suresi, 7-8. ayetler)\n\nBu ayetten çevre ve evrenle ilgili aşağıdaki yargılardan hangisine ulaşılamaz?",
+    "choices": [
+      "Evrende ilahi bir nizam ve ölçü bulunmaktadır.",
+      "İnsan, doğadaki hassas dengeyi korumakla sorumludur.",
+      "Doğal kaynaklar sınırsız olduğu için dilediğince kullanılabilir.",
+      "Çevreye verilen zararlar evrendeki düzeni olumsuz etkiler."
+    ],
+    "correct": 2,
+    "explanation": "Ayette evrendeki dengenin bozulmaması emredilmektedir. Doğal kaynakların sınırsız olduğu ve dilediğince harcanabileceği yargısı çıkarılamaz.",
+    "hint": "İpucu: Ayette ölçü ve dengenin bozulmaması uyarısı yapılmakta, kaynakların bilinçsizce kullanılamayacağı vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU4-T13-S04",
+    "prompt": "Başkasının sahip olduğu maddi veya manevi imkânları, başarıları veya nitelikleri kıskanıp bu nimetlerin o kişiden yok olmasını istemek İslam ahlakında hoş karşılanmayan bir davranıştır.\n\nBu metinde tanımlanan olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "Tecessüs",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 2,
+    "explanation": "Başkasındaki nimet ve başarıyı çekemeyip o nimete sahip olan kişiden yok olmasını temenni etmeye haset denir.",
+    "hint": "İpucu: Bir başkasının sahip olduğu güzel şeyleri çekememe ve kıskanma durumunu ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T13-S05",
+    "prompt": "Bir kimse hakkında yeterli bilgi ve delil olmadan olumsuz tahminlerde bulunmak ve gizli kusurlarını araştırmaya çalışmak dinimizce yasaklanmıştır.\n\nBu cümlede eleştirilen davranışlar aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "choices": [
+      "Suizan - Tecessüs",
+      "Gıybet - Haset",
+      "İftira - Kibir",
+      "Riya - İsraf"
+    ],
+    "correct": 0,
+    "explanation": "Kişi hakkında olumsuz tahminde bulunmaya suizan, insanların gizli kalmış durumlarını kurcalayıp araştırmaya tecessüs denir.",
+    "hint": "İpucu: Kötü zanda bulunmak ile gizli halleri merak edip kurcalamak kavramlarını eşleştiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T13-S06",
+    "prompt": "Kur'an-ı Kerim'de yer alan bazı ayetler tek bir anlama gelirken (muhkem), bazı ayetler ise birden fazla manaya gelebilecek sembolik ifadeler içerir (müteşabih). İslam âlimlerinin müteşabih ayetleri farklı şekillerde anlamlandırması dinî yorumların ortaya çıkmasında etkili olmuştur.\n\nBu durum dinî yorum farklılıklarının aşağıdaki sebeplerinden hangisiyle ilgilidir?",
+    "choices": [
+      "Coğrafi etkenler",
+      "Dinî metinlerin yapısı",
+      "Kültürel farklılıklar",
+      "Siyasi gelişmeler"
+    ],
+    "correct": 1,
+    "explanation": "Ayetlerin muhkem ve müteşabih lafızlar içermesi, dinî metinlerin açık veya yoruma açık dil yapısından kaynaklanır.",
+    "hint": "İpucu: Ayetlerin lafız, üslup ve anlam kapalı olması gibi özelliklerinin doğrudan metnin kendisiyle ilişkisine dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU4-T13-S07",
+    "prompt": "İslam fıkhında metodoloji (fıkıh usulü) alanında yazılan ilk eser kabul edilen \"er-Risâle\" adlı kitabın yazarı olan, fıkhi görüşlerinde Kur'an ve sünnetin yanı sıra sahabi kavillerine de önem veren ünlü mezhep imamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ebu Hanife",
+      "Malik bin Enes",
+      "Muhammed bin İdris eş-Şafii",
+      "Ahmet bin Hanbel"
+    ],
+    "correct": 2,
+    "explanation": "Fıkıh usulünün ilk eseri sayılan er-Risâle'nin müellifi ve Şafii mezhebinin kurucusu Muhammed bin İdris eş-Şafii'dir.",
+    "hint": "İpucu: 'er-Risâle' eserinin müellifi olan ve kendi adıyla anılan fıkıh mezhebinin imamını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T13-S08",
+    "prompt": "Şia'nın günümüzdeki en büyük fıkhi kolu olan Caferilikte, müminlerin yıllık kazançlarından harcamaları çıktıktan sonra kalan miktarın beşte birini (1/5) sosyal ve dinî hizmetler için vermeleri esasına ne ad verilir?",
+    "choices": [
+      "Biat",
+      "Takiyye",
+      "Humus",
+      "İmamet"
+    ],
+    "correct": 2,
+    "explanation": "Caferilik fıkhında yıllık net gelirin 1/5'inin yetkili mercilere teslim edilmesi mali bir yükümlülük olup 'humus' olarak adlandırılır.",
+    "hint": "İpucu: Sözlük anlamı 'beşte bir' olan ve Caferilikte dinî bir mali sorumluluk kabul edilen terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T13-S09",
+    "prompt": "Ebu Mansur el-Matüridi tarafından sistemleştirilen, Ebu Hanife'nin dinî anlayışına dayanan, dinî konularda akıl ile nakil arasında denge kurmasıyla bilinen ve Türk dünyasında oldukça yaygın olan itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Matüridilik",
+      "Mutezile",
+      "Haricilik"
+    ],
+    "correct": 1,
+    "explanation": "Ebu Hanife'nin din anlayışını temel alarak akıl ve nakli dengeli bir biçimde uzlaştıran itikadi mezhep Matüridiliktir.",
+    "hint": "İpucu: Kurucusunun ismiyle anılan ve akıl ile nakli dengeli şekilde savunan itikadi mezhebi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T13-S10",
+    "prompt": "Hz. Peygamber (sav) bir hadisinde şöyle buyurmuştur:\n\"Sevdiğini ölçülü sev, günün birinde düşmanın olabilir. Düşmanına da ölçülü davran, günün birinde dostun olabilir.\"\n\nBu hadis-i şerifte insan ilişkilerinde aşağıdakilerden hangisinin önemi vurgulanmaktadır?",
+    "choices": [
+      "İtidalli (dengeli) davranmanın",
+      "Cesaretli olmanın",
+      "Tutumlu olmanın",
+      "Cömert davranmanın"
+    ],
+    "correct": 0,
+    "explanation": "Hadiste sevgide ve nefrette aşırılığa kaçmayıp ölçülü ve dengeli (itidalli) olmak öğütlenmektedir.",
+    "hint": "İpucu: Aşırılıktan kaçınıp duygularda ve tutumlarda dengeyi koruma ilkesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T14-S01",
+    "prompt": "İslam inancında Allah'ın varlığını, birliğini, dengi ve ortağı bulunmadığını kabul etmeye tevhit denir.\n\nBuna göre aşağıdakilerden hangisi tevhit inancını benimseyen bir bireyden beklenen bir tutum değildir?",
+    "choices": [
+      "Yalnızca Allah'a kulluk etmek ve O'na sığınmak",
+      "Canlı ve cansız tüm varlıklara Yaratıcıdan dolayı değer vermek",
+      "Çevresindeki haksızlıklara karşı duyarsız kalmak",
+      "Birlik ve beraberlik içinde adaletle hareket etmek"
+    ],
+    "correct": 2,
+    "explanation": "Tevhit inancını benimseyen bireyler Yaratıcıya olan kulluk bilinciyle insanlara ve çevreye duyarlı olurlar; haksızlıklar karşısında sessiz veya duyarsız kalmaları beklenemez.",
+    "hint": "İpucu: Tevhit anlayışı, Allah'a kulluğu ve insanlara karşı sorumluluk üstlenmeyi gerektirir."
+  },
+  {
+    "id": "DINKULTURU4-T14-S02",
+    "prompt": "Hz. Muhammed (sav), toplumsal ilişkilerde verilen sözlerin tutulmasına büyük önem vermiş, ticaret ve idare gibi alanlarda sözleşmelere sadık kalınmasını emretmiştir.\n\nBu durum adaletin ve ahlakın aşağıdaki ilkelerinden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Şeffaflık",
+      "Liyakat",
+      "Hesap verebilirlik"
+    ],
+    "correct": 0,
+    "explanation": "Verilen sözlere, yapılan anlaşma ve sözleşmelere sadık kalmak \"ahde vefa\" ilkesiyle ifade edilir.",
+    "hint": "İpucu: Bir söze veya anlaşmaya bağlı kalıp gereğini yerine getirme kavramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T14-S03",
+    "prompt": "“…Yiyin için fakat israf etmeyin. Çünkü O, israf edenleri sevmez.”\n(Ârâf suresi, 31. ayet)\n\nBu ayetten hareketle çevre ve tüketim bilinciyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Teknolojik gelişmelerin tümü çevreye zarar vermektedir.",
+      "Doğal kaynakların bilinçsizce tüketilmesi dinen uygun görülmemiştir.",
+      "Çevre sorunları sadece sanayi toplumlarının bir problemidir.",
+      "Çevreyi koruma sorumluluğu yalnızca yöneticilere aittir."
+    ],
+    "correct": 1,
+    "explanation": "Ayette israfın yasaklanması, kaynakların ihtiyaç dışında bilinçsizce ve savurganca harcanmaması gerektiğini gösterir.",
+    "hint": "İpucu: İsraf kavramı, imkânların ve doğal kaynakların lüzumsuz harcanmaması ilkesiyle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU4-T14-S04",
+    "prompt": "Bir kimsenin kişisel bilgi veya fotoğraflarını izni olmadan sosyal medyada paylaşmak ya da onun gizli kalmasını istediği durumları yaymak teknoloji ahlakına aykırıdır.\n\nBu durum aşağıdaki esaslardan hangisinin ihlaline örnek oluşturur?",
+    "choices": [
+      "Kul hakkı ve özel hayatın gizliliği",
+      "Çevre kirliliği ve israfın önlenmesi",
+      "Biyoçeşitlilik ve ekolojik denge",
+      "Ahde vefa ve liyakat ilkesi"
+    ],
+    "correct": 0,
+    "explanation": "Kişilerin gizli durumlarını veya verilerini izinsiz paylaşmak özel hayatın gizliliğini çiğnemek ve kul hakkını ihlal etmektir.",
+    "hint": "İpucu: Başkasına ait mahrem bilgilerin izinsiz ifşa edilmesi bireysel hak ve mahremiyetle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU4-T14-S05",
+    "prompt": "İslam dini farklı coğrafyalara yayıldıkça Müslüman toplumların yaşam biçimleri, iklim şartları ve örf-âdetleri dinî uygulamaların yorumlanmasında etkili olmuştur.\n\nBu durum dinî yorumların ortaya çıkmasındaki hangi etkenle açıklanır?",
+    "choices": [
+      "İnsanın yapısından kaynaklanan sebepler",
+      "Coğrafi ve kültürel sebepler",
+      "Dinî metinlerdeki anlam kapalılığı",
+      "Siyasi ve iktisadi mücadeleler"
+    ],
+    "correct": 1,
+    "explanation": "Metinde iklim şartları, yaşam biçimleri ve örf-âdetlerden bahsedildiği için bu durum coğrafi ve kültürel sebeplerle ilgilidir.",
+    "hint": "İpucu: Bölgesel yaşam şartlarının ve yerel geleneklerin anlayışa etkisini dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T14-S06",
+    "prompt": "• İmam Malik bin Enes’in görüşleri etrafında şekillenmiş fıkhi mezheptir.\n• Medine halkının uygulamasını (amel-i ehl-i Medine) önemli bir delil kabul eder.\n• En temel kaynağı Hz. Peygamber’in (sav) hadislerini ve sahabe uygulamalarını içeren el-Muvatta adlı eserdir.\n\nBu bilgiler aşağıdaki mezheplerden hangisine aittir?",
+    "choices": [
+      "Hanefilik",
+      "Şafiilik",
+      "Malikilik",
+      "Hanbelilik"
+    ],
+    "correct": 2,
+    "explanation": "İmam Malik bin Enes'in görüşlerine dayanan, Medine halkının uygulamalarına önem veren ve temel eseri el-Muvatta olan fıkıh mezhebi Malikilik'tir.",
+    "hint": "İpucu: Mezhebin adı kurucusu İmam Malik'ten gelmektedir."
+  },
+  {
+    "id": "DINKULTURU4-T14-S07",
+    "prompt": "Ebu’l-Hasan el-Eş’ari tarafından kurulan, dinî inanç ilkelerinin açıklanmasında nakli ön plana çıkarmakla birlikte aklı da naklin hizmetinde bir araç olarak kullanan itikadi mezheptir.\n\nBu metinde hakkında bilgi verilen mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Maturidilik",
+      "Haricilik",
+      "Caferilik"
+    ],
+    "correct": 0,
+    "explanation": "Kurucusu Ebu'l-Hasan el-Eş'ari olan ve itikadi konularda nakli merkeze alıp aklı destekleyici delil olarak kullanan mezhep Eşarilik'tir.",
+    "hint": "İpucu: Mezhebin ismi kurucusunun nispesinden türetilmiştir."
+  },
+  {
+    "id": "DINKULTURU4-T14-S08",
+    "prompt": "Bir kimsenin bulunmadığı bir ortamda, onun duyduğunda üzüleceği ve hoşlanmayacağı doğru olan bir kusurunu konuşmaya ---- denir.\n\nBu cümlede boş bırakılan yere aşağıdaki kavramlardan hangisi getirilmelidir?",
+    "choices": [
+      "İftira",
+      "Gıybet",
+      "Tecessüs",
+      "Suizan"
+    ],
+    "correct": 1,
+    "explanation": "Kişinin gıyabında (arkasından), onun duyduğunda rahatsız olacağı gerçek kusurlarını söylemek gıybettir.",
+    "hint": "İpucu: Söylenen şey doğru olsa bile gıyapta (arkadan) söylenmesi durumudur."
+  },
+  {
+    "id": "DINKULTURU4-T14-S09",
+    "prompt": "Dinî yorumlar (mezhepler) ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Dinî yorumlar zaman ve mekâna göre değişebilir niteliktedir.",
+      "Mezhepler dinin kendisi değil, dinin anlaşılma biçimleridir.",
+      "Dinî yorumlar dinin tüm mensupları için bağlayıcı mutlak kurallardır.",
+      "Farklı mezheplerin varlığı düşünce zenginliği olarak görülmelidir."
+    ],
+    "correct": 2,
+    "explanation": "Dinî yorumlar insan düşüncesine dayandığı için dinin mutlak ve değişmez kuralları değildir; dinin tüm mensupları için bağlayıcılığı yoktur.",
+    "hint": "İpucu: Din vahye dayalı ve mutlaktır; mezhepler ise insan yorumu olduğu için kişisel/bölgesel farklılık gösterir."
+  },
+  {
+    "id": "DINKULTURU4-T14-S10",
+    "prompt": "Caferilik mezhebinde Hz. Ali ve onun soyundan gelen On İki İmam’ın dinî ve siyasi liderliğine inanılması dinin temel esaslarından kabul edilir.\n\nBu mezhep anlayışında öne çıkan bu ilke aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "İmamet",
+      "Takva",
+      "Biat",
+      "İçtihat"
+    ],
+    "correct": 0,
+    "explanation": "Caferilikte ve Şia anlayışında Hz. Ali ve soyunun toplumun meşru ve günahsız liderleri olduğuna inanılması ilkesine \"imamet\" denir.",
+    "hint": "İpucu: Liderlik ve rehberlik anlamına gelen, imamların masumiyetine dayanan ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T15-S01",
+    "prompt": "İslam’ın temelini oluşturan tevhit ilkesi, yalnızca Allah’ın varlığına ve birliğine inanmakla sınırlı kalmayıp bireyin hayatına ve toplumsal ilişkilere de yön verir.\n\nBuna göre tevhit inancını benimseyen bir bireyden aşağıdakilerden hangisini yapması beklenmez?",
+    "choices": [
+      "Yalnızca Allah’ın rızasını gözeterek hareket etmesi",
+      "Bütün insanlara adalet ve merhametle yaklaşması",
+      "Yaratılmışları yaratandan dolayı sevip koruması",
+      "Çıkarı uğruna başka güç ve otoritelere kul olması"
+    ],
+    "correct": 3,
+    "explanation": "Tevhit inancı, Allah’tan başka hiçbir güce kulluk etmemeyi ve yalnızca O'nun rızasını gözetmeyi gerektirir. Çıkar uğruna başka otoritelere kul olmak tevhit anlayışına tamamen aykırıdır.",
+    "hint": "İpucu: Tevhit kavramı, Allah'tan başka hiçbir varlığı ilah kabul etmemeyi ve yalnızca O'na kulluk etmeyi esas alır."
+  },
+  {
+    "id": "DINKULTURU4-T15-S02",
+    "prompt": "Bir kamu kurumunda yönetici olarak görev yapan Ahmet Bey, bir personeli hakkında yapılan şikâyet üzerine inceleme başlatmıştır. İnceleme sürecinde akrabalık veya yakınlık derecesine bakmaksızın tamamen nesnel deliller doğrultusunda karar vermiş ve hiç kimseden yana tavır takınmamıştır.\n\nBu metinde adaletin aşağıdaki ilkelerinden hangisi vurgulanmıştır?",
+    "choices": [
+      "Şeffaflık",
+      "Tarafsızlık",
+      "Ahde vefa",
+      "Hesap verebilirlik"
+    ],
+    "correct": 1,
+    "explanation": "Ahmet Bey'in akrabalık ya da yakınlığa bakmadan tamamen nesnel delillerle ve bir tarafa meyletmeden karar vermesi tarafsızlık ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: Karar verirken kişisel yakınlıklardan etkilenmeyip bir tarafa meyletmeden nesnel davranma ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T15-S03",
+    "prompt": "“Şüphesiz Allah, adaleti, iyilik yapmayı, yakınlara yardım etmeyi emreder; hayasızlığı, fenalığı ve azgınlığı yasaklar…”\n(Nahl suresi, 90. ayet)\n\nBu ayetten hareketle aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "İslam dininde adaletin emredildiğine",
+      "İyilik yapmanın teşvik edildiğine",
+      "Ahlaka aykırı davranışların yasaklandığına",
+      "Toplumsal kuralların zamanla değişeceğine"
+    ],
+    "correct": 3,
+    "explanation": "Ayette adalet, iyilik ve güzel ahlak emredilirken hayasızlık ve kötülük yasaklanmaktadır. Toplumsal kuralların zamanla değişeceği bilgisi ayette yer almamaktadır.",
+    "hint": "İpucu: Ayette yer alan açık ifadeleri inceleyip metinde doğrudan geçmeyen yargıyı tespit ediniz."
+  },
+  {
+    "id": "DINKULTURU4-T15-S04",
+    "prompt": "İslam dininde temel hak ve hürriyetleri, vatanı, namusu ve inancı korumak amacıyla yapılan her türlü maddi ve manevi mücadeleye ---- denir. Bu kavram sadece savaşla sınırlı olmayıp nefisle mücadeleyi ve iyiliği yayma gayretini de kapsar.\n\nBu metinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Tebliğ",
+      "İhsan",
+      "Cihat",
+      "Taassup"
+    ],
+    "correct": 2,
+    "explanation": "Dinî değerleri, vatanı ve hakları korumak, nefisle mücadele etmek ve iyiliği yaymak için yapılan geniş kapsamlı çabaya 'cihat' denir.",
+    "hint": "İpucu: Sözlükte gayret etmek, çaba göstermek anlamına gelen ve hakları korumak adına yapılan mücadeleyi ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T15-S05",
+    "prompt": "Hz. Muhammed (sav), Mekke ve Medine çevresindeki bazı alanları koruma bölgesi (harem) ilan etmiş, bu bölgelerdeki ağaçların kesilmesini ve avlanılmasını yasaklamıştır.\n\nHz. Muhammed’in (sav) bu uygulaması aşağıdaki amaçlardan hangisine yöneliktir?",
+    "choices": [
+      "Biyoçeşitliliği ve doğal çevreyi korumaya",
+      "Şehirlerin nüfusunu artırmaya",
+      "Ticari kazancı ön plana çıkarmaya",
+      "Tarım alanlarını sanayiye açmaya"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Peygamber’in ağaç kesilmesini ve avlanmayı yasaklayarak koruma alanları oluşturması doğrudan biyoçeşitliliği ve doğal çevreyi korumaya yöneliktir.",
+    "hint": "İpucu: Doğal yaşam alanlarının korunması ve canlı türlerinin zarar görmemesi amaçlanmaktadır."
+  },
+  {
+    "id": "DINKULTURU4-T15-S06",
+    "prompt": "Zeynep, internette araştırma yaparken bir arkadaşının rızası olmadan çekilmiş özel fotoğraflarının bir sitede paylaşıldığını görür. Bu durum üzerine fotoğrafları yayımlayan kişiyi uyararak paylaşımın kaldırılmasını sağlar.\n\nBu metinde teknoloji ahlakının aşağıdaki ilkelerinden hangisinin önemi vurgulanmıştır?",
+    "choices": [
+      "Özel hayatın gizliliği",
+      "Tasarruf bilinci",
+      "Bilgiye hızlı erişim",
+      "Siber güvenlik eğitimi"
+    ],
+    "correct": 0,
+    "explanation": "Kişinin izni olmadan özel fotoğraflarının paylaşılması mahremiyet ihlalidir; Zeynep'in buna karşı çıkması 'özel hayatın gizliliği' ilkesinin önemini vurgular.",
+    "hint": "İpucu: İnsanların kişisel yaşamına ve mahremiyetine saygı duyulması fikrine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T15-S07",
+    "prompt": "İnsanların başkalarında bulunan maddi veya manevi imkânları kıskanması, o imkânların onların elinden çıkmasını istemesi durumuna ---- denir. Kur'an-ı Kerim'de Hz. Yusuf'un kardeşlerinin tutumunda da bu olumsuz davranışın izleri görülür.\n\nBu metinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Gıybet",
+      "Haset",
+      "Kibir",
+      "İftira"
+    ],
+    "correct": 1,
+    "explanation": "Başkasının sahip olduğu nimetleri kıskanıp onların yok olmasını istemek 'haset' olarak tanımlanır.",
+    "hint": "İpucu: Çekememezlik ve kıskançlık anlamına gelen ahlaki olumsuz kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T15-S08",
+    "prompt": "İslam dini farklı coğrafyalara yayıldıkça Müslüman toplumlar kendi geleneklerini, örf ve adetlerini İslam'ın genel ilkeleriyle çelişmeyecek şekilde yaşatmaya devam etmişlerdir. Bu durum bazı amelî konularda farklı dinî uygulamaların ortaya çıkmasına zemin hazırlamıştır.\n\nBu durum dinî yorum farklılıklarının ortaya çıkmasında aşağıdaki etkenlerden hangisiyle açıklanabilir?",
+    "choices": [
+      "Coğrafi etkenler",
+      "Kültürel etkenler",
+      "Dinî metinlerin yapısı",
+      "Siyasi sebepler"
+    ],
+    "correct": 1,
+    "explanation": "Toplumların örf, adet ve geleneklerinin dinî yorumlara yansıması 'kültürel etkenler' ile açıklanır.",
+    "hint": "İpucu: Örf, adet ve geleneklerin dinî anlayış üzerindeki etkisi hangi kavram grubu içinde değerlendirilir?"
+  },
+  {
+    "id": "DINKULTURU4-T15-S09",
+    "prompt": "Muhammed bin İdris’in görüşleri doğrultusunda şekillenen bu fıkıh mezhebi, hüküm çıkarırken Kur'an, sünnet, icma ve kıyas metodunu belli bir sistematiğe bağlamıştır. Mezhebin kurucusunun 'er-Risâle' adlı eseri fıkıh usulünün ilk yazılı kaynağı kabul edilir.\n\nBu metinde hakkında bilgi verilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şafiilik",
+      "Hanefilik",
+      "Malikilik",
+      "Caferilik"
+    ],
+    "correct": 0,
+    "explanation": "Muhammed bin İdris eş-Şafii'nin görüşlerine dayanan ve 'er-Risâle' adlı eseriyle fıkıh usulünü sistemleştiren fıkhi mezhep Şafiilik'tir.",
+    "hint": "İpucu: 'er-Risâle' adlı ilk fıkıh usulü eserini kaleme alan büyük imamın adına nispet edilen mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T15-S10",
+    "prompt": "Ebu'l-Hasan el-Eş'ari tarafından kurulan bu itikadi mezhep, inanç esaslarının açıklanmasında nakli (ayet ve hadisleri) ön plana çıkarır. Akla da değer vermekle birlikte dinî esasların anlaşılmasında naklin sınırları içinde kalınması gerektiğini savunur.\n\nBu metinde hakkında bilgi verilen itikadi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Matüridilik",
+      "Mutezile",
+      "Şia"
+    ],
+    "correct": 0,
+    "explanation": "Ebu'l-Hasan el-Eş'ari'nin görüşleri etrafında şekillenen ve inanç konularında nakli ön planda tutan itikadi yorum Eşarilik'tir.",
+    "hint": "İpucu: Kurucusunun adıyla anılan ve kelam ilmindeki Ehl-i Sünnet itikadi ekollerinden birini oluşturan mezhebi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T16-S01",
+    "prompt": "• Allah’ın birliğine ve tekliğine inanmak, O’na hiçbir şeyi ortak koşmamaktır.\n• Bireyde kulluk bilincini geliştirerek yalnızca Allah’a yönelmeyi sağlar.\n• İnananlar arasında manevi bir bağ oluşturarak birlik ve beraberliği güçlendirir.\n\nBu bilgiler aşağıdaki kavramlardan hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Tevhit",
+      "Tebliğ",
+      "İhsan",
+      "İhlas"
+    ],
+    "correct": 0,
+    "explanation": "Tevhit, Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak anlamına gelir.",
+    "hint": "İpucu: Allah'ın birliğini ifade eden ve şirki reddeden temel İslam inancı kavramını düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T16-S02",
+    "prompt": "Bir kurum müdürü, terfi alacak çalışanları belirlerken akrabalık veya yakınlık derecelerine göre değil; çalışanların yetkinliklerine, geçmiş başarılarına ve iş konusundaki tecrübelerine dikkat etmektedir.\n\nBu yöneticinin tutumu adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Şeffaflık",
+      "Hesap verebilirlik"
+    ],
+    "correct": 1,
+    "explanation": "Bir işi veya görevi o işe en uygun, birikimli ve yetkin kişiye verme ilkesi liyakattir.",
+    "hint": "İpucu: Görev ve sorumlulukların o işe en layık kişilere verilmesini ifade eden adalet ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T16-S03",
+    "prompt": "İnsanların gizli hâllerini, ayıp ve kusurlarını meraktan veya art niyetle araştırma tutumu İslam ahlakında kesin bir dille yasaklanmıştır.\n\nBu metinde tanımlanan olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 0,
+    "explanation": "Tecessüs, mahremiyeti ihlal ederek insanların gizli kalması gereken durumlarını ve kusurlarını merakla araştırmak demektir.",
+    "hint": "İpucu: Başkalarının gizli hallerini ve mahremiyetini araştırma anlamına gelen ahlaki kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T16-S04",
+    "prompt": "Hz. Muhammed (sav), savaş durumunda dahi meyve veren ağaçların kesilmesini, ekili alanların tahrip edilmesini ve hayvanlara zarar verilmesini yasaklamıştır.\n\nBu tutuma dayanarak çevre ile ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Çevre koruması sadece barış zamanlarıyla sınırlıdır.",
+      "Doğadaki canlı ve cansız varlıkların korunması dini bir sorumluluktur.",
+      "Doğal kaynakların kullanımı tamamen insan ihtiyacına göre şekillenir.",
+      "Çevreye verilen zararlar toplumsal kurallarla önlenemez."
+    ],
+    "correct": 1,
+    "explanation": "Peygamberimizin zorlu savaş şartlarında bile doğayı koruma talimatı vermesi, çevre korumanın evrensel bir dinî sorumluluk olduğunu gösterir.",
+    "hint": "İpucu: Peygamberimizin doğadaki canlılara ve bitkilere verilen zararı engelleme anlayışını değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T16-S05",
+    "prompt": "Ayla, sosyal medyada dolaşırken ilgisini çeken bir iddiayı doğruluğunu teyit etmeden kendi hesabında paylaşmış, fakat kısa süre sonra bu iddianın tamamen asılsız olduğunu öğrenmiştir.\n\nAyla’nın bu durumu tecrübe etmesi teknoloji kullanımında aşağıdakilerden hangisinin önemini göstermektedir?",
+    "choices": [
+      "Siber zorbalığın engellenmesinin",
+      "Veri koruma sistemlerinin",
+      "Doğru ve güvenilir bilgiye ulaşmanın",
+      "Özel hayatın gizliliğini korumanın"
+    ],
+    "correct": 2,
+    "explanation": "Dijital ortamlarda bilginin kaynağını araştırmadan doğruluğu kesinleşmemiş iletileri paylaşmamak, doğru bilgi ilkesinin gereğidir.",
+    "hint": "İpucu: Bir bilgiyi paylaşmadan önce onun kaynağını ve doğruluğunu sorgulamanın önemini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T16-S06",
+    "prompt": "Muhammed bin İdris’in görüşleri etrafında oluşan bu fıkhi mezhep; hüküm çıkarırken Kur'an, sünnet, icma ve kıyası temel alır. Mezhebin kurucusu aynı zamanda fıkıh usulü alanında yazılmış ilk eser kabul edilen 'er-Risâle'nin müellifidir.\n\nBu metinde hakkında bilgi verilen fıkhi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Malikilik",
+      "Hanefilik",
+      "Şafiilik",
+      "Hanbelilik"
+    ],
+    "correct": 2,
+    "explanation": "Muhammed bin İdris eş-Şafii, Şafiilik mezhebinin kurucusudur ve fıkıh usulü alanındaki er-Risâle kitabının yazarıdır.",
+    "hint": "İpucu: Fıkıh usulünün ilk eseri kabul edilen er-Risâle'nin yazarı olan fıkıh alimini ve mezhebini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T16-S07",
+    "prompt": "Kur’an-ı Kerim’deki bazı ayetlerin manası açık ve netken (muhkem), bazı ayetlerin manası ise birden fazla anlama gelebilecek niteliktedir (müteşabih). Âlimlerin bu tür ayetleri farklı şekillerde anlamlandırması dinî yorumların ortaya çıkmasında etkili olmuştur.\n\nBu durum dinî yorum farklılıklarının ortaya çıkış sebeplerinden hangisiyle ilgilidir?",
+    "choices": [
+      "Coğrafi sebepler",
+      "Dinî metinlerin yapısı",
+      "Siyasi gelişmeler",
+      "Kültürel etkenler"
+    ],
+    "correct": 1,
+    "explanation": "Ayetlerin muhkem veya müteşabih yapıda olması ve lafızların dil özelliklerinden kaynaklanan farklılıklar metin yapısıyla ilgilidir.",
+    "hint": "İpucu: Ayetlerdeki açık veya kapalı ifadelerin doğrudan metinle ilgili bir özellik olduğunu dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T16-S08",
+    "prompt": "İslam dininde inanç esaslarının açıklanmasında akıl ile nakil arasında dengeli bir yol izleyen, Ebu Hanife'nin inanç konusundaki fikirlerinden yararlanarak sistemleşen itikadi mezheptir.\n\nBu metinde söz edilen itikadi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridilik",
+      "Eşarilik",
+      "Mu'tezile",
+      "Haricilik"
+    ],
+    "correct": 0,
+    "explanation": "Ebu Mansur el-Matüridi tarafından sistemleştirilen Matüridilik mezhebi, inanç alanında akıl ile nakil arasında denge kurmuştur.",
+    "hint": "İpucu: Ebu Hanife'nin itikadi çizgisini geliştirip akıl ve nakli dengeli şekilde kullanan mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T16-S09",
+    "prompt": "Caferilik mezhebinde dinî inanç ilkelerinden biri olarak kabul edilen, Hz. Ali ve onun soyundan gelen kişilerin İslam toplumunun meşru ve masum liderleri olduğuna inanılması esası aşağıdakilerden hangisidir?",
+    "choices": [
+      "Humus",
+      "İmamet",
+      "Biat",
+      "Tevil"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Ali ve soyundan gelen on iki imamın meşru dinî ve siyasi liderler olduğuna inanma ilkesi İmamet esasıdır.",
+    "hint": "İpucu: On İki İmam inancını kapsayan liderlik ve önderlik ilkesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T16-S10",
+    "prompt": "İslam hukukunda hüküm elde etme yöntemlerini ve delilleri inceleyen ilim dalına \"fıkıh usulü\" denir. Bu alanda sistemli bir yöntem ortaya koyarak fıkıh usulü alanında ilk müstakil eseri kaleme alan âlim İmam Şafiî'dir.\n\nBu metinde bahsedilen eser aşağıdakilerden hangisidir?",
+    "choices": [
+      "el-Muvatta",
+      "er-Risâle",
+      "el-Fiqhül-Ekber",
+      "el-Müsned"
+    ],
+    "correct": 1,
+    "explanation": "İmam Şafiî tarafından yazılan 'er-Risâle', fıkıh usulü (metodolojisi) alanında kaleme alınan ilk müstakil eser kabul edilir.",
+    "hint": "İpucu: İmam Şafiî'nin İslam hukuk metotlarını ve delillerden hüküm çıkarma yollarını açıkladığı ilk metodoloji kitabını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T17-S01",
+    "prompt": "• Allah'ın varlığına ve birliğine inanıp O'na hiçbir şeyi ortak koşmamaktır.\n• İslam inancının temeli ve en önemli esasıdır.\n• “Lâ ilâhe illallah” sözüyle ifade edilmektedir.\n\nBu açıklamalar aşağıdaki kavramlardan hangisine aittir?",
+    "choices": [
+      "Tevhit",
+      "Tebliğ",
+      "Takva",
+      "İhlas"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın birliğini kabul etmek, O'na ortak koşmamak ve bunu kelime-i tevhit ile dile getirmek tevhit kavramı ile ifade edilir.",
+    "hint": "İpucu: Allah'ın birliğini ve tekliğini ifade eden temel inanç kavramını düşünmelisiniz."
+  },
+  {
+    "id": "DINKULTURU4-T17-S02",
+    "prompt": "Hz. Muhammed (sav), Medine Sözleşmesi'nde Müslümanlar ile Medine'de yaşayan diğer toplulukların barış içinde yaşayacağını, suç işleyenlerin kim olursa olsun korunmayacağını ve adaletle cezalandırılacağını kararlaştırmıştır.\n\nBu durum adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Kanun önünde eşitlik ve tarafsızlık",
+      "Görev dağılımında liyakat",
+      "Kararlarda şeffaflık",
+      "Yönetimde danışma ve şûra"
+    ],
+    "correct": 0,
+    "explanation": "Suç işleyen kim kimliğine bakılmaksızın adil şekilde yargılanması ve kimsenin ayrıcalıklı tutulmaması kanun önünde eşitlik ve tarafsızlık ilkesini gösterir.",
+    "hint": "İpucu: Suç işleyen kim olursa olsun ayrım gözetilmeksizin yargılanması ilkesini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T17-S03",
+    "prompt": "İslam dini barış ve huzuru esas alır. Ancak can, mal, din, akıl ve nesil gibi temel değerlere yönelik bir tehdit ortaya çıktığında bu değerleri korumak için mücadele etmeyi emreder.\n\nMetinde bahsedilen ve temel değerleri koruma mücadelesini ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbadet",
+      "Cihat",
+      "Tebliğ",
+      "İhsan"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da dinî, insani ve vatanı değerleri korumak amacıyla verilen her türlü maddi ve manevi mücadeleye cihat adı verilir.",
+    "hint": "İpucu: Temel hak ve değerleri korumak amacıyla yapılan kapsamlı mücadele kavramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T17-S04",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde şöyle buyurmuştur: “Birinizin elinde bir fidan varken kıyamet kopuyor olsa bile, imkânı varsa onu hemen diksin.”\n\nBu hadisten çevreyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Çevre temizliği yalnızca ibadet öncesinde yapılmalıdır.",
+      "Doğayı korumak ve ağaçlandırmak her koşulda sürdürülmelidir.",
+      "Tarımsal faaliyetler sadece kurak dönemlerde önemlidir.",
+      "Çevre sorunları teknolojik ilerlemelerle kendiliğinden çözülür."
+    ],
+    "correct": 1,
+    "explanation": "Hadis-i şerifte en zor ve son anlarda dahi fidan dikilmesi öğütlenerek doğayı koruma ve yeşillendirme bilincinin sürekliliği vurgulanmıştır.",
+    "hint": "İpucu: Hadiste en kritik anda bile fidan dikmenin teşvik edilmesi üzerinde durunuz."
+  },
+  {
+    "id": "DINKULTURU4-T17-S05",
+    "prompt": "Sosyal medyada dolaşan bir kullanıcı, karşılaştığı dikkat çekici bir haberi kendi hesabında paylaşmadan önce resmî kurumlardan kontrol etmiş ve haberin asılsız olduğunu öğrenince paylaşmaktan vazgeçmiştir.\n\nBu kullanıcının davranışı teknoloji ahlakının hangi ilkesine örnektir?",
+    "choices": [
+      "Özel hayatın gizliliğini koruma",
+      "Doğru bilgiye ulaşma ve bilgiyi teyit etme",
+      "Siber zorbalıktan uzak durma",
+      "Kişisel verileri güvenceye alma"
+    ],
+    "correct": 1,
+    "explanation": "İnternet ortamında karşılaşılan haber ve bilgilerin doğruluğunu araştırmadan yaymamak, doğru bilgiye ulaşma ve bilgiyi doğrulama ilkesiyle açıklanır.",
+    "hint": "İpucu: Dijital mecralarda karşılaşılan bilginin doğruluğunu teyit etme tutumunu göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU4-T17-S06",
+    "prompt": "“... Birbirinizin gizli hâllerini ve ayıplarını araştırmayın...”\n(Hucurat suresi, 12. ayet)\n\nBu ayette yasaklanan olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haset",
+      "Tecessüs",
+      "İftira",
+      "Gıybet"
+    ],
+    "correct": 1,
+    "explanation": "İnsanların gizli durumlarını, mahremiyetlerini ve kusurlarını meraktan veya kötü niyetle araştırmak İslam'da 'tecessüs' olarak adlandırılır ve yasaklanmıştır.",
+    "hint": "İpucu: Başkalarının özel yaşamını ve gizli kalmış durumlarını araştırma anlamına gelen kavramı hatırla."
+  },
+  {
+    "id": "DINKULTURU4-T17-S07",
+    "prompt": "Sıcak ve kurak coğrafyalarda yaşayan din âlimleri suyun tasarruflu kullanılmasına yönelik içtihatlar geliştirirken, su imkânlarının bolluk gösterdiği coğrafyalarda temizlikle ilgili daha geniş hükümler verilmiştir.\n\nBu metin dinî yorum farklılıklarının ortaya çıkmasında etkili olan hangi sebeple ilgilidir?",
+    "choices": [
+      "Coğrafi ve kültürel etkenler",
+      "Dinî metinlerdeki üslup farklılıkları",
+      "İnsanın yapısından gelen özellikler",
+      "Siyasi düşünce ayrılıkları"
+    ],
+    "correct": 0,
+    "explanation": "İklim koşulları, iktisadi şartlar ve coğrafi çevre dinî hükümlerin uygulanış biçimlerinde yorum farklılıklarına yol açar.",
+    "hint": "İpucu: Çevre koşulları ve bulunulan bölgenin iklim yapısının dinî anlayışa etkisini dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T17-S08",
+    "prompt": "Görüşlerinin oluşmasında Hz. Muhammed'in (sav) yaşadığı Medine şehrinin ve Medine halkının uygulamalarının (Amel-i ehl-i Medine) çok önemli bir yeri vardır. Temel kaynaklarından biri 'el-Muvatta' adlı eserdir.\n\nBu metinde bilgileri verilen fıkhi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanefilik",
+      "Şafiilik",
+      "Malikilik",
+      "Hanbelilik"
+    ],
+    "correct": 2,
+    "explanation": "İmam Malik bin Enes tarafından kurulan Malikilik mezhebi, Medine halkının uygulamasını temel delillerden sayar ve en bilinen eseri el-Muvatta'dır.",
+    "hint": "İpucu: Medine ekolünü ve el-Muvatta eserini esas alan fıkıh mezhebini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T17-S09",
+    "prompt": "Fıkıh usulü alanında yazılan ve bu ilmin metodolojisini sistemli bir şekilde ortaya koyan ilk eser kabul edilen 'er-Risâle' aşağıdaki âlimlerden hangisine aittir?",
+    "choices": [
+      "Ebu Hanife",
+      "İmam Şafii",
+      "İmam Malik",
+      "Ahmet bin Hanbel"
+    ],
+    "correct": 1,
+    "explanation": "Fıkıh usulünün kurucusu sayılan İmam Şafii (Muhammed bin İdris), bu alandaki ilk metodolojik eser olan er-Risâle'yi kaleme almıştır.",
+    "hint": "İpucu: Fıkıh usulü ilminin kurucu imamını ve er-Risâle'nin yazarını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T17-S10",
+    "prompt": "Şia inanç esasları içerisinde yer alan, Hz. Peygamber’den sonra Müslüman toplumun meşru liderliğinin Hz. Ali ve onun soyundan gelen günahsız kabul edilen imamlara ait olduğunu savunan ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmamet",
+      "Humus",
+      "Takiyye",
+      "Biat"
+    ],
+    "correct": 0,
+    "explanation": "Şia/Caferilik anlayışında Hz. Ali ve soyunun toplumun yönetimi ve dinî liderliği için görevlendirildiği inancı 'imamet' esası ile tanımlanır.",
+    "hint": "İpucu: Hz. Ali ve soyunun dinî-siyasi liderliği inancını ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T18-S01",
+    "prompt": "Tevhit inancı, yalnızca Allah’ın birliğini kabul etmekle kalmaz; aynı zamanda insanın sadece O’na kulluk etmesini ve kullara kulluktan kurtulmasını sağlar.\n\nBu durum tevhit inancının bireye kazandırdığı aşağıdaki özelliklerden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Özgürlük ve bağımsızlık ruhu",
+      "Sanatsal bakış açısı",
+      "Maddi zenginlik arzusu",
+      "Mesleki başarı hırsı"
+    ],
+    "correct": 0,
+    "explanation": "Tevhit inancı, insanın yalnızca tek bir Yaratıcıya boyun eğmesini sağlayarak onu diğer insanlara veya nesnelere kul olmaktan kurtarır ve bireye gerçek manada zihinsel ve ruhsal özgürlük kazandırır.",
+    "hint": "İpucu: Yalnızca Tek Yaratıcı'ya boyun eğmenin insana sağladığı içsel ve zihinsel hürriyet durumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T18-S02",
+    "prompt": "Bir kamu kurumunda yönetici olan Ahmet Bey, işe alım mülakatlarında adayların akrabalık veya yakınlık derecelerine değil, işin gerektirdiği bilgi, yetenek ve ehliyete sahip olup olmadıklarına bakarak değerlendirme yapmıştır.\n\nAhmet Bey’in bu tutumu adaletin aşağıdaki ilkelerinden hangisine örnek oluşturur?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Tasarruf",
+      "Tevazu"
+    ],
+    "correct": 1,
+    "explanation": "Görevi hak eden, işin gerektirdiği niteliklere ve yeterliliğe sahip olan kişilere verme ilkesine liyakat adı verilir.",
+    "hint": "İpucu: İşin ehline verilmesi ve yetkinliğin ön planda tutulması ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T18-S03",
+    "prompt": "Bir kimsenin kendisinde bulunmayan bir kusuru veya işlemediği bir suçu ona isnad ederek insanları yanıltmak ve o kişiyi toplum önünde küçük düşürmek İslam ahlakında büyük bir günah kabul edilmiştir.\n\nBu metinde bahsedilen olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "İftira",
+      "Haset",
+      "Riya"
+    ],
+    "correct": 1,
+    "explanation": "Bir insana işlemediği bir suçu veya sahip olmadığı olumsuz bir niteliği yüklemeye iftira denir.",
+    "hint": "İpucu: Asılsız bir suçlamada bulunarak bir insanı lekeleme davranışı üzerinde durunuz."
+  },
+  {
+    "id": "DINKULTURU4-T18-S04",
+    "prompt": "İslam dinine göre çevre, insana Yüce Allah tarafından bahşedilmiş bir emanettir. Doğal kaynakların bilinçsizce tüketilmesi ve çevrenin kirletilmesi sadece doğaya değil, gelecek nesillerin yaşama hakkına da müdahaledir.\n\nBu metne göre çevreye verilen zararların ibadet bilinci dışında aşağıdakilerden hangisinin ihlali kapsamına girdiği söylenebilir?",
+    "choices": [
+      "Kul hakkı ihlali",
+      "Kişisel ibadet eksikliği",
+      "Zaman israfı",
+      "Geleneksel görenek kaybı"
+    ],
+    "correct": 0,
+    "explanation": "Çevrenin tahrip edilmesi, diğer insanların ve gelecek nesillerin yaşam hakkına ve ortak kullanım alanlarına tecavüz anlamı taşıdığından kul hakkı ihlali olarak değerlendirilir.",
+    "hint": "İpucu: Diğer insanların yaşama ve sağlıklı bir çevrede bulunma haklarına müdahale edilmesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T18-S05",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde şöyle buyurmuştur: “Sevdiğini ölçülü sev, günün birinde düşmanın olabilir. Düşmanına ölçülü davran, günün birinde dostun olabilir.”\n\nBu hadiste öğütlenen temel anlayış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Duygularda ve davranışlarda dengeli olmak",
+      "Sadece aile bireylerine güvenmek",
+      "Her zaman karamsar hareket etmek",
+      "Tüm sırları insanlarla paylaşmak"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte insan ilişkilerinde, sevgide ve nefrette aşırıya kaçılmaması; daima dengeli ve ölçülü olunması tavsiye edilmektedir.",
+    "hint": "İpucu: İnsan ilişkilerinde aşırılıktan kaçınıp orta yolu tutma fikrine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T18-S06",
+    "prompt": "Günümüzde internet ve sosyal medya kullanımının yaygınlaşmasıyla birlikte, kişilerin rızası olmadan özel konuşmalarının veya fotoğraflarının paylaşılması gibi durumlar sıkça yaşanmaktadır.\n\nBu tür davranışlar İslam ahlakındaki aşağıdaki ilkelerden hangisinin açık bir ihlalidir?",
+    "choices": [
+      "Cömertlik ve tasarruf",
+      "Özel hayatın gizliliği",
+      "Ticarette dürüstlük",
+      "Misafirperverlik"
+    ],
+    "correct": 1,
+    "explanation": "Kişilerin rızası dışında gizli hallerini, mesajlarını veya fotoğraflarını araştırıp yaymak özel hayatın gizliliğinin ve mahremiyetin ihlalidir.",
+    "hint": "İpucu: Bireylerin mahremiyetine ve kişisel alanına saygı duyma gerekliliğini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T18-S07",
+    "prompt": "İslam düşüncesinde ortaya çıkan yorum farklılıklarının nedenlerinden biri de Kur'an-ı Kerim'de yer alan bazı kelimelerin farklı anlamlara gelmeye elverişli olması ya da edebî anlatımlar içermesidir.\n\nBu durum dinî yorum farklılıklarının ortaya çıkmasındaki aşağıdaki sebeplerden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Coğrafi sebepler",
+      "Siyasi sebepler",
+      "Dinî metinlerin yapısı",
+      "Kültürel etkenler"
+    ],
+    "correct": 2,
+    "explanation": "Ayetlerde yer alan bazı lafızların kapalı veya birden fazla anlama gelebilir yapıda olması dinî metinlerin yapısından kaynaklanan sebepler arasında yer alır.",
+    "hint": "İpucu: Metnin açık, kapalı veya birden fazla anlama gelebilen dil yapısını dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T18-S08",
+    "prompt": "İslam düşüncesindeki itikadi yorumlardan biridir. İmam Ebu Mansur el-Matüridi'nin görüşleri çerçevesinde şekillenmiştir. Dini anlamada akıl ile nakil arasında dengeli bir yol izlemiş, Ebu Hanife’nin inanç konusundaki fikirlerini sistemleştirmiştir.\n\nBu parçada hakkında bilgi verilen itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Matüridilik",
+      "Mutezile",
+      "Haricilik"
+    ],
+    "correct": 1,
+    "explanation": "Ebu Hanife'nin çizgisini takip ederek akıl ve nakil arasında denge kuran ve Ebu Mansur el-Matüridi tarafından sistemleştirilen itikadi mezhep Matüridiliktir.",
+    "hint": "İpucu: Ebu Hanife'nin inanç esaslarına dair görüşlerini geliştiren ve akıl-nakil dengesini kuran mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T18-S09",
+    "prompt": "İslam hukuk usulünün (fıkıh usulü) temel kurallarını belirleyen ve bu alanda yazılan ilk sistemli eser olarak kabul edilen \"er-Risâle\" adlı ünlü çalışma aşağıdaki mezhep imamlarından hangisine aittir?",
+    "choices": [
+      "İmam Şafii",
+      "İmam Malik",
+      "Ebu Hanife",
+      "Ahmed bin Hanbel"
+    ],
+    "correct": 0,
+    "explanation": "Fıkıh usulü alanında yazılan ilk derli toplu eser olan \"er-Risâle\", İmam Şafii (Muhammed bin İdris) tarafından kaleme alınmıştır.",
+    "hint": "İpucu: Fıkıh metodolojisinin ilk yazılı kaynağı sayılan er-Risâle'nin müellifi olan büyük fıkıh âlimini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T18-S10",
+    "prompt": "Caferilikte (ve genel olarak Şia anlayışında), can ve mal tehlikesinin bulunduğu zorunlu hallerde, kişinin inancını veya kimliğini gizlemesi durumunu ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takiyye",
+      "İstihsan",
+      "İcma",
+      "Humus"
+    ],
+    "correct": 0,
+    "explanation": "Ciddi bir tehlike ve baskı altında kalındığında inancı dışarıya karşı gizleme prensibine takiyye denir.",
+    "hint": "İpucu: Zorunlu durumlarda hayati risk nedeniyle inancını saklama ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T19-S01",
+    "prompt": "• Peygamberlerin tebliğ ettiği ortak mesajın esasıdır.\n• Allah'ın zâtında, sıfatlarında ve fiillerinde tek ve eşsiz olduğunu kabul etmektir.\n• Şirkin ve Allah'a ortak koşmanın kesin olarak reddedilmesidir.\n\nBu açıklamalar aşağıdaki kavramlardan hangisine aittir?",
+    "choices": [
+      "Tevhit",
+      "Tebliğ",
+      "Nübüvvet",
+      "İhsan"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın birliğine inanmak, O'na hiçbir şeyi ortak koşmamak ve ibadeti yalnızca O'na yapmayı ifade eden temel kavram tevhittir.",
+    "hint": "İpucu: Allah'ın bir ve tek olduğuna, O'na hiçbir şeyi ortak koşmamaya dayanan temel İslam ilkesini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T19-S02",
+    "prompt": "Hz. Muhammed (sav), ordunun komutanlığına genç yaşına rağmen bilgisi ve askerî kabiliyeti öne çıkan Üsame bin Zeyd'i tayin etmiştir. Sahabeden bazıları yaşının küçüklüğünü dile getirdiğinde Hz. Peygamber, görevin verilmesinde yetkinlik ve ehliyetin esas alınması gerektiğini belirtmiştir.\n\nBu metinde adaletin aşağıdaki ilkelerinden hangisine vurgu yapılmaktadır?",
+    "choices": [
+      "Şeffaflık",
+      "Liyakat",
+      "Ahde vefa",
+      "Hesap verilebilirlik"
+    ],
+    "correct": 1,
+    "explanation": "Bir görevin, o işe en uygun ve yetkin (ehil) kişiye verilmesi ilkesi liyakat kavramı ile ifade edilir.",
+    "hint": "İpucu: Bir göreve getirilecek kişinin soy veya yaşından ziyade o işe uygunluğunun ve ehliyetinin dikkate alınması ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T19-S03",
+    "prompt": "“O takva sahipleri ki, bollukta da darlıkta da Allah için harcarlar; öfkelerini yutarlar ve insanları affederler. Allah, iyilik edenleri sever.”\n(Âl-i İmrân suresi, 134. ayet)\n\nBu ayette Müslümanların sahip olması gereken aşağıdaki tutum ve davranışlardan hangisi övülmektedir?",
+    "choices": [
+      "İktisat etmek",
+      "Hoşgörü ve bağışlayıcılık",
+      "Gıybetten kaçınmak",
+      "Ahde vefa göstermek"
+    ],
+    "correct": 1,
+    "explanation": "Ayette öfkelerin yutulması ve insanların affedilmesi vurgulanarak hoşgörülü ve bağışlayıcı olmak övülmektedir.",
+    "hint": "İpucu: Ayette yer alan 'öfkelerini yutmaları ve insanları affetmeleri' ifadelerine dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU4-T19-S04",
+    "prompt": "İslam inancına göre insan, doğanın mutlak hâkimi değil; onu korumakla görevli bir emanetçisidir. Doğal kaynakların bilinçsizce harcanması ve ihtiyacın ötesinde tüketilip çevrenin kirletilmesi İslam'ın genel prensipleriyle çelişmektedir.\n\nBu metinde çevreyle ilgili aşağıdaki anlayışlardan hangisine dikkat çekilmektedir?",
+    "choices": [
+      "Doğal kaynakların sınırsızca kullanılabileceğine",
+      "İsraftan kaçınıp emanet bilinci taşınmasına",
+      "Sanayi faaliyetlerinin tamamen durdurulmasına",
+      "Çevre sorunlarının sadece bireysel olduğuna"
+    ],
+    "correct": 1,
+    "explanation": "Metinde doğanın insana verilen bir emanet olduğu ve kaynakların israf edilmeden korunması gerektiği belirtilmiştir.",
+    "hint": "İpucu: Metinde doğanın insanlığa verilmiş bir emanet olduğuna ve kaynakların gereksiz yere tüketilmemesine yapılan vurguyu dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T19-S05",
+    "prompt": "Sosyal medya platformlarında kişilerin izinleri olmaksızın gizlice çekilmiş fotoğraflarını yayımlamak veya özel mesajlaşmalarını sızdırmak dijital alanda işlenen ahlaki kusurlardandır.\n\nBu durum İslam ahlakındaki aşağıdaki ilkelerden hangisinin ihlal edildiğini gösterir?",
+    "choices": [
+      "Özel hayatın gizliliği ve kul hakkı",
+      "Can ve mal güvenliğinin sağlanması",
+      "Düşünce ve ifade özgürlüğü",
+      "Biyoçeşitliliğin korunması"
+    ],
+    "correct": 0,
+    "explanation": "Kişilerin rızası olmadan mahrem bilgi ve fotoğraflarının paylaşılması özel hayatın gizliliğinin ve kul hakkının ihlalidir.",
+    "hint": "İpucu: İzin almadan kişisel verilere ulaşılması ve başkasına ait gizli bilgilerin ifşa edilmesi doğrudan bireysel mahremiyet ile ilgilidir."
+  },
+  {
+    "id": "DINKULTURU4-T19-S06",
+    "prompt": "Farklı coğrafyalarda yaşayan din âlimleri; iklim koşulları, bölgesel örf ve âdetler ile hayat şartlarını dikkate alarak günlük yaşama dair fıkhi konularda farklı çözümler üretebilmişlerdir.\n\nBu durum dinî yorum farklılıklarının ortaya çıkmasında etkili olan aşağıdaki sebeplerden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Dinî metinlerdeki anlam çeşitliliğiyle",
+      "Coğrafi ve kültürel etkenlerle",
+      "İnsanın psikolojik yapısıyla",
+      "Siyasi liderlik mücadeleleriyle"
+    ],
+    "correct": 1,
+    "explanation": "İklim, bölge şartları, gelenek ve görenekler dinî yorumların şekillenmesinde coğrafi ve kültürel etkenler olarak öne çıkar.",
+    "hint": "İpucu: Metinde geçen iklim şartları, örf-âdetler ve yaşanılan bölge unsurlarını dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T19-S07",
+    "prompt": "İmam Malik bin Enes'in görüşleri doğrultusunda teşekkül eden fıkhi mezheptir. Dinî hüküm verirken Hz. Muhammed'in (sav) yaşadığı Medine halkının uygulamalarını (amel-i ehl-i Medine) önemli bir delil sayar.\n\nBu metinde hakkında bilgi verilen fıkhi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanefilik",
+      "Malikilik",
+      "Şafiilik",
+      "Hanbelilik"
+    ],
+    "correct": 1,
+    "explanation": "İmam Malik'in görüşlerine dayanan ve Medine halkının uygulamalarını (amel-i ehl-i Medine) delil kabul eden fıkıh mezhebi Malikiliktir.",
+    "hint": "İpucu: Kurucusu İmam Malik olan ve Medine yaşamını temel kaynak edinen fıkıh mezhebini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T19-S08",
+    "prompt": "İmam Ebu'l-Hasan el-Eş'ari'nin görüşleri etrafında şekillenen, inanç konularında ayet ve hadislerin yanında akli delilleri de kullanan itikadi mezheptir. Büyük Selçuklu Devleti döneminde medreselerde yaygın olarak okutulmuştur.\n\nBu metinde bahsedilen itikadi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Mutezile",
+      "Haricilik",
+      "Mürcie"
+    ],
+    "correct": 0,
+    "explanation": "İmam Ebu'l-Hasan el-Eş'ari tarafından kurulan ve Ehl-i Sünnet çizgisinde yer alan itikadi mezhep Eşariliktir.",
+    "hint": "İpucu: Kurucusunun adından hareketle isim alan ve Selçuklu döneminde yaygınlaşan Ehl-i Sünnet itikadi ekolünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T19-S09",
+    "prompt": "Bir kimsede bulunan maddi veya manevi niteliklerin, imkânların ya da başarının yok olmasını istemek; o kişinin sahip olduğu nimetleri kıskanarak çekememek İslam ahlakında yasaklanan olumsuz bir tutumdur.\n\nBu metinde tanımlanan olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "Haset",
+      "Kibir",
+      "Tecessüs"
+    ],
+    "correct": 1,
+    "explanation": "Başkasındaki nimetin sona ermesini istemek ve kıskançlık beslemek İslam ahlakında 'haset' olarak adlandırılır.",
+    "hint": "İpucu: Başkasının sahip olduğu güzellikleri kıskanıp onların yok olmasını arzulama durumunu ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T19-S10",
+    "prompt": "Mısır ve Bağdat başta olmak üzere geniş bir coğrafyada yaygınlaşan bu fıkhi yorum, İmam Muhammed bin İdris'in görüşleri etrafında şekillenmiştir. Dinî hüküm elde etme metodunda Kur'an ve sünnete öncelikli bir yer vermiştir.\n\nBu metinde hakkında bilgi verilen fıkhi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanefilik",
+      "Şafiilik",
+      "Hanbelilik",
+      "Caferilik"
+    ],
+    "correct": 1,
+    "explanation": "Metinde özellikleri verilen fıkhi mezhep Şafiiliktir. Şafiilik mezhebi, Muhammed bin İdris eş-Şafii'nin görüşleri doğrultusunda sistemleşmiştir.",
+    "hint": "İpucu: Adını kurucusu olan Muhammed bin İdris'in nisbesinden alan fıkhi ekolü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T20-S01",
+    "prompt": "Bir kimsenin başkalarına ait gizli durumları, ayıp ve kusurları merak edip araştırması İslam ahlakında hoş karşılanmamıştır. Kur'an-ı Kerim'de \"Birbirinizin gizli hâllerini araştırmayın...\" buyrularak bu davranıştan sakınılması emredilmiştir.\n\nBu metinde açıklanan olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 0,
+    "explanation": "Özel hayatın gizliliğini ve insanların gizli durumlarını merak edip araştırmaya tecessüs denir.",
+    "hint": "İpucu: Başkalarının saklı kalmış özel hâllerini ve kusurlarını araştırmayı ifade eden ahlaki kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T20-S02",
+    "prompt": "Kur'an-ı Kerim'de \"Allah size, emanetleri mutlaka ehillerine vermenizi ve insanlar arasında hükmettiğiniz zaman adaletle hükmetmenizi emreder.\" (Nisâ suresi, 58. ayet) buyrulmaktadır.\n\nBu ayette vurgulanan adalet ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Liyakat",
+      "Ahde vefa",
+      "Şeffaflık",
+      "İktisat"
+    ],
+    "correct": 0,
+    "explanation": "İş ve sorumlulukların o işe en uygun, bilgili ve yetkin kişilere (ehillerine) verilmesi liyakat ilkesiyle açıklanır.",
+    "hint": "İpucu: Görevlerin o işi yapmaya uygun ve yetkin kişilere verilmesini ifade eden ilkeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T20-S03",
+    "prompt": "Hz. Muhammed’in (sav) vefatından sonra devlet başkanlığı (hilafet) konusunun kimin hakkı olduğu etrafında yürütülen tartışmalar, farklı dinî ve fikrî anlayışların ortaya çıkmasında etkili olmuştur.\n\nBu durum, dinî yorum farklılıklarının ortaya çıkış sebeplerinden hangisine örnektir?",
+    "choices": [
+      "Siyasi sebeplere",
+      "Coğrafi sebeplere",
+      "İnsanın yapısına",
+      "Kültürel sebeplere"
+    ],
+    "correct": 0,
+    "explanation": "Hilafet ve yönetim meseleleri dinî yorumların ortaya çıkışındaki siyasi etkenler arasında yer alır.",
+    "hint": "İpucu: Devlet yönetimi ve liderlik seçimi ile ilgili gelişmeleri hangi sebep kategorisinde değerlendirebileceğinizi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T20-S04",
+    "prompt": "Fıkhi mezhep öncülerinden biridir. Hadis toplamaya büyük önem vermiş, dinî konularda ayet ve hadislerin açık anlamlarına bağlı kalmayı esas almıştır. En bilinen eseri \"el-Müsned\" adını taşımaktadır.\n\nBu metinde hakkında bilgi verilen din âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahmed bin Hanbel",
+      "Ebu Hanife",
+      "Malik bin Enes",
+      "İmam Şafii"
+    ],
+    "correct": 0,
+    "explanation": "Hadis ağırlıklı fıkhi yaklaşımıyla tanınan ve el-Müsned adlı eserin sahibi olan âlim Ahmed bin Hanbel'dir.",
+    "hint": "İpucu: Hanbeli mezhebinin kurucusu sayılan ve el-Müsned isimli hadis külliyatını derleyen âlimi anımsayınız."
+  },
+  {
+    "id": "DINKULTURU4-T20-S05",
+    "prompt": "“O, çardaklı ve çardaksız bahçeleri, tadları farklı hurmaları, ekinleri, birbirine benzeyen ve benzemeyen zeytin ve narları yaratandır. Ürün verdiğinde ürününden yeyin ve biçildiği gün hakkını verin, israf etmeyin; çünkü O, israf edenleri sevmez.”\n(En'âm suresi, 141. ayet)\n\nBu ayetten çevre ve nimetlerin kullanımıyla ilgili aşağıdakilerin hangisine ulaşılamaz?",
+    "choices": [
+      "Doğal kaynakların insan faydasına sunulduğuna",
+      "Nimetlerden faydalanırken ölçülü olunması gerektiğine",
+      "Yeryüzündeki ürün çeşitliliğinin ilahi bir düzene dayandığına",
+      "Doğadaki imkânların sınırsızca ve fütursuzca tüketilebileceğine"
+    ],
+    "correct": 3,
+    "explanation": "Ayette \"israf etmeyin\" ifadesiyle doğal nimetlerin sınırsızca ve bilinçsizce tüketilemeyeceği açıkça vurgulanmaktadır.",
+    "hint": "İpucu: Ayette yer alan \"israf etmeyin\" uyarısının kaynak kullanımı üzerindeki etkisine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T20-S06",
+    "prompt": "İslam dininde kişinin, Allah’ın emir ve yasaklarına titizlikle uyarak O’nun rızasını kazanmaya çalışması ve günahlardan sakınarak sorumluluk bilinciyle hareket etmesi durumudur.\n\nBu metinde tanımlanan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takva",
+      "Tecessüs",
+      "Takiyye",
+      "Tefsir"
+    ],
+    "correct": 0,
+    "explanation": "Allah'a karşı sorumluluk bilinciyle hareket etme ve O'na hürmetle sakınma durumuna takva adı verilir.",
+    "hint": "İpucu: Allah'a karşı sorumluluk bilincini ve O'nun yasaklarından sakınmayı ifade eden temel kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T20-S07",
+    "prompt": "İslam dinî literatüründe amelî (ibadet ve hukuk) hükümleri delillerinden çıkarıp inceleyen bilim dalı \"fıkıh\"tır.\n\nBu hükümlerin hangi kaynaklardan ve nasıl çıkarılacağını, yani yöntem ilkelerini inceleyen bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıkıh usulü",
+      "Kelam usulü",
+      "Tefsir tarihi",
+      "Hadis usulü"
+    ],
+    "correct": 0,
+    "explanation": "Fıkhi hükümlerin elde edilme metodolojisini ve kural-ilkelerini inceleyen ilim dalı fıkıh usulüdür.",
+    "hint": "İpucu: Fıkıh ilminin yöntemini ve delillerden hüküm çıkarma metotlarını ele alan disiplini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T20-S08",
+    "prompt": "Bir mahkemede veya anlaşmazlıkta bir kişi hakkında gerçeğe aykırı beyanda bulunarak masum birini suçlu veya suçluyu masum göstermek hem adaleti engeller hem de kul hakkına girer.\n\nBu metinde bahsedilen olumsuz davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yalancı şahitlik yapmak",
+      "Gıybet etmek",
+      "Haset etmek",
+      "İsraf etmek"
+    ],
+    "correct": 0,
+    "explanation": "Gerçeğe aykırı tanıklık veya beyanda bulunmak yalancı şahitlik olarak adlandırılır.",
+    "hint": "İpucu: Tanıklık esnasında doğruyu gizleyip yalan beyanda bulunmayı ifade eden davranışı değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T20-S09",
+    "prompt": "Kur'an-ı Kerim'de yer alan bazı ayetlerin açık ve net (muhkem) olmasının yanında, birden fazla anlama gelebilen ya da derin bir tefsire ihtiyaç duyan (müteşabih) ifadeler içermesi İslam âlimlerinin farklı yorumlar geliştirmesinde etkili olmuştur. Bu durum, dinî yorum farklılıklarının ortaya çıkmasındaki aşağıdaki sebeplerden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Coğrafi etkenler",
+      "Dinî metinlerin yapısı",
+      "Kültürel zenginlikler",
+      "İnsanın kişisel yapısı"
+    ],
+    "correct": 1,
+    "explanation": "Ayet ve hadislerde geçen bazı kelimelerin mecaz, müteşabih veya birden fazla anlama elverişli yapısı, metnin kendisinden kaynaklanan dinî yorum farklılıklarının temel sebebidir.",
+    "hint": "İpucu: Ayetlerin ifade biçimi ve dil özelliklerinden kaynaklanan etkene odaklanmalısınız."
+  },
+  {
+    "id": "DINKULTURU4-T20-S10",
+    "prompt": "Bir kimse hakkında yeterli bilgi ve delile dayanmadan olumsuz tahminde bulunmak, onun hal ve hareketlerini kötüye yormak İslam ahlakında yasaklanmıştır. Bu tutum ve davranış aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Suizan",
+      "Tecessüs",
+      "Gıybet",
+      "Haset"
+    ],
+    "correct": 0,
+    "explanation": "Kişi hakkında somut ve kesin delil olmaksızın olumsuz düşünce ve tahminde bulunmaya suizan denir.",
+    "hint": "İpucu: İnsanlar hakkında zanna dayanarak olumsuz kanaat besleme durumunu tanımlayan kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T21-S01",
+    "prompt": "Tevhit inancı, Allah’ın varlığını ve birliğini kabul edip Yaratıcı olarak yalnızca O’na kulluk etmektir. Bu inancı benimseyen bireylerden oluşan bir toplumda, tüm insanların aynı Yaratıcı’nın kulları olduğu bilinci hâkimdir.\n\nBuna göre tevhit anlayışının hâkim olduğu bir toplumda aşağıdakilerden hangisinin gerçekleşmesi beklenmez?",
+    "choices": [
+      "İnsanlar arasında ırk ve soy üstünlüğü anlayışının yaygınlaşması",
+      "Adalet ve hakkaniyet ilkelerinin gözetilmesi",
+      "Toplumsal dayanışma ve kardeşlik duygularının güçlenmesi",
+      "Birlik ve beraberlik ruhunun korunması"
+    ],
+    "correct": 0,
+    "explanation": "Tevhit inancı, tüm insanların tek bir Yaratıcı tarafından yaratıldığını ve O'nun katında kimsenin soy veya ırk üstünlüğü olmadığını kabul eder. Bu nedenle toplumda üstünlük iddiasının yaygınlaşması beklenmez.",
+    "hint": "İpucu: Allah'ın birliğine inanan bir toplumda insanlar arasında ayrımcılık ve üstünlük iddiaları yer bulamaz."
+  },
+  {
+    "id": "DINKULTURU4-T21-S02",
+    "prompt": "Bir iş yerinde yönetici olan Ahmet Bey, çalışanları arasında inanç, soy veya sosyal statü farkı gözetmeksizin herkese doğuştan gelen hakları sebebiyle değer vermekte, hepsinin şahsiyetine saygı göstermektedir.\n\nAhmet Bey’in bu tutumu adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Şeffaflık",
+      "İnsanın saygınlığı",
+      "Hesap verebilirlik"
+    ],
+    "correct": 2,
+    "explanation": "İnsanın saygınlığı ilkesi, kişinin inancı, ırkı veya konumu ne olursa olsun insan olmasından dolayı doğuştan getirdiği haklara ve şahsiyete saygı duyulmasını ifade eder.",
+    "hint": "İpucu: İnsanların doğuştan sahip olduğu şerefe ve haklara değer verilmesini ifade eden ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T21-S03",
+    "prompt": "İslam dini temelde barış ve huzuru esas alır; insanlar arası ilişkilerde nezaket, hoşgörü ve adaleti emreder. Ancak vatanın, canın, namusun ve temel hakların tehdit edildiği durumlarda bu değerleri korumak amacıyla mücadele etmeyi gerekli görür.\n\nBu metinde vurgulanan temel kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnfak",
+      "Cihat",
+      "İctihat",
+      "Tevekkül"
+    ],
+    "correct": 1,
+    "explanation": "Cihat; İslam'da dini, vatanı, canı ve temel hakları korumak, iyiliği yayıp kötülüğü engellemek amacıyla yapılan her türlü çaba ve mücadeleyi kapsar.",
+    "hint": "İpucu: Metin, değerleri ve vatanı korumak için gösterilen kutsal mücadele kavramına işaret etmektedir."
+  },
+  {
+    "id": "DINKULTURU4-T21-S04",
+    "prompt": "Hz. Muhammed (sav.) bir gün sahabilerden birinin abdest alırken suyu bolca kullandığını görmüş ve \"Bu israf nedir?\" diye sormuştur. Sahabinin \"Abdestte de mi israf olur?\" sorusuna karşılık \"Evet, akan bir nehir kenarında olsan bile...\" buyurmuştur.\n\nBu hadisten çıkarılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğadaki su kaynakları tükenmeyen bir yapıya sahiptir.",
+      "Abdest alırken nehir sularından yararlanmak esastır.",
+      "Temizlik ibadetleri yalnızca su ile gerçekleştirilir.",
+      "İbadet ederken bile doğal kaynakların tasarruflu kullanılması gerekir."
+    ],
+    "correct": 3,
+    "explanation": "Hadis-i şerif, ibadet maksadıyla yapılsa bile su gibi doğal kaynakların israf edilmemesi gerektiğini ve tasarrufun önemini açıkça vurgulamaktadır.",
+    "hint": "İpucu: Peygamberimizin mesajı, kaynak bol olsa dahi ölçülü ve israfsız hareket etmeye yöneliktir."
+  },
+  {
+    "id": "DINKULTURU4-T21-S05",
+    "prompt": "“Ey iman edenler! Zannın çoğundan kaçının. Çünkü zannın bir kısmı günahtır. Birbirinizin kusurunu araştırmayın...”\n(Hucurat suresi, 12. ayet)\n\nAşağıdaki davranışlardan hangisi bu ayette yasaklanan hususlardan biri olan tecessüse örnek oluşturur?",
+    "choices": [
+      "Bir kimsenin rızası olmadan cep telefonundaki özel mesajlarını okumak",
+      "Sosyal medyada paylaşılan bir haberin doğruluğunu teyit etmek",
+      "İnternet ortamında kişisel şifrelerin güvenliğini sağlamak",
+      "Dijital ortamlarda ders içeriklerini takip etmek"
+    ],
+    "correct": 0,
+    "explanation": "Tecessüs, gizli kalması gereken özel hayatı ve kusurları merak edip kurcalamaktır. Başkasının mesajlarını izinsiz okumak tecessüs kapsamındadır.",
+    "hint": "İpucu: Tecessüs, başkalarının özel hayatını ve gizli durumlarını merak edip incelemek anlamına gelir."
+  },
+  {
+    "id": "DINKULTURU4-T21-S06",
+    "prompt": "Kur'an-ı Kerim'de yer alan bazı ayetler tek bir anlama gelecek kadar açık ve net iken, bazı ayetler ise birden fazla anlama gelebilir veya farklı yorumlara elverişli ifadeler içerir. Âlimlerin bu tür ayetleri farklı şekillerde değerlendirmesi, anlayış çeşitliliğine yol açmıştır.\n\nBu durum, dinî yorum farklılıklarının ortaya çıkmasında etkili olan aşağıdaki sebeplerden hangisiyle açıklanır?",
+    "choices": [
+      "Siyasi gelişmeler",
+      "Dinî metinlerin yapısı",
+      "Coğrafi unsurlar",
+      "Kültürel değişimler"
+    ],
+    "correct": 1,
+    "explanation": "Kur'an ayetlerinin muhkem (açık) ve müteşabih (farklı manalara gelebilen) yapısı, metnin anlaşılmasındaki farklı yorumların doğrudan sebebidir.",
+    "hint": "İpucu: Ayetlerdeki açık veya birden fazla anlama gelebilen dilsel özellikler dinî kaynağın yapısıyla ilgilidir."
+  },
+  {
+    "id": "DINKULTURU4-T21-S07",
+    "prompt": "Muhammed bin İdris’in görüşleri etrafında şekillenen bu fıkhi mezhep, Mısır ve Bağdat merkezli olarak gelişmiş ve yayılmıştır. Dinî hüküm elde ederken Kur’an ve sünneti temel almış, metodolojisini açıklamak üzere \"er-Risâle\" isimli eseri kaleme almıştır.\n\nBu metinde hakkında bilgi verilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Malikilik",
+      "Hanefilik",
+      "Şafiilik",
+      "Hanbelilik"
+    ],
+    "correct": 2,
+    "explanation": "İmam Muhammed bin İdris eş-Şafiî tarafından kurulan ve usul kurallarını er-Risâle adlı eserinde toplayan mezhep Şafiilik'tir.",
+    "hint": "İpucu: Kurucusu Muhammed bin İdris olan ve er-Risâle eseriyle bilinen mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T21-S08",
+    "prompt": "Şia’nın en yaygın kolu olan İmamiye mezhebine göre Hz. Ali ve onun soyundan gelen on iki imam masumdur (günahsızdır). Ayrıca bu anlayışta hayati tehlike veya baskı anında kişinin inancını gizlemesi ilkesi kabul edilir.\n\nBu metinde sözü edilen inancı gizleme ilkesine verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takiyye",
+      "Humus",
+      "Biat",
+      "İctihat"
+    ],
+    "correct": 0,
+    "explanation": "Şia mezhebinde olumsuz durumlarda veya tehlike anında kişinin can ve mal güvenliği için inancını saklamasına 'takiyye' adı verilir.",
+    "hint": "İpucu: Şia mezhebinde baskı ve tehlike anında uygulanan inancı gizleme kavramını düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T21-S09",
+    "prompt": "Bir kimsenin işlemediği bir suçu veya sahip olmadığı olumsuz bir davranışı onun üzerine atarak onu toplum nezdinde suçlu gösterme çabasıdır. Bu durum insan onurunu yaralar, adalet duygusunu ve toplumsal huzuru yok eder.\n\nBu metinde tanımlanan kötü tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "Kibir",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 3,
+    "explanation": "Masum bir kişiye yapmadığı bir şeyi veya suçu isnad etmek 'iftira' olarak tanımlanır.",
+    "hint": "İpucu: Gerçekte olmayan bir suçu veya kusuru bir insanın üzerine asılsız şekilde yükleme eylemidir."
+  },
+  {
+    "id": "DINKULTURU4-T21-S10",
+    "prompt": "“Eksik ölçüp tartanların vay hâline! Onlar, insanlardan ölçerek bir şey aldıklarında tam alırlar. Kendileri başkalarına vermek için ölçüp tarttıklarında ise haksızlık yaparlar.”\n(Mutaffifin suresi, 1-3. ayetler)\n\nBu ayetlerde dikkat çekilen temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yoksullara ve muhtaçlara yardım etmek",
+      "Alışverişte ve ticarette dürüst olmak",
+      "İbadetleri zamanında yerine getirmek",
+      "Aile bireylerine karşı merhametli olmak"
+    ],
+    "correct": 1,
+    "explanation": "Mutaffifin suresindeki ilk ayetler, ölçü ve tartıda hile yapmamayı, alışveriş ve ticari ilişkilerde dürüst ve adil olmayı emreder.",
+    "hint": "İpucu: Ayette geçen ölçme ve tartma eylemleri doğrudan ticari ve ekonomik ilişkilerle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU4-T22-S01",
+    "prompt": "• Yalnızca Allah’a kulluk etmeyi ve O’na hiçbir şeyi ortak koşmamayı esas alır.\n• İnsanlar arasında ırk, soy veya mevkiden kaynaklanan üstünlük iddialarını reddeder.\n• Toplumsal adalet ve birlik şuurunun temel dayanağıdır.\n\nBu özellikler aşağıdaki kavramlardan hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Tevhit",
+      "Tebliğ",
+      "İstişare",
+      "İçtihat"
+    ],
+    "correct": 0,
+    "explanation": "Tevhit, Allah'ın birliğine inanmak, yalnızca O'na kulluk etmek ve O'na hiçbir şeyi ortak koşmamaktır. Bu inanç toplumsal eşitlik ve birliğin temelini oluşturur.",
+    "hint": "İpucu: Kelime anlamı olarak Allah'ı birlemek ve O'na hiçbir şeyi ortak koşmamak anlamına gelen kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T22-S02",
+    "prompt": "Bir kamu kurumunun yöneticisi olan Selim Bey, bünyesinde açılan yeni uzmanlık kadrosu için sınav düzenlemiş; akrabalık veya yakınlık bağlarına bakmaksızın görevin gerektirdiği bilgi, yetenek ve donanıma sahip adayları işe almıştır.\n\nSelim Bey’in bu tutumu adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Şeffaflık",
+      "Hesap verebilirlik"
+    ],
+    "correct": 1,
+    "explanation": "Liyakat, bir görevin o işe en layık, yetkin ve donanımlı kişiye verilmesi ilkesidir.",
+    "hint": "İpucu: Bir işe en uygun, gerekli donanım ve yetkinliğe sahip kişilerin seçilmesi ilkesini hatıra getiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T22-S03",
+    "prompt": "Hz. Muhammed (sav.) bir sahabinin abdest alırken suyu bolca kullandığını görünce, “Bir nehir kenarında olsan bile suyu israf etme!” buyurmuştur.\n\nBu hadis çevre ahlakı açısından aşağıdakilerden hangisini vurgulamaktadır?",
+    "choices": [
+      "Doğal kaynakların sınırsızca tüketime sunulduğunu",
+      "Doğanın insan müdahalesine tamamen kapalı olduğunu",
+      "Kaynakların bilinçli ve tasarruflu kullanılması gerektiğini",
+      "Çevre temizliğinin sadece ibadet esnasında önemli olduğunu"
+    ],
+    "correct": 2,
+    "explanation": "Hadis-i şerifte, akarsu kenarında dahi olunsa suyun israf edilmemesi emredilerek doğal kaynakların tasarruflu ve bilinçli kullanılması gerektiği vurgulanmıştır.",
+    "hint": "İpucu: Hadiste suyun bolluğuna rağmen bilinçsiz tüketilmemesi gerektiği vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU4-T22-S04",
+    "prompt": "İnternet ortamında karşılaşılan her habere veya bilgiye hemen inanmayıp, bilginin kaynağını araştırmak ve doğruluğunu teyit etmek İslam ahlakının ve medya okuryazarlığının temel gereklerindendir.\n\nBu durum teknoloji kullanımında aşağıdakilerden hangisinin önemini göstermektedir?",
+    "choices": [
+      "Veri gizliliğinin sağlanmasının",
+      "Doğru bilgiye ulaşma ve doğrulamanın",
+      "Siber zorbalıkla mücadele etmenin",
+      "Sosyal medya takipçi sayısını artırmanın"
+    ],
+    "correct": 1,
+    "explanation": "İnternetteki bilgilerin doğruluğunu teyit etmek, teknoloji ahlakında doğru bilgiye ulaşma ve bilgiyi doğrulama ilkesiyle açıklanır.",
+    "hint": "İpucu: Medyada aktarılan haberlerin asılsız olabileceği ihtimaline karşı teyit etme gerekliliğini dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T22-S05",
+    "prompt": "Kur'an-ı Kerim'de yer alan bazı ayetler tek bir anlama gelecek kadar açık ve net iken, bazı ayetler ise birden fazla anlama gelebilir ya da derin anlamlar barındırır. Bu durum farklı âlimlerin ayetleri farklı şekilde yorumlamasına zemin hazırlamıştır.\n\nBu metinde dinî yorum farklılıklarının hangi sebebinden bahsedilmektedir?",
+    "choices": [
+      "Coğrafi faktörler",
+      "İnsanın yapısı",
+      "Dinî metinlerin yapısı",
+      "Siyasi mücadeleler"
+    ],
+    "correct": 2,
+    "explanation": "Ayetlerin açık (muhkem) veya kapalı/farklı anlamlara gelebilir (müteşabih) yapısı, dinî yorum farklılıklarının dinî metinlerden kaynaklanan sebepleri arasındadır.",
+    "hint": "İpucu: Muhkem ve müteşabih ayetlerin varlığının yorum çeşitliliğine etkisini göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU4-T22-S06",
+    "prompt": "Görüşlerinin şekillenmesinde Medine halkının örf ve uygulamaları (amel-i ehl-i Medine) önemli bir yere sahip olan fıkhi mezheptir. Kurucusu, ünlü hadis ve fıkıh eseri \"el-Muvatta\"nın da yazarıdır.\n\nBu parçada hakkında bilgi verilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanefilik",
+      "Malikilik",
+      "Şafiilik",
+      "Hanbelilik"
+    ],
+    "correct": 1,
+    "explanation": "İmam Malik bin Enes'in görüşlerine dayanan Malikilik mezhebinde Medine halkının uygulamaları temel kaynaklardandır ve İmam Malik'in en bilinen eseri el-Muvatta'dır.",
+    "hint": "İpucu: Medine ehlinin uygulamasını esas alan ve el-Muvatta eserinin sahibine dayanan mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T22-S07",
+    "prompt": "İslam hukuk metodolojisi (fıkıh usulü) alanında yazılmış ilk sistemli eser kabul edilen ve Muhammed bin İdris tarafından kaleme alınan temel kitap aşağıdakilerden hangisidir?",
+    "choices": [
+      "el-Muvatta",
+      "er-Risâle",
+      "el-Müsned",
+      "el-Fıkhu’l-Ekber"
+    ],
+    "correct": 1,
+    "explanation": "İmam Şafiî (Muhammed b. İdris) tarafından yazılan er-Risâle, fıkıh usulü alanında yazılan ilk eserdir.",
+    "hint": "İpucu: İmam Şafiî'nin fıkıh usulü yöntemini sistemleştirdiği ünlü eserini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T22-S08",
+    "prompt": "Şia’nın en yaygın kolu olan İmamiye mezhebi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "Hz. Ali'nin Hz. Muhammed'den (sav) sonraki ilk meşru halife olduğuna inanırlar.",
+      "On İki İmam'ın masum (günahsız) olduğunu kabul ederler.",
+      "İnancını gizleme veya tehlikeden korunma amacıyla takiyye ilkesini benimserler.",
+      "İlk dört halifenin sırayla halife olmasını dinî bir esas olarak onaylarlar."
+    ],
+    "correct": 3,
+    "explanation": "Şia ve İmamiye anlayışına göre hilafet Hz. Ali ve onun soyundan gelen On İki İmam'ın hakkıdır; ilk üç halifenin meşruiyetini kabul etmezler.",
+    "hint": "İpucu: Şia'nın ilk üç halifenin hilafetine bakış açısını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T22-S09",
+    "prompt": "Bir kimsenin sahip olduğu nimet, başarı veya güzel özellikleri kıskanarak o nimetin onun elinden çıkmasını istemek İslam ahlakında hoş karşılanmayan bir tutumdur.\n\nBu metinde tanımlanan olumsuz tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haset",
+      "Gıybet",
+      "İftira",
+      "Kibir"
+    ],
+    "correct": 0,
+    "explanation": "Başkasının sahip olduğu nimetleri çekememek ve o nimetin yok olmasını istemek 'haset' olarak adlandırılır.",
+    "hint": "İpucu: Başkasındaki güzel bir niteliğin veya imkânın yok olmasını arzulama duygusunu zihninizde canlandırınız."
+  },
+  {
+    "id": "DINKULTURU4-T22-S10",
+    "prompt": "Büyük Selçuklu Devleti döneminde Nizamiye Medreselerinde ders olarak okutulmasıyla geniş bir coğrafyaya yayılan, Ebu’l-Hasan el-Eş’arî’nin görüşleri doğrultusunda şekillenen ve itikadi konularda nassa (nakle) öncelik veren mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridilik",
+      "Eşarilik",
+      "Mutezile",
+      "Haricilik"
+    ],
+    "correct": 1,
+    "explanation": "Metinde özellikleri verilen itikadi mezhep Eşarilik'tir. Ebu'l-Hasan el-Eş'arî tarafından sistemleştirilen bu mezhep, dinî konularda nassa (nakle) öncelik vermesiyle tanınır ve Nizamiye Medreseleri vasıtasıyla geniş alanlara yayılmıştır.",
+    "hint": "İpucu: Kurucusunun adıyla anılan ve İslam düşüncesinde nakli (ayet ve hadisleri) ön plana çıkaran itikadi mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T23-S01",
+    "prompt": "Tevhit, Allah'ın varlığına ve birliğine inanmak, O’na hiçbir şeyi ortak koşmamaktır. Bu inancı benimseyen bir Müslümandan bazı tutum ve davranışlar beklenir. Buna göre tevhit inancına sahip bir kişiden aşağıdakilerden hangisi beklenmez?",
+    "choices": [
+      "Yaratılan tüm canlılara şefkatle yaklaşması",
+      "Yalnızca Allah'ın rızasını gözeterek hareket etmesi",
+      "Kendi çıkarı için başkalarının hakkına girmesi",
+      "Zorluklar karşısında yalnızca Allah'a sığınması"
+    ],
+    "correct": 2,
+    "explanation": "Tevhit inancı insanı ahlaki olgunluğa ulaştırır; haksızlık yapmak ve başkasının hakkına girmek tevhit anlayışıyla bağdaşmaz.",
+    "hint": "İpucu: Tevhit inancı, insanı ahlaki olgunluğa ulaştırır ve başkalarına zarar vermekten alıkoyar."
+  },
+  {
+    "id": "DINKULTURU4-T23-S02",
+    "prompt": "Hz. Muhammed (sav) şöyle buyurmuştur: 'Emanet zayi edildiği zaman kıyameti bekle.' Ashab-ı kiram 'Emanetin zayi edilmesi nasıl olur?' diye sorunca Hz. Peygamber 'İş ehli olmayana verildiği zaman kıyameti bekle!' şeklinde cevap vermiştir. Bu hadis, adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Şeffaflık",
+      "Liyakat",
+      "Ahde vefa",
+      "Eşitlik"
+    ],
+    "correct": 1,
+    "explanation": "İşin ehli olan, yetkin kişilere verilmesi adaletin liyakat ilkesiyle ilgilidir.",
+    "hint": "İpucu: Hadiste bir işin veya görevin hak edene, yetkin olan kişiye verilmesi vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU4-T23-S03",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde şöyle buyurmuştur: 'Bir Müslüman bir ağaç diker veya bir bitki eker de ondan bir kuş, bir insan veya bir hayvan yerse bu, onun için bir sadaka olur.' Bu hadisten çevre bilinci ile ilgili aşağıdaki yargılardan hangisine varılamaz?",
+    "choices": [
+      "Doğaya yapılan faydalı işler ibadet niteliğindedir.",
+      "Çevreyi korumak sadece insanlara fayda sağlar.",
+      "İslam dini doğanın yeşillendirilmesini teşvik eder.",
+      "Canlıların ihtiyacını karşılamak sevap kazandırır."
+    ],
+    "correct": 1,
+    "explanation": "Hadiste ağaç ve bitkilerden kuşların, insanların ve hayvanların yararlanacağı belirtilmiştir; dolayısıyla çevre koruması sadece insanlara değil tüm canlılara fayda sağlar.",
+    "hint": "İpucu: Hadiste kuş, insan ve hayvan gibi tüm canlıların faydalanması vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU4-T23-S04",
+    "prompt": "Ahmet, iş arkadaşı Selim’in yapmadığı bir hatayı yöneticisine yapılmış gibi anlatarak Selim’in itibarını zedelemeye çalışmıştır. Ahmet’in bu davranışı İslam ahlakında sakınılması gereken aşağıdaki tutum ve davranışlardan hangisine örnektir?",
+    "choices": [
+      "Haset",
+      "Gıybet",
+      "İftira",
+      "Tecessüs"
+    ],
+    "correct": 2,
+    "explanation": "Bir kimseye işlemediği bir suçu veya olumsuzluğu yüklemek iftira olarak tanımlanır.",
+    "hint": "İpucu: Bir kimseye gerçek dışı suç veya olumsuzluk yüklemeye ne ad verildiğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T23-S05",
+    "prompt": "Kur'an-ı Kerim'de bazı ayetlerin anlamı açık ve nettir, başka bir şekilde yorumlanmaya ihtiyaç duymaz. Ancak bazı ayetler ise birden fazla anlama gelebilir veya benzetmeler içerir. İslam âlimlerinin bu tür ayetleri farklı şekillerde anlamlandırması dinî yorumların ortaya çıkmasında etkili olmuştur. Bu metinde dinî yorum farklılıklarının hangi sebebinden bahsedilmektedir?",
+    "choices": [
+      "Coğrafi etkenler",
+      "Siyasi sebepler",
+      "Dinî metinlerin yapısı",
+      "Kültürel farklılıklar"
+    ],
+    "correct": 2,
+    "explanation": "Ayetlerin açık (muhkem) veya kapalı/çok anlamlı (müteşabih) olması dinî metinlerin yapısıyla ilgili bir yorum farklılığı sebebidir.",
+    "hint": "İpucu: Metinde Kur'an ayetlerinin anlamsal yapısından ve üslubundan söz edilmektedir."
+  },
+  {
+    "id": "DINKULTURU4-T23-S06",
+    "prompt": "Ebu’l-Hasan el-Eş’arî’nin görüşleri çerçevesinde şekillenen ve daha çok İslam dünyasında geniş bir coğrafyaya yayılan itikadi mezheptir. Dinî konularda nakle öncelik vermekle birlikte aklı da nassları anlamada bir araç olarak kullanmıştır. Bu metinde hakkında bilgi verilen itikadi-siyasi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mutezile",
+      "Eşarilik",
+      "Matüridilik",
+      "Haricilik"
+    ],
+    "correct": 1,
+    "explanation": "Ebu’l-Hasan el-Eş'arî tarafından kurulan ve nakle öncelik tanıyan itikadi mezhep Eşarilik'tir.",
+    "hint": "İpucu: Kurucusunun ismi Ebu’l-Hasan el-Eş’arî olan itikadi mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T23-S07",
+    "prompt": "Ahmet bin Hanbel’in görüşleri doğrultusunda gelişen fıkhi mezheptir. Hüküm çıkarırken Kur'an ve sünnet ile sahâbe kavillerine öncelik vermiş, kıyasa ancak çok zorunlu hâllerde başvurmuştur. Bu parçada bahsedilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanbelilik",
+      "Hanefilik",
+      "Şafiilik",
+      "Malikilik"
+    ],
+    "correct": 0,
+    "explanation": "Ahmet bin Hanbel'in içtihatlarına dayanan fıkhi mezhep Hanbelilik'tir.",
+    "hint": "İpucu: Kurucusu Ahmet bin Hanbel olan fıkhi ekolü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T23-S08",
+    "prompt": "Zeynep, arkadaşının bilgisayarında açık kalan sosyal medya hesabındaki özel yazışmalarını meraktan okumuş ve bazı detayları diğer arkadaşlarına anlatmıştır. Zeynep'in bu davranışı teknoloji ahlakı ve İslam ilkeleri açısından aşağıdakilerden hangisinin ihlaline örnektir?",
+    "choices": [
+      "Siber zorbalık",
+      "Veri güvenliği",
+      "Özel hayatın gizliliği",
+      "Doğru bilgiye ulaşma"
+    ],
+    "correct": 2,
+    "explanation": "Başkasının özel mesajlarını izinsiz okumak ve yaymak özel hayatın gizliliğini ihlal etmektir.",
+    "hint": "İpucu: Başkalarının kişisel mahremiyet alanına müdahale etmek hangi ilkeye aykırıdır?"
+  },
+  {
+    "id": "DINKULTURU4-T23-S09",
+    "prompt": "İslam dini; ibadetlerde, harcamalarda ve insani ilişkilerde aşırılıktan kaçınmayı, her konuda orta yolu tutmayı tavsiye eder. İslam ahlakındaki bu temel ilke aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "Dengeli ve ölçülü olmak",
+      "Hasetten uzak durmak",
+      "Tecessüsten sakınmak",
+      "Ahde vefa göstermek"
+    ],
+    "correct": 0,
+    "explanation": "Aşırılıklardan kaçınıp orta yolu tutmak dengeli ve ölçülü olmak demektir.",
+    "hint": "İpucu: Aşırılıktan kaçınıp orta yolu benimseme tutumunu ifade eden kavramı seçiniz."
+  },
+  {
+    "id": "DINKULTURU4-T23-S10",
+    "prompt": "Kemal, sınıf arkadaşı Ahmet’in ders biter bitmez aceleyle okuldan ayrıldığını görür. Konuyu araştırmadan onun kötü işlerle uğraştığı kanaatine varır ve etrafındakilere onun hakkında olumsuz yargılarda bulunur. Oysaki Ahmet, rahatsız olan kardeşine bakmak için eve hızlıca gitmektedir.\n\nBu metinde Kemal’in sergilediği tutum İslam ahlakında yasaklanan aşağıdaki davranışlardan hangisine örnektir?",
+    "choices": [
+      "Suizan",
+      "Haset",
+      "Riya",
+      "Kibir"
+    ],
+    "correct": 0,
+    "explanation": "Suizan; bir insan hakkında açık bir delil ve bilgiye dayanmadan olumsuz kanaat beslemek ve kötü düşünmektir. Metinde Kemal'in arkadaşının gerçek durumunu bilmeden onun hakkında olumsuz bir yargıya varması suizan kavramıyla ifade edilir.",
+    "hint": "İpucu: Bir kimse hakkında kesin bilgi ve kanıt olmadan olumsuz düşünce veya olumsuz yargı beslemek anlamına gelen kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T24-S01",
+    "prompt": "Hz. Muhammed (sav) Mekke’nin fethinden sonra Kâbe’nin anahtarlarını, Müslüman olmamasına rağmen o ana kadar bu görevi başarıyla yürüten Osman b. Talha’ya vermiştir. Kur’an-ı Kerim’deki “Allah size, emanetleri mutlaka ehline vermenizi ve insanlar arasında hükmettiğiniz zaman adaletle hükmetmenizi emreder.” ayeti de bu uygulamayı desteklemektedir.\n\nBu metinde vurgulanan temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbadetlerde devamlılık göstermek",
+      "Görevlendirmelerde liyakati esas almak",
+      "Toplumsal alanda yardımlaşmayı artırmak",
+      "Hoşgörü anlayışında sınır tanımamak"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Muhammed'in (sav) Kâbe'nin anahtarlarını işi en iyi yapan kişiye teslim etmesi ve ilgili ayet, görevin ehline verilmesini yani 'liyakat' ilkesini vurgulamaktadır.",
+    "hint": "İpucu: Sorumluluk veya görevin hak edene, yeterli ve donanımlı kişiye verilmesi ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T24-S02",
+    "prompt": "Sami, arkadaşının masada unuttuğu cep telefonuna gelen özel mesajları merak ederek gizlice okumuş ve arkadaşının bilgisi dışında özel hayatına dair detayları öğrenmiştir.\n\nSami’nin bu davranışı İslam ahlakında yasaklanan aşağıdaki tutum ve davranışlardan hangisiyle açıklanır?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 0,
+    "explanation": "İnsanların gizli hâllerini, ayıp ve kusurlarını ya da özel hayatlarını araştırmak ve merak etmek İslam ahlakında 'tecessüs' olarak adlandırılır ve yasaklanmıştır.",
+    "hint": "İpucu: İnsanların gizli kalması gereken özel hayatını merak edip araştırmayı ifade eden ahlaki kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T24-S03",
+    "prompt": "Kur’an-ı Kerim’de yer alan bazı ayetlerin anlamı açık ve netken bazılarının anlamı kapalıdır veya farklı yorumlara elverişlidir. Örneğin “Allah’ın eli onların ellerinin üzerindedir.” ayetindeki “el” ifadesinin mecazi mi yoksa lafzi mi değerlendirileceği hususunda İslam âlimleri farklı görüşler belirtmişlerdir.\n\nBu durum, dinî yorum farklılıklarının sebeplerinden hangisine örnektir?",
+    "choices": [
+      "Coğrafi etkenler",
+      "Siyasi mücadeleler",
+      "Dinî metinlerin yapısı",
+      "Kültürel değişimler"
+    ],
+    "correct": 2,
+    "explanation": "Ayetlerde geçen lafızların mecaz, muhkem veya müteşabih olması dinî metinlerin yapısıyla ilgilidir ve farklı yorumların ortaya çıkmasına zemin hazırlar.",
+    "hint": "İpucu: Ayet ve hadislerdeki ifadelerin kapalı veya açık (muhkem-müteşabih) olmasından kaynaklanan etkeni arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T24-S04",
+    "prompt": "Fıkıh usulü alanında yazılan ilk sistemli eser kabul edilen \"er-Risâle\" adlı kitabın müellifidir. İçtihatlarında Kur'an, sünnet, icma ve kıyası temel kaynaklar olarak benimsemiştir.\n\nHakkında bilgi verilen fıkhi mezhep imamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Malik",
+      "İmam Şafiî",
+      "Ebu Hanife",
+      "Ahmed bin Hanbel"
+    ],
+    "correct": 1,
+    "explanation": "Fıkıh usulüne dair ilk sistemli eser olan er-Risâle, Şafiilik mezhebinin kurucusu olan İmam Şafiî (Muhammed bin İdris) tarafından yazılmıştır.",
+    "hint": "İpucu: Er-Risâle adlı meşhur eseri kaleme alan ve kendi adıyla anılan fıkıh mezhebinin öncüsü olan âlimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T24-S05",
+    "prompt": "İmam Maturidi’nin görüşleri çerçevesinde şekillenen bu itikadi mezhep, ameli imanın bir parçası olarak görmez. Dinî konularda akıl ile nakil arasında denge kurmuş, Türklerin yoğun olarak yaşadığı coğrafyada ve Hanefi mensupları arasında yaygınlaşmıştır.\n\nBu metinde anlatılan itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Mutezile",
+      "Maturidilik",
+      "Şia"
+    ],
+    "correct": 2,
+    "explanation": "Ebu Mansur el-Maturidi'nin sistemleştirdiği, akıl ve nakil dengesini gözeten ve Hanefiler arasında kabul gören itikadi yorum Maturidiliktir.",
+    "hint": "İpucu: Semerkant doğumlu âlim Ebu Mansur'un görüşleri etrafında kurulan ve akıl-nakil dengesini kuran mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T24-S06",
+    "prompt": "Bir kimse hakkında kesin ve somut bir bilgiye dayanmadan olumsuz kanaat beslemek, onun niyetini veya davranışını kötüye yormak İslam ahlakında günah kabul edilmiştir.\n\nBu cümlede tanımlanıp sakınılması istenen tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hüsnüzan",
+      "Suizan",
+      "Riya",
+      "Kibir"
+    ],
+    "correct": 1,
+    "explanation": "Bir insan hakkında kanıtsız biçimde kötü ve olumsuz düşünceye sahip olmak 'suizan' olarak adlandırılır. İyi niyetli düşünmek ise hüsnüzandır.",
+    "hint": "İpucu: Kişiler hakkında yeterli delil olmadan olumsuz ve kötü zanda bulunma durumunu ifade eden kelimeyi arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T24-S07",
+    "prompt": "İslam dininde kâinattaki mükemmel dengeye dikkat çekilmiş ve insandan bu dengeyi koruması istenmiştir. Nitekim Kur’an-ı Kerim’de “Göğü Allah yükseltti ve mizanı (dengeyi) koydu. Sakın dengeyi bozmayın.” buyrulmaktadır.\n\nBu ayetten çevreyle ilgili aşağıdakilerden hangisi çıkarılamaz?",
+    "choices": [
+      "Tabiatta ilahi bir ölçü ve düzen bulunmaktadır.",
+      "İnsanın doğaya müdahalesinde ölçülü olması gerekir.",
+      "Çevre sorunları tamamen doğal süreçlerin sonucudur.",
+      "Doğal dengenin bozulması ahlaki ve dinî bir sorumluluk getirir."
+    ],
+    "correct": 2,
+    "explanation": "Ayet, ilahi dengenin varlığına ve insanın bu dengeyi bozmaması gerektiğine vurgu yapar. Çevre sorunlarının tamamen doğal süreçlerden kaynaklandığı iddiası ayetle çelişir ve çıkarılamaz.",
+    "hint": "İpucu: Ayet, insanın evrendeki ilahi nizamı ve dengeyi korumakla sorumlu olduğunu vurgulamaktadır."
+  },
+  {
+    "id": "DINKULTURU4-T24-S08",
+    "prompt": "Şia’nın günümüzde nüfus bakımından en büyük kolu olan, Hz. Ali ve onun soyundan gelen On İki İmam’ın masum olduğuna inanan itikadi-siyasi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zeydiye",
+      "İmamiye",
+      "İsmailiye",
+      "Mutezile"
+    ],
+    "correct": 1,
+    "explanation": "Şia'nın ana kollarından biri olan ve On İki İmam esasına dayandığı için bu adı alan ekol İmamiye (İsnâaşeriyye) mezhebidir.",
+    "hint": "İpucu: 'On İki İmamcılar' olarak da bilinen ve Caferilikle fıkhi boyutu örtüşen itikadi kolu düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T24-S09",
+    "prompt": "Teknoloji kullanımında kişisel verilerin korunması, doğruluğundan emin olunmayan bilgilerin yayılmaması ve dijital ortamda başkalarının hakkına saygı gösterilmesi 'teknoloji ahlakı' kapsamındadır.\n\nBuna göre aşağıdakilerden hangisi teknoloji ahlakına uygun bir davranış örneğidir?",
+    "choices": [
+      "İnternette karşılaşılan haberleri kaynağını araştırmadan paylaşmak",
+      "Yazılımların telif haklarını hiçe sayarak izinsiz kopyalamak",
+      "Dijital ortamda başkasına ait çalışmaları kendi eseri gibi sunmak",
+      "Sosyal medyada paylaşılan bilgilerin doğruluğunu teyit ettikten sonra aktarmak"
+    ],
+    "correct": 3,
+    "explanation": "Bilginin doğruluğunu teyit edip emin olduktan sonra paylaşmak ve yaymak dürüstlük ve teknoloji ahlakına uygun bir davranıştır.",
+    "hint": "İpucu: Asılsız bilgi yaymaktan kaçınarak doğru ve güvenilir bilginin peşinde olmayı temsil eden seçeneği bulunuz."
+  },
+  {
+    "id": "DINKULTURU4-T24-S10",
+    "prompt": "Tevhit inancı, sadece Allah’ın varlığını ve birliğini kabul etmekle kalmaz; tüm insanların tek bir Yaratıcı tarafından yaratıldığı bilincini aşılayarak toplumsal eşitliği ve adaleti pekiştirir.\n\nBu bilgiye göre tevhit inancını benimseyen bir bireyden aşağıdakilerden hangisi beklenir?",
+    "choices": [
+      "Soy ve makam bakımından kendisini diğer insanlardan üstün görmek",
+      "İnsanlar arasında ırk, renk ve dil ayrımı yapmaksızın adaletle davranmak",
+      "Haksızlık karşısında akrabalarını haklı olmasalar dahi kayırmak",
+      "Farklı inançtaki bireylerin temel hak ve hürriyetlerini kısıtlamak"
+    ],
+    "correct": 1,
+    "explanation": "Tevhit inancı, bütün insanların tek bir ilah tarafından yaratıldığını kabul ettiği için insanlar arası ırk, renk ve dil ayrımını reddeder, adaleti esas alır.",
+    "hint": "İpucu: Tevhit inancını benimseyen kişi, Yaratıcı karşısında tüm insanların eşit olduğu bilinciyle hareket eder."
+  },
+  {
+    "id": "DINKULTURU4-T25-S01",
+    "prompt": "• Allah’ın tek ve benzersiz olduğuna inanmak, O’na hiçbir şeyi ortak koşmamaktır.\n• İslam dininin temel inanç esasını oluşturur.\n• Bütün peygamberlerin insanlığa ilettiği ortak mesajın özüdür.\n\nBu açıklamalar aşağıdaki kavramlardan hangisine aittir?",
+    "choices": [
+      "Tevhit",
+      "Nübüvvet",
+      "Ahiret",
+      "İhsan"
+    ],
+    "correct": 0,
+    "explanation": "Allah'ın varlığı ve birliğine inanıp O'na hiçbir şeyi ortak koşmamaya tevhit adı verilir.",
+    "hint": "İpucu: Allah'ı tek bir ilah olarak kabul etmeyi ve şirki reddetmeyi ifade eden temel inanç kavramını düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T25-S02",
+    "prompt": "Kamuya ait görevlerin, akraba veya tanıdık olma durumuna göre değil; işe en uygun, bilgili ve donanımlı kişilere verilmesi İslam adalet anlayışının temel prensiplerindendir.\n\nBu durum adaletin aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Şeffaflık",
+      "Cömertlik"
+    ],
+    "correct": 1,
+    "explanation": "Bir işin veya görevin o işe en layık ve yetkin kişiye verilmesi ilkesine liyakat denir.",
+    "hint": "İpucu: Görevin, o işe yetkin ve uygun olan kişiye verilmesini ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T25-S03",
+    "prompt": "Bir kimsenin başkasına ait olan yetenek, başarı veya imkânları çekemeyerek bunların o kişiden yoksun kalmasını istemesi İslam ahlakında olumsuz bir davranış kabul edilmiştir.\n\nBu metinde anlatılan tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "İftira",
+      "Gıybet",
+      "Haset",
+      "Tecessüs"
+    ],
+    "correct": 2,
+    "explanation": "Kıskançlık, başkasının elindeki nimetlerin yok olmasını isteme tutumuna haset denir.",
+    "hint": "İpucu: Başkasının sahip olduğu güzellikleri kıskanma ve onun elinden gitmesini arzulama durumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T25-S04",
+    "prompt": "Doğadaki kaynakların sınırsız olmadığını unutan insanoğlu, aşırı ve bilinçsiz tüketimle su, toprak ve hava dengesini bozmaktadır. Oysa İslam dini, insana ihtiyaçtan fazlasını harcamamayı ve elindeki nimetleri korumayı emretmektedir.\n\nBu metinde vurgulanan temel konu aşağıdakilerden hangisidir?",
+    "choices": [
+      "İsraftan kaçınma ve çevreyi koruma",
+      "Teknolojik gelişmeleri hızlandırma",
+      "Göç hareketlerini engelleme",
+      "Ticari kazancı artırma"
+    ],
+    "correct": 0,
+    "explanation": "Tüketimde aşırıya kaçmamak (israf etmemek) ve çevredeki doğal dengeyi muhafaza etmek İslam çevre ahlakının gereğidir.",
+    "hint": "İpucu: Gereksiz tüketimden sakınma ve Allah'ın verdiği doğal nimetleri muhafaza etme bilincine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T25-S05",
+    "prompt": "Zeynep, internette dolaşırken arkadaşı hakkında yazılmış olumsuz ve asılsız bir iddiayı görmüş, bu iddianın doğruluğunu teyit etmeden kendi sosyal medya hesabında paylaşmıştır. Bu paylaşım arkadaşının itibarının zedelenmesine yol açmıştır.\n\nZeynep’in bu davranışı “teknoloji ahlakı” açısından aşağıdaki ilkelerden hangisinin ihlalidir?",
+    "choices": [
+      "Doğru ve güvenilir bilgiye ulaşma",
+      "Özel hayatın gizliliğini koruma",
+      "Veri depolama imkânlarını artırma",
+      "Dijital cihazların bakımını yapma"
+    ],
+    "correct": 0,
+    "explanation": "Asılsız bir bilgiyi teyit etmeden yaymak, doğru bilgiye ulaşma ve bilgi güvenilirliği ilkesine aykırıdır.",
+    "hint": "İpucu: İnternet ortamında karşılaşılan bilginin doğruluğunu araştırmadan paylaşmanın oluşturduğu sorunu değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T25-S06",
+    "prompt": "Dinî yorum farklılıklarının ortaya çıkmasında etkili olan etkenlerden biri de Kur'an-ı Kerim'deki bazı ayetlerin anlam bakımından açık ve net olması, bazılarının ise birden fazla anlama gelebilecek nitelikte bulunmasıdır.\n\nBu metinde dinî yorum farklılıklarının hangi sebebinden bahsedilmektedir?",
+    "choices": [
+      "Coğrafi sebepler",
+      "İnsanın yapısı",
+      "Dinî metinler",
+      "Kültürel ortam"
+    ],
+    "correct": 2,
+    "explanation": "Ayetlerin açık (muhkem) veya farklı yorumlara açık (müteşabih) olması dinî metinlerden kaynaklanan sebepler arasındadır.",
+    "hint": "İpucu: Metinde ayetlerin dil yapısı ve anlam özelliklerine yapılan vurguyu dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T25-S07",
+    "prompt": "İslam dünyasında yaygın itikadi mezheplerden biridir. Dinî konularda aklı ve nakli dengeli bir şekilde kullanmış, ameli imanın bir parçası saymamıştır. Ebu Hanife'nin görüşleri çerçevesinde şekillenen bu itikadi anlayış, Türk dünyasında da geniş kabul görmüştür.\n\nBu metinde hakkında bilgi verilen itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mutezile",
+      "Maturidilik",
+      "Eşarilik",
+      "Zeydiye"
+    ],
+    "correct": 1,
+    "explanation": "Ebu Hanife'nin itikadi görüşlerini geliştiren ve ameli imandan bir cüz saymayan itikadi ekol Maturidiliktir.",
+    "hint": "İpucu: İmam Maturidi'nin kurduğu, Ebu Hanife'nin çizgisini takip eden itikadi mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T25-S08",
+    "prompt": "İmam Malik bin Enes’in görüşleri etrafında şekillenen fıkhi mezheptir. Hüküm verirken Kur’an ve sünnetin yanı sıra Hz. Muhammed’in (sav) yaşadığı ve sünnetin canlı olarak uygulandığı Medine halkının uygulamasını önemli bir kaynak kabul eder.\n\nBu metinde bahsedilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Malikilik",
+      "Hanefilik",
+      "Şafiilik",
+      "Hanbelilik"
+    ],
+    "correct": 0,
+    "explanation": "Malikilik mezhebi, İmam Malik bin Enes tarafından kurulmuş ve Medine halkının uygulamalarını temel kaynaklardan biri saymıştır.",
+    "hint": "İpucu: Kurucusu İmam Malik olan ve Medine halkının yaşantısına öncelik veren fıkhi ekolü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T25-S09",
+    "prompt": "Caferilik mezhebinde, kişinin bir yıllık kazancından temel ihtiyaçlarını karşıladıktan sonra kalan miktarın 1/5’ini fakirlere ve muhtaçlara iletilmek üzere vermesi esasına dayanan dinî mali yükümlülüğe ne ad verilir?",
+    "choices": [
+      "Zekât",
+      "Sadaka",
+      "Humus",
+      "Fidye"
+    ],
+    "correct": 2,
+    "explanation": "Caferilikte yıllık artan kazancın beşte birinin verilmesi şart olan malî yükümlülüğe humus denir.",
+    "hint": "İpucu: Sözlük anlamı 'beşte bir' olan ve Caferilik mezhebinde uygulanan malî ibadeti hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T25-S10",
+    "prompt": "“Ey iman edenler! Belli bir süre için birbirinize borçlandığınız zaman bunu yazın. Aranızda bir kâtip doğru olarak yazsın…”\n(Bakara suresi, 282. ayet)\n\nBu ayet aşağıdaki tutum ve ilkelerden hangisinin önemine vurgu yapmaktadır?",
+    "choices": [
+      "Hak ve hukukun kayıt altına alınarak adalet ve dürüstlüğün sağlanması",
+      "Sadece akrabalar arasında ticari ilişki kurulması",
+      "Her türlü borç alıp verme ilişkisinin yasaklanması",
+      "Borçların her zaman erteleme yoluyla ödenmesi"
+    ],
+    "correct": 0,
+    "explanation": "Borç ilişkilerinin yazıyla belgelenmesi emredilerek hakların korunması, dürüstlük ve adaletin tesisi amaçlanmaktadır.",
+    "hint": "İpucu: Borç ilişkilerini yazıyla belgelendirmenin anlaşmazlıkları önleme ve hakları koruma amacını düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T26-S01",
+    "prompt": "Peygamberlerin insanlığa ulaştırdığı en temel mesaj olan tevhit inancı, yalnızca Allah’ın varlığını kabul etmekle kalmaz; O’nun zatında, sıfatlarında ve fiillerinde tek olduğunu, eşi ve benzeri bulunmadığını onaylamayı gerektirir.\n\nBuna göre aşağıdakilerden hangisi tevhit anlayışına aykırı bir tutumdur?",
+    "choices": [
+      "Yaratma gücünü yalnızca Allah’a tahsis etmek",
+      "Duada araya aracılar koyarak Allah’a ortak koşmak",
+      "İbadetlerin yalnızca Allah rızası için yapılması",
+      "Evrendeki düzenin tek bir yaratıcının eseri olduğuna inanmak"
+    ],
+    "correct": 1,
+    "explanation": "Tevhit inancı Allah'ın bir ve tek kabul edilmesi, O'na hiçbir şeyin ortak koşulmamasıdır. Araya aracılar koyarak Allah'a ortak koşmak (şirk) tevhit ilkesiyle bağdaşmaz.",
+    "hint": "İpucu: Tevhit, Allah'ın birliği ve eşsizliği anlamına gelir; şirki ve ortak koşmayı reddeder."
+  },
+  {
+    "id": "DINKULTURU4-T26-S02",
+    "prompt": "Bir kurum yöneticisi, terfi sınavlarında akrabalık veya dostluk bağlarını bir kenara bırakarak, adayların mesleki bilgi, beceri ve geçmiş başarılarını esas alarak görevlendirme yapmıştır.\n\nBu yöneticinin tutumu adaletin aşağıdaki ilkelerinden hangisine örnek oluşturur?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Şeffaflık",
+      "Hesap verebilirlik"
+    ],
+    "correct": 1,
+    "explanation": "İş veya görevin o işe en uygun, bilgili, donanımlı ve yetenekli kimselere verilmesi adaletin liyakat ilkesiyle ilgilidir.",
+    "hint": "İpucu: Bir işin ehli olan kişiye verilmesi ilkeli duruşunu temsil eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T26-S03",
+    "prompt": "“Gökleri ve yeri hak ve hikmete uygun olarak O yaratmıştır. Sizi şekillendirmiş ve şekillerinizi de güzel yapmıştır…”\n(Teğabün suresi, 3. ayet)\n\nİslam dininin insan ve çevre anlayışını yansıtan bu ayetten hareketle aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Tabiat insana fütursuzca tüketilmesi için verilmiştir.",
+      "Evrende ölçülü ve planlı bir yaratılış söz konusudur.",
+      "İnsan, yaratılışı gereği saygın ve değerli bir varlıktır.",
+      "Çevreye karşı duyarlı olunması dinî bir sorumluluktur."
+    ],
+    "correct": 0,
+    "explanation": "İslam anlayışına göre tabiat insana bir emanettir, tahrip edilip bilinçsizce tüketilmesi doğru değildir.",
+    "hint": "İpucu: Ayetteki nizam ve hikmet vurgusu tabiatın tahrip edilmesini değil, korunmasını gerektirir."
+  },
+  {
+    "id": "DINKULTURU4-T26-S04",
+    "prompt": "Bir sosyal medya kullanıcısının, başka bir kişinin rızası olmadan özel mesajlarını ve gizli fotoğraflarını internet ortamında araştırması ve paylaşması İslam ahlakındaki ilkelerle çelişmektedir.\n\nBu durum aşağıdaki ayetlerden hangisinin mesajıyla doğrudan ilgilidir?",
+    "choices": [
+      "“…İçinizden hayra çağıran, iyiliği emreden bir topluluk bulunsun…” (Âl-i İmrân suresi, 104. ayet)",
+      "“…Birbirinizin kusurlarını ve gizli hâllerini araştırmayın…” (Hucurat suresi, 12. ayet)",
+      "“…Yiyin, için fakat israf etmeyin…” (A’râf suresi, 31. ayet)",
+      "“…Tartıyı adaletle yapın ve terazide eksiklik yapmayın.” (Rahmân suresi, 9. ayet)"
+    ],
+    "correct": 1,
+    "explanation": "Başkasının mahremiyetini araştırmak tecessüs kabul edilir ve Hucurat suresi 12. ayette bu tutum açıkça yasaklanmıştır.",
+    "hint": "İpucu: Özel hayatın gizliliğini ihlal etmeyi yasaklayan ayeti arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T26-S05",
+    "prompt": "Bir kimsenin, bir başkasının sahip olduğu maddi veya manevi imkânları kıskanması ve bu nimetlerin o kişiden yoksun kalmasını arzulaması İslam ahlakında kınanmıştır.\n\nBu açıklamada tanımlanan olumsuz tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "Haset",
+      "Suizan"
+    ],
+    "correct": 2,
+    "explanation": "Başkasındaki nimetin veya başarının yok olmasını istemek ve onu çekememek 'haset' olarak adlandırılır.",
+    "hint": "İpucu: Kıskançlık ve başkasındaki nimetin yok olmasını isteme kavramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T26-S06",
+    "prompt": "Dinî yorumların ortaya çıkmasında etkili olan faktörlerden biri de Kur'an-ı Kerim'de yer alan ayetlerin yapısıdır. Anlamı açık, tek bir manaya gelen ayetlere 'muhkem', birden fazla anlama gelebilen veya manası kapalı olan ayetlere ise 'müteşabih' denir. İslam âlimleri müteşabih ayetleri farklı şekillerde yorumlamışlardır.\n\nBu metinde dinî yorum farklılıklarının hangi sebebinden bahsedilmektedir?",
+    "choices": [
+      "Coğrafi etkenler",
+      "Siyasi sebepler",
+      "Dinî metinler",
+      "Kültürel ortam"
+    ],
+    "correct": 2,
+    "explanation": "Muhkem ve müteşabih ayetlerin bulunması, kutsal metnin yapısından kaynaklandığı için 'dinî metinler' sebebiyle oluşan bir yorum farklılığıdır.",
+    "hint": "İpucu: Ayetlerin dilsel ve anlamsal özelliklerinden bahseden etkene odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T26-S07",
+    "prompt": "İtikadi mezheplerden biri olan ve Ebu Hanife’nin görüşlerini temel alarak sistemleşen anlayıştır. Amelî konularda Hanefi mezhebine mensup Müslümanların büyük çoğunluğu itikatta bu mezhebi benimsemiştir. Dinî konularda akıl ile nakil arasında denge kurmasıyla öne çıkar.\n\nBu metinde hakkında bilgi verilen itikadi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Matüridilik",
+      "Mutezile",
+      "Şia"
+    ],
+    "correct": 1,
+    "explanation": "Ebu Hanife'nin çizgisini takip ederek akıl-nakil dengesi kuran ve Hanefilerin çoğunun benimsediği itikadi mezhep Matüridiliktir.",
+    "hint": "İpucu: İmam Matüridi tarafından Ebu Hanife'nin itikadi fikirlerinin sistemleştirildiği mezhebi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T26-S08",
+    "prompt": "Şia’nın fıkhi kolu kabul edilen Caferilikte, kişilerin yıllık kazançlarından temel giderleri çıkardıktan sonra kalan miktarın 1/5'ini toplumsal fayda ve dinî hizmetler için vermesi esastır.\n\nCaferilik mezhebindeki bu yükümlülük aşağıdakilerden hangisidir?",
+    "choices": [
+      "Biat",
+      "Takıyye",
+      "Humus",
+      "İmamet"
+    ],
+    "correct": 2,
+    "explanation": "Caferilikte yıllık artan gelirin beşte birinin verilmesi ibadetine 'humus' adı verilir.",
+    "hint": "İpucu: Sözlük anlamı 'beşte bir' olan finansal dini yükümlülüğü arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T26-S09",
+    "prompt": "İslam’da dinî yorumlar ve mezhepler hakkında aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "choices": [
+      "Mezhepler zamanla değişen şartlara göre dinin anlaşılma biçimleridir.",
+      "Farklı yorumlar İslam düşüncesindeki fikir zenginliğinin bir göstergesidir.",
+      "Mezheplerin ortaya koyduğu tüm içtihatlar kesin ve bağlayıcı dindir.",
+      "Mezhepler Hz. Peygamber’in vefatından sonraki süreçte ortaya çıkmıştır."
+    ],
+    "correct": 2,
+    "explanation": "Mezhepler dinin kendisi değil, dinin beşerî yorumlarıdır; dolayısıyla ortaya konan içtihatlar evrensel ve mutlak bağlayıcı din kuralı olarak değerlendirilemez.",
+    "hint": "İpucu: Din ile dinin insan anlayışına dayalı yorumu arasındaki farkı dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU4-T26-S10",
+    "prompt": "İslam düşüncesinde ortaya çıkan itikadi yorumlardan biridir. İmam Ebu’l-Hasan el-Eş’arî’nin görüşleri çerçevesinde biçimlenmiş, İmam Gazali gibi âlimlerin çalışmalarıyla geniş kitlelerce benimsenmiştir. Bu anlayışta inanç esasları savunulurken ve açıklanırken akıldan yararlanılmakla birlikte, vahiy (nakil) esas alınmış ve akıl naklin hizmetinde bir araç sayılmıştır.\n\nBu metinde hakkında bilgi verilen itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Mutezile",
+      "Haricilik",
+      "Cebriye"
+    ],
+    "correct": 0,
+    "explanation": "Metinde özellikleri belirtilen, kurucusunun adıyla anılan ve İmam Gazali'nin eserleriyle geniş bir coğrafyada etkili olan, inanç konularında nakli esas alıp aklı destekleyici unsur olarak gören itikadi mezhep Eşarilik'tir.",
+    "hint": "İpucu: Kurucusunun ismiyle anılan, akıl-nakil dengesinde nakle öncelik veren ve Gazali gibi İslam âlimlerince savunulan itikadi ekolü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T27-S01",
+    "prompt": "Tevhit inancı, sadece Allah'ın var ve bir olduğuna inanmak değil; yalnızca O'na kulluk edip O'ndan yardım dilemektir. Bu inancı benimseyen birey, hiçbir varlığı Allah'a ortak koşmaz ve hayatını bu şuurla sürdürür.\n\nBuna göre aşağıdakilerden hangisi tevhit inancına aykırı bir tutumdur?",
+    "choices": [
+      "Yalnızca Allah'a dua edip yardım istemek",
+      "Türbelerden veya bazı kişilerden medet ummak",
+      "İbadetleri samimiyetle yerine getirmek",
+      "Yaratılan her şeye merhametle yaklaşmak"
+    ],
+    "correct": 1,
+    "explanation": "Tevhit, Allah'ın birliğine inanmak ve yalnızca O'na yönelmektir. Allah dışında herhangi bir varlıktan medet ummak veya aracı kılmak şirk sayılır ve tevhit inancına aykırıdır.",
+    "hint": "İpucu: Tevhit inancı, ibadet ve duaların aracısız bir şekilde yalnızca Allah'a yöneltilmesini gerektirir."
+  },
+  {
+    "id": "DINKULTURU4-T27-S02",
+    "prompt": "Hz. Muhammed (sav), Medine’ye hicret ettikten sonra Müslümanlar, Yahudiler ve bölgedeki diğer topluluklarla bir vatandaşlık antlaşması (Medine Sözleşmesi) yapmıştır. Antlaşmada yer alan \"Her grup kendi dinî inanç ve ibadetlerinde serbest olacaktır.\" maddesi vurgulanmıştır.\n\nBu madde temel hak ve hürriyetlerden hangisine doğrudan örnek oluşturur?",
+    "choices": [
+      "Mülkiyet hakkı",
+      "Din ve vicdan hürriyeti",
+      "Yaşama hakkı",
+      "Çalışma özgürlüğü"
+    ],
+    "correct": 1,
+    "explanation": "Herkesin kendi inancını özgürce yaşaması ve ibadetlerini serbestçe yerine getirebilmesi din ve vicdan hürriyetinin kapsamında değerlendirilir.",
+    "hint": "İpucu: Bireylerin inançlarını özgürce icra edebilme hakkını göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU4-T27-S03",
+    "prompt": "Bir kamu kurumunda boşalan müdürlük kadrosuna atama yapılırken; adayların akrabalık durumlarına veya kişisel yakınlıklarına değil, eğitim düzeylerine, tecrübelerine ve iş yapabilme kapasitelerine bakılarak görevlendirme yapılmıştır.\n\nBu durum adaletin aşağıdaki ilkelerinden hangisine örnek gösterilebilir?",
+    "choices": [
+      "Şeffaflık",
+      "Liyakat",
+      "Ahde vefa",
+      "Hesap verebilirlik"
+    ],
+    "correct": 1,
+    "explanation": "Liyakat, görevin yetki ve sorumluluğuna uygun, ehil ve donanımlı kişilere verilmesi ilkesidir.",
+    "hint": "İpucu: Bir göreve işin ehli ve hak eden kişinin getirilmesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T27-S04",
+    "prompt": "“Ey iman edenler! Zannın çoğundan kaçının. Çünkü zannın bir kısmı günahtır. Birbirinizin kusurunu ve gizli hâllerini araştırmayın...”\n(Hucurât suresi, 12. ayet)\n\nBu ayette \"birbirinizin gizli hâllerini araştırmayın\" emriyle sakınılması istenen tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 0,
+    "explanation": "İnsanların gizli hallerini, mahremiyetlerini ve ayıplarını araştırmaya dini literatürde tecessüs denir.",
+    "hint": "İpucu: Özel hayatın mahremiyetini ve gizli kalmış durumları kurcalamayı ifade eden terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T27-S05",
+    "prompt": "İslam’a göre evrendeki mükemmel düzen Allah tarafından kurulmuştur. İnsana düşen görev ise bu düzeni korumak, kaynakları israf etmeden kullanmak ve doğaya zarar vermemektir. Çünkü tabiat, insana mülk olarak değil, sorumluluğunu taşıyacağı bir ilahi emanet olarak verilmiştir.\n\nBu metinden hareketle aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Doğal kaynaklar sınırsız olduğu için dilediğince harcanabilir.",
+      "Çevreye karşı duyarlı olmak dinî ve ahlaki bir sorumluluktur.",
+      "İnsan doğa üzerinde dilediği gibi tasarruf etme hakkına sahiptir.",
+      "Çevre sorunları yalnızca sanayi kuruluşlarının problemidir."
+    ],
+    "correct": 1,
+    "explanation": "Doğanın bir emanet olduğu bilinciyle hareket etmek, çevreye karşı duyarlı olmanın dinî ve ahlaki bir gereklilik olduğunu gösterir.",
+    "hint": "İpucu: Metinde tabiatın insana sorumluluğu olan bir emanet şeklinde verilmesine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU4-T27-S06",
+    "prompt": "Mustafa Bey, bir alışveriş sitesinde üyelik oluştururken kendisinden istenen kişisel verilerin onay alınmadan üçüncü taraf şirketlerle paylaşıldığını fark etmiştir.\n\nBu durum teknoloji kullanımı ve dijital dünyada aşağıdaki konulardan hangisinin ihlal edildiğini gösterir?",
+    "choices": [
+      "Doğru bilgiye ulaşma",
+      "Siber zorbalık",
+      "Veri ve bilgi güvenliği",
+      "Dijital okuryazarlık"
+    ],
+    "correct": 2,
+    "explanation": "Kullanıcıların rızası olmadan kişisel bilgilerinin paylaşılması dijital ortamda veri ve bilgi güvenliğinin (özel hayatın gizliliğinin) ihlali anlamına gelir.",
+    "hint": "İpucu: Kişisel bilgilerin izinsiz olarak başkalarına aktarılmasıyla ilgili kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T27-S07",
+    "prompt": "İmam Şafii tarafından kaleme alınan ve fıkıh usulü alanında yazılan ilk eser olarak kabul edilen temel kitap aşağıdakilerden hangisidir?",
+    "choices": [
+      "el-Muvatta",
+      "er-Risâle",
+      "el-Fıkhu’l-Ekber",
+      "el-Müsned"
+    ],
+    "correct": 1,
+    "explanation": "İmam Şafii'nin fıkıh usulünün kurallarını ve metodolojisini ilk defa sistemli olarak yazdığı eseri er-Risâle'dir.",
+    "hint": "İpucu: Fıkıh usulünün ilk eseri kabul edilen ve İmam Şafii'ye ait olan eseri hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T27-S08",
+    "prompt": "Caferilik ve genel olarak Şia anlayışında Hz. Ali ve onun soyundan gelen On İki İmam’ın masum (günahsız) kabul edilmesi ve dinî-siyasi otoritenin bu kişilere ait olduğuna inanılması hangi kavramla ifade edilir?",
+    "choices": [
+      "İmamet",
+      "Humus",
+      "Takiyye",
+      "Biat"
+    ],
+    "correct": 0,
+    "explanation": "Şia mektebinde toplumun liderliğinin ve rehberliğinin Hz. Ali ve soyuna ait olduğu inancı \"İmamet\" olarak adlandırılır.",
+    "hint": "İpucu: Şia inancında Hz. Ali ve soyunun meşru liderliğini ve rehberliğini tanımlayan temel ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T27-S09",
+    "prompt": "İslam dininin kendisi ile dinî yorumlar (mezhepler) arasında bazı temel farklar bulunmaktadır.\n\nBuna göre dinî yorumlarla ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "choices": [
+      "Zamanın ve şartların değişmesiyle yenilenebilirler.",
+      "Kur'an ve sünnet gibi değişmez ve mutlak ilahi kaynaklardır.",
+      "İslam âlimlerinin anlayış ve içtihatlarına dayanırlar.",
+      "İnsan ürünü olduğu için evrensel değil, bölgesel veya dönemsel olabilirler."
+    ],
+    "correct": 1,
+    "explanation": "Dinî yorumlar ilahi veya değişmez hükümler değildir; insan düşüncesine ve anlayışına dayandığı için mutlak kabul edilemezler.",
+    "hint": "İpucu: Dinin kendisinin bağlayıcı ve ilahi, yorumların ise beşerî ve esnek yapıda olduğunu unutmayınız."
+  },
+  {
+    "id": "DINKULTURU4-T27-S10",
+    "prompt": "İslam toplumunun farklı coğrafyalara yayılmasıyla birlikte Müslümanlar yeni kültürlerle karşılaşmış, iklim ve yaşam şartlarının farklılığı dinî konuların anlaşılmasında ve uygulanmasında farklı yorumların ortaya çıkmasına zemin hazırlamıştır. Bu metinde dinî yorum farklılıklarının ortaya çıkmasında etkili olan aşağıdaki sebeplerden hangisi vurgulanmıştır?",
+    "choices": [
+      "Coğrafi ve kültürel etkenler",
+      "İnsanın yapısından kaynaklanan etkenler",
+      "Siyasi anlayıştan kaynaklanan sebepler",
+      "Dinî metinlerin yapısından gelen sebepler"
+    ],
+    "correct": 0,
+    "explanation": "Metinde farklı coğrafyalara yayılma, yeni kültürlerle karşılaşma, iklim ve yaşam şartları gibi dış unsurlar vurgulandığı için dinî yorum farklılıklarının coğrafi ve kültürel etkenlerine değinilmiştir.",
+    "hint": "İpucu: Metinde toplumların yaşadığı bölgeler, iklim koşulları ve gelenekler gibi çevre unsurlarının dinî anlayış üzerindeki etkisine dikkat çekilmektedir."
+  },
+  {
+    "id": "DINKULTURU4-T28-S01",
+    "prompt": "“Rabbiniz birdir, babanız da birdir. Hepiniz Âdem’in çocuklarısınız, Âdem ise topraktandır. Allah katında en üstün olanınız, O’na karşı gelmekten en çok sakınanınızdır.”\n\nBu hadis-i şerifte vurgulanan temel ilkeler aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "choices": [
+      "Eşitlik ve takva",
+      "İktisat ve cömertlik",
+      "Sabır ve tevekkül",
+      "Şeffaflık ve liyakat"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte bütün insanların soy olarak bir olduğu belirtilerek eşitlik vurgulanmış, Allah katındaki üstünlük ölçütünün ise takva olduğu ifade edilmiştir.",
+    "hint": "İpucu: Hadiste ırk veya soy üstünlüğünün reddedilip Allah katındaki değerin sorumluluk bilincine bağlandığına dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU4-T28-S02",
+    "prompt": "Hz. Muhammed (sav), “Akan bir nehirde bile olsanız suyu israf etmeyiniz.” buyurarak doğal kaynakların kullanımında belirli bir bilincin gelişmesini istemiştir.\n\nBu hadisten hareketle çevre ve tüketim ahlakı ile ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Doğal imkânların bolluğu israfı meşru kılmaz.",
+      "Çevre sorunları yalnızca teknolojiyle çözülür.",
+      "İhtiyaç maddeleri kişiye özel mülk sayılır.",
+      "Tüketim miktarı coğrafi şartlara göre sınırsızdır."
+    ],
+    "correct": 0,
+    "explanation": "Hadiste su kaynağı ne kadar bol olursa olsun israftan kaçınılması gerektiği belirtilerek imkân bolluğunun bilinçsiz tüketimi haklı çıkarmayacağı vurgulanmaktadır.",
+    "hint": "İpucu: Hadisteki \"akan bir nehirde bile olsanız\" ifadesinin kaynak bolluğu durumunda bile sorumluluk yüklediğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T28-S03",
+    "prompt": "Ahmet Bey, iş yerindeki mesai arkadaşının masaüstü bilgisayarını onun yokluğundan faydalanarak incelemiş ve kişisel yazışmalarını okumuştur.\n\nAhmet Bey'in bu davranışı İslam ahlakındaki aşağıdaki olumsuz tutumlardan hangisinin kapsamına girer?",
+    "choices": [
+      "Haset",
+      "Tecessüs",
+      "Gıybet",
+      "İftira"
+    ],
+    "correct": 1,
+    "explanation": "İnsanların gizli durumlarını, özel hayatlarını veya gizli kalması gereken bilgilerini merak edip araştırmaya İslam ahlakında \"tecessüs\" denir ve yasaklanmıştır.",
+    "hint": "İpucu: Başkalarının özel hayatını ve gizli kalması gereken kişisel bilgilerini merak edip araştırmayı ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T28-S04",
+    "prompt": "İslam düşüncesinde ortaya çıkan dinî yorum farklılıklarının nedenlerinden biri de dinî metinlerde yer alan bazı ifadelerin anlam yapısıdır. Anlamı açık olan ve yorum gerektirmeyen ayetlere “muhkem”, birden fazla anlama gelebilen veya derinlemesine yorumlanmaya ihtiyaç duyan ayetlere ise “müteşabih” denir.\n\nBu metinde dinî yorum farklılıklarının hangi sebebinden bahsedilmektedir?",
+    "choices": [
+      "Coğrafi faktörler",
+      "Siyasi sebepler",
+      "Dinî metinlerin yapısı",
+      "Toplumsal değişimler"
+    ],
+    "correct": 2,
+    "explanation": "Metinde muhkem ve müteşabih ayetlerin anlam özellikleri anlatılmış, dinî metinlerin dil ve üslup yapısının farklı yorumlara zemin hazırladığı vurgulanmıştır.",
+    "hint": "İpucu: Paragrafta ayet ve hadislerde kullanılan dil, kavramlar ve ifade biçimlerinin yorumlara etkisine değinilmektedir."
+  },
+  {
+    "id": "DINKULTURU4-T28-S05",
+    "prompt": "Kurucusu İmam Malik bin Enes olan bu fıkhi mezhep, dinî hükümler elde edilirken Hz. Muhammed’in (sav) yaşadığı ve sahabelerin bulunduğu Medine halkının uygulamalarına (amel-i ehl-i Medine) büyük önem verir. Temel kaynakları arasında “el-Muvatta” öne çıkar.\n\nBu parçada hakkında bilgi verilen fıkhi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanefilik",
+      "Malikilik",
+      "Şafiilik",
+      "Hanbelilik"
+    ],
+    "correct": 1,
+    "explanation": "İmam Malik bin Enes tarafından kurulan ve Medine halkının uygulamasını temel delillerden sayan fıkhi mezhep Malikiliktir.",
+    "hint": "İpucu: Kurucusunun ismiyle anılan ve Medine halkının tatbikatını esas alan fıkhi ekolü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T28-S06",
+    "prompt": "İslam hukuk tarihinde fıkıh usulü alanında yazılan ve günümüze ulaşan ilk sistematik eser olarak kabul edilen “er-Risâle” adlı kitap aşağıdaki âlimlerden hangisine aittir?",
+    "choices": [
+      "İmam Şafii",
+      "İmam Mâlik",
+      "İmam Ebu Hanife",
+      "İmam Gazali"
+    ],
+    "correct": 0,
+    "explanation": "fıkıh usulü alanındaki ilk sistematik eser kabul edilen er-Risâle, İmam Şafii tarafından kaleme alınmıştır.",
+    "hint": "İpucu: Fıkıh usulünün metodolojisini ilk kez kitaplaştıran mezhep imamını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T28-S07",
+    "prompt": "Hakkında kesin bir bilgi veya delil bulunmayan bir insan hakkında olumsuz düşüncelere kapılmak ve onun niyetini kötüye yormak İslam ahlakında yasaklanmıştır. Kur'an-ı Kerim'de “Zannın çoğundan kaçının...” buyurularak bu tutumdan sakınılması istenmiştir.\n\nBu metinde sakınılması istenen olumsuz tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hüsnüzan",
+      "Gıybet",
+      "Suizan",
+      "Kibir"
+    ],
+    "correct": 2,
+    "explanation": "Bir kimse hakkında somut bir delil olmaksızın olumsuz tahminde bulunmaya ve kötüye yormaya \"suizan\" denir.",
+    "hint": "İpucu: İnsanlar hakkında kanıt olmadan olumsuz olası yargılara varma durumunu ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T28-S08",
+    "prompt": "İslam ahlakında insanın doğuştan getirdiği potansiyeli iyiliğe yönlendirmek, kötü huy ve alışkanlıkları engelleyip güzel erdemler kazandırmak amacıyla yürütülen eğitim sürecine ne ad verilir?",
+    "choices": [
+      "Terbiye",
+      "Tafsil",
+      "Tecrit",
+      "Taklit"
+    ],
+    "correct": 0,
+    "explanation": "İnsanın olumsuz davranışlardan arındırılıp olumlu davranış ve ahlaki erdemlerle donatılması sürecine \"terbiye\" denmektedir.",
+    "hint": "İpucu: Bireyin ahlaki ve ruhi yönden eğitilip olgunlaştırılmasını ifade eden temel kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T28-S09",
+    "prompt": "Şia anlayışında, inancını zorlama, baskı veya hayati tehlike karşısında gizleme veya farklı görünme prensibine verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Humus",
+      "İmamet",
+      "Takıyye",
+      "Biat"
+    ],
+    "correct": 2,
+    "explanation": "Şia mezhebinde can güvenliği veya tehlike anında inancını gizlemeyi ifade eden ilke \"takıyye\"dir.",
+    "hint": "İpucu: Baskı durumlarında mezhebi veya inancı korumak için gizleme uygulamasını ifade eden terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU4-T28-S10",
+    "prompt": "İslam'da cihat kavramı yalnızca askeri mücadele ile sınırlı olmayıp; insanın nefsiyle mücadele etmesi, iyiliği yayıp kötülükle mücadele etmesi, ilim öğrenmesi ve toplum huzuru için çabalaması gibi geniş bir içeriğe sahiptir.\n\nBuna göre aşağıdakilerden hangisi cihat kavramının kapsamı içinde değerlendirilemez?",
+    "choices": [
+      "Kişinin kendi kötü arzularına karşı mücadele etmesi",
+      "Toplumda adaleti sağlamak için gayret gösterilmesi",
+      "Haksız kazanç elde etmek amacıyla ticaret yapılması",
+      "İlim ve düşünce yoluyla doğruları anlatmaya çalışılması"
+    ],
+    "correct": 2,
+    "explanation": "Cihat, Allah rızasına uygun meşru ve hayırlı çabaları kapsar. Haksız kazanç sağlamak gayrimeşru olduğu için cihat kapsamında yer almaz.",
+    "hint": "İpucu: Cihat, meşru ve ahlaki ilkeler doğrultusunda yapılan çabaları içerir; haksız tutumlar bu kavrama dahil edilemez."
+  },
+  {
+    "id": "DINKULTURU4-T29-S01",
+    "prompt": "\"Lâ ilâhe illallah\" kelime-i tevhidi, Allah'tan başka hiçbir ilahın varlığını kabul etmemek ve yalnızca O'na kulluk etmek demektir.\n\nBu inanç ilkesinin zıddı olan ve Allah’a ortak koşmak anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Şirk",
+      "Nifak",
+      "Fısık",
+      "İrtidat"
+    ],
+    "correct": 0,
+    "explanation": "Tevhit inancı Allah'ın birliğini ifade ederken; O'na ortak koşmak veya ilahlar edinmek 'şirk' kavramı ile ifade edilir.",
+    "hint": "İpucu: Allah'ın birliği esasına aykırı olan ve O'na ortak tanıma durumunu ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T29-S02",
+    "prompt": "Bir kurum yöneticisi, boşalan müdürlük kadrosuna akrabalık veya dostluk bağlarını gözetmeksizin, işin gerektirdiği bilgi, yetenek ve tecrübeye sahip olan en uygun adayı atamıştır.\n\nYöneticinin bu davranışı adaletin aşağıdaki ilkelerinden hangisine örnek oluşturur?",
+    "choices": [
+      "Ahde vefa",
+      "Liyakat",
+      "Şeffaflık",
+      "İbadet"
+    ],
+    "correct": 1,
+    "explanation": "Bir göreve işin gerektirdiği niteliklere sahip en uygun ve ehil kişinin getirilmesi 'liyakat' ilkesinin gereğidir.",
+    "hint": "İpucu: Bir görevin o işe ehil ve uygun olan kişiye verilmesi ilkeli yaklaşımını anımsayınız."
+  },
+  {
+    "id": "DINKULTURU4-T29-S03",
+    "prompt": "“… Birbirinizin kusurunu araştırmayın…”\n(Hucurât suresi, 12. ayet)\n\nBu ayette yasaklanan, başkalarının özel hayatını ve gizli kalmış durumlarını merak edip araştırmayı ifade eden ahlaki kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "Haset",
+      "Suizan"
+    ],
+    "correct": 0,
+    "explanation": "İnsanların mahrem hayatını, gizli kalmış ayıp ve kusurlarını merak edip araştırmak 'tecessüs' terimiyle ifade edilir.",
+    "hint": "İpucu: İnsanların gizli durumlarını ve mahremiyetlerini kurcalama tutumunu ifade eden terimi anımsayınız."
+  },
+  {
+    "id": "DINKULTURU4-T29-S04",
+    "prompt": "Hz. Muhammed (sav), \"Kıyamet kopuyor olsa bile elinizdeki fidanı dikiniz.\" buyurarak doğanın korunması ve yeşillendirilmesi hususunda öğüt vermiştir.\n\nBu hadisten hareketle çevre bilinci hakkında aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Çevreyi imar etme ve koruma çabası son ana kadar sürdürülmelidir.",
+      "Tarımsal faaliyetler sadece ekonomik kazanç elde etmek için yapılır.",
+      "Ağaç dikmek yalnızca kıyamet gününe özel bir ibadettir.",
+      "Çevre sorunları ancak yüksek teknolojik imkânlarla çözülebilir."
+    ],
+    "correct": 0,
+    "explanation": "Hadis, doğayı imar etme ve koruma çabasının hangi şart altında olursa olsun kesintisiz devam etmesi gerektiğini vurgulamaktadır.",
+    "hint": "İpucu: Hadiste yer alan zaman vurgusunun üretimi ve doğayı korumadaki sürekliliğe dikkat çektiğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T29-S05",
+    "prompt": "Ebu Hanife’nin inanç konusundaki fikirlerinden etkilenerek sistemleşen, dinî meselelerde akıl ile nakil arasında denge kuran ve Türk dünyasında oldukça yaygın olan itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eşarilik",
+      "Maturidilik",
+      "Mutezile",
+      "Şia"
+    ],
+    "correct": 1,
+    "explanation": "İmam Maturidi tarafından Ebu Hanife'nin görüşleri doğrultusunda sistemleştirilen ve akıl-nakil dengesini gözeten itikadi ekol Maturidilik'tir.",
+    "hint": "İpucu: İmam Maturidi tarafından sistemleştirilen ve Hanefi çizgisini takip eden itikadi yorumu anımsayınız."
+  },
+  {
+    "id": "DINKULTURU4-T29-S06",
+    "prompt": "İslam fıkıh mezheplerinden biri olan Malikilik, dinî hükümler çıkarırken Kur'an ve sünnetin yanı sıra \"Medine halkının yaşayışını (amel-i ehl-i Medine)\" önemli bir delil olarak kabul eder.\n\nBu durumun temel sebebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Medine’nin o dönemde ticaretin tek merkezi konumunda bulunması",
+      "Medine halkının Hz. Peygamber’in sünnetini bizzat görerek ve yaşayarak aktarmış olması",
+      "İmam Malik’in Medine dışındaki şehirlere seyahat etmeyi yasaklamış olması",
+      "Medine halkının diğer bölgelere kıyasla eğitim seviyesinin daha yüksek olması"
+    ],
+    "correct": 1,
+    "explanation": "Medine halkı Hz. Peygamber ile doğrudan yaşadığı için onların uygulamaları sünnetin canlı bir devamı olarak görülmüş ve Malikilikte delil sayılmıştır.",
+    "hint": "İpucu: Hz. Muhammed'in (sav) yaşadığı şehrin toplumunun sünneti canlı aktarma rolünü değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU4-T29-S07",
+    "prompt": "Caferilikte, kişilerin bir yıllık ticari veya kişisel kazançlarının ihtiyaçlarından arta kalan kısmının beşte birini (%20) dinî ve sosyal hizmetlerde kullanılmak üzere vermeleri şeklinde uygulanan yükümlülük aşağıdakilerden hangisidir?",
+    "choices": [
+      "Biat",
+      "Zekât",
+      "Humus",
+      "Fidye"
+    ],
+    "correct": 2,
+    "explanation": "Caferilik fıkhında yıllık net kazancın beşte birinin ödenmesi esasına dayanan malî yükümlülüğe 'humus' adı verilir.",
+    "hint": "İpucu: Sözlük anlamı 'beşte bir' olan ve Caferilikte uygulanan malî yükümlülüğü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T29-S08",
+    "prompt": "Kur'an-ı Kerim'de yer alan bazı ayetler tek ve açık bir anlama sahipken (muhkem), bazı ayetlerin birden fazla anlama gelmesi veya manasının kapalı olması (müteşabih) İslam âlimlerinin farklı yorumlar yapmasına zemin hazırlamıştır.\n\nBu durum dinî yorum farklılıklarının ortaya çıkmasındaki hangi sebeple doğrudan ilgilidir?",
+    "choices": [
+      "Coğrafi sebepler",
+      "Kültürel sebepler",
+      "Dinî metinlerden kaynaklanan sebepler",
+      "Siyasi ve toplumsal sebepler"
+    ],
+    "correct": 2,
+    "explanation": "Ayetlerin dil yapısı, muhkem veya müteşabih oluşu dinî metinlerin yapısından kaynaklanan yorum farklılığı nedenidir.",
+    "hint": "İpucu: Ayetlerin ifade biçimi ve anlam kapalılığı gibi metne ait Özellikleri tercih ediniz."
+  },
+  {
+    "id": "DINKULTURU4-T29-S09",
+    "prompt": "Bir kimseden emin olunmadığı hâlde onun hakkında somut bir delile dayanmadan olumsuz kanaat beslemek ve davranışlarını kötüye yormak İslam ahlakında yasaklanmıştır.\n\nBu parçada açıklanan ve sakınılması istenen tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gıybet",
+      "Suizan",
+      "Haset",
+      "İftira"
+    ],
+    "correct": 1,
+    "explanation": "Kesin delil ve bilgi olmadan bir kişi hakkında olumsuz/kötü düşünce beslemeye 'suizan' denir.",
+    "hint": "İpucu: Zannın kötü ve olumsuz olan çeşidini belirten kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU4-T29-S10",
+    "prompt": "Ebu'l-Hasan el-Eş'arî'nin görüşleri etrafında şekillenen bu itikadi mezhep, dinî konuların anlaşılmasında nakli temel almakla birlikte inanç ilkelerini savunmada akla da başvurmuştur. Özellikle akaid konularında âyet ve hadislerin zahirine öncelik veren bu anlayış, Ehl-i Sünnet'in iki temel kelam ekolünden biridir.\n\nBu metinde hakkında bilgi verilen itikadi mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridilik",
+      "Eşarilik",
+      "Mutezile",
+      "Haricilik"
+    ],
+    "correct": 1,
+    "explanation": "Ebu'l-Hasan el-Eş'arî tarafından kurulan ve inanç esaslarında nakle öncelik verirken akla da savunma aracı olarak yer veren Ehl-i Sünnet mezhebi Eşarilik'tir.",
+    "hint": "İpucu: Ehl-i Sünnet akaidinde nakli ön plana çıkaran ve kurucusunun adıyla anılan itikadi ekolü düşününüz."
+  },
+  {
+    "id": "DINKULTURU4-T30-S01",
+    "prompt": "Bir yöneticinin sözleşme şartlarına uyması, çalışanlarıyla yaptığı anlaşmalara sadık kalması İslam ahlakındaki hangi ilkeyle doğrudan ilişkilidir?",
+    "choices": [
+      "Ahde vefa",
+      "Şeffaflık",
+      "İnsanın saygınlığı",
+      "Liyakat"
+    ],
+    "correct": 0,
+    "explanation": "Ahde vefa; verilen söze, yapılan anlaşma ve sözleşmelere sadık kalmak anlamına gelir.",
+    "hint": "İpucu: Bu kavram, sözünde durma ve anlaşmalara sadakat gösterme ilkesini ifade eder."
+  },
+  {
+    "id": "DINKULTURU4-T30-S02",
+    "prompt": "İnsanların kavrayış düzeyleri, mizaçları, bilgi birikimleri ve düşünme yeteneklerinin birbirinden farklı olması dinî metinlerin farklı şekillerde yorumlanmasına yol açmıştır. Bu durum, dinî yorum farklılıklarının ortaya çıkmasındaki hangi sebeple açıklanır?",
+    "choices": [
+      "Siyasi sebepler",
+      "Coğrafi etkenler",
+      "İnsanın yapısı",
+      "Örf ve âdetler"
+    ],
+    "correct": 2,
+    "explanation": "İnsanların zekâ, mizaç, kavrayış ve eğitim düzeyi gibi kişisel farkları insanın yapısı başlığı altında değerlendirilir.",
+    "hint": "İpucu: Bireylerin kişisel özellikleri, algılama ve düşünme farkları bu başlık altında ele alınır."
+  },
+  {
+    "id": "DINKULTURU4-T30-S03",
+    "prompt": "Bir kimsenin, başkasında bulunan maddi veya manevi imkânları, başarıları veya güzellikleri çekemeyip o nimetlerin o kişiden yok olmasını istemesine ne ad verilir?",
+    "choices": [
+      "Gıybet",
+      "Haset",
+      "Suizan",
+      "Tecessüs"
+    ],
+    "correct": 1,
+    "explanation": "Başkasında bulunan nimet veya başarının yok olmasını temenni etmeye haset (kıskançlık) denir.",
+    "hint": "İpucu: Başkasındaki güzel bir niteliğin veya imkânın ortadan kalkmasını istemek anlamında kullanılır."
+  },
+  {
+    "id": "DINKULTURU4-T30-S04",
+    "prompt": "Ebu Hanife’nin fıkhi görüşlerinin oluşmasında ve mezhebin sistemleşmesinde öğrencileri İmam Ebu Yusuf ve İmam Muhammed’in büyük payı vardır. Bu mezhebin temel özelliği nedir?",
+    "choices": [
+      "Sadece Medine halkının uygulamasını esas alması",
+      "Re'y (akıl yürütme) ve kıyasa geniş yer vermesi",
+      "Takiyye ilkesini temel esas kabul etmesi",
+      "Devlet başkanının mutlaka masum olması gerektiğini savunması"
+    ],
+    "correct": 1,
+    "explanation": "Hanefi mezhebi, dinî hükümlerde akıl yürütmeye (re'y) ve kıyasa geniş yer vermesiyle öne çıkar.",
+    "hint": "İpucu: Bu mezhep, Kur'an ve sünnetin yanında ictihatta mantıksal çıkarım ve kıyas yöntemini kullanmıştır."
+  },
+  {
+    "id": "DINKULTURU4-T30-S05",
+    "prompt": "İslam dinine göre evren ve içindeki tüm kaynaklar insanlığa geçici olarak faydalanması için verilmiştir. İnsanın doğayı tahrip etmeden, gelecek kuşakları da düşünerek kullanması gerekmektedir. Bu durum çevrenin insana ne olarak verildiğini gösterir?",
+    "choices": [
+      "Mülk",
+      "Ganimet",
+      "Emanet",
+      "Kısmet"
+    ],
+    "correct": 2,
+    "explanation": "İslam'da doğa ve evren, insana korunup gözetilmek üzere verilmiş birer ilahi emanettir.",
+    "hint": "İpucu: Bir kişiye korunması ve geri verilmesi için teslim edilen değer anlamına gelen kavram düşünülmelidir."
+  },
+  {
+    "id": "DINKULTURU4-T30-S06",
+    "prompt": "Bir kişinin başkalarına ait kişisel yazışmaları, fotoğrafları veya ses kayıtlarını onların izni ve bilgisi olmadan sosyal medyada paylaşması teknoloji ahlakına aykırı bir durumdur. Bu olumsuz davranış doğrudan aşağıdakilerden hangisinin ihlalidir?",
+    "choices": [
+      "Doğru bilgiye ulaşma hakkının",
+      "Özel hayatın gizliliğinin",
+      "İfade özgürlüğünün",
+      "Çevre emniyetinin"
+    ],
+    "correct": 1,
+    "explanation": "Başkasının kişisel verilerini veya özel mesajlarını izinsiz yaymak, özel hayatın gizliliğinin ihlalidir.",
+    "hint": "İpucu: Kişilerin başkaları tarafından bilinmesini istemediği mahrem alan korunmalıdır."
+  },
+  {
+    "id": "DINKULTURU4-T30-S07",
+    "prompt": "İslam tarihinde akla büyük önem veren, dinî inanç ilkelerini savunurken mantıksal delilleri öne çıkaran ve beş esas (usûl-i hamse) ilkeleriyle tanınan itikadi yorum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mutezile",
+      "Eşarilik",
+      "Maturidilik",
+      "Zeydiye"
+    ],
+    "correct": 0,
+    "explanation": "Mutezile mezhebi akla büyük önem vermesi ve görüşlerini usûl-i hamse etrafında şekillendirmesiyle bilinir.",
+    "hint": "İpucu: Akılcılığı ön plana çıkaran ve beş temel esas etrafında sistemleşen erken dönem itikadi akımdır."
+  },
+  {
+    "id": "DINKULTURU4-T30-S08",
+    "prompt": "Bir insana işlemediği bir suçu, yapmadığı olumsuz bir davranışı yakıştırmak ve onu toplum nezdinde küçük düşürmek İslam ahlakında büyük günahlardan sayılmıştır. Bu tutum ve davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Haset",
+      "İftira",
+      "Suizan",
+      "Tecessüs"
+    ],
+    "correct": 1,
+    "explanation": "Bir kimsede bulunmayan olumsuz bir vasfı veya davranışı ona asılsız olarak isnat etmeye iftira denir.",
+    "hint": "İpucu: Kişiye asılsız olarak suç veya kusur yükleme eylemidir."
+  },
+  {
+    "id": "DINKULTURU4-T30-S09",
+    "prompt": "İslam ahlakına göre ticari hayatta adaleti ilke edinen bir tüccardan aşağıdakilerden hangisi beklenmez?",
+    "choices": [
+      "Sattığı malın var olan ayıbını müşteriden gizlemesi",
+      "Tartı ve ölçü aletlerini eksiksiz kullanması",
+      "Müşterilerine karşı sözünde durup dürüst davranması",
+      "Haksız kazanç ve borç aldatmacasından kaçınması"
+    ],
+    "correct": 0,
+    "explanation": "Sattığı malın kusurunu ve ayıbını gizlemek aldatmadır, adalet ve dürüstlük ilkesiyle bağdaşmaz.",
+    "hint": "İpucu: Adaletli bir tüccar aldatıcı ve dürüst olmayan uygulamalardan uzak durur."
+  },
+  {
+    "id": "DINKULTURU4-T30-S10",
+    "prompt": "Şia’nın fıkhi kanadını oluşturan ve adını altıncı imam Cafer-i Sadık’ın görüşlerinden alan mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Caferilik",
+      "Hanbelilik",
+      "Şafiilik",
+      "Malikilik"
+    ],
+    "correct": 0,
+    "explanation": "Caferilik, Şia anlayışının fıkhi koludur ve adını 6. İmam Cafer-i Sadık'tan almıştır.",
+    "hint": "İpucu: Adını 6. İmam olan Cafer-i Sadık'tan alan mezheptir."
   }
 ]
