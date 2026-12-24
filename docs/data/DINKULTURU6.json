@@ -2078,5 +2078,265 @@
     "correct": 1,
     "explanation": "İslamofobi; İslam dinine ve Müslümanlara karşı duyulan temelsiz korku, düşmanlık, nefret ve ön yargıları ifade eden kavramdır.",
     "hint": "İpucu: 'Fobi' (korku) kökünden türeyen ve İslam karşıtı ön yargıları niteleyen terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T17-S01",
+    "prompt": "Yalnızca duyu verileriyle elde edilen ve modern bilimin yöntemleriyle denetlenebilen olguları doğru bilgi olarak kabul eden, metafizik ve dinî açıklamaları bilimsellikten uzak bularak reddeden felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm",
+      "Nihilizm",
+      "Panteizm",
+      "Politeizm"
+    ],
+    "correct": 0,
+    "explanation": "Pozitivizm (olguculuk), bilginin yalnızca deney ve gözleme dayalı olgularla elde edilebileceğini savunur; metafizik ve dinî açıklamaları reddeder.",
+    "hint": "İpucu: Auguste Comte tarafından geliştirilen ve bilimselliği yalnızca somut olgularla sınırlayan 'olguculuk' akımını düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T17-S02",
+    "prompt": "Evrende nesnel bir amacın, değişmez ahlaki doğruların ve otoritenin bulunmadığını öne sürerek varoluşu bütünüyle anlamsız ve değersiz gören felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nihilizm",
+      "Deizm",
+      "Agnostisizm",
+      "Sekülarizm"
+    ],
+    "correct": 0,
+    "explanation": "Nihilizm (hiççilik), hayatın nesnel bir anlamı ve amacı olmadığını, ahlaki kuralların ve otoritenin temelsiz olduğunu savunan felsefi yaklaşımdır.",
+    "hint": "İpucu: Kelime anlamı 'hiççilik' olan, her türlü kural, değer ve varoluşsal gayeyi anlamsız bulan görüşü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T17-S03",
+    "prompt": "“Her nefis ölümü tadacaktır. Sizi bir imtihan olarak hayır ile de şer ile de deniyoruz. Ancak bize döndürüleceksiniz.”\n(Enbiyâ suresi, 35. ayet)\n\nBu ayet aşağıdaki konulardan hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "İyilik ve kötülüğün varlık sebebi ve imtihan sırrı",
+      "Evrenin kusursuz bir ölçü ve düzende yaratılması",
+      "Geçmiş kavimlerin hayatından ibret çıkarılması",
+      "Peygamberlerin insanlara örnek ahlak sergilemesi"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, insanların dünyada karşılaştıkları hayır ve şerrin (iyilik ve kötülüğün) birer sınanma ve imtihan vesilesi olduğunu açıklamaktadır.",
+    "hint": "İpucu: Ayette geçen 'sizi bir imtihan olarak hayır ile de şer ile de deniyoruz' ifadesinin dünyadaki musibetlerle ilişkisine odaklanınız."
+  },
+  {
+    "id": "DINKULTURU6-T17-S04",
+    "prompt": "Yahudilikte ibadethanelerde cemaate liderlik eden, dinî nikâh ve cenaze merasimlerini yöneten, aynı zamanda kutsal metinleri yorumlayan din adamına ne ad verilir?",
+    "choices": [
+      "Haham",
+      "Patrik",
+      "Papaz",
+      "Diyakoz"
+    ],
+    "correct": 0,
+    "explanation": "Yahudilikte din görevlisine ve cemaat liderine 'haham' (rabbi) denir. Diğer seçenekler Hristiyanlık din adamlarıdır.",
+    "hint": "İpucu: Seçenekler arasında Hristiyanlığın ruhban sınıfına dâhil olmayan, sinagoglarda görev yapan din görevlisini arayınız."
+  },
+  {
+    "id": "DINKULTURU6-T17-S05",
+    "prompt": "Yahudilerin, Hz. Musa önderliğinde Mısır’daki esaretten ve Firavun’un zulmünden kurtularak vadedilmiş topraklara yönelişlerinin anısına kutladıkları bayram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fısıh (Pesah)",
+      "Purim",
+      "Yom Kippur",
+      "Şavuot"
+    ],
+    "correct": 0,
+    "explanation": "Fısıh (Pesah / Mayasız Ekmek Bayramı), İsrailoğullarının Hz. Musa liderliğinde Mısır'daki esaretten kurtuluşunun anısına kutlanır.",
+    "hint": "İpucu: Mısır'dan çıkış (Exodus) hatırasına mayasız ekmek tüketilerek icra edilen Yahudi bayramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T17-S06",
+    "prompt": "Hristiyanlıkta 16. yüzyılda Martin Luther’in öncülüğünde Katolik Kilisesi’nin aşırı yetkilerine, endüljans uygulamasına ve papanın otoritesine karşı başlatılan hareket sonucunda ortaya çıkan mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Protestanlık",
+      "Ortodoksluk",
+      "Monofizitizm",
+      "Süryanilik"
+    ],
+    "correct": 0,
+    "explanation": "Martin Luther öncülüğünde Katolik Kilisesi'ne karşı başlatılan Reform hareketleri sonucunda Protestanlık mezhebi ortaya çıkmıştır.",
+    "hint": "İpucu: Papalığın otoritesini ve kilise hiyerarşisini 'protesto' ederek kurulan Hristiyan mezhebini düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T17-S07",
+    "prompt": "Hristiyanlıkta, bireyin işlemiş olduğu günahları yetkili bir din adamının huzurunda itiraf etmesi ve kilise adına Tanrı’dan bağışlanma dilemesi esasına dayanan sakrament aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tövbe (Günah itirafı)",
+      "Vaftiz",
+      "Evharistiya",
+      "Konfirmasyon"
+    ],
+    "correct": 0,
+    "explanation": "Tövbe ve günah itirafı sakramenti, Hristiyanlıkta günahların yetkili rahip huzurunda açıklanarak bağışlanma dilenmesi ayinidir.",
+    "hint": "İpucu: Kilisede rahibin karşısına geçip hataları dile getirerek arınma talebinde bulunma ritüelini düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T17-S08",
+    "prompt": "Tanrı’nın, meleklerin, ahiret hayatının veya doğaüstü herhangi bir varlığın mevcudiyetini kesin bir biçimde reddederek var olan her şeyi somut fiziksel süreçlerle açıklayan yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ateizm",
+      "Deizm",
+      "Agnostisizm",
+      "Panteizm"
+    ],
+    "correct": 0,
+    "explanation": "Ateizm (tanrıtanımazlık), Tanrı'nın veya herhangi bir yaratıcının varlığını kesin olarak inkâr eden felsefi görüştür.",
+    "hint": "İpucu: Tanrı'nın varlığını bilinemez sayan agnostisizmden farklı olarak, O'nun varlığını kesin dille inkâr eden akımı düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T17-S09",
+    "prompt": "İslam dinine göre geçmişin ve geleceğin mutlak bilgisi (gayb) yalnızca Allah’ın katındadır.\n\nBuna göre, aşağıdaki tutum ve davranışlardan hangisi İslam’ın bu inanç esasına aykırıdır?",
+    "choices": [
+      "Geleceği öğrenmek amacıyla falcılara ve medyumlara başvurmak",
+      "Hava tahmin raporlarını hazırlamak için bilimsel gözlem yapmak",
+      "Geleceğe yönelik planlama yaparken Allah’a tevekkül etmek",
+      "Tarımsal ekim takvimi için mevsimsel döngüleri takip etmek"
+    ],
+    "correct": 0,
+    "explanation": "Gaybın bilgisini bildiğini iddia eden falcı, kâhin ve medyumlara başvurmak veya inanmak, gaybın yalnızca Allah tarafından bilindiği inancına aykırıdır.",
+    "hint": "İpucu: Bilimsel veriye ya da tefekküre değil, doğaüstü kehanet ve hurafeye dayanan seçeneği bulunuz."
+  },
+  {
+    "id": "DINKULTURU6-T17-S10",
+    "prompt": "Tanrı ile evreni bir ve özdeş kabul eden bu yaklaşıma göre, var olan her şey Tanrı’nın bir parçası veya görüntüsüdür. Tanrı’nın evrenden bağımsız ve aşkın bir varlığı yoktur; Tanrı evrendir, evren de Tanrı’dır.\n\nBu metinde bahsedilen felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Agnostisizm",
+      "Deizm",
+      "Panteizm",
+      "Teizm"
+    ],
+    "correct": 2,
+    "explanation": "Panteizm (tüm-tanrıcılık), Tanrı ile evrenin bir ve aynı olduğunu, evrendeki her varlığın Tanrı'nın bir tezahürü (yansıması) olduğunu savunur ve Tanrı'nın evrenin ötesinde bağımsız bir varlığı olduğunu reddeder.",
+    "hint": "İpucu: Kelime anlamı 'bütünsel tanrıcılık' olan ve yaratan ile yaratılanı tek bir varlık olarak gören felsefi anlayışı düşünmelisiniz."
+  },
+  {
+    "id": "DINKULTURU6-T18-S01",
+    "prompt": "Tanrı’nın evreni mükemmel bir düzenle yarattığını, ancak daha sonra evrene ve insana hiçbir şekilde müdahale etmediğini savunan; bu sebeple peygamberlik, vahiy, kutsal kitap ve mucize gibi kavramları bütünüyle reddeden felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ateizm",
+      "Deizm",
+      "Teizm",
+      "Nihilizm"
+    ],
+    "correct": 1,
+    "explanation": "Deizm, Tanrı'nın varlığını kabul eder ancak O'nun evreni yarattıktan sonra işleyişine müdahale etmediğini öne sürerek vahiy, peygamber ve mucizeyi reddeder.",
+    "hint": "İpucu: Yaratıcıyı kabul edip din ve peygamber gibi ilahi müdahaleleri reddeden düşüncedir."
+  },
+  {
+    "id": "DINKULTURU6-T18-S02",
+    "prompt": "İslam düşüncesine göre insan, yaratılıştan gelen ve kendisini Yaratıcı’yı tanımaya, iyiye ve güzele yönelmeye sevk eden temiz bir yaratılış potansiyeline sahiptir.\n\nİnsanın doğuştan getirdiği bu saf ve temiz inanma eğilimi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Fıtrat",
+      "İcma",
+      "Tevessül",
+      "İstişare"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat; insanın doğuştan getirdiği temiz yaratılış, Allah'ı tanıma ve O'na inanma yönündeki temel eğilimdir.",
+    "hint": "İpucu: İnsanın özünde var olan doğal ve temiz yaratılış hâlidir."
+  },
+  {
+    "id": "DINKULTURU6-T18-S03",
+    "prompt": "Dinin kamu hayatından, hukuktan, siyasetten ve eğitimden bütünüyle soyutlanarak yalnızca bireyin vicdanına hapsedilmesi gerektiğini savunan; hayatın merkezine dünyevi değerleri koyan yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Panteizm",
+      "Politeizm",
+      "Sekülarizm",
+      "Monoteizm"
+    ],
+    "correct": 2,
+    "explanation": "Sekülarizm (dünyevileşme); din ile devlet ve toplum işlerinin ayrılmasını, dinin kamusal alandan çekilerek yalnızca bireysel alana indirgenmesini öngörür.",
+    "hint": "İpucu: Yaşamın ve kurumların dinî referanslar yerine tamamen dünyevi kurallarla düzenlenmesini savunan kavramdır."
+  },
+  {
+    "id": "DINKULTURU6-T18-S04",
+    "prompt": "İslam dinine göre dünyada yaşanan acı, haksızlık ve kötülüklerin büyük bir bölümü, Allah’ın insana lütfettiği akıl ve özgür iradenin sorumsuzca kullanılmasından kaynaklanır.\n\nBu durumu doğrudan vurgulayan ayet aşağıdakilerden hangisidir?",
+    "choices": [
+      "“Başınıza gelen her musibet kendi ellerinizle yaptıklarınız yüzündendir…” (Şûrâ suresi, 30. ayet)",
+      "“O, yedi göğü birbiriyle tam bir uyum içinde yaratandır…” (Mülk suresi, 3. ayet)",
+      "“Bütün yüzler; diri, her şeyi ayakta tutan Allah’a boyun eğmiştir…” (Tâhâ suresi, 111. ayet)",
+      "“Şüphesiz biz insanı en güzel biçimde yarattık.” (Tîn suresi, 4. ayet)"
+    ],
+    "correct": 0,
+    "explanation": "Şûrâ suresi 30. ayet, insanların karşılaştığı pek çok olumsuzluğun bizzat kendi tercihleri ve davranışları sonucunda gerçekleştiğini belirtir.",
+    "hint": "İpucu: İnsanın kendi fiil ve tercihlerinin sorumluluğuna dikkat çeken ayeti aramalısınız."
+  },
+  {
+    "id": "DINKULTURU6-T18-S05",
+    "prompt": "Metafizik ve doğaüstü alanın insan aklıyla veya duyularla kavranamayacağını; dolayısıyla Tanrı’nın varlığı ya da yokluğu hakkında kesin bir hükme varmanın imkânsız olduğunu savunan felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Agnostisizm",
+      "Materyalizm",
+      "Teizm",
+      "Pozitivizm"
+    ],
+    "correct": 0,
+    "explanation": "Agnostisizm (bilinemezcilik), metafizik konularda ve Tanrı'nın varlığı hakkında bilgi sahibi olmanın imkânsız olduğunu savunur.",
+    "hint": "İpucu: 'Bilinemezcilik' olarak da bilinen felsefi yaklaşımdır."
+  },
+  {
+    "id": "DINKULTURU6-T18-S06",
+    "prompt": "Kişisel menfaat, siyasi güç veya toplumsal statü kazanmak amacıyla insanların dinî inanç, duygu ve kutsallarını kendi çıkarları doğrultusunda kullanmaya ne ad verilir?",
+    "choices": [
+      "Din istismarı",
+      "Din özgürlüğü",
+      "Kültürel yozlaşma",
+      "Mezhep taassubu"
+    ],
+    "correct": 0,
+    "explanation": "Din istismarı, dinî değer ve duyguların dünyevi ve şahsi çıkarlar elde etmek amacıyla kötüye kullanılmasıdır.",
+    "hint": "İpucu: Kutsal duyguların ve dinî değerlerin çıkara alet edilmesini ifade eden kavramdır."
+  },
+  {
+    "id": "DINKULTURU6-T18-S07",
+    "prompt": "Hristiyanlıkta Tanrı’nın tek bir ilahi tabiata sahip olmakla birlikte “Baba, Oğul ve Kutsal Ruh” olmak üzere üç uknumda (üç kişilikte) kendini gösterdiği kabul edilir.\n\nBu üçlü birlik inancına verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teslis",
+      "Asli günah",
+      "Hulul",
+      "Kefaret"
+    ],
+    "correct": 0,
+    "explanation": "Hristiyanlıktaki Baba, Oğul ve Kutsal Ruh'tan oluşan üçlü tanrı inancına 'teslis' (üçleme) adı verilir.",
+    "hint": "İpucu: Baba, Oğul ve Kutsal Ruh formülünü ifade eden üçlü inanç sistemidir."
+  },
+  {
+    "id": "DINKULTURU6-T18-S08",
+    "prompt": "Aşağıdakilerden hangisi Yahudilik inancıyla bağdaşan doğru bir bilgi değildir?",
+    "choices": [
+      "İnançlarına göre peygamberlik zinciri Hz. İbrahim ile başlar.",
+      "Kutsal metinlerinde Hz. İsa son peygamber olarak yer alır.",
+      "Haftalık ibadet ve istirahat günü olarak cumartesi (Şabat) kabul edilir.",
+      "Millî bir din karakteri kazandığı için misyonerliğe yer verilmez."
+    ],
+    "correct": 1,
+    "explanation": "Yahudilik Hz. İsa'yı ve Hz. Muhammed'i peygamber olarak kabul etmez. Dolayısıyla Hz. İsa'nın kutsal metinlerinde son peygamber olarak kabul edildiği bilgisi yanlıştır.",
+    "hint": "İpucu: Yahudilerin sonraki ilahi dinlerin peygamberlerini kabul edip etmediğini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T18-S09",
+    "prompt": "Doğru ve geçerli bilginin yalnızca duyu verilerine, deneye ve bilimsel gözleme dayandığını ileri süren; metafizik, din ve doğaüstü alanları bilimin ve kesin bilginin konusu olamayacağı gerekçesiyle dışlayan felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm",
+      "Nihilizm",
+      "Politeizm",
+      "Teizm"
+    ],
+    "correct": 0,
+    "explanation": "Pozitivizm (olguculuk), bilginin yalnızca deney, gözlem ve somut olgulara dayanabileceğini ileri sürer; metafizik ve dinî açıklamaları bilimsel bilgi alanının dışında tutar.",
+    "hint": "İpucu: Olguculuk olarak da adlandırılan bu yaklaşım, bilginin yalnızca laboratuvarda gözlemlenebilir ve kanıtlanabilir olgularla sınırlı olduğunu öne sürer."
+  },
+  {
+    "id": "DINKULTURU6-T18-S10",
+    "prompt": "Yahudilik inancına ve kutsal metinlerine göre aşağıdakilerden hangisi Hz. Musa’ya vahyedilen “On Emir” içerisinde yer alan ilkelerden biri değildir?",
+    "choices": [
+      "Anneye ve babaya hürmet etmek",
+      "Haftalık dinlenme gününü (Şabat) gözetmek",
+      "Put yapmamak ve putlara tapınmamak",
+      "Asli suçtan arınmak amacıyla vaftiz olmak"
+    ],
+    "correct": 3,
+    "explanation": "Anne babaya saygı, cumartesi gününü (Şabat) kutsamak ve Tanrı'dan başkasına tapmayıp put yapmamak Yahudilikteki On Emir arasındadır. Asli suç ve vaftiz inancı ise Hristiyanlığa özgüdür.",
+    "hint": "İpucu: Seçeneklerden biri Yahudi şeriatında değil, Hristiyanlığın sakramentleri ve kurtuluş öğretisinde yer alan bir uygulamadır."
   }
 ]
