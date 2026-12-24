@@ -258,5 +258,265 @@
     "correct": 2,
     "explanation": "Fısıh (Pesah/Hamursuz Bayramı), İsrailoğullarının Hz. Musa önderliğinde Mısır esaretinden kurtularak hürriyetlerine kavuşmaları anısına kutlanan en önemli Yahudi bayramlarından biridir.",
     "hint": "İpucu: Mısır'dan çıkışın anısına kutlanan ve mayasız hamur yenildiği için 'Hamursuz Bayramı' olarak da adlandırılan bayramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T03-S01",
+    "prompt": "Yalnızca duyularla algılanabilen, deneye ve gözleme konu olan olguları doğru bilgi sayan; metafizik ve dinî açıklamaları bilimsellik dışı kabul eden felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm",
+      "Agnostisizm",
+      "Deizm",
+      "Panteizm"
+    ],
+    "correct": 0,
+    "explanation": "Pozitivizm (olguculuk), bilginin yalnızca somut olgulara, deney ve gözleme dayandığını ileri sürerek metafizik yaklaşımları reddeder.",
+    "hint": "İpucu: Kurucusu Auguste Comte olan ve 'olguculuk' olarak da bilinen bu felsefi akım, metafizik açıklamaları kabul etmez."
+  },
+  {
+    "id": "DINKULTURU6-T03-S02",
+    "prompt": "İlahi ya da metafizik gerçekliklerin akılla bilinemeyeceğini ileri sürerek Tanrı’nın varlığı veya yokluğu konusunda kesin bir tavır almaktan kaçınan yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nihilizm",
+      "Agnostisizm",
+      "Teizm",
+      "Materyalizm"
+    ],
+    "correct": 1,
+    "explanation": "Agnostisizm (bilinemezcilik), Tanrı'nın varlığı ya da yokluğu hakkında kesin bilgiye ulaşılamayacağını savunur.",
+    "hint": "İpucu: Türkçede 'bilinemezcilik' terimiyle karşılanan bu yaklaşım, metafizik konularda yargıda bulunmaktan kaçınır."
+  },
+  {
+    "id": "DINKULTURU6-T03-S03",
+    "prompt": "Hayatın nihai bir amacı olmadığını, ahlaki kuralların ve dinî inançların hiçbir bağlayıcılığı bulunmadığını savunan; her türlü otoriteyi ve değeri yok sayan felsefi görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deizm",
+      "Nihilizm",
+      "Sekülarizm",
+      "Teizm"
+    ],
+    "correct": 1,
+    "explanation": "Nihilizm (hiççilik), evrenin ve hayatın nesnel bir anlamı olmadığını savunarak var olan ahlaki ve dinî değerleri bütünüyle reddeder.",
+    "hint": "İpucu: Anlam olarak 'hiççilik' kavramına karşılık gelen bu yaklaşım, nesnel değer ve kuralları bütünüyle reddeder."
+  },
+  {
+    "id": "DINKULTURU6-T03-S04",
+    "prompt": "İslam dinine göre insan, yaratıcısını tanıma ve O’na yönelme kabiliyetiyle dünyaya gelir.\n\nİnsanın doğuştan sahip olduğu bu temiz tabiat ve inanma eğilimi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "İhsan",
+      "Fıtrat",
+      "Tevekkül",
+      "İhlas"
+    ],
+    "correct": 1,
+    "explanation": "Fıtrat; insanın yaratılıştan sahip olduğu temiz doğasını, manevi potansiyelini ve Allah'a yönelme eğilimini ifade eder.",
+    "hint": "İpucu: Peygamberimizin her doğan çocuğun bu temiz yaratılış üzere doğduğunu belirttiği kavramı düşünün."
+  },
+  {
+    "id": "DINKULTURU6-T03-S05",
+    "prompt": "Aşağıdakilerden hangisi Yahudilik inancındaki “On Emir”den biri değildir?",
+    "choices": [
+      "Put yapmayacak ve onlara tapmayacaksın.",
+      "Hırsızlık yapmayacaksın.",
+      "Zina etmeyeceksin.",
+      "Haftalık ibadetini pazar günü yapacaksın."
+    ],
+    "correct": 3,
+    "explanation": "On Emir'de haftalık ibadet ve dinlenme günü pazar değil, cumartesi (Şabat) olarak belirlenmiştir.",
+    "hint": "İpucu: On Emir'de haftanın dinlenme gününe uyulması istenir; ancak Yahudilikte bu gün hafta sonunun ilk günüdür."
+  },
+  {
+    "id": "DINKULTURU6-T03-S06",
+    "prompt": "Aşağıdaki kavramlardan hangisi Yahudilik inancı ve mabet kültürüyle ilişkili değildir?",
+    "choices": [
+      "Sinagog",
+      "Menora",
+      "Kardinal",
+      "Kippa"
+    ],
+    "correct": 2,
+    "explanation": "Kardinal, Hristiyanlığın Katolik mezhebinde papadan sonra gelen en üst düzey din adamlarına verilen unvandır.",
+    "hint": "İpucu: Seçeneklerdeki din adamı unvanı, Hristiyanlığın Katolik kilisesi hiyerarşisinde yer alır."
+  },
+  {
+    "id": "DINKULTURU6-T03-S07",
+    "prompt": "Hristiyanlık öğretisinin teşekkülünde önemli rol oynayan, Yahudi şeriatının kurallarını esneterek dini Yahudi olmayan milletlere yayan ve teslis inancının şekillenmesinde etkili olan şahsiyet aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aziz Pavlus",
+      "Martin Luther",
+      "Kral Hirodes",
+      "Aziz Petrus"
+    ],
+    "correct": 0,
+    "explanation": "Aziz Pavlus (Tarsuslu Pavlus), Hristiyanlığın Yahudilik dışındaki topluluklara yayılmasını sağlamış ve teslis inancının temelini oluşturan mektupları kaleme almıştır.",
+    "hint": "İpucu: Tarsus doğumlu olan ve kaleme aldığı mektuplarla Hristiyan teolojisinin temelini atan kişiyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T03-S08",
+    "prompt": "Hristiyanlık mezhepleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Katolik mezhebinin en üst dinî lideri Papadır.",
+      "Ortodokslukta en yüksek dinî makam Patrikliktir.",
+      "Protestanlıkta ruhban sınıfının evlenmesi yasaktır.",
+      "Martin Luther Protestanlık hareketinin öncüsüdür."
+    ],
+    "correct": 2,
+    "explanation": "Protestanlık mezhebinde din adamlarının evlenmesi serbesttir; bekârlık zorunluluğu Katolik mezhebine aittir.",
+    "hint": "İpucu: Reform hareketiyle ortaya çıkan mezhep, kilisenin koyduğu katı bekârlık kuralını reddetmiştir."
+  },
+  {
+    "id": "DINKULTURU6-T03-S09",
+    "prompt": "Kişisel, siyasi veya maddi menfaat elde etmek amacıyla dinî kavramların, ayetlerin ve insanların manevi duygularının kötüye kullanılması aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Din hürriyeti",
+      "Din istismarı",
+      "Dinî tebliğ",
+      "Dinî hoşgörü"
+    ],
+    "correct": 1,
+    "explanation": "Dinî kavram ve değerlerin samimiyetsizce kişisel çıkarlar ve menfaatler uğruna kullanılmasına din istismarı denir.",
+    "hint": "İpucu: Kutsal duyguların ve dinî kuralların kendi menfaatine alet edilip suiistimal edilmesini ifade eden kavramdır."
+  },
+  {
+    "id": "DINKULTURU6-T03-S10",
+    "prompt": "Yahudilikteki peygamberlik anlayışıyla ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+    "choices": [
+      "Hz. İsa’yı beklenen Mesih olarak kabul ederler.",
+      "Hz. Musa’yı en büyük şeriat koyucu peygamber sayarlar.",
+      "Hz. Muhammed’i son peygamber olarak tasdik ederler.",
+      "Peygamberlerin günahsız ve masum olduklarına inanırlar."
+    ],
+    "correct": 1,
+    "explanation": "Yahudilikte Hz. Musa kendisine Tevrat verilen en büyük peygamberdir; Hz. İsa ve Hz. Muhammed'in peygamberliği ise kabul edilmez.",
+    "hint": "İpucu: Yahudiler Sina Dağı'nda Tanrı'dan vahiy alan ve kavmini Mısır'dan çıkaran peygamberi en üst konumda tutarlar."
+  },
+  {
+    "id": "DINKULTURU6-T04-S01",
+    "prompt": "Batı dünyasında özellikle medya ve siyasi söylemler aracılığıyla Müslümanların şiddet yanlısı olarak gösterilmesi ve İslam dinine karşı haksız bir korku, nefret ve dışlayıcı tutumun yaygınlaştırılmasıdır.\n\nBu metinde bahsedilen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sekülarizm",
+      "İslamofobi",
+      "Pozitivizm",
+      "Agnostisizm"
+    ],
+    "correct": 1,
+    "explanation": "İslam dinine ve Müslümanlara karşı duyulan temelsiz korku, önyargı ve nefreti ifade eden kavram İslamofobidir.",
+    "hint": "İpucu: Kelime anlamı olarak 'İslam korkusu' veya İslam karşıtlığı demektir."
+  },
+  {
+    "id": "DINKULTURU6-T04-S02",
+    "prompt": "Teizm ile deizm arasındaki en belirgin fark aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teizmin Tanrı’nın evrene müdahalesini ve vahiy gönderdiğini kabul etmesi",
+      "Deizmin maddenin ezelî olduğunu ileri sürerek yaratılışı inkâr etmesi",
+      "Teizmin evrende birden çok ilahın bulunduğuna inanması",
+      "Deizmin Tanrı’nın varlığı veya yokluğu konusunda kesin yargıdan kaçınması"
+    ],
+    "correct": 0,
+    "explanation": "Teizm Tanrı'nın evreni yarattığını ve peygamberler/vahiyler aracılığıyla müdahaleye devam ettiğini savunurken; deizm Tanrı'nın evrene müdahale etmediğini, vahiy ve peygamber göndermediğini savunur.",
+    "hint": "İpucu: Deizm Tanrı'yı kabul eder ancak vahyi, peygamberleri ve ilahi müdahaleyi reddeder."
+  },
+  {
+    "id": "DINKULTURU6-T04-S03",
+    "prompt": "İslam inancına göre insan aklı ve duyularıyla idrak edilemeyen, varlığı yalnızca vahiy yoluyla bilinebilen alana “gayb âlemi” denir.\n\nBuna göre aşağıdakilerden hangisi gayb âlemine dair konulardan biri değildir?",
+    "choices": [
+      "Kıyametin kopma zamanı",
+      "Ahiret hayatının aşamaları",
+      "Beş vakit namazın kılınışı",
+      "Meleklerin ve cinlerin mahiyeti"
+    ],
+    "correct": 2,
+    "explanation": "Namazın kılınışı dünyevi alanda duyularla gözlemlenebilen, öğrenilebilen ve uygulanan bir ibadettir; melekler, kıyamet ve ahiret ise gayb âlemine aittir.",
+    "hint": "İpucu: İnsanların duyu organlarıyla gözlemleyebildiği ve bizzat yerine getirdiği fiili durumları düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T04-S04",
+    "prompt": "Yahudilikte yılbaşı olarak kabul edilen, geçmiş yılın manevi muhasebesinin yapıldığı ve tövbe ile Tanrı’ya yaklaşılan dinî bayram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Roş Haşana",
+      "Şavuot",
+      "Hanuka",
+      "Purim"
+    ],
+    "correct": 0,
+    "explanation": "Yahudi takviminde yılbaşı olarak kabul edilen ve nefis muhasebesi yapılan gün 'Roş Haşana'dır.",
+    "hint": "İpucu: İbranicede 'yılın başı' anlamına gelen bayramdır."
+  },
+  {
+    "id": "DINKULTURU6-T04-S05",
+    "prompt": "Hristiyanlıkta Doğu kilisesi geleneğini temsil eden, dinî liderliğini patriklerin yürüttüğü ve Katoliklerin aksine Roma’daki papanın evrensel otoritesini kabul etmeyen mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Protestanlık",
+      "Anglikanizm",
+      "Ortodoksluk",
+      "Evanjelizm"
+    ],
+    "correct": 2,
+    "explanation": "Roma'daki Papa'nın otoritesini reddeden ve Doğu Hristiyanlığı geleneğini sürdüren mezhep Ortodoksluktur.",
+    "hint": "İpucu: Tarihsel olarak Bizans/Doğu Roma coğrafyasında şekillenen mezheptir."
+  },
+  {
+    "id": "DINKULTURU6-T04-S06",
+    "prompt": "Geleceği bildirme iddiasıyla fala bakmak, büyü ve sihir yoluyla insanları yönlendirmek ve manevi vaatlerle çıkar sağlamak İslam dininde kesinlikle yasaklanmıştır.\n\nBu durum İslam dininin aşağıdakilerden hangisine verdiği önemin bir göstergesidir?",
+    "choices": [
+      "Aklın ve inancın hurafelerden korunmasına",
+      "İbadetlerin cemaatle yerine getirilmesine",
+      "Toplumsal sınıf farklarının sürdürülmesine",
+      "Maddi kazanç elde etmenin teşvik edilmesine"
+    ],
+    "correct": 0,
+    "explanation": "Fal, büyü ve kehanet gibi uygulamaların yasaklanması, inancın hurafe ve istismarlardan arındırılması amacını taşır.",
+    "hint": "İpucu: İslam dininin gayb bilgisini yalnızca Allah'a ait görmesi ve inanç temizliğini hedeflemesi üzerinde düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T04-S07",
+    "prompt": "Hristiyan inancında ilahi kelamın ve Tanrı’nın, Hz. İsa’nın şahsında bedenleşip insan formunda yeryüzüne inmesini ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vaftiz",
+      "Hulul",
+      "Sakrament",
+      "Havari"
+    ],
+    "correct": 1,
+    "explanation": "Tanrı'nın insana dönüşmesi veya bir bedene girmesi inancı Hristiyanlıkta 'hulul' (enkarnasyon) kavramıyla ifade edilir.",
+    "hint": "İpucu: Bir varlığın başka bir varlığın içine girmesi, onda cisimleşmesi anlamına gelir."
+  },
+  {
+    "id": "DINKULTURU6-T04-S08",
+    "prompt": "Yahudilikte sinagogda dinî törenleri yöneten, kutsal metinleri yorumlayan ve cemaatin dinî ihtiyaçlarına rehberlik eden din adamlarına ne ad verilir?",
+    "choices": [
+      "Rahip",
+      "Haham",
+      "Patrik",
+      "Kardinal"
+    ],
+    "correct": 1,
+    "explanation": "Yahudilikteki din görevlilerine ve bilginlerine 'Haham' (Rabbi) adı verilir. Rahip, Patrik ve Kardinal ise Hristiyanlığa aittir.",
+    "hint": "İpucu: Hristiyanlıktaki rahip ve papazın Yahudilikteki muadili olan din adamıdır."
+  },
+  {
+    "id": "DINKULTURU6-T04-S09",
+    "prompt": "Doğru ve geçerli bilginin yalnızca duyular, deney ve olgusal yöntemlerle elde edilebileceğini savunan; melek, vahiy ve ahiret gibi metafizik alanları bilim dışı ve anlamsız kabul eden felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teizm",
+      "Pozitivizm",
+      "Panteizm",
+      "Politeizm"
+    ],
+    "correct": 1,
+    "explanation": "Pozitivizm (olguculuk), bilginin kaynağını yalnızca deneye ve gözleme dayandırarak metafizik ve dinî gerçeklikleri reddeder.",
+    "hint": "İpucu: 'Olguculuk' olarak da bilinen ve bilimi tek gerçek bilgi kaynağı sayan akımdır."
+  },
+  {
+    "id": "DINKULTURU6-T04-S10",
+    "prompt": "Yahudilik inancında Süleyman Mabedi’nden (Beytülmakdis) günümüze kaldığına inanılan ve Yahudilerin önünde dua edip ibadet ettikleri kutsal mekân aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kubbetü’s-Sahra",
+      "Kıble Camii",
+      "Ağlama Duvarı",
+      "Kutsal Kabir"
+    ],
+    "correct": 2,
+    "explanation": "Yahudiler için Süleyman Mabedi'nin batı istinat duvarı sayılan kalıntı 'Ağlama Duvarı' (Kotel) olarak bilinir ve kutsal kabul edilir.",
+    "hint": "İpucu: Mabedin yıkılışına duyulan hüznü ve yakarışları simgeleyen duvardır."
   }
 ]
