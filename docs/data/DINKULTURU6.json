@@ -2338,5 +2338,135 @@
     "correct": 3,
     "explanation": "Anne babaya saygı, cumartesi gününü (Şabat) kutsamak ve Tanrı'dan başkasına tapmayıp put yapmamak Yahudilikteki On Emir arasındadır. Asli suç ve vaftiz inancı ise Hristiyanlığa özgüdür.",
     "hint": "İpucu: Seçeneklerden biri Yahudi şeriatında değil, Hristiyanlığın sakramentleri ve kurtuluş öğretisinde yer alan bir uygulamadır."
+  },
+  {
+    "id": "DINKULTURU6-T19-S01",
+    "prompt": "• Hayatın nihai bir amacı ve varoluşun bir anlamı yoktur.\n• Evrensel ahlaki değerler ve dinî kabuller birer yanılsamadan ibarettir.\n• İnsan hiçbir siyasi veya dinî otoriteye bağlanmamalıdır.\n\nBu görüşleri savunan felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Agnostisizm",
+      "Nihilizm",
+      "Deizm",
+      "Panteizm"
+    ],
+    "correct": 1,
+    "explanation": "Nihilizm (hiççilik), her türlü nesnel ahlakı, otoriteyi, dinî inancı ve hayatın anlamını reddeden felsefi bir yaklaşımdır.",
+    "hint": "İpucu: Kelime anlamı 'hiççilik' olan, yaşamı anlamsız bulan akımı düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T19-S02",
+    "prompt": "Aşağıdakilerden hangisi Yahudiliğe ait dinî sembol veya kavramlardan biridir?",
+    "choices": [
+      "Menora",
+      "Sakrament",
+      "Teslis",
+      "Aforoz"
+    ],
+    "correct": 0,
+    "explanation": "Menora (yedi kollu şamdan), Yahudiliğin en eski ve en önemli kutsal sembollerinden biridir. Sakrament, teslis ve aforoz ise Hristiyanlığa aittir.",
+    "hint": "İpucu: Yedi kollu kutsal şamdanı temsil eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T19-S03",
+    "prompt": "\"İnsanların kendi elleriyle yapıp ettikleri yüzünden karada ve denizde düzen bozuldu; böylece Allah –dönüş yapsınlar diye– işlediklerinin bir kısmını onlara tattırıyor.\"\n(Rûm suresi, 41. ayet)\n\nBu ayet aşağıdaki konulardan hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Gayb âlemine dair varlıkların ispatıyla",
+      "Kötülüklerin ortaya çıkmasında insanın sorumluluğuyla",
+      "Kutsal kitapların peygamberlere vahyedilmesiyle",
+      "İbadetlerin belirli kurallara göre yerine getirilmesiyle"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, yeryüzünde ortaya çıkan bozulma ve kötülüklerin insanların kendi irade ve amellerinin bir sonucu olduğunu vurgulamaktadır.",
+    "hint": "İpucu: İnsanın 'kendi elleriyle yapıp ettikleri' ifadesinin vurguladığı irade ve mesuliyete odaklanınız."
+  },
+  {
+    "id": "DINKULTURU6-T19-S04",
+    "prompt": "Hristiyanlıkta merkezi İstanbul (Fener) olan, papanın mutlak otoritesini reddeden ve Doğu kilisesi olarak da bilinen mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Katoliklik",
+      "Ortodoksluk",
+      "Protestanlık",
+      "Anglikanizm"
+    ],
+    "correct": 1,
+    "explanation": "Ortodoksluk, Hristiyanlıkta Roma piskoposunun (Papa) üstünlüğünü reddeden, patrik öncülüğünde örgütlenen Doğu Hristiyanlığı mezhebidir.",
+    "hint": "İpucu: Batı'daki Katolik kilisesinden ayrılarak Doğu Hristiyanlığını temsil eden mezhebi düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T19-S05",
+    "prompt": "• Tanrı evreni yaratmıştır ve evrendeki düzeni devam ettirmektedir.\n• İnsanlara yol göstermek üzere vahiy ve peygamberler göndermiştir.\n• Ahiret hayatı, melekler ve hesap günü inancı mevcuttur.\n\nBu ilkeleri benimseyen felsefi ve dinî yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teizm",
+      "Deizm",
+      "Materyalizm",
+      "Pozitivizm"
+    ],
+    "correct": 0,
+    "explanation": "Teizm; evreni yaratan, yöneten, peygamber ve vahiy göndererek insanlarla iletişim kuran kişisel bir Tanrı inancını savunur.",
+    "hint": "İpucu: Vahyi ve peygamberleri kabul eden Tanrıcı yaklaşımı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T19-S06",
+    "prompt": "İslam inancında duyularla algılanamayan, akıl yürütmeyle tam olarak bilinemeyen ve ancak vahiy yoluyla öğrenilebilen varlık ve olaylar alanına \"gayb\" adı verilir.\n\nBuna göre aşağıdakilerden hangisi gayb âlemiyle ilgili konulardan biridir?",
+    "choices": [
+      "Ahiret hayatı ve mahşer",
+      "Haccın yerine getirilme şartları",
+      "Orucu bozan durumlar",
+      "Abdestin farz olan hükümleri"
+    ],
+    "correct": 0,
+    "explanation": "Ahiret, kıyamet, cennet, cehennem ve melekler gibi duyu organlarıyla bilinemeyen metafizik konular İslam'da gayb kapsamında yer alır. Fıkhi hükümler ve ibadet uygulamaları gayb konusu değildir.",
+    "hint": "İpucu: Duyu organlarımızla tecrübe edemediğimiz, ahiret ve melekler gibi konuları arayınız."
+  },
+  {
+    "id": "DINKULTURU6-T19-S07",
+    "prompt": "Hristiyanlık inancında Hz. İsa’nın çarmıha gerilmeden önce havarileriyle yediği \"Son Akşam Yemeği\"ni anmak amacıyla ekmek ve şarap eşliğinde yapılan sakrament aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vaftiz",
+      "Konfirmasyon",
+      "Ekmek-Şarap",
+      "Son Yağlama"
+    ],
+    "correct": 2,
+    "explanation": "Ekmek-Şarap ayini (Evharistiya/Komünyon), Hz. İsa'nın havarileriyle yediği son yemeğin anısına düzenlenen ve Hristiyanlığın temel sakramentlerinden biridir.",
+    "hint": "İpucu: Ayinde kullanılan iki temel gıda maddesinin adıyla anılan sakramenti düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T19-S08",
+    "prompt": "İslam dinine ve Müslümanlara karşı duyulan akıl dışı korku, ön yargı, nefret ve hoşgörüsüzlüğü ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İslamofobi",
+      "Misyonerlik",
+      "Sekülarizm",
+      "Politeizm"
+    ],
+    "correct": 0,
+    "explanation": "İslamofobi; İslam dinine ve Müslümanlara karşı geliştirilen önyargı, temelsiz korku ve düşmanlığı ifade eden küresel bir terimdir.",
+    "hint": "İpucu: Kelime kökeninde 'İslam' ve 'fobi' (korku) kavramlarını barındıran terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU6-T19-S09",
+    "prompt": "Yahudilik inancında \"yılbaşı\" olarak kutlanan, insanların geçmiş yılın muhasebesini yaparak günahlarından tövbe ettikleri kutsal gün aşağıdakilerden hangisidir?",
+    "choices": [
+      "Roş Haşana",
+      "Şabat",
+      "Fısıh",
+      "Hanuka"
+    ],
+    "correct": 0,
+    "explanation": "Roş Haşana, Yahudi takvimine göre yeni yılın başlangıcıdır ve muhasebe, tövbe ile manevi arınma günü olarak kabul edilir.",
+    "hint": "İpucu: İbranicede 'yılın başı' anlamına gelen bayramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T19-S10",
+    "prompt": "16. yüzyılda Martin Luther’in öncülüğünde \nKatolik Kilisesi’nin uygulamalarına karşı bir \nreform hareketi olarak doğan, Papa’nın yanılmaz \notoritesini ve günah bağışlama (endüljans) \nuygulamasını reddeden Hristiyan mezhebi \naşağıdakilerden hangisidir?",
+    "choices": [
+      "Ortodoksluk",
+      "Protestanlık",
+      "Katoliklik",
+      "Süryanilik"
+    ],
+    "correct": 1,
+    "explanation": "16. yüzyılda Martin Luther'in Katolik Kilisesi'ne ve Papa'nın otoritesine karşı başlattığı reform hareketi sonucunda ortaya çıkan, Kutsal Kitap'ı tek otorite kabul eden mezhep Protestanlıktır.",
+    "hint": "İpucu: 16. yüzyılda kilisenin endüljans uygulamalarına itiraz edip reform hareketini başlatan Hristiyan mezhebini düşünmelisiniz."
   }
 ]
