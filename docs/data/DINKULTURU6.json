@@ -518,5 +518,395 @@
     "correct": 2,
     "explanation": "Yahudiler için Süleyman Mabedi'nin batı istinat duvarı sayılan kalıntı 'Ağlama Duvarı' (Kotel) olarak bilinir ve kutsal kabul edilir.",
     "hint": "İpucu: Mabedin yıkılışına duyulan hüznü ve yakarışları simgeleyen duvardır."
+  },
+  {
+    "id": "DINKULTURU6-T05-S01",
+    "prompt": "Evrenin bir yaratıcı tarafından meydana getirildiğini kabul etmekle birlikte, Tanrı'nın evrene müdahale etmediğini, peygamber ve vahiy göndermediğini savunup akla öncelik veren felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deizm",
+      "Teizm",
+      "Nihilizm",
+      "Panteizm"
+    ],
+    "correct": 0,
+    "explanation": "Deizm, Tanrı'nın evreni yarattığını fakat evrene müdahale etmediğini, peygamber ve vahiy göndermediğini savunur.",
+    "hint": "İpucu: Bu yaklaşım Tanrı'nın varlığını kabul ederken vahiy ve peygamber kurumunu reddeder."
+  },
+  {
+    "id": "DINKULTURU6-T05-S02",
+    "prompt": "Tanrı'nın varlığının ya da yokluğunun insan aklıyla bilinemeyeceğini, bu nedenle metafizik konularda kesin bilgiye ulaşmanın imkânsız olduğunu savunan felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm",
+      "Agnostisizm",
+      "Sekülarizm",
+      "Teizm"
+    ],
+    "correct": 1,
+    "explanation": "Agnostisizm (bilinemezcilik), Tanrı'nın varlığı veya yokluğu konusunda kesin bir hükme ulaşılamayacağını savunur.",
+    "hint": "İpucu: Bu akım mutlak bilgiye ulaşılamayacağını savunarak bilinemezciliği benimser."
+  },
+  {
+    "id": "DINKULTURU6-T05-S03",
+    "prompt": "İslam inancına göre insan, doğuştan Allah'ın varlığını kavrama yeteneği ve Yaratıcısına inanma eğilimiyle var edilmiştir.\n\nMetinde bahsedilen insan yapısındaki bu doğuştan gelen kabiliyet ve yaratılış özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıtrat",
+      "Vahiy",
+      "Gayb",
+      "İhlas"
+    ],
+    "correct": 0,
+    "explanation": "Fıtrat, insanın doğuştan getirdiği, Yaratıcısını tanıma ve doğruya yönelme eğilimidir.",
+    "hint": "İpucu: İnsanın doğuştan sahip olduğu yaratılış özelliğini ve inanma meylini ifade eder."
+  },
+  {
+    "id": "DINKULTURU6-T05-S04",
+    "prompt": "Ateizm, dünyadaki kötü olayların varlığını ileri sürerek Tanrı'nın varlığını inkâr eder. İslam inancında ise insan kaynaklı ahlaki kötülüklerin temel sebebi aşağıdakilerden hangisiyle açıklanır?",
+    "choices": [
+      "İnsanın özgür iradesini yanlış yönde kullanması",
+      "Evrenin kendi hâlinde tesadüfen işlemesi",
+      "Maddenin ezelî ve ebedî bir yapıya sahip olması",
+      "Gayb âleminin insan bilgisine kapalı olması"
+    ],
+    "correct": 0,
+    "explanation": "İslam anlayışına göre ahlaki kötülüklerin kaynağı, insanın akıl ve özgür iradesini yanlış tercihlerde kullanmasıdır.",
+    "hint": "İpucu: İnsanın imtihan edilmesi ve eylemlerinden sorumlu tutulması cüzi irade ile bağlantılıdır."
+  },
+  {
+    "id": "DINKULTURU6-T05-S05",
+    "prompt": "Toplumsal, hukuki ve siyasi hayatın dinî kurallardan bağımsız hâle getirilmesini, dinin yalnızca bireysel vicdan seviyesinde tutulması gerektiğini savunan yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sekülarizm",
+      "Panteizm",
+      "Monoteizm",
+      "Ateizm"
+    ],
+    "correct": 0,
+    "explanation": "Sekülarizm, toplumsal ve kamusal yaşamın dinî kurallara göre değil, dünyevi ilkelere göre şekillenmesini savunur.",
+    "hint": "İpucu: Dünya hayatına odaklanan ve dinin kamusal alandaki etkisini sınırlandıran anlayıştır."
+  },
+  {
+    "id": "DINKULTURU6-T05-S06",
+    "prompt": "Yahudilikte cuma akşamı güneşin batışıyla başlayıp cumartesi akşamına kadar devam eden, iş yapmanın ve ateş yakmanın yasak olduğu kutsal dinlenme ve ibadet günü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanuka",
+      "Şabat",
+      "Şavuot",
+      "Roş Haşana"
+    ],
+    "correct": 1,
+    "explanation": "Şabat, Yahudilerin cumartesi gününe denk gelen haftalık kutsal ibadet ve dinlenme günüdür.",
+    "hint": "İpucu: Yahudilikte haftalık olarak uygulanan ve birtakım dünyevi yasakları barındıran gündür."
+  },
+  {
+    "id": "DINKULTURU6-T05-S07",
+    "prompt": "Yahudilik inancına göre aşağıda verilen isimlerden hangisi vahiy getiren bir peygamber olarak kabul edilmez?",
+    "choices": [
+      "Hz. Musa",
+      "Hz. İbrahim",
+      "Hz. İsa",
+      "Hz. Harun"
+    ],
+    "correct": 2,
+    "explanation": "Yahudiler Hz. İsa'yı ve Hz. Muhammed'i peygamber olarak kabul etmezler.",
+    "hint": "İpucu: Yahudiler, Hristiyanlığın kurucusu kabul edilen şahsiyeti peygamber saymazlar."
+  },
+  {
+    "id": "DINKULTURU6-T05-S08",
+    "prompt": "Hristiyanlıktaki \"Teslis\" (Üçleme) inancı Tanrı'nın üç farklı uknumda (şahısta) tezahür ettiğini kabul eder.\n\nAşağıdakilerden hangisi teslis inancını oluşturan unsurlardan biri değildir?",
+    "choices": [
+      "Baba",
+      "Oğul",
+      "Kutsal Ruh",
+      "Havari"
+    ],
+    "correct": 3,
+    "explanation": "Teslis Baba, Oğul ve Kutsal Ruh'tan oluşur. Havari ise Hz. İsa'nın yardımcıları ve öğrencilerine verilen isimdir.",
+    "hint": "İpucu: Üç şıktaki kavramlar tanrısal üçlemeyi oluştururken biri Hz. İsa'nın elçilerini ifade eder."
+  },
+  {
+    "id": "DINKULTURU6-T05-S09",
+    "prompt": "Hristiyanlıkta doğan her insanın doğuştan günahkâr olarak dünyaya geldiğine inanılır. Bu günahtan arınmak ve dine kabul edilmek amacıyla su kullanılarak yapılan ayin aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vaftiz",
+      "Konfirmasyon",
+      "Evharistiya",
+      "Ruhban"
+    ],
+    "correct": 0,
+    "explanation": "Vaftiz, asli günahtan temizlenmek ve Hristiyan topluluğuna girmek için su ile icra edilen ilk sakramenttir.",
+    "hint": "İpucu: Hristiyanlığa girişin ilk şartı kabul edilen ve su ile gerçekleştirilen temizlenme ritüelidir."
+  },
+  {
+    "id": "DINKULTURU6-T05-S10",
+    "prompt": "16. yüzyılda Martin Luther öncülüğünde Katolik Kilisesi'nin uygulamalarına karşı çıkarak dinî otoritenin yalnızca kutsal kitapta olduğunu savunan Hristiyanlık mezhebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ortodoksluk",
+      "Katoliklik",
+      "Protestanlık",
+      "Süryanilik"
+    ],
+    "correct": 2,
+    "explanation": "Martin Luther'in Katolik kilisesinin Papa odaklı otoritesini protesto etmesiyle Protestanlık mezhebi ortaya çıkmıştır.",
+    "hint": "İpucu: Katolik Kilisesi'nin tutumuna karşı protesto hareketi sonucunda doğan mezheptir."
+  },
+  {
+    "id": "DINKULTURU6-T06-S01",
+    "prompt": "Hiçbir dinî, ahlaki veya toplumsal değerin nesnel bir temeli olmadığını savunan; hayatın doğuştan gelen bir anlam ve amacı bulunmadığını ileri süren felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nihilizm",
+      "Sekülarizm",
+      "Deizm",
+      "Agnostisizm"
+    ],
+    "correct": 0,
+    "explanation": "Nihilizm (hiççilik), evrende kural, değer ve anlamı bütünüyle reddeden felsefi görüştür.",
+    "hint": "İpucu: Var olan tüm kural, değer ve varlık gayesini yok sayan 'hiççilik' anlayışını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T06-S02",
+    "prompt": "İslam dininde yer alan kutsal hükümlerin ve dinî sembollerin, kişisel ve siyasi menfaat elde etmek amacıyla saptırılarak kullanılması aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "Din istismarı",
+      "Fıtrat anlayışı",
+      "Gayb bilgisi",
+      "Tevekkül inancı"
+    ],
+    "correct": 0,
+    "explanation": "Dinî kavram ve değerlerin şahsi veya zamansal çıkarlar doğrultusunda kullanılması din istismarı olarak adlandırılır.",
+    "hint": "İpucu: Kutsal değerlerin şahsi menfaatlere alet edilmesi durumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T06-S03",
+    "prompt": "İslam dinine göre melekler, ahiret hayatı, cennet ve cehennem gibi gözle görülemeyen ve duyularla algılanamayan âleme \"gayb\" denir. Gaybın bilgisi ise yalnızca Allah'a aittir.\n\nBuna göre aşağıdakilerden hangisi İslam'ın gayb anlayışına aykırı bir tutumdur?",
+    "choices": [
+      "Gelecekten haber verdiğini iddia eden kişilere inanmak",
+      "Ahiret gününde hesap verileceğine iman etmek",
+      "Allah’ın evrendeki yüce kudretini tefekkür etmek",
+      "Meleklerin varlığını Kur'an ayetleriyle kabul etmek"
+    ],
+    "correct": 0,
+    "explanation": "Gaybın bilgisini yalnızca Allah bilir. Medyum veya falcı gibi kişilerin gelecekten haber verebileceğine inanmak bu anlayışla bağdaşmaz.",
+    "hint": "İpucu: Gaybın bilgisini Allah dışında insan kaynaklı unsurlarda arama yanılgısına odaklanınız."
+  },
+  {
+    "id": "DINKULTURU6-T06-S04",
+    "prompt": "Aşağıdakilerden hangisi Yahudilikteki \"On Emir\" içerisinde yer alan ilkelerden biri değildir?",
+    "choices": [
+      "Seni Mısır diyarından çıkaran Tanrı'ndan başka tanrın olmayacak.",
+      "Hırsızlık yapmayacaksın ve yalancı şahitlik etmeyeceksin.",
+      "Cumartesi gününü takdis edip o günü istirahat günü sayacaksın.",
+      "Doğan her çocuğu asli günahtan arındırmak için vaftiz edeceksin."
+    ],
+    "correct": 3,
+    "explanation": "Vaftiz uygulaması ve asli günah inancı Hristiyanlığa ait esaslardır; Yahudilikteki On Emir içerisinde yer almaz.",
+    "hint": "İpucu: Şıklarda Hristiyanlık dinine ait bir ibadet uygulamasını arayınız."
+  },
+  {
+    "id": "DINKULTURU6-T06-S05",
+    "prompt": "Yahudilikte yeni yılın başlangıcı kabul edilen ve ibadetlerde \"şofar\" adı verilen koç boynuzundan yapılmış borunun çalındığı dinî bayram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Roş Haşana",
+      "Şabat",
+      "Fısıh",
+      "Yom Kippur"
+    ],
+    "correct": 0,
+    "explanation": "Roş Haşana, Yahudi takvimine göre yeni yılın başı olarak idrak edilen önemli bir dinî bayramdır.",
+    "hint": "İpucu: Yahudi geleneğinde idrak edilen yılbaşı kutlamasını ve bayramını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T06-S06",
+    "prompt": "Hristiyanlıkta Hz. İsa’nın havarileriyle yediği son akşam yemeğinin anısına icra edilen, ekmek ve şarabın tüketildiği kutsal ayine ne ad verilir?",
+    "choices": [
+      "Ekmek-Şarap Ayini",
+      "Vaftiz Ayini",
+      "Konfirmasyon",
+      "Günah İtirafı"
+    ],
+    "correct": 0,
+    "explanation": "Ekmek-Şarap (Evharistiya) ayini, Hz. İsa'nın havarileriyle yediği son akşam yemeğini simgeleyen temel Hristiyan sakramentlerinden biridir.",
+    "hint": "İpucu: Son akşam yemeği anısına ekmek ve şarabın kullanıldığı ibadeti düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T06-S07",
+    "prompt": "Martin Luther öncülüğünde 16. yüzyılda başlayan reform hareketleri sonucunda ortaya çıkan; Katolik Kilisesi'nin papalık otoritesini ve din adamlarının günah bağışlama yetkisini reddeden Hristiyanlık mezhebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ortodoksluk",
+      "Protestanlık",
+      "Katoliklik",
+      "Süryanilik"
+    ],
+    "correct": 1,
+    "explanation": "Protestanlık, 16. yüzyılda Martin Luther'in Katolik Kilisesi'ne itirazı ve reform çabaları sonucunda doğmuş mezheptir.",
+    "hint": "İpucu: Martin Luther ve Reform hareketleri neticesinde kurulan mezhebi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T06-S08",
+    "prompt": "Bireysel ve toplumsal yaşamın dinî kurallardan tamamen bağımsızlaştırılması gerektiğini savunan, dinin yalnızca kişisel vicdanlarda kalması gerektiğini ileri süren felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sekülarizm",
+      "Teizm",
+      "Monoteizm",
+      "Agnostisizm"
+    ],
+    "correct": 0,
+    "explanation": "Sekülarizm (dünyevileşme), kamusal, hukuki ve toplumsal alanın dinî referanslardan ayrılmasını savunan akımdır.",
+    "hint": "İpucu: Toplumsal hayatın dinden bağımsız biçimde düzenlenmesini savunan dünyevileşme anlayışını düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T06-S09",
+    "prompt": "Hristiyanlığın Yahudilikten ayrılıp müstakil bir din haline gelmesinde, bazı Yahudi şeriat kurallarını esneterek dini Yahudi olmayan toplumlara yaymaya çalışan kişi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aziz Pavlus",
+      "Martin Luther",
+      "Aziz Petrus",
+      "Kral James"
+    ],
+    "correct": 0,
+    "explanation": "Aziz Pavlus, Hristiyanlık öğretilerini Yahudi geleneklerinden ayırıp Teslis ve Mesih odaklı evrensel bir dine dönüştürmede rol oynamıştır.",
+    "hint": "İpucu: Hristiyanlık öğretilerini Yahudi kökenli olmayan milletlere yayan kişiyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T06-S10",
+    "prompt": "Yahudilikte millî din anlayışının benimsenmesi sebebiyle bu dine dışarıdan girmek oldukça zordur. Dinî aidiyetin ve mensubiyetin kazanılması nesilden nesile aktarılan soy bağına dayandırılmıştır.\n\nBuna göre Yahudilikte dinî mensubiyetin kazanılmasında temel kabul edilen unsur aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vaftiz ayininden geçmek",
+      "Yahudi bir anneden doğmak",
+      "Kutsal topraklarda yaşamak",
+      "Din adamlarınca onaylanmak"
+    ],
+    "correct": 1,
+    "explanation": "Yahudilik millî ve etnik bir karakter taşıdığı için bu dine mensup olmanın temel şartı Yahudi bir anneden doğmaktır.",
+    "hint": "İpucu: Yahudiliğin soy bağına dayalı milli bir din yapısına sahip olduğunu göz önünde bulundurmalısınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S01",
+    "prompt": "Evreni yaratan bir Tanrı'nın varlığını kabul etmekle birlikte; vahyi, peygamberliği ve Tanrı'nın evrene müdahalesini reddeden felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deizm",
+      "Pozitivizm",
+      "Teizm",
+      "Panteizm"
+    ],
+    "correct": 0,
+    "explanation": "Deizm, Tanrı'nın evreni yaratıp kendi yasalarına bıraktığını savunur; vahiy, peygamber ve mucizeleri reddeder.",
+    "hint": "İpucu: Yaratıcıyı kabul eden ancak dine, peygambere ve ilahi müdahaleye inanmayan akılcı yaklaşımı düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T07-S02",
+    "prompt": "\"Tanrı'nın varlığı veya yokluğu konusunda kesin bir bilgiye ulaşmak imkânsızdır. Bu nedenle Tanrı hakkında evet ya da hayır şeklinde bir yargıda bulunulamaz.\" diyen bir kişinin benimsediği felsefi görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ateizm",
+      "Agnostisizm",
+      "Sekülarizm",
+      "Monoteizm"
+    ],
+    "correct": 1,
+    "explanation": "Agnostisizm (bilinemezcilik), metafizik alanın ve Tanrı'nın varlığının insan aklıyla bilinemeyeceğini savunur.",
+    "hint": "İpucu: Tanrı'nın varlığının bilinemeyeceğini ileri süren şüpheci yaklaşımı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S03",
+    "prompt": "İslam dinine göre dünyada yaşanan ahlaki kötülüklerin temel sebebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tanrı'nın evrene müdahale etmekten vazgeçmesi",
+      "İnsanların özgür iradelerini yanlış yönde kullanması",
+      "Maddenin ezelî ve ebedî bir yapıya sahip olması",
+      "Doğal yasaların tamamen rastlantısal işlemesi"
+    ],
+    "correct": 1,
+    "explanation": "İslam anlayışına göre Tanrı insanlara akıl ve irade vermiş; ahlaki kötülükler insanın iradesini kötüye kullanmasından kaynaklanmıştır.",
+    "hint": "İpucu: İnsanın sorumluluk taşımasını sağlayan seçme özgürlüğünü göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S04",
+    "prompt": "İnsanın doğuştan Yaratıcı'ya inanma, Yaratıcı'sını tanıma ve iyiliğe meyil etme potansiyeliyle yaratılmış olmasını ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevekkül",
+      "Sünnet",
+      "Fıtrat",
+      "İhlas"
+    ],
+    "correct": 2,
+    "explanation": "Fıtrat, insanın yaratılıştan sahip olduğu doğuştan gelen inanma ve iyiliğe yönelme kabiliyetidir.",
+    "hint": "İpucu: İnsanın yaratılışında var olan doğal yapı ve inanç eğilimini belirten kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S05",
+    "prompt": "Dinin toplumsal kurumlar, hukuk, siyaset ve eğitim gibi alanlardaki belirleyici etkisinin kaldırılarak dünya hayatının dinî kurallardan bağımsız hale getirilmesini savunan yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nihilizm",
+      "Sekülarizm",
+      "Agnostisizm",
+      "Panteizm"
+    ],
+    "correct": 1,
+    "explanation": "Sekülarizm, dünya işlerinin ve toplumsal yapının dinî otoriteden ve kurallardan bağımsızlaştırılmasını esas alır.",
+    "hint": "İpucu: Dünya hayatı ile din işlerinin birbirinden ayrılmasını ve dünyevileşmeyi ifade eden akımı düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T07-S06",
+    "prompt": "Yahudilik dininin genel özellikleri göz önüne alındığında aşağıdaki bilgilerden hangisi doğrudur?",
+    "choices": [
+      "İnancın yayılması amacıyla aktif misyonerlik yapılır.",
+      "Dinî mensubiyet temel olarak soy bağına dayandırılır.",
+      "Kutsal metinlerinde Hz. İsa son peygamberdir.",
+      "Cemaat ibadetlerinin ana günü pazar günüdür."
+    ],
+    "correct": 1,
+    "explanation": "Yahudilik millî bir karakter taşır ve dini aidiyet temel olarak Yahudi bir anneden doğma esasına (soy bağına) dayanır.",
+    "hint": "İpucu: Yahudiliğin kapalı ve millî bir din haline gelmesini sağlayan doğuştan gelen aidiyet şartını düşününüz."
+  },
+  {
+    "id": "DINKULTURU6-T07-S07",
+    "prompt": "Hristiyanlıkta Tanrı'nın lütfunun insanlara iletilmesine vasıta olduğuna inanılan ve dinî yaşamda düzenli olarak icra edilen kutsal ayinlerin genel adı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sakrament",
+      "Hulul",
+      "Havari",
+      "Teslis"
+    ],
+    "correct": 0,
+    "explanation": "Hristiyanlıkta vaftiz, ekmek-şarap ayini gibi kutsal gizem/ayinlerin genel adı sakramenttir.",
+    "hint": "İpucu: Hristiyanlık dini ritüelleri ve kutsal simgesel ayinleri için kullanılan genel terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S08",
+    "prompt": "Bir kimsenin kendi kişisel çıkarlarını veya maddi kazançlarını elde etmek amacıyla dinî değerleri, sembolleri ve ayetleri kendi arzusu doğrultusunda kullanması aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "Din özgürlüğü",
+      "Din istismarı",
+      "Dinî hoşgörü",
+      "Dinî tebliğ"
+    ],
+    "correct": 1,
+    "explanation": "Dini şahsi, siyasi veya maddi menfaatler için kötüye kullanmaya din istismarı denir.",
+    "hint": "İpucu: Dinin ulvi amacından saptırılarak çıkar sağlama aracı haline getirilmesi durumunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S09",
+    "prompt": "Gerçek bilginin yalnızca olgulara, deney ve gözleme dayalı bilimsel verilerle elde edilebileceğini; metafizik, din ve ilahiyatla ilgili konuların kanıtlanamaz olduğunu savunarak bunları reddeden felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deizm",
+      "Pozitivizm",
+      "Nihilizm",
+      "Panteizm"
+    ],
+    "correct": 1,
+    "explanation": "Pozitivizm (olguculuk), bilginin kaynağını deney ve gözleme dayalı olgularla sınırlandıran; metafizik ve dinî alana ait konuları bilim dışı gören felsefi yaklaşımdır.",
+    "hint": "İpucu: Bilgide duyu verilerini, deney ve gözlemi tek geçerli kaynak kabul eden olgucu düşünceyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU6-T07-S10",
+    "prompt": "Yahudilikte ibadetlerin topluca gerçekleştirildiği mabede ve dinî uygulamaları sevk ve idare eden din adamına verilen isimler aşağıdakilerin hangisinde sırasıyla doğru olarak verilmiştir?",
+    "choices": [
+      "Kilise - Papaz",
+      "Sinagog - Haham",
+      "Katedral - Şammas",
+      "Manastır - Rahip"
+    ],
+    "correct": 1,
+    "explanation": "Yahudilikte ibadet mekânına sinagog (veya havra), topluluğa dinî konularda rehberlik eden ve ibadetleri yöneten din adamına ise haham adı verilir.",
+    "hint": "İpucu: Hristiyanlıktaki papaz ve rahip kavramlarından farklı olarak Yahudiliğe özgü ibadethane ve din görevlisi unvanını düşününüz."
   }
 ]
