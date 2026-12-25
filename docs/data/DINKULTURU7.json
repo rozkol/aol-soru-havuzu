@@ -2728,5 +2728,1175 @@
     "correct": 0,
     "explanation": "Otomatlar, robotik düzenekler ve su saatleri tasarlayarak sibernetik ve mekanik alanında öncülük eden ve çalışmalarını 'Kitabü’l-Hiyel' adlı eserinde toplayan âlim Cezeri'dir.",
     "hint": "İpucu: İlk robotik sistemlerin ve su saatlerinin tasarımcısı olan, Diyarbakır'da yaşamış mekanik dehasını düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T22-S01",
+    "prompt": "Felsefe alanında Aristo’nun düşüncelerini geliştirip açıklayan ve bu sayede İslam dünyasında ve Batı’da “Muallim-i Sânî” (İkinci Öğretmen) unvanıyla tanınan Müslüman düşünür aşağıdakilerden hangisidir?",
+    "choices": [
+      "Farabi",
+      "Kindi",
+      "Gazali",
+      "İbni Rüşd"
+    ],
+    "correct": 0,
+    "explanation": "Farabi, Aristo'dan sonra felsefi ilimleri en iyi tasnif edip açıkladığı için 'İkinci Öğretmen' (Muallim-i Sani) unvanıyla anılmıştır.",
+    "hint": "İpucu: 'İdeal Devlet' (el-Medinetü'l-Fâzıla) adlı meşhur eserin de sahibi olan Türk kökenli filozoftur."
+  },
+  {
+    "id": "DINKULTURU7-T22-S02",
+    "prompt": "Alevilik-Bektaşilik geleneğinde iki evli kimsenin aileleriyle birlikte kurban kesip ikrar vererek oluşturdukları, ömür boyu süren din ve ahiret kardeşliğini ifade eden kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gülbank",
+      "Semah",
+      "Musahiplik",
+      "Düşkünlük"
+    ],
+    "correct": 2,
+    "explanation": "Alevilik-Bektaşilikte kişilerin aileleriyle birlikte yol ve ahiret kardeşi olması kurumuna 'musahiplik' denir.",
+    "hint": "İpucu: Hz. Muhammed ile Hz. Ali arasındaki kardeşliği esas alan yol kardeşliği kurumudur."
+  },
+  {
+    "id": "DINKULTURU7-T22-S03",
+    "prompt": "Abbasi Halifeleri Harun Reşid ve Memun dönemlerinde Bağdat’ta kurulan, antik dünyadan yapılan zengin tercüme faaliyetleriyle İslam medeniyetinin gelişmesinde bir dönüm noktası olan kütüphane ve akademi merkezi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nizamiye Medresesi",
+      "Beytülhikme",
+      "Darülerkam",
+      "Bimaristan"
+    ],
+    "correct": 1,
+    "explanation": "Beytülhikme, Abbasiler döneminde Bağdat'ta kurulan, tercüme faaliyetlerinin yürütüldüğü dönemin en önemli ilim merkezi ve kütüphanesidir.",
+    "hint": "İpucu: Kelime anlamı 'Hikmet Evi' olan ilim merkezidir."
+  },
+  {
+    "id": "DINKULTURU7-T22-S04",
+    "prompt": "“el-Kânûn fi’t-Tıbb” (Tıbbın Kanunu) adlı eseri yüzyıllarca hem Doğu’da hem de Batı üniversitelerinde temel ders kitabı olarak okutulan, Batı dünyasında “Avicenna” adıyla tanınan Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbni Sina",
+      "Cezeri",
+      "Akşemseddin",
+      "Piri Reis"
+    ],
+    "correct": 0,
+    "explanation": "Tıbbın Kanunu adlı meşhur eseri kaleme alan ve Batı'da 'Avicenna' olarak bilinen hekim ve filozof İbni Sina'dır.",
+    "hint": "İpucu: Orta Çağ tıbbının öncüsü kabul edilen ve aynı zamanda 'eş-Şeyhü'r-Reis' olarak anılan bilim insanıdır."
+  },
+  {
+    "id": "DINKULTURU7-T22-S05",
+    "prompt": "Hz. Peygamber döneminde Medine’de Mescid-i Nebevi’nin bitişiğinde inşa edilen, kimsesiz ve yoksul sahabelerin barınıp ilim tahsil ettiği İslam tarihinin ilk yatılı eğitim yuvası aşağıdakilerden hangisidir?",
+    "choices": [
+      "Suffe",
+      "Mektep",
+      "Rasathane",
+      "Darülfünun"
+    ],
+    "correct": 0,
+    "explanation": "Mescid-i Nebevi'nin yanındaki gölgelik bölüme Suffe, burada ilim öğrenen sahabelere ise Ashab-ı Suffe denir.",
+    "hint": "İpucu: Hz. Peygamber'in bizzat öğretmenlik yaptığı ve öğrencileri arasında Ebu Hüreyre'nin de bulunduğu yerdir."
+  },
+  {
+    "id": "DINKULTURU7-T22-S06",
+    "prompt": "Gazneli Mahmud’un “Sarayımın en değerli hazinesidir.” diyerek onurlandırdığı; astronomi, matematik ve coğrafya alanındaki çığır açıcı çalışmalarıyla tanınan Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Uluğ Bey",
+      "Biruni",
+      "Ali Kuşçu",
+      "İbni Haldun"
+    ],
+    "correct": 1,
+    "explanation": "Gazneli Mahmud'un sarayında himaye ettiği ve 'sarayımın en değerli hazinesi' dediği astronomi ve coğrafya bilgini Biruni'dir.",
+    "hint": "İpucu: Dünyanın çevresini ve yarıçapını gerçeğe çok yakın bir hassasiyetle hesaplayan bilim insanıdır."
+  },
+  {
+    "id": "DINKULTURU7-T22-S07",
+    "prompt": "Aşağıdakilerden hangisi Emeviler döneminde uygulanan ve Türklerin İslamiyet’e girişini geciktiren durumlardan biridir?",
+    "choices": [
+      "Arap olmayan Müslümanlara (mevali) ikinci sınıf insan muamelesi yapılması",
+      "Türklerin askerî kabiliyetlerinden ordu içerisinde yeterince yararlanılmaması",
+      "Farklı coğrafyalardan getirilen bilim eserlerinin Arapçaya tercüme edilmesi",
+      "İslam şehirlerinde medrese ve kütüphane sayısının giderek artırılması"
+    ],
+    "correct": 0,
+    "explanation": "Emevilerin Arap milliyetçiliğine dayanan ve Arap olmayan Müslümanlara mevali (azatlı köle) gözüyle bakıp haraç/cizye almaya devam eden politikası, Türklerin İslamiyet'e girişini geciktirmiştir.",
+    "hint": "İpucu: Emevilerin Arap ırkını diğer Müslüman topluluklardan üstün tutan tutumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T22-S08",
+    "prompt": "“Hikmet (faydalı bilgi), müminin yitik malıdır. Onu nerede bulursa almaya en çok o hak sahibidir.”\n\nBu hadisten hareketle aşağıdaki yargılardan hangisine ulaşılamaz?",
+    "choices": [
+      "Müslümanlar faydalı bilgiyi kaynağına bakmaksızın benimsemelidir.",
+      "İslam dini ilmi yalnızca dinî konularla sınırlı tutmuştur.",
+      "Bilgi ve hakikat peşinde koşarken kültürel sınır gözetilmez.",
+      "İnsana ve topluma fayda sağlayan her türlü bilgi kıymetlidir."
+    ],
+    "correct": 1,
+    "explanation": "İslam dini ilmi sadece dinî sahayla sınırlamaz; fen, tıp, matematik, astronomi gibi insanlığa faydalı bütün bilgileri değerli kabul eder.",
+    "hint": "İpucu: Hadiste bilginin nerede bulunursa bulunsun alınması gerektiği söylenirken herhangi bir alan kısıtlaması yapılmış mıdır?"
+  },
+  {
+    "id": "DINKULTURU7-T22-S09",
+    "prompt": "Tasavvuf geleneğinde nefsin kötü arzularından bütünüyle arınmış, ahlak ve erdem bakımından en üst seviyeye ulaşarak çevresine ışık tutan “mükemmel ve olgun insan”ı tanımlayan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnsan-ı kâmil",
+      "Musahip",
+      "Zahit",
+      "Mürid"
+    ],
+    "correct": 0,
+    "explanation": "Tasavvufta manevi dereceleri aşıp nefsini terbiye eden ve yüksek ahlaka ulaşan olgun insana 'insan-ı kâmil' denir.",
+    "hint": "İpucu: 'Yetkinleşmiş, tamlığa ve manevi kemale ermiş kişi' anlamına gelir."
+  },
+  {
+    "id": "DINKULTURU7-T22-S10",
+    "prompt": "İslam medeniyetinde hastaların ücretsiz tedavi edildiği ve aynı zamanda uygulamalı tıp eğitiminin verildiği kurumlardır. Selçuklu ve Osmanlı dönemlerinde \"darüşşifa\" veya \"şifahane\" olarak da bilinen bu yapılar, tıp ilminin gelişmesine büyük katkı sağlamıştır.\n\nBu metinde hakkında bilgi verilen kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Ribat",
+      "Küttap",
+      "Beytülhikme"
+    ],
+    "correct": 0,
+    "explanation": "İslam medeniyetinde hastaların tedavi edildiği ve tıp eğitiminin verildiği müesseselere bimaristan denir.",
+    "hint": "İpucu: Günümüzdeki hastane ve tıp fakültesi işlevini bir arada gören tarihî sağlık kurumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T23-S01",
+    "prompt": "İslam düşüncesinde bilginin sadece zihinsel bir birikim olarak kalmaması, bireye ve topluma yarar sağlaması esastır. Hz. Muhammed (sav) de dualarında bilginin bu niteliğine dikkat çekmiştir.\n\nBu açıklamayı destekleyen hadis aşağıdakilerden hangisidir?",
+    "choices": [
+      "İlim öğrenmek kadın erkek her Müslümana farzdır.",
+      "Fayda vermeyen ilimden Allah’a sığınırım.",
+      "Kim ilim için bir yola girerse Allah ona cennet yolunu kolaylaştırır.",
+      "Kişinin öldükten sonra ameli kesilmeyen şeylerden biri faydalanılan ilimdir."
+    ],
+    "correct": 1,
+    "explanation": "Hz. Muhammed (sav) \"Fayda vermeyen ilimden Allah'a sığınırım.\" hadis-i şerifiyle bilginin insanlığa faydalı olması ve davranışlara yansıması gerektiğine vurgu yapmıştır.",
+    "hint": "İpucu: Bilginin insanlığa zarar vermemesi ve sadece yararlı amellere dönüştürülmesi gerekliliğini vurgulayan hadisi aramalısınız."
+  },
+  {
+    "id": "DINKULTURU7-T23-S02",
+    "prompt": "İslam medeniyetinde gök cisimlerinin hareketlerini incelemek, namaz vakitlerini, kıble yönünü ve ayın hareketlerini doğru tespit etmek amacıyla astronomik gözlemlerin yapıldığı kurumlar kurulmuştur.\n\nBu metinde anlatılan eğitim ve araştırma kurumu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Rasathane",
+      "Küttap",
+      "Ribat"
+    ],
+    "correct": 1,
+    "explanation": "İslam medeniyetinde gökyüzünü ve gök cisimlerini incelemek, ibadet vakitlerini belirlemek için kurulan gözlemevlerine rasathane adı verilir.",
+    "hint": "İpucu: Astronomi alanında gözlem yapılması için kurulan bina ve mekânlara verilen ismi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T23-S03",
+    "prompt": "Fatih Sultan Mehmet’in hocası olarak da bilinen ünlü bilim insanı, \"Maddetü’l-Hayat\" adlı eserinde hastalıkların gözle görülemeyecek kadar küçük canlı tohumlar (mikroplar) vasıtasıyla insandan insana bulaştığını belirtmiştir.\n\nBu metinde hakkında bilgi verilen Türk-İslam âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ebu Bekir Razi",
+      "Akşemseddin",
+      "İbni Rüşd",
+      "Ali Kuşçu"
+    ],
+    "correct": 1,
+    "explanation": "Akşemseddin, \"Maddetü'l-Hayat\" isimli eserinde mikropların varlığından Batılı bilim insanlarından çok daha önce bahsetmiştir.",
+    "hint": "İpucu: İstanbul'un fethinde manevi önderlik eden ve mikrop kavramını açıklayan tıp âlimini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T23-S04",
+    "prompt": "İslam dininin inanç esaslarını ayet, hadis ve akli deliller kullanarak savunan ve açıklayan temel İslami ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıkıh",
+      "Tefsir",
+      "Hadis",
+      "Kelam"
+    ],
+    "correct": 3,
+    "explanation": "Kelam ilmi, İslam inanç esaslarını ayet ve hadislerin yanında akli delillerle açıklayan ve savunan bilim dalıdır.",
+    "hint": "İpucu: İbadet ve hukuki hükümleri inceleyen fıkıhtan veya Kur'an açıklayan tefsirden farklı olarak doğrudan 'iman esasları' ile ilgilenen ilim dalını arayınız."
+  },
+  {
+    "id": "DINKULTURU7-T23-S05",
+    "prompt": "Dini anlama ve yorumlamada akla ve hoşgörüye önem veren, Türklerin din anlayışının şekillenmesinde büyük etkisi olan ve \"Kitabü’t-Tevhid\" adlı eseriyle tanınan kelam âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridi",
+      "Eşari",
+      "İmam Şafii",
+      "İmam Malik"
+    ],
+    "correct": 0,
+    "explanation": "Semerkandlı din âlimi İmam Matüridi, Türkler arasında yaygın kabul gören Matüridilik mezhebinin kurucusudur ve en önemli eseri Kitabü't-Tevhid'dir.",
+    "hint": "İpucu: Te'vilatü'l-Kur'an ve Kitabü't-Tevhid eserlerinin yazarı olan Türk-İslam coğrafyası kelamcısını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T23-S06",
+    "prompt": "Sözlükte \"cömertlik, yiğitlik, mertlik ve delikanlılık\" gibi anlamlara gelen; tasavvufta başkasını kendine tercih etme ahlakını simgeleyen ve Ahilik teşkilatının temel ilkelerinden biri olan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ribat",
+      "Fütüvvet",
+      "Silsile",
+      "Züht"
+    ],
+    "correct": 1,
+    "explanation": "Fütüvvet, yiğitlik ve cömertlik anlamına gelir; Ahilik teşkilatının da dayandığı tasavvufi ahlak ilkesidir.",
+    "hint": "İpucu: Ahilik teşkilatının temelini oluşturan, cömertlik ve yiğitliği esas alan kavramı seçiniz."
+  },
+  {
+    "id": "DINKULTURU7-T23-S07",
+    "prompt": "Türkistan’da yetişen ve Türklerin İslamiyet’i benimsemesinde büyük pay sahibi olan mutasavvıftır. Dini-tasavvufi düşüncelerini Türkçe olarak söylediği hikmetlerde toplamış, bu söyleyişler \"Divan-ı Hikmet\" adıyla bir kitapta bir araya getirilmiştir.\n\nBu metinde tanıtılan mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hacı Bektaş Veli",
+      "Ahmed Yesevi",
+      "Sarı Saltuk",
+      "Hacı Bayram Veli"
+    ],
+    "correct": 1,
+    "explanation": "Piri Türkistan olarak bilinen Ahmed Yesevi, Türkçe yazdığı \"hikmet\" adı verilen şiirlerini Divan-ı Hikmet adlı eserde toplamıştır.",
+    "hint": "İpucu: Türkçe hikmetler yazarak Türkistan coğrafyasında İslam'ın yayılmasını sağlayan öncü mutasavvıfı hatırda tutunuz."
+  },
+  {
+    "id": "DINKULTURU7-T23-S08",
+    "prompt": "Alevilik-Bektaşilik geleneğinde dua etmek anlamına gelen; cem törenlerinde, yemeklerden sonra ve günlük hayatta topluca yapılan, genellikle kısa, ritmik ve ahenkli dualara verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Semah",
+      "Gülbank",
+      "Musahip",
+      "Çerağ"
+    ],
+    "correct": 1,
+    "explanation": "Alevilik-Bektaşilik kültüründe dede veya pir tarafından okunan ahenkli dua formlarına gülbank denir.",
+    "hint": "İpucu: \"Allah Allah\" nidalarıyla başlayan ve biten ahenkli dua türünü hatırınızda canlandırınız."
+  },
+  {
+    "id": "DINKULTURU7-T23-S09",
+    "prompt": "Hz. Peygamber’in huzurunda konuşurken sesin yükseltilmemesi, görgü ve nezaket kurallarına uyulması, müminlerin birbirini alaya almaması ve birbirine kötü lakaplar takmaması gerektiği vurgulanan sure aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hucurat Suresi",
+      "Nahl Suresi",
+      "Mücadele Suresi",
+      "Maide Suresi"
+    ],
+    "correct": 0,
+    "explanation": "Hucurat Suresi, toplumsal edep, saygı, kardeşlik hukuku ve Hz. Peygamber'e saygı kurallarını detaylıca ele alan suredir.",
+    "hint": "İpucu: İçinde \"Müminler ancak kardeştirler\" ve edep/ahlak ilkelerinin yer aldığı sure ismini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T23-S10",
+    "prompt": "Aşağıdaki bilim insanı ve ön plana çıktığı bilim alanı eşleştirmelerinden hangisi yanlıştır?",
+    "choices": [
+      "İbni Sina - Tıp",
+      "Piri Reis - Coğrafya",
+      "Ali Kuşçu - Astronomi",
+      "Farabi - Biyoloji"
+    ],
+    "correct": 3,
+    "explanation": "Farabi biyoloji alanında değil, felsefe, mantık ve musiki alanındaki çalışmalarıyla tanınır.",
+    "hint": "İpucu: Muallim-i Sani (İkinci Öğretmen) olarak bilinen ve felsefe/mantık alanında eserler veren âlimi inceleyiniz."
+  },
+  {
+    "id": "DINKULTURU7-T24-S01",
+    "prompt": "İslam dininin inanç esaslarını ayet ve hadislerin yanı sıra akli delillerle açıklayan, savunan ve İslam inancına yöneltilen eleştirilere cevap veren temel İslami ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıkıh",
+      "Tefsir",
+      "Kelam",
+      "Hadis"
+    ],
+    "correct": 2,
+    "explanation": "İslam inanç esaslarını ayet, hadis ve mantıksal delillerle temellendirip savunan ilim dalı kelamdır.",
+    "hint": "İpucu: İnanç ilkelerini akli delillerle savunmayı konu edinen temel ilim dalını düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T24-S02",
+    "prompt": "İslam medeniyetinde hastaların ücretsiz tedavi edildiği ve aynı zamanda tıp öğrencilerinin pratik eğitim gördüğü sağlık kurumları aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Medrese",
+      "Rasathane",
+      "Ribat"
+    ],
+    "correct": 0,
+    "explanation": "İslam medeniyetinde hastane işlevi gören ve tıp eğitimi verilen kurumlara bimaristan denir.",
+    "hint": "İpucu: Günümüzdeki eğitim hastanelerinin İslam medeniyetindeki karşılığı olan kurumu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T24-S03",
+    "prompt": "Semerkant'ta kurduğu rasathanede yaptığı çalışmalarla tanınan, astronomi ve matematik alanında 'Zic' adlı eseriyle bilinen ünlü bilim insanı ve devlet adamı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbni Rüşd",
+      "Uluğ Bey",
+      "Farabi",
+      "Akşemseddin"
+    ],
+    "correct": 1,
+    "explanation": "Uluğ Bey, Semerkant'ta rasathane kurmuş ve önemli astronomi cetvelleri (Zic) hazırlamış bilim insanı ve hükümdardır.",
+    "hint": "İpucu: Semerkant rasathanesini kuran bilim insanı aynı zamanda bir hükümdardır."
+  },
+  {
+    "id": "DINKULTURU7-T24-S04",
+    "prompt": "Hz. Peygamber'in dinin özünü açıklarken ifade ettiği, 'Allah'ı görüyormuş gibi ibadet etmek' şeklinde tanımlanan tasavvufi kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhsan",
+      "Züht",
+      "İhlas",
+      "Fakr"
+    ],
+    "correct": 0,
+    "explanation": "İhsan, kulun Allah'ı görüyor gibi ibadet etmesi ve her an O'nun huzurunda olduğunun bilincinde olmasıdır.",
+    "hint": "İpucu: Cebrail hadisinde de geçen ve ibadetteki yüksek samimiyeti ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T24-S05",
+    "prompt": "Türkistan'da yetişmiş, Türkçe olarak kaleme aldığı 'Hikmet' adı verilen şiirleriyle İslam dininin Türkler arasında kolayca anlaşılıp benimsenmesini sağlamış mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahi Evran",
+      "Hacı Bayram Veli",
+      "Ahmed Yesevi",
+      "Sarı Saltuk"
+    ],
+    "correct": 2,
+    "explanation": "Divan-ı Hikmet adlı eserin sahibi olan Ahmed Yesevi, Türkistan'da İslam'ın yayılmasında büyük rol oynamıştır.",
+    "hint": "İpucu: Divan-ı Hikmet adlı eseriyle tanınan Pir-i Türkistan'ı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T24-S06",
+    "prompt": "Alevilik-Bektaşilik geleneğinde evli iki ailenin dinsel ve sosyal hayat boyunca kardeş kabul edilerek birbirine destek olmasını ifade eden kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Semah",
+      "Musahiplik",
+      "Gülbank",
+      "Dergâh"
+    ],
+    "correct": 1,
+    "explanation": "Alevilik-Bektaşilik kültüründe 'yol kardeşliği' anlamına gelen yapıya musahiplik denir.",
+    "hint": "İpucu: Kardeşlik ve paylaşım temeline dayanan 'yol kardeşliği' kurumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T24-S07",
+    "prompt": "Hucurat suresinde toplumsal barış ve huzuru korumak adına Müslümanlara emredilen tutum ve davranışlardan biri aşağıdakilerden hangisidir?",
+    "choices": [
+      "Müminler arasında çıkan anlaşmazlıkları adaletle düzeltmek",
+      "İbadetleri yalnızca belirli zamanlarda yerine getirmek",
+      "Farklı fikirdeki kişilerden tamamen uzak durmak",
+      "Maddi kazancı her şeyin üstünde tutmak"
+    ],
+    "correct": 0,
+    "explanation": "Hucurat suresinde müminlerin kardeş olduğu belirtilerek aralarındaki anlaşmazlıkları düzeltmeleri emredilir.",
+    "hint": "İpucu: Surede kardeşlik bağı vurgulanarak yapılması istenen yapıcı davranışı arayınız."
+  },
+  {
+    "id": "DINKULTURU7-T24-S08",
+    "prompt": "İslam medeniyetinin ilk dönemlerinde sınır güvenliğini sağlamak amacıyla kurulan askeri yapılarken zamanla konaklama, ticaret ve eğitim merkezlerine dönüşen kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ribat",
+      "Rasathane",
+      "Bimaristan",
+      "Küttap"
+    ],
+    "correct": 0,
+    "explanation": "Ribatlar ilk zamanlarda sınır karakolu iken sonraları ticari ve tasavvufi konaklama tesisleri haline gelmiştir.",
+    "hint": "İpucu: Sınır koruması amacıyla kurulup sonradan kervansaray ve tekkelerle benzer işleve sahip olan yapıyı düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T24-S09",
+    "prompt": "Mekanik tasarımları, su saatleri ve otomatik cihazlarıyla bilinen; sibernetik ile otomasyon biliminin kurucusu kabul edilen Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbni Sina",
+      "Cezeri",
+      "Piri Reis",
+      "Matüridi"
+    ],
+    "correct": 1,
+    "explanation": "Cezeri, hazırladığı otomatik makineler ve robotik tasarımlarla sibernetik alanının öncüsüdür.",
+    "hint": "İpucu: Otomatik makineler ve makine tasarımı (El-Hiyel) alanında çığır açan bilim insanını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T24-S10",
+    "prompt": "İslam medeniyetinde hastaların tedavi edildiği, akıl ve beden rahatsızlıklarının iyileştirildiği ve aynı zamanda tıp öğrencilerinin pratik eğitim gördüğü sağlık kurumlarına verilen isimdir. Selçuklu ve Osmanlı dönemlerinde bu kurumlar darüşşifa veya şifahane olarak da adlandırılmıştır.\n\nBu metinde hakkında bilgi verilen kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Rasathane",
+      "Ribat",
+      "Küttap"
+    ],
+    "correct": 0,
+    "explanation": "İslam medeniyetinde hastaların tedavi edildiği ve aynı zamanda geleceğin hekimlerinin yetiştirildiği sağlık kurumlarına bimaristan denir.",
+    "hint": "İpucu: Günümüzdeki hastane ve tıp fakültesi işlevini görerek sağlık hizmeti sunan tarihî kurumu düşünmelisin."
+  },
+  {
+    "id": "DINKULTURU7-T25-S01",
+    "prompt": "Abbasiler Dönemi’nde Bağdat’ta kurulan; eski Yunan, Hint ve İran medeniyetlerine ait eserlerin Arapçaya çevrildiği, kütüphane ve araştırma merkezi olarak faaliyet gösteren kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Darülerkam",
+      "Beytülhikme",
+      "Bimaristan",
+      "Nizamülye Medresesi"
+    ],
+    "correct": 1,
+    "explanation": "Beytülhikme, Abbasiler döneminde Bağdat'ta kurulan ve tercüme faaliyetleriyle tanınan önemli bir ilim merkezidir.",
+    "hint": "İpucu: Hikmet evi anlamına gelen ve İslam medeniyetinin ilk büyük çeviri merkezidir."
+  },
+  {
+    "id": "DINKULTURU7-T25-S02",
+    "prompt": "İslam dininin ibadetler, helaller, haramlar ve kişilerin birbiriyle veya toplumla olan ilişkilerindeki ameli hükümleri delilleriyle inceleyen dinî ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıkıh",
+      "Kelam",
+      "Tefsir",
+      "Hadis"
+    ],
+    "correct": 0,
+    "explanation": "Fıkıh ilmi, İslam dininin ibadet ve hukukla ilgili ameli hükümlerini inceleyen bilim dalıdır.",
+    "hint": "İpucu: Dinin pratik hayatla, ibadetler ve hukuki kurallarla ilgili alanını düzenleyen bilim dalıdır."
+  },
+  {
+    "id": "DINKULTURU7-T25-S03",
+    "prompt": "İslam medeniyetinde namaz vakitlerini belirlemek, kıble yönünü tayin etmek ve takvim hesaplamaları yapmak amacıyla gök cisimlerinin incelendiği yapılar ve bu çalışmaların ait olduğu bilim dalı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "choices": [
+      "Kurum: Rasathane - Bilim Dalı: Astronomi",
+      "Kurum: Bimaristan - Bilim Dalı: Tıp",
+      "Kurum: Medrese - Bilim Dalı: Kelam",
+      "Kurum: Ribat - Bilim Dalı: Coğrafya"
+    ],
+    "correct": 0,
+    "explanation": "Astronomi gök cisimlerini inceler, bu gözlemlerin yapıldığı kurumlar ise rasathanedir.",
+    "hint": "İpucu: Gözlemevi olarak bilinen binalar ile gökyüzünü inceleyen fen bilimini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T25-S04",
+    "prompt": "Aklı kullanmaya önem veren, Türklerin din anlayışının şekillenmesinde büyük etkisi olan ve Te’vilatü’l-Kur’an ile Kitabü’t-Tevhid isimli eserleri bulunan kelam âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Matüridi",
+      "İmam Şafii",
+      "İmam Malik",
+      "Gazali"
+    ],
+    "correct": 0,
+    "explanation": "İmam Matüridi, akıl ile nakil arasında denge kurarak İslam inanç esaslarını sistemleştiren ve Türkler arasında yaygın olan kelam ekolünün kurucusudur.",
+    "hint": "İpucu: Semerkant doğumlu olup Türk-İslam coğrafyasındaki inanç esaslarını akli delillerle açıklamıştır."
+  },
+  {
+    "id": "DINKULTURU7-T25-S05",
+    "prompt": "Tasavvufi düşüncede insanın ibadet, söz ve davranışlarında yalnız Allah’ın rızasını gözetmesi, gösterişten uzak ve samimi olması anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhlas",
+      "Züht",
+      "Zikir",
+      "Fakr"
+    ],
+    "correct": 0,
+    "explanation": "İhlas; ibadet ve amellerde sırf Allah'ın rızasını gözetmek, gösteriş ve riyadan uzak durmaktır.",
+    "hint": "İpucu: İçtenlik, samimiyet ve sırf Allah rızası için davranmak anlamındaki kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU7-T25-S06",
+    "prompt": "Anadolu’da Türkçe şiirleriyle İslam’ın sevgisini ve hoşgörüsünü sade bir dille yansıtan, Risaletü’n-Nushiyye ve Divan adlı eserlerin sahibi olan mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yunus Emre",
+      "Ahi Evran",
+      "Sarı Saltuk",
+      "Hacı Bayram Veli"
+    ],
+    "correct": 0,
+    "explanation": "Yunus Emre, Türkçe şiirleri ve Risaletü'n-Nushiyye adlı mesnevisiyle tanınan büyük Türk mutasavvıfıdır.",
+    "hint": "İpucu: Şiirlerinde 'Sevelim, sevilelim' anlayışını öne çıkaran Türkçe tasavvuf şiirinin öncüsüdür."
+  },
+  {
+    "id": "DINKULTURU7-T25-S07",
+    "prompt": "Alevilik-Bektaşilik geleneğinde cem törenlerinde, sofra duasında veya toplu bir araya gelişlerde okunan ahenkli ve kısa dualara verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Gülbank",
+      "Semah",
+      "Musahiplik",
+      "Ocak"
+    ],
+    "correct": 0,
+    "explanation": "Alevilik-Bektaşilikte dedelerin ya da pirlerin okuduğu kısa ve ahenkli dualara gülbank adı verilir.",
+    "hint": "İpucu: Alevi-Bektaşi kültüründe dualara verilen özel ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T25-S08",
+    "prompt": "“Ey iman edenler! Zannın çoğundan sakının; çünkü zannın bir kısmı günahtır. Birbirinizin kusurunu araştırmayın...” (Hucurat suresi, 12. ayet) Bu ayette Müslümanların sakınması istenen ve başkalarının gizli hâllerini merak edip araştırmayı ifade eden tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tecessüs",
+      "Gıybet",
+      "İftira",
+      "Haset"
+    ],
+    "correct": 0,
+    "explanation": "Tecessüs; kişilerin gizli durumlarını, ayıp ve kusurlarını araştırmak anlamına gelir ve Hucurat suresinde yasaklanmıştır.",
+    "hint": "İpucu: Başkalarının gizli ve özel durumlarını, ayıplarını kurcalamak anlamına gelen kavramdır."
+  },
+  {
+    "id": "DINKULTURU7-T25-S09",
+    "prompt": "Hz. Muhammed (sav) döneminde Medine’deki Mescid-i Nebi’nin yanında inşa edilen, hem kimsesiz sahabilerin barındığı hem de İslam’ın ilk sistemli öğretim faaliyetlerinin yürütüldüğü mekân aşağıdakilerden hangisidir?",
+    "choices": [
+      "Suffe",
+      "Medrese",
+      "Mektep",
+      "Darülfünun"
+    ],
+    "correct": 0,
+    "explanation": "Suffe, Mescid-i Nebi'nin yanında yer alan ve İslam medeniyetinin ilk eğitim ve öğretim kurumu sayılan yerdir.",
+    "hint": "İpucu: Mescid-i Nebi'nin bitişiğindeki gölgelik bölümden adını alan ilk eğitim yuvasıdır."
+  },
+  {
+    "id": "DINKULTURU7-T25-S10",
+    "prompt": "İslam dininin inanç esaslarını (iman ilkelerini) ayet, hadis ve akli delillerle açıklayan, bu esasların doğruluğunu savunan ve gelebilecek eleştirilere karşı koruyan dinî ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tefsir",
+      "Hadis",
+      "Fıkıh",
+      "Kelam"
+    ],
+    "correct": 3,
+    "explanation": "Kelam ilmi, İslam dininin inanç ilkelerini ayet, hadis ve akli delillerle açıklayan, temellendiren ve savunmasını yapan dinî ilim dalıdır.",
+    "hint": "İpucu: Dinin ibadet veya metin yorumlama yönünden ziyade inanç ilkelerini akıl ve nakil ile savunmayı hedefleyen ilim dalını düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T26-S01",
+    "prompt": "“Âlimler peygamberlerin varisleridir. Peygamberler ne dinar ne de dirhem miras bırakmışlardır; onlar ancak ilmi miras bırakmışlardır.”\n\nBu hadis-i şerifte ilimle ilgili vurgulanan temel husus aşağıdakilerden hangisidir?",
+    "choices": [
+      "Maddi zenginlikten daha üstün ve kıymetli bir değer olduğu",
+      "Sadece dinî konularla sınırlandırılması gerektiği",
+      "Belli bir zümreye özel olarak verildiği",
+      "Yalnızca yaşlı insanlara farz kılındığı"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte peygamberlerin bıraktığı en değerli mirasın mal-mülk değil ilim olduğu ifade edilerek ilmin maddi değerlerin üstünde bir kıymete sahip olduğu vurgulanmıştır.",
+    "hint": "İpucu: Peygamberlerin miras olarak bıraktığı şeyin para veya servet değil, bilgi olduğu vurgusuna dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU7-T26-S02",
+    "prompt": "İslam medeniyetinde çocuklara okuma-yazma, Kur'an-ı Kerim eğitimi ve temel dinî bilgilerin öğretildiği ilköğretim seviyesindeki eğitim kurumuna verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasathane",
+      "Darüşşifa",
+      "Küttab",
+      "Ribat"
+    ],
+    "correct": 2,
+    "explanation": "İslam medeniyetinde çocukların ilköğrenim gördüğü, okuma-yazma ve temel dinî bilgileri öğrendiği mekteplere küttab denir.",
+    "hint": "İpucu: Günümüzdeki ilkokul düzeyine karşılık gelen ve çocuklara ilk okuma-yazma eğitiminin verildiği kurumu düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T26-S03",
+    "prompt": "Dünya’nın kendi etrafında ve Güneş’in çevresinde döndüğünü, yer çekimi kuvvetinin varlığını Avrupalı bilim insanlarından yüzyıllar önce ifade eden; astronomi, matematik ve coğrafya alanındaki çalışmalarıyla tanınan Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Biruni",
+      "İbni Rüşd",
+      "Akşemseddin",
+      "Piri Reis"
+    ],
+    "correct": 0,
+    "explanation": "Dünya'nın dönmesi ve yer çekimi kanunları üzerine ilk özgün fikirleri ve ölçümleri ortaya koyan çok yönlü bilim insanı Biruni'dir.",
+    "hint": "İpucu: Gazneli Mahmud'un 'Sarayımın en değerli hazinesi' dediği meşhur gök bilimci ve matematikçiyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T26-S04",
+    "prompt": "Hz. Muhammed’in (sav) sözlerini, davranışlarını ve sahabilerinin yaptığı davranışlar karşısındaki onaylarını araştıran, derleyen ve açıklayan dinî ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tefsir",
+      "Hadis",
+      "Kelam",
+      "Tasavvuf"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Peygamber'in söz, fiil ve takrirlerini (onaylarını) inceleyen ve derleyen bilim dalı Hadis'tir.",
+    "hint": "İpucu: Peygamberimizin sünnetini oluşturan ifadelerin kayıt altına alınıp incelendiği ilim dalını düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T26-S05",
+    "prompt": "Türklerin kitleler halinde İslamiyet'i kabul etmesinde;\nI. Türklerdeki Gök Tanrı inancı ile İslam'daki tek tanrı inancının benzeşmesi,\nII. İslam'ın cömertlik, adalet ve temizlik gibi ilkelerine Türk kültürünün yatkın olması,\nIII. Emeviler Dönemi'ndeki ırkçı politikaların Türkler üzerinde olumlu etki bırakması\ndurumlarından hangileri etkili olmuştur?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 2,
+    "explanation": "Gök Tanrı inancının tevhitle benzerliği ve İslam'ın ahlaki ilkelerinin Türk kültürüne uygunluğu kabulü kolaylaştırmıştır. Emevilerin Mevali (Arap milliyetçiliği) politikası ise olumsuz etki yapmış, kabul Abbasiler döneminde hızlanmıştır.",
+    "hint": "İpucu: İnanç yapısındaki benzerlikler ve ahlaki ilkeler olumlu etkilerken, ırkçı yaklaşımların olumsuz sonuç doğurduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU7-T26-S06",
+    "prompt": "Horasan’dan Anadolu’ya gelerek Sulucakarahöyük’e yerleşen, “İncinsen de incitme”, “Her ne arar isen kendinde ara” sözleriyle tanınan ve Makalat adlı eseri bulunan mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hacı Bektaş Veli",
+      "Ahmed Yesevi",
+      "Ahi Evran",
+      "Sarı Saltuk"
+    ],
+    "correct": 0,
+    "explanation": "Makalat eserinin sahibi olan ve sevgi, hoşgörü öğretileriyle tanınan ulu mutasavvıf Hacı Bektaş Veli'dir.",
+    "hint": "İpucu: Nevşehir merkezli düşünce sisteminin önderi olan ve Makalat isimli eseriyle bilinen mutasavvıfı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T26-S07",
+    "prompt": "Cebrail (as) ile Hz. Muhammed (sav) arasında geçen meşhur hadiste, “Allah’ı görüyormuş gibi ibadet etmendir. Sen O’nu görmesen de O seni görmektedir.” şeklinde açıklanan kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhsan",
+      "İhlas",
+      "Züht",
+      "Zikir"
+    ],
+    "correct": 0,
+    "explanation": "İbadetleri Allah'ın huzurunda bulunulduğu bilinciyle ve O'nu görüyormuşça yapma haline 'ihsan' denir.",
+    "hint": "İpucu: İbadetlerin en yüksek samimiyet ve şuurla, Yaratıcı'nın her an kendisini gördüğü bilinciyle yapılmasını ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU7-T26-S08",
+    "prompt": "Alevilik-Bektaşilik geleneğinde cem töreni başlamadan önce kandil veya mumların yakılması ritüeline verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Semah dönmek",
+      "Çerağ uyandırmak",
+      "Gülbank okumak",
+      "Musahip olmak"
+    ],
+    "correct": 1,
+    "explanation": "Alevilik-Bektaşilikte cem töreninde aydınlatma araçlarının (kandil/mum) yakılmasına 'çerağ uyandırmak' denir.",
+    "hint": "İpucu: Işık ve aydınlanmayı simgeleyen, mumu veya kandili yakma uygulamasını ifade eden tabiri hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T26-S09",
+    "prompt": "İslam hukukunun (fıkıh) gelişmesinde büyük payı olan, dini konularda aklı ve içtihadı kullanmaya önem veren, el-Fıkhü’l-Ekber adlı akaid eserinin sahibi ve Hanefi mezhebinin imamı olan âlim aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Şafii",
+      "Ebu Hanife",
+      "İmam Malik",
+      "İmam Ahmed b. Hanbel"
+    ],
+    "correct": 1,
+    "explanation": "el-Fıkhü'l-Ekber yazarı ve Hanefi mezhebinin kurucu imamı Ebu Hanife (İmam-ı Azam)'dır.",
+    "hint": "İpucu: İmam-ı Azam unvanıyla tanınan ve akli delillere önem veren büyük fıkıh bilginini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T26-S10",
+    "prompt": "İslam medeniyetinde hastaların tedavi edildiği, ruhsal ve bedensel rahatsızlıkların iyileştirilmeye çalışıldığı ve aynı zamanda tıp eğitiminin de verildiği kurumlardır. Selçuklu ve Osmanlı medeniyetlerinde bu yapılar \"şifahane\" veya \"darüşşifa\" olarak da adlandırılmıştır.\n\nBu metinde hakkında bilgi verilen kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Ribat",
+      "Küttap",
+      "Rasathane"
+    ],
+    "correct": 0,
+    "explanation": "İslam medeniyetinde hastaların tedavi edildiği, tıp eğitiminin uygulamalı olarak yürütüldüğü sağlık kurumlarına \"bimaristan\" denir. Bu kurumlar daha sonraki dönemlerde darüşşifa ve şifahane adlarıyla da hizmet vermiştir.",
+    "hint": "İpucu: Günümüzdeki hastanelere karşılık gelen ve tıp ilminin uygulandığı tarihî sağlık kurumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T27-S01",
+    "prompt": "Abbasiler Dönemi'nde Bağdat’ta kurulan bu merkez; antik Grek, Hint ve Fars medeniyetlerine ait eserlerin Arapçaya tercüme edildiği, aynı zamanda geniş bir kütüphane ve gözlemevini de içinde barındıran bilimsel bir kurumdur.\n\nBu metinde tanıtılan kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nizamiye Medresesi",
+      "Darülkurra",
+      "Beytülhikme",
+      "Darüladl"
+    ],
+    "correct": 2,
+    "explanation": "Beytülhikme, Abbasiler Dönemi'nde Bağdat'ta kurulan, tercüme faaliyetlerinin yürütüldüğü ve kütüphane barındıran bilim merkezidir.",
+    "hint": "İpucu: Bağdat'ta kurulan ve tercüme faaliyetlerinin merkezi sayılan kütüphane ve araştırma kurumudur."
+  },
+  {
+    "id": "DINKULTURU7-T27-S02",
+    "prompt": "Cizre’de doğmuş; mekanik tasarımları, su saatleri, otomatlar ve kilit sistemleriyle tanınmıştır. Mühendislik ve robotik biliminin öncülerinden kabul edilen bu âlim, \"El-Cami beynel-ilm vel-ameli'n-nafi fi sınâati'l-hiyel\" adlı eserin sahibidir.\n\nBu metinde hakkında bilgi verilen âlim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cezeri",
+      "İbni Rüşd",
+      "Harezmi",
+      "Cabir bin Hayyan"
+    ],
+    "correct": 0,
+    "explanation": "Cezeri, sibernetik ve robotik alanında ilk adımları atan, mekanik araç ve gereçler tasarlayan Müslüman bilim insanıdır.",
+    "hint": "İpucu: Mekanik aygıtlar ve haberleşme/kontrol bilimi olan sibernetiğin kurucusu sayılan İslam bilginidir."
+  },
+  {
+    "id": "DINKULTURU7-T27-S03",
+    "prompt": "Emeviler Dönemi'nde uygulanan ırkçı politikalar Türklerin İslam’a girmesini zorlaştırırken, Abbasiler Dönemi'nde uygulanan hoşgörülü tutum ve Türklerin devlet yönetimi ile orduda görev alması süreci hızlandırmıştır.\n\nEmevilerin Türklerin Müslüman olmasını geciktiren bu uygulamasına ne ad verilir?",
+    "choices": [
+      "İkta sistemi",
+      "Devşirme usulü",
+      "Mevali politikası",
+      "İstimalet anlayışı"
+    ],
+    "correct": 2,
+    "explanation": "Emeviler, Arap olmayan Müslümanları ikinci sınıf gören 'Mevali' politikasını uygulamış, bu durum Türklerin İslamiyet'e girişini geciktirmiştir.",
+    "hint": "İpucu: Arap olmayan Müslümanları azat edilmiş köle gibi gören ve ayrımcılık içeren anlayıştır."
+  },
+  {
+    "id": "DINKULTURU7-T27-S04",
+    "prompt": "İnanç konularında aklı ve ayeti birlikte değerlendiren, Semerkand'da doğup büyüyen ve Türk topluluklarının büyük çoğunluğunun inançta takip ettiği mezhep imamı ve kelam âlimidir. En önemli eseri \"Kitabü't-Tevhid\"dir.\n\nBu metinde hakkında bilgi verilen âlim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eş'ari",
+      "İmam Şafii",
+      "Ahmed bin Hanbel",
+      "Matüridi"
+    ],
+    "correct": 3,
+    "explanation": "İmam Matüridi, Türk dünyasında yaygın olan Matüridilik akaid mezhebinin kurucusudur ve Kitabü't-Tevhid en meşhur eseridir.",
+    "hint": "İpucu: Kitabü't-Tevhid ve Te'vilâtü'l-Kur'an eserleriyle tanınan, Türklerin akaid imamıdır."
+  },
+  {
+    "id": "DINKULTURU7-T27-S05",
+    "prompt": "Tasavvufi düşüncede kişinin nefsinin arzularına karşı koyması, dünya malına hak ettiğinden fazla değer vermemesi ve sade bir hayat sürmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Züht",
+      "İhsan",
+      "İhlas",
+      "Semah"
+    ],
+    "correct": 0,
+    "explanation": "Züht, dünya malına kalben bağlanmamayı ve nefsi terbiyeden geçerek sade bir yaşam sürmeyi ifade eden tasavvufi kavramdır.",
+    "hint": "İpucu: Dünya nimetlerine aşırı düşkün olmama ve mütevazı bir yaşam seçme durumudur."
+  },
+  {
+    "id": "DINKULTURU7-T27-S06",
+    "prompt": "• Horasan’dan Anadolu’ya gelerek Sulucakarahöyük’e (Hacıbektaş) yerleşmiştir.\n• İnsan sevgisi, hoşgörü ve birliği öğütleyen \"Makalat\" adlı eserin sahibidir.\n• \"Bir olalım, iri olalım, diri olalım\" sözüyle tanınır.\n\nBu bilgiler aşağıdaki mutasavvıflardan hangisiyle ilgilidir?",
+    "choices": [
+      "Ahmed Yesevi",
+      "Hacı Bektaş Veli",
+      "Yunus Emre",
+      "Ahi Evran"
+    ],
+    "correct": 1,
+    "explanation": "Makalat eserinin sahibi olan ve Nevşehir Sulucakarahöyük'te irşad faaliyetlerinde bulunan ünlü mutasavvıf Hacı Bektaş Veli'dir.",
+    "hint": "İpucu: Makalat adlı eseri bulunan ve Nevşehir çevresinde hoşgörü anlayışını yayan mutasavvıftır."
+  },
+  {
+    "id": "DINKULTURU7-T27-S07",
+    "prompt": "Alevilik-Bektaşilik geleneğinde iki evli kişinin aileleriyle birlikte hayat boyu sürecek bir kardeşlik bağı kurması, sevinç ve kederi paylaşarak dayanışma içinde olması anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musahiplik",
+      "Gülbank",
+      "Çerağ",
+      "Zakirlik"
+    ],
+    "correct": 0,
+    "explanation": "Musahiplik (yol kardeşliği), Alevilik-Bektaşilik kültüründe iki ailenin hayat boyu birbirine destek olmayı söz vermesidir.",
+    "hint": "İpucu: Yol kardeşliği veya ahiret kardeşliği olarak da bilinen dayanışma kurumudur."
+  },
+  {
+    "id": "DINKULTURU7-T27-S08",
+    "prompt": "\"Ey iman edenler! Bir topluluk diğer bir toplulukla alay etmesin. Belki onlar kendilerinden daha hayırlıdırlar...\"\n(Hucurat suresi, 11. ayet)\n\nBu ayette kaçınılması istenen olumsuz davranış aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yalan şahitlik yapmak",
+      "İsraf etmek",
+      "İnsanları küçümsemek ve alay etmek",
+      "Emanete hıyanet etmek"
+    ],
+    "correct": 2,
+    "explanation": "Hucurat suresi 11. ayette bir topluluğun başka bir topluluğu alaya alması, küçümsemesi yasaklanmaktadır.",
+    "hint": "İpucu: Ayette bir topluluğun başka bir topluluğu alaya almaması ve hor görmemesi emredilmektedir."
+  },
+  {
+    "id": "DINKULTURU7-T27-S09",
+    "prompt": "İslam dünyasında hastaların tedavi edildiği, bunun yanı sıra tıp öğrencilerinin uygulama yaparak eğitildiği kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasathane",
+      "Bimaristan",
+      "Medrese",
+      "Ribat"
+    ],
+    "correct": 1,
+    "explanation": "İslam medeniyetinde hastaların iyileştirildiği ve tıp eğitiminin yürütüldüğü sağlık kurumlarına bimaristan veya darüşşifa denir.",
+    "hint": "İpucu: Günümüzdeki hastanelerin İslam medeniyetindeki tarihî karşılığı olan yapıdır."
+  },
+  {
+    "id": "DINKULTURU7-T27-S10",
+    "prompt": "Gazneli Mahmud’un \"Sarayımın en değerli hazinesi\" olarak nitelendirdiği; coğrafya, astronomi ve matematik alanlarında önemli çalışmalar yaparak Dünya'nın yarıçapını gerçeğe çok yakın hesaplayan Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbni Sina",
+      "Biruni",
+      "El-Cezeri",
+      "Piri Reis"
+    ],
+    "correct": 1,
+    "explanation": "Gazneli Mahmud'un 'Sarayımın en değerli hazinesi' diyerek onurlandırdığı, coğrafya ve astronomi alanındaki hassas ölçümleriyle tanınan bilim insanı Biruni'dir.",
+    "hint": "İpucu: Gazneli sarayında büyük saygı gören, Dünya'nın boyutlarını hesaplamasıyla bilinen çok yönlü âlimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T28-S01",
+    "prompt": "İslam medeniyetinde hastaların tedavi edildiği, aynı zamanda tıp alanında öğrencilere uygulamalı eğitim verilen sağlık ve eğitim kurumlarına ne ad verilir?",
+    "choices": [
+      "Darülfünun",
+      "Bimaristan",
+      "Rasathane",
+      "Beytülhikme"
+    ],
+    "correct": 1,
+    "explanation": "İslam medeniyetinde tıp eğitimi verilen ve hastaların iyileştirildiği yapılara bimaristan veya darüşşifa denir.",
+    "hint": "İpucu: Günümüzdeki eğitim ve araştırma hastanelerinin tarihî karşılığı olan terimdir."
+  },
+  {
+    "id": "DINKULTURU7-T28-S02",
+    "prompt": "Semerkant Rasathanesinde müdürlük yapmış, Fatih Sultan Mehmet Dönemi'nde İstanbul'a gelerek Ay'ın haritasını çizmiş, astronomi ve matematik alanlarında önemli çalışmalar yürütmüş Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ali Kuşçu",
+      "İbni Rüşd",
+      "Cezeri",
+      "Akşemseddin"
+    ],
+    "correct": 0,
+    "explanation": "Ali Kuşçu, astronomi ve matematik alanlarında seçkin eserler veren ve İstanbul'da fen bilimlerinin gelişmesine katkı sağlayan bilginimizdir.",
+    "hint": "İpucu: Gökyüzü ve gezegen hareketleri üzerine çalışmalar yapıp Fatih Sultan Mehmet tarafınca İstanbul'a davet edilen âlimdir."
+  },
+  {
+    "id": "DINKULTURU7-T28-S03",
+    "prompt": "Anadolu'da esnaf ve zanaatkârlar arasında birlik, dayanışma ve ahlaki ilkeleri yaymak amacıyla kurulan teşkilata - - - -, bu teşkilatın kurucusuna ise - - - - denir.\n\nBu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Ribat - Sarı Saltuk",
+      "Ahilik - Ahi Evran",
+      "Fütüvvet - Yunus Emre",
+      "Mevlevilik - Sultan Veled"
+    ],
+    "correct": 1,
+    "explanation": "Esnaf dayanışmasını ve ahlakını esas alan kurum Ahilik teşkilatıdır ve kurucusu Kırşehir merkezli çalışan Ahi Evran'dır.",
+    "hint": "İpucu: Kırşehir ile özdeşleşmiş olan ve esnaf ahlakını simgeleyen yapı ve kurucusudur."
+  },
+  {
+    "id": "DINKULTURU7-T28-S04",
+    "prompt": "Hz. Muhammed'in (sav) söz, fiil ve takrirlerini (onaylarını) derleyen, inceleyen ve kayıt altına alan dinî ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hadis",
+      "Tefsir",
+      "Kelam",
+      "Fıkıh"
+    ],
+    "correct": 0,
+    "explanation": "Peygamber Efendimizin söz, eylem ve onaylarını inceleyen temel İslami ilim dalı Hadis'tir.",
+    "hint": "İpucu: Peygamberimizin sünnetini ve mübarek sözlerini konu edinen bilim alanını düşünmelisin."
+  },
+  {
+    "id": "DINKULTURU7-T28-S05",
+    "prompt": "İslam akaidine dair temel görüşleri belirleyen, dinî konularda aklın ve içtihadın önemini vurgulayan, Türklerin çoğunlukla benimsediği ameli/hukuki mezhebin kurucusu olan âlim aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Şafii",
+      "İmam Malik",
+      "Ebu Hanife",
+      "İmam Eş'ari"
+    ],
+    "correct": 2,
+    "explanation": "Ebu Hanife (İmam-ı Azam), dini yorumlarken akıl ve kıyasa önem vermiş, fikirleri Türkler arasında geniş kabul görmüştür.",
+    "hint": "İpucu: İmam-ı Azam lakabıyla tanınan ve el-Fıkhü'l-Ekber adlı eserin sahibi olan âlimdir."
+  },
+  {
+    "id": "DINKULTURU7-T28-S06",
+    "prompt": "Hz. Peygamber'in \"Allah'ı görüyormuş gibi ibadet etmendir. Sen O'nu görmesen de O seni görür.\" ifadesiyle açıkladığı, ibadetlerde derin samimiyet ve iyiliği ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhsan",
+      "Züht",
+      "İrfan",
+      "Fakr"
+    ],
+    "correct": 0,
+    "explanation": "İbadet ve davranışlarda Allah'ın gözetiminde olduğunu hissederek samimiyetle hareket etme durumuna ihsan adı verilir.",
+    "hint": "İpucu: Cebrail hadisinde kulluk bilincinin zirvesi olarak tarif edilen kavramdır."
+  },
+  {
+    "id": "DINKULTURU7-T28-S07",
+    "prompt": "Türkçe kaleme aldığı şiirleri ve \"Risaletü’n-Nushiyye\" adlı mesnevi tarzındaki eseriyle tanınan, insan sevgisi ve ilahi aşk konularını sade bir dille işleyen ünlü mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hacı Bayram Veli",
+      "Yunus Emre",
+      "Ahmed Yesevi",
+      "Ahi Evran"
+    ],
+    "correct": 1,
+    "explanation": "Anadolu tasavvuf edebiyatının öncülerinden olan Yunus Emre, Türkçe şiirleri ve Risaletü'n-Nushiyye adlı eseriyle bilinir.",
+    "hint": "İpucu: \"Bölüşürsek tok oluruz, bölünürsek yok oluruz\" gibi özlü dizelerin sahibi olan halk şairimizdir."
+  },
+  {
+    "id": "DINKULTURU7-T28-S08",
+    "prompt": "Alevilik-Bektaşilik geleneğinde dede veya rehber tarafından okunan, ahenkli dua ve niyazlara verilen isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musahip",
+      "Semah",
+      "Gülbank",
+      "Ocak"
+    ],
+    "correct": 2,
+    "explanation": "Alevilik-Bektaşilik geleneğinde ritüeller esnasında okunan kalıplaşmış ve ahenkli dualara gülbank denir.",
+    "hint": "İpucu: \"Allah Allah\" nidalarıyla başlayan ve biten ahenkli dua şeklidir."
+  },
+  {
+    "id": "DINKULTURU7-T28-S09",
+    "prompt": "\"Ey iman edenler! Zannın çoğundan sakının; çünkü zannın bir kısmı günahtır. Birbirinizin kusurunu araştırmayın...\"\n(Hucurat suresi, 12. ayet)\n\nBu ayette aşağıdaki olumsuz tutum veya davranışlardan hangisi doğrudan yasaklanmaktadır?",
+    "choices": [
+      "Cömertlikten kaçınmak",
+      "İbadetleri aksatmak",
+      "Gizli halleri ve kusurları araştırmak",
+      "Yoksullara yardım etmemek"
+    ],
+    "correct": 2,
+    "explanation": "Ayetteki \"Birbirinizin kusurunu araştırmayın\" buyruğu, mahremiyeti ihlal eden tecessüs/kusur arama davranışını açıkça yasaklar.",
+    "hint": "İpucu: Ayet metninde doğrudan geçen \"kusur araştırmama\" ifadesinin anlamına odaklanmalısın."
+  },
+  {
+    "id": "DINKULTURU7-T28-S10",
+    "prompt": "İslam medeniyetinde ortaya çıkan dinî ilimlerden - - - -; İslam dininin inanç esaslarını ayet, hadis ve akli delillerle açıklayan, bu esasları şüphelere karşı savunan ilim dalıdır.\n\nBu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Fıkıh",
+      "Tefsir",
+      "Kelam",
+      "Hadis"
+    ],
+    "correct": 2,
+    "explanation": "Kelam ilmi; İslam dininin inanç esaslarını (akaid) ayet, hadis ve akli deliller kullanarak açıklayan ve savunan dinî ilim dalıdır.",
+    "hint": "İpucu: Dinî inanç esaslarını ve iman konularını akli ve nakli delillerle temellendirip savunan ilim dalını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T29-S01",
+    "prompt": "“Allah’ım! Fayda vermeyen ilimden, korkmayan kalpten, doymayan nefisten ve kabul olunmayan duadan sana sığınırım.”\n(Hadis-i Şerif)\n\nBu hadiste ilimle ilgili aşağıdakilerden hangisi vurgulanmaktadır?",
+    "choices": [
+      "Her türlü bilginin mutlak fayda sağladığı",
+      "Bilginin insanlığa ve ahlaka hizmet etmesi gerektiği",
+      "İlim öğrenmenin sadece dinî konularla sınırlı olduğu",
+      "Teorik bilginin pratik bilgiden daha üstün olduğu"
+    ],
+    "correct": 1,
+    "explanation": "Hadis-i şerifte 'faydasız ilim'den Allah'a sığınılması, öğrenilen bilginin insanlığa, ahlaka ve kişisel gelişime fayda sağlaması gerektiğine işaret eder.",
+    "hint": "İpucu: Hadiste bilginin sadece var olması değil, kişiye ve çevresine yarar sağlaması vurgulanmaktadır."
+  },
+  {
+    "id": "DINKULTURU7-T29-S02",
+    "prompt": "Hz. Muhammed (sav) Medine’ye hicret ettikten sonra Mescid-i Nebevi’nin yanına ilim öğrenmek ve burada konaklamak isteyen sahabeler için özel bir bölüm yaptırmıştır. Burada yetişen sahabeler İslam’ın farklı coğrafyalara tebliğ edilmesinde önemli rol oynamıştır.\n\nBu metinde söz edilen İslam tarihinin ilk eğitim kurumu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Suffe",
+      "Rasathane",
+      "Bimaristan",
+      "Darülfünun"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Peygamber Dönemi'nde Mescid-i Nebevi'nin bitişiğinde inşa edilen ve ilk eğitim mekânı olan yapı Suffe'dir.",
+    "hint": "İpucu: Mescid-i Nebevi'nin yanındaki bu bölümde kalan sahabelere 'Ashab-ı ...' denmiştir."
+  },
+  {
+    "id": "DINKULTURU7-T29-S03",
+    "prompt": "İslam dininin inanç ilkelerine ilişkin şüpheleri gidermek, ayet ve hadisleri esas alarak akli delillerle dinin esaslarını savunmak ve açıklamakla ilgilenen dinî ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tefsir",
+      "Kelam",
+      "Hadis",
+      "Fıkıh"
+    ],
+    "correct": 1,
+    "explanation": "İslam dininin inanç esaslarını (iman ilkelerini) akli ve nakli delillerle açıklayan ve savunan ilim dalı Kelam'dır.",
+    "hint": "İpucu: İnanç ilkelerini temellendiren ve imana dair konuları inceleyen ilim dalını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T29-S04",
+    "prompt": "Cebir ilminin kurucusu sayılan, denklem çözümleri üzerine eserler yazan ve matematik alanında \"sıfır\" (0) rakamını ilk kez kullanarak matematiğe kazandıran ünlü Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "El-Harizmi",
+      "İbni Rüşd",
+      "İbni Sina",
+      "Akşemseddin"
+    ],
+    "correct": 0,
+    "explanation": "Matematik ve cebir alanındaki çalışmalarıyla tanınan, 'sıfır' rakamını matematiğe kazandıran bilim insanı El-Harizmi'dir.",
+    "hint": "İpucu: Algoritma kavramının da isim babası olan cebir âlimini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T29-S05",
+    "prompt": "Emeviler Dönemi’nde uygulanan mevali (Arap olmayan Müslümanları ikinci sınıf görme) politikası Türklerin İslam’a girmesini geciktirmiştir. Ancak Abbasiler Dönemi’nde izlenen hoşgörü ve eşitlik politikası sayesinde Türkler kısa sürede İslamiyet’i kitleler halinde benimsemeye başlamıştır.\n\nBu metne göre Türklerin İslam’ı kabul etmesinde aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+    "choices": [
+      "Askerî mücadelelerin zorunlu kılınması",
+      "Abbasilerin adaletli ve kucaklayıcı yaklaşımı",
+      "Tercüme faaliyetlerinin tamamen durdurulması",
+      "Emevilerin vergi oranlarını artırması"
+    ],
+    "correct": 1,
+    "explanation": "Abbasilerin Arap olmayan Müslümanlara eşit ve adaletli davranması, Türklerin İslam dinini benimsemelerini hızlandırmıştır.",
+    "hint": "İpucu: Abbasilerin Emevilerden farklı olarak uyguladığı kucaklayıcı tutuma odaklanınız."
+  },
+  {
+    "id": "DINKULTURU7-T29-S06",
+    "prompt": "İslam düşüncesinde ameli ve fıkhi konularda kendi adıyla anılan mezhebin kurucusudur. Dini anlamada aklın kullanımına ve içtihada önem vermiş, görüşleri özellikle Türkler arasında geniş kabul görmüştür. En bilinen akaid eseri \"el-Fıkhü’l-Ekber\"dir.\n\nBu metinde hakkında bilgi verilen din âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Şafii",
+      "İmam Malik",
+      "Ebu Hanife",
+      "İmam Eşari"
+    ],
+    "correct": 2,
+    "explanation": "el-Fıkhü'l-Ekber adlı eserin sahibi, akıl ve içtihada önem veren ve Hanefi mezhebinin kurucusu olan âlim Ebu Hanife'dir.",
+    "hint": "İpucu: İmam-ı Azam lakabıyla da bilinen büyük fıkıh âlimini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T29-S07",
+    "prompt": "Tasavvuf düşüncesinde kişinin sırf Allah rızası için ibadet etmesi, yapıp ettiklerine dünyevi çıkar ve gösteriş karıştırmaması anlamına gelen temel kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İhlas",
+      "Fakr",
+      "Züht",
+      "İrfan"
+    ],
+    "correct": 0,
+    "explanation": "Samimiyet, gösterişten uzak durmak ve yapılan her işi yalnızca Allah rızası için yapmak 'ihlas' kavramıyla ifade edilir.",
+    "hint": "İpucu: Samimiyet ve samimi bağlılık anlamına gelen ibadet ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T29-S08",
+    "prompt": "Türkistan coğrafyasında yetişen büyük mutasavvıftır. Türkçe kaleme aldığı \"Divan-ı Hikmet\" adlı eseriyle İslam dininin temel ilkelerini ve ahlak anlayışını Türk halkına yalın bir dille anlatmış, Türklerin Müslüman olmasında öncü bir rol üstlenmiştir.\n\nBu metinde tanıtılan mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mevlana Celaleddin Rumi",
+      "Ahmed Yesevi",
+      "Ahi Evran",
+      "Hacı Bayram Veli"
+    ],
+    "correct": 1,
+    "explanation": "Divan-ı Hikmet adlı eseriyle tanınan ve Türkistan'da İslam'ın yayılmasına öncülük eden mutasavvıf Piri Türkistan yani Ahmed Yesevi'dir.",
+    "hint": "İpucu: 'Hikmet' adı verilen şiirleriyle tanınan ve Yesevilik yolunun öncüsü olan mutasavvıfı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T29-S09",
+    "prompt": "Alevilik-Bektaşilik kültüründe yemeklerden sonra, cem ibadetlerinde veya günlük hayattaki dualarda dede yahut yetkili kişiler tarafından ahenkli bir biçimde okunan dua ve niyazlara ne ad verilir?",
+    "choices": [
+      "Musahip",
+      "Semah",
+      "Gülbank",
+      "Ocak"
+    ],
+    "correct": 2,
+    "explanation": "Alevilik-Bektaşilik geleneğinde ahenkli ve ölçülü bir şekilde yapılan dualara 'gülbank' adı verilir.",
+    "hint": "İpucu: Dua ve niyaz içeren kısa, ahenkli ifadeler için kullanılan kavramı hatırda tutunuz."
+  },
+  {
+    "id": "DINKULTURU7-T29-S10",
+    "prompt": "“Ey iman edenler! Bir topluluk diğer bir toplulukla alay etmesin. Belki onlar kendilerinden daha hayırlıdırlar. Kadınlar da diğer kadınlarla alay etmesinler...”\n(Hucurat suresi, 11. ayet)\n\nBu ayette aşağıdakilerden hangisi öğütlenmektedir?",
+    "choices": [
+      "İnsanların onur ve haysiyetine saygı duyulması",
+      "İbadetlerin vaktinde eda edilmesi",
+      "Ticari ilişkilerde dürüst olunması",
+      "İlim öğrenmek için çaba gösterilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Ayet başkalarıyla alay etmeyi yasaklayarak insanların onur ve haysiyetinin korunmasını, birbirlerine saygı duymalarını emretmektedir.",
+    "hint": "İpucu: Alay etmemek insan kişiliğine ve şerefine gösterilen değerle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU7-T30-S01",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde faydasız ilimden Allah'a sığınmıştır. İslam anlayışına göre ilim, insanlığın yararına olmalı ve hayırlı amaçlara hizmet etmelidir.\n\nBuna göre aşağıdakilerden hangisi İslam'ın onayladığı ilmi bir çalışma örneğidir?",
+    "choices": [
+      "Canlıların hayatını tehlikeye atacak kitle imha silahları tasarlamak",
+      "İnsanların sağlığını korumak ve hastalıklara çare bulmak için araştırma yapmak",
+      "Çevreye zararlı kimyasal maddeleri doğaya salacak yöntemler geliştirmek",
+      "Toplumda huzursuzluk çıkaracak yanlış ve asılsız bilgileri yaymak"
+    ],
+    "correct": 1,
+    "explanation": "İslam dini, insana ve topluma fayda sağlayan, hastalıkları iyileştirmeyi amaçlayan ilmi çalışmaları destekler.",
+    "hint": "İpucu: İslam'a göre ilmin temel amacı insanlığa hizmet etmek ve fayda sağlamaktır."
+  },
+  {
+    "id": "DINKULTURU7-T30-S02",
+    "prompt": "İslam dininin ibadetler, helaller, haramlar ve günlük hayattaki hukuki amellerle ilgili hükümlerini delilleriyle inceleyen bilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fıkıh",
+      "Kelam",
+      "Tefsir",
+      "Hadis"
+    ],
+    "correct": 0,
+    "explanation": "Fıkıh, İslam hukukunu ve ibadetler ile beşerî ilişkilerin pratik hükümlerini inceleyen ilim dalıdır.",
+    "hint": "İpucu: Dinin ibadet ve muamele gibi pratik hükümlerini ele alan ilim dalını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T30-S03",
+    "prompt": "Fatih Sultan Mehmet Dönemi'nde İstanbul'a gelerek dersler veren, Ay'ın haritasını çıkaran ve astronomi alanındaki çalışmalarıyla tanınan Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbni Rüşd",
+      "Ali Kuşçu",
+      "Akşemseddin",
+      "Cezeri"
+    ],
+    "correct": 1,
+    "explanation": "Ali Kuşçu, Semerkand'da astronomi çalışmaları yaptıktan sonra İstanbul'a gelmiş ve Ay'ın haritasını çizmiştir.",
+    "hint": "İpucu: Semerkand Medresesi'nde yetişip Osmanlı Devleti'nde matematik ve astronomi alanında öne çıkan bilgini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T30-S04",
+    "prompt": "Abbasiler Dönemi'nde Arap olmayan Müslümanlara hoşgörüyle yaklaşılması ve Türklerin devlet ile ordu kademelerinde görev alması İslam'ın Türkler arasında yayılmasını hızlandırmıştır.\n\nBu bilgiye göre Türklerin Müslüman olma sürecinde aşağıdakilerden hangisi etkili olmuştur?",
+    "choices": [
+      "Emevilerin uyguladığı ırkçı mevali politikası",
+      "Abbasilerin adil ve hoşgörülü yönetim anlayışı",
+      "Bizans İmparatorluğu'nun sosyo-ekonomik baskıları",
+      "Haçlı Seferleri'nin Türk coğrafyasını etkilemesi"
+    ],
+    "correct": 1,
+    "explanation": "Abbasilerin hoşgörülü ve adil tutumu, Türklerin İslam dinini kendi istekleriyle benimsemelerinde önemli rol oynamıştır.",
+    "hint": "İpucu: Abbasilerin mevali anlayışını terk edip herkese eşit ve hoşgörülü davranmasının etkisini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU7-T30-S05",
+    "prompt": "İlk Çağ felsefesini İslam dünyasına tanıtan, felsefe ve mantık alanındaki çalışmaları nedeniyle \"İkinci Öğretmen\" (Muallim-i Sâni) unvanıyla anılan Müslüman düşünür aşağıdakilerden hangisidir?",
+    "choices": [
+      "Farabi",
+      "İbni Sina",
+      "Gazali",
+      "İbni Rüşd"
+    ],
+    "correct": 0,
+    "explanation": "Aristoteles'ten (Birinci Öğretmen) sonra felsefe ve mantık alanındaki derinlikli eserleri nedeniyle Farabi'ye Muallim-i Sâni adı verilmiştir.",
+    "hint": "İpucu: Aristoteles'in eserlerini şerh ederek felsefede ikinci öğretmen unvanını alan alimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T30-S06",
+    "prompt": "İlk başlarda sınır boylarında İslam ülkesini korumak amacıyla kurulan askerî karakollarken, zamanla tasavvufi sohbetlerin yapıldığı ve yolcuların konakladığı mekânlara dönüşen yapılar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasathane",
+      "Ribat",
+      "Bimaristan",
+      "Küttap"
+    ],
+    "correct": 1,
+    "explanation": "Ribatlar ilk zamanlarda askerî güvenlik amacıyla inşa edilmiş, zamanla tasavvufi ve ticari konaklama merkezleri hâline gelmiştir.",
+    "hint": "İpucu: Sınır güvenliği işlevinden tekkeler ve kervansaraylar şekline evrilen tarihi yapı türünü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T30-S07",
+    "prompt": "Horasan'dan Anadolu'ya gelerek Nevşehir civarına yerleşen, \"Makalat\" adlı eserin sahibi olan ve hoşgörü ilkesini savunan mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahmed Yesevi",
+      "Hacı Bektaş Veli",
+      "Ahi Evran",
+      "Sarı Saltuk"
+    ],
+    "correct": 1,
+    "explanation": "Hacı Bektaş Veli, Makalat isimli eseriyle tanınan ve Sulucakarahöyük'te (Nevşehir) düşüncelerini yayan büyük mutasavvıftır.",
+    "hint": "İpucu: Nevşehir'de dergâh kuran ve Makalat kitabını yazan mutasavvıfı düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T30-S08",
+    "prompt": "Alevilik-Bektaşilik geleneğinde, evli iki kişinin aileleriyle birlikte hayat boyu sürecek bir yol kardeşliği kurması ve birbirine her konuda destek olması anlamına gelen uygulama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Musahiplik",
+      "Semah",
+      "Gülbank",
+      "Zikir"
+    ],
+    "correct": 0,
+    "explanation": "Musahiplik (yol kardeşliği), Alevilik-Bektaşilikte bireylerin dünyevi ve ahireti kapsayan kardeşlik ahdi kurmasıdır.",
+    "hint": "İpucu: Hicret sonrasında Hz. Peygamber'in ilan ettiği kardeşlik (muahat) kurumunun Alevi-Bektaşi kültüründeki karşılığını düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T30-S09",
+    "prompt": "“Müminler ancak kardeştirler, öyleyse iki kardeşinizin arasını düzeltin, Allah’a itaatsizlikten sakının ki size merhamet edilsin.” \n(Hucurat suresi, 10. ayet)\n\nBu ayetten hareketle aşağıdakilerden hangisi bir Müslümandan beklenen tutum ve davranışlardan biridir?",
+    "choices": [
+      "İnsanlar arasındaki kırgınlıkları artırmak",
+      "Müminler arasındaki anlaşmazlıkları barışla çözmek",
+      "Toplumsal sorunlara karşı ilgisiz kalmak",
+      "İnsanların gizli kusurlarını araştırmak"
+    ],
+    "correct": 1,
+    "explanation": "Ayette müminlerin kardeş olduğu vurgulanarak aralarında çıkan anlaşmazlıkları sulh ve barışla çözmeleri emredilmektedir.",
+    "hint": "İpucu: Ayette geçen 'iki kardeşinizin arasını düzeltin' emrinin toplum hayatındaki karşılığını dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU7-T30-S10",
+    "prompt": "İslam medeniyetinde hastaların tedavi edildiği, aynı zamanda tıp eğitiminin de uygulamalı olarak yürütüldüğü kurum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Rasathane",
+      "Beytülhikme",
+      "Ribat"
+    ],
+    "correct": 0,
+    "explanation": "İslam medeniyetinde hastane, şifahane ve tıp eğitimi verilen kurumlar için 'bimaristan' veya 'darüşşifa' kavramı kullanılmıştır.",
+    "hint": "İpucu: Günümüzdeki hastane ve şifahane işlevini gören bu kurum, tıp öğrencilerinin yetişmesine de katkı sağlayan bir sağlık kuruluşudur."
   }
 ]
