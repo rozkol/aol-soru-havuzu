@@ -3768,5 +3768,135 @@
     "correct": 1,
     "explanation": "Yahudilikte inancın temel unsurlarından biri, gelecekte gelip İsrailoğullarını kurtaracağına inanılan 'Mesih' beklentisidir.",
     "hint": "İpucu: Dinde kıyametten önce gelmesi beklenen vaat edilmiş kurtarıcı kavramını dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU6-T30-S01",
+    "prompt": "Evrendeki tabii afetler, hastalıklar ve acılar gibi olumsuz durumları gerekçe göstererek bir Yaratıcı'nın varlığını inkâr eden yaklaşım ateizmdir. İslam düşüncesine göre ise dünyada sıkıntı ve zorlukların bulunması ilahi bir adaletsizliğin değil, insanın denenmesinin ve olgunlaşmasının bir parçasıdır.\n\nBu metinde İslam düşüncesinin kötülük problemine yaklaşımında vurgulanan temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tevekkül",
+      "İmtihan",
+      "Tenasüh",
+      "Kadercilik"
+    ],
+    "correct": 1,
+    "explanation": "İslam dinine göre dünya hayatı bir sınav (imtihan) yeridir; insanın karşılaştığı acılar, hastalıklar ve zorluklar kulun sabrını ve iradesini sınamak üzere yaratılmıştır.",
+    "hint": "İpucu: İnsanın dünya hayatında iyilik ve kötülükle denenmesi, Mülk suresi 2. ayette hayatın ve ölümün var ediliş gayesi olarak belirtilir."
+  },
+  {
+    "id": "DINKULTURU6-T30-S02",
+    "prompt": "İslam inancına göre akıl, duyu organları veya ilahi vahiy yoluyla hakkında bilgi edinilemeyen; geleceğe ve ahiret hayatına dair bilinemez hususlara \"gayb\" denir. Gaybın mutlak bilgisi yalnızca Allah’ın ilmindedir.\n\nBuna göre, aşağıdakilerden hangisi İslam'ın gayb anlayışına aykırı bir davranıştır?",
+    "choices": [
+      "Ahiret gününün gerçekleşeceğine inanmak",
+      "Meleklerin varlığını kabul ve tasdik etmek",
+      "Geleceği öğrenmek için falcılara başvurmak",
+      "Cennet ve cehennemin varlığına iman etmek"
+    ],
+    "correct": 2,
+    "explanation": "Gelecek bilgisi gayba dâhildir ve gaybı yalnızca Allah bilir. Falcılık, medyumluk gibi yollarla gelecekten haber almaya çalışmak İslam inancındaki gayb ilkesiyle çelişir.",
+    "hint": "İpucu: Yalnızca Allah'ın bildiği geleceğe dair bilgileri insan eliyle öğrenmeye çalışmak dinen yasaklanmıştır."
+  },
+  {
+    "id": "DINKULTURU6-T30-S03",
+    "prompt": "Gündelik hayatın, eğitimin, hukukun ve ahlaki kuralların dinden bağımsız olarak tamamen dünyevi ihtiyaçlar ve akıl yoluyla şekillenmesi gerektiğini savunan; dinin etkisini sadece bireyin vicdanıyla sınırlandıran felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm",
+      "Sekülarizm",
+      "Politeizm",
+      "Deizm"
+    ],
+    "correct": 1,
+    "explanation": "Sekülarizm, din ile dünya işlerinin birbirinden ayrılmasını ve toplumsal hayatın, kurumların ve ahlaki ilkelerin dinî referanslar yerine dünyevi akılla yürütülmesini savunan yaklaşımdır.",
+    "hint": "İpucu: Hayatın merkezine dünya ve dünyevileşmeyi koyan, dinî motiflerin toplumsal alandan çekilmesini savunan kavramdır."
+  },
+  {
+    "id": "DINKULTURU6-T30-S04",
+    "prompt": "Evrenin bir anlamı veya nihai bir amacı olmadığını, hiçbir nesnel ahlaki kuralın geçerliliği bulunmadığını savunarak hayatı, inançları ve değerleri bütünüyle anlamsızlık ve \"hiçlik\" temelinde gören felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nihilizm",
+      "Teizm",
+      "Deizm",
+      "Agnostisizm"
+    ],
+    "correct": 0,
+    "explanation": "Nihilizm (hiççilik), var olan hiçbir değer, kural, ahlak veya inancın nesnel bir temeli olmadığını ve hayatın anlamsız olduğunu ileri süren akımdır.",
+    "hint": "İpucu: Kelime anlamı 'hiççilik' olan ve her türlü kural, otorite ve değeri reddeden yaklaşımdır."
+  },
+  {
+    "id": "DINKULTURU6-T30-S05",
+    "prompt": "Yahudilikte Tanrı’nın evreni altı günde yaratıp yedinci gün dinlendiğine inanılır. Bu sebeple cuma akşamı gün batımıyla başlayıp cumartesi gün batımına kadar süren vakit ibadet ve dinlenmeye ayrılır; bu zaman zarfında dünyevi işler yapılmaz ve ateş yakılmaz.\n\nBu metinde bahsedilen kutsal gün aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hanuka",
+      "Şabat",
+      "Pesah",
+      "Yom Kippur"
+    ],
+    "correct": 1,
+    "explanation": "Yahudilikte haftalık dinlenme ve ibadet günü 'Şabat'tır. Cuma gün batımından cumartesi gün batımına kadar sürer ve bu günde dünyevi işlerden tamamen uzak durulur.",
+    "hint": "İpucu: Yahudilerin haftalık dinlenme ve ibadet günü olup On Emir içerisinde de korunması emredilen gündür."
+  },
+  {
+    "id": "DINKULTURU6-T30-S06",
+    "prompt": "Yahudilerin kutsal kitabı kabul edilen Tanah üç ana bölümden meydana gelir. Bu bölümlerden ilki ve en önemlisi olan, Hz. Musa’ya vahyedildiğine inanılan beş kitaptan (Tekvin, Çıkış, Levililer, Sayılar, Tesniye) oluşan bölümdür.\n\nTanah’ın bu ilk ve temel bölümüne ne ad verilir?",
+    "choices": [
+      "Talmud",
+      "Zebur",
+      "Tevrat",
+      "İncil"
+    ],
+    "correct": 2,
+    "explanation": "Yahudilikte Tanah'ın ilk beş kitabını oluşturan ve Hz. Musa'ya verildiğine inanılan bölüme Tevrat (Tora) denir.",
+    "hint": "İpucu: Hz. Musa'ya indirilen ilahi kitabın da adıdır."
+  },
+  {
+    "id": "DINKULTURU6-T30-S07",
+    "prompt": "Hristiyan teolojisinde; ezeli olan Tanrı kelamının insan bedenine bürünerek Hz. İsa suretinde yeryüzünde bedenleşmesi ve insanlar arasında yaşaması inancını ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hulul",
+      "Teslis",
+      "Aforoz",
+      "Sakrament"
+    ],
+    "correct": 0,
+    "explanation": "Hulul (enkarnasyon), Tanrı'nın veya ilahi bir ruhun insan bedenine girerek yeryüzünde cisimleşmesi inancıdır.",
+    "hint": "İpucu: Tanrı'nın bir bedene 'girmesi' veya 'bedenleşmesi' anlamına gelen kavramdır."
+  },
+  {
+    "id": "DINKULTURU6-T30-S08",
+    "prompt": "Hz. İsa’nın çarmıha gerilmeden önce havarileriyle yediği son akşam yemeğinin anısına icra edilen ve mayasız ekmek ile şarabın Hz. İsa’nın bedenini ve kanını temsil ettiğine inanılan Hristiyan sakramenti aşağıdakilerden hangisidir?",
+    "choices": [
+      "Konfirmasyon",
+      "Evharistiya",
+      "Günah İtirafı",
+      "Vaftiz"
+    ],
+    "correct": 1,
+    "explanation": "Hristiyanlıkta son akşam yemeği anısına yapılan ekmek-şarap ayinine Evharistiya (Komünyon) adı verilir.",
+    "hint": "İpucu: Katoliklerde ve diğer mezheplerde 'Ekmek-Şarap Ayini' olarak da bilinen sakramenttir."
+  },
+  {
+    "id": "DINKULTURU6-T30-S09",
+    "prompt": "Hristiyanlıkta 1054 yılındaki büyük ayrılık sonucunda Doğu kilisesi olarak ayrılan, dinî merkez olarak İstanbul Patrikliğini benimseyen ve ibadetlerinde heykel yerine resim ve ikonalara yer veren mezhep aşağıdakilerden hangisidir?",
+    "choices": [
+      "Katoliklik",
+      "Anglikanizm",
+      "Ortodoksluk",
+      "Protestanlık"
+    ],
+    "correct": 2,
+    "explanation": "1054 Büyük Bölünmesi sonrasında Doğu Hristiyanlığı Ortodoksluk mezhebi olarak şekillenmiş ve dinî liderliğini patrikler üstlenmiştir.",
+    "hint": "İpucu: Papa'nın otoritesini reddeden ve Doğu Avrupa ile Rusya coğrafyasında yaygın olan Hristiyan mezhebidir."
+  },
+  {
+    "id": "DINKULTURU6-T30-S10",
+    "prompt": "Özellikle Batı toplumlarında bilgisizlik, ön yargı ve kasıtlı propagandalar neticesinde ortaya çıkan; Müslümanlara ve İslam dinine karşı duyulan mesnetsiz korku, nefret, ayrımcılık ve dışlayıcı tutumu ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Antisemitizm",
+      "İslamofobi",
+      "Misyonerlik",
+      "Sekülarizm"
+    ],
+    "correct": 1,
+    "explanation": "İslamofobi, kelime anlamı olarak 'İslam korkusu' demektir ve Müslümanlara yönelik ön yargı, nefret ve dışlayıcı yaklaşımları tanımlar.",
+    "hint": "İpucu: Kelime kökünde İslam ve korku/fobi anlamlarını bir araya getiren uluslararası terimdir."
   }
 ]
