@@ -102,5 +102,18 @@
     "correct": 0,
     "explanation": "İbnü'l-Heysem, optik ve fizik alanındaki çalışmalarıyla tanınan, ışığın görme olayındaki rolünü deneylerle ispatlayan ve 'Kitabü'l-Menazır'ı yazan büyük bilim insanıdır.",
     "hint": "İpucu: Görme ve ışık teorilerini deneysel metotlarla kökten değiştiren fizik ve optik bilginidir."
+  },
+  {
+    "id": "DINKULTURU7-T19-S09",
+    "prompt": "Mekanik ve sibernetik alanındaki çalışmalarıyla tanınır. Su saatleri, otomatik makineler ve çeşitli düzenekler tasarlamış; icatlarını “Kitabü’l-Hiyel” adlı eserinde çizimlerle açıklamıştır. Artuklular döneminde yaşamış ve mühendislik alanında çağının çok ötesinde buluşlar gerçekleştirmiştir.\n\nBu metinde hakkında bilgi verilen İslam bilgini aşağıdakilerden hangisidir?",
+    "choices": [
+      "Farabi",
+      "Cezeri",
+      "Biruni",
+      "Uluğ Bey"
+    ],
+    "correct": 1,
+    "explanation": "Otomatik makineler ve su saatleri tasarlayarak sibernetik ve robotik alanının öncüsü kabul edilen, 'Kitabü'l-Hiyel' adlı eserin sahibi olan bilgin el-Cezeri'dir.",
+    "hint": "İpucu: Diyarbakır ve Cizre yöresinde Artuklular sarayında başmühendis olarak görev yapmış ve makineler tasarlamıştır."
   }
 ]
