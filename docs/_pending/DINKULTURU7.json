@@ -1,0 +1,119 @@
+[
+  {
+    "id": "DINKULTURU7-T15-S01",
+    "prompt": "İslam medeniyetinde VIII. yüzyıldan itibaren tercüme faaliyetleri hız kazanmış, Antik Yunan, Hint ve Fars medeniyetlerine ait pek çok felsefi ve bilimsel eser Arapçaya kazandırılmıştır. Bu amaçla Abbasiler döneminde Bağdat'ta kurulan ve dönemin en önemli kütüphanesi ile araştırma merkezi hâline gelen müessese aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beytülhikme",
+      "Nizamiye Medresesi",
+      "Darülhadis",
+      "Beytülmal"
+    ],
+    "correct": 0,
+    "explanation": "Abbasiler döneminde Bağdat'ta kurulan, tercüme faaliyetlerinin yürütüldüğü ve zengin bir kütüphaneye sahip olan ilim merkezi Beytülhikme'dir.",
+    "hint": "İpucu: Kelime anlamı 'bilgelik evi' olan ve Abbasiler döneminde tercüme merkezi olarak işlev gören kurumu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T15-S02",
+    "prompt": "Medine’ye hicretten sonra inşa edilen Mescid-i Nebevi’nin bitişiğinde, barınma yeri bulunmayan ve kendilerini tamamen ilim tahsiline adayan sahabeler için özel bir gölgelik yapılmıştır.\n\nİslam tarihindeki ilk yatılı okul kabul edilen ve Ebû Hüreyre gibi pek çok sahabenin yetiştiği bu mekân aşağıdakilerden hangisidir?",
+    "choices": [
+      "Küttab",
+      "Suffe",
+      "Ribat",
+      "Bimaristan"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Peygamber döneminde Mescid-i Nebevi'nin bitişiğinde yer alan ve ilim öğrenmek isteyenlerin kaldığı gölgelik/mekân Suffe'dir.",
+    "hint": "İpucu: Burada ikamet eden talebelere ve sahabilere 'Ashab-ı ...' denilmektedir."
+  },
+  {
+    "id": "DINKULTURU7-T15-S03",
+    "prompt": "Matematik ve astronomi alanında çığır açan çalışmalar yapmıştır. 'Kitabü'l-Cebr ve'l-Mukabele' adlı eseriyle cebir ilminin temellerini atmış ve ilk kez 'sıfır' (0) rakamını kullanarak matematiksel işlemlerde yer almasını sağlamıştır.\n\nBu metinde hakkında bilgi verilen Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Harezmi",
+      "Farabi",
+      "Biruni",
+      "Cabir b. Hayyan"
+    ],
+    "correct": 0,
+    "explanation": "Cebir ilminin kurucusu sayılan ve sıfır rakamını ilk kez matematiksel bir işlem aracı olarak kullanan bilim insanı Harezmi'dir.",
+    "hint": "İpucu: İsmi Batı dillerine 'algoritma' kavramının kaynağı olarak geçen matematikçiyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T15-S04",
+    "prompt": "“Hikmet, müminin yitik malıdır. Onu nerede bulursa almaya daha çok hak sahibidir.”\n(Hadis-i Şerif)\n\nBu hadisten hareketle İslam'ın bilgiye bakış açısıyla ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Sadece dinî nitelikli bilgilerin tahsil edilmesi gerektiği",
+      "Bilginin kaynağı ve milletine bakılmaksızın benimsenmesi gerektiği",
+      "Kişisel çıkarlara hizmet eden her türlü bilginin meşru olduğu",
+      "Bilimsel araştırmaların ancak belirli coğrafyalarda yapılabileceği"
+    ],
+    "correct": 1,
+    "explanation": "Hadis-i şerif, nerede ve kimde olursa olsun faydalı bilginin alınması ve sahiplenilmesi gerektiğini ifade etmektedir.",
+    "hint": "İpucu: Hadiste bilginin mümin için 'kaybedilmiş bir değer' gibi görülüp nerede rastlansa alınması gerektiği öğütlenmektedir."
+  },
+  {
+    "id": "DINKULTURU7-T15-S05",
+    "prompt": "Türkistan bölgesinde doğmuş, Yeseviye tarikatının kurucusu ve Türk tasavvuf edebiyatının öncüsü olmuştur. Sohbetlerinde ve 'Divan-ı Hikmet' isimli manzum eserinde İslam’ın esaslarını, güzel ahlakı sade bir Türkçe ile halka anlatmıştır. Yetiştirdiği dervişleri Anadolu’ya göndererek bu coğrafyanın İslamlaşmasında büyük rol oynamıştır.\n\nBu metinde hakkında bilgi verilen mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hacı Bayram Veli",
+      "Mevlana Celaleddin Rumi",
+      "Ahmed Yesevi",
+      "Ahi Evran"
+    ],
+    "correct": 2,
+    "explanation": "Türkistan'da yetişen, 'Divan-ı Hikmet' adlı eserin sahibi olan ve 'Pîr-i Türkistan' olarak anılan mutasavvıf Ahmed Yesevi'dir.",
+    "hint": "İpucu: 'Divan-ı Hikmet' adlı meşhur eserin yazarı olan mutasavvıfı arayınız."
+  },
+  {
+    "id": "DINKULTURU7-T15-S06",
+    "prompt": "Tasavvufi hayatta kişinin dünya malına, makam ve mevkiye aşırı bağlılık göstermemesi; elde dünya nimeti olsa bile kalbini bunlara kaptırmayıp sadece Allah'a güvenip dayanması, yani 'maddi ve manevi ihtiyaç hâlini bilerek aczini idrak etmesi' anlamına gelen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fakr",
+      "İcma",
+      "Kıyam",
+      "Ribat"
+    ],
+    "correct": 0,
+    "explanation": "Tasavvufta fakr; kişinin kendini Allah karşısında muhtaç bilmesi, dünyalık nimetlerin gelip geçiciliğinin farkında olarak onlara gönülden bağlanmaması demektir.",
+    "hint": "İpucu: Tasavvufta 'yokluk, ihtiyaç ve kulun Allah karşısındaki acziyeti' manasında züht ile yakın ilişkili kavramdır."
+  },
+  {
+    "id": "DINKULTURU7-T15-S07",
+    "prompt": "İslam dünyasında eğitim faaliyetlerini kurumsallaştırmak, devletin ihtiyaç duyduğu idari ve dinî personeli yetiştirmek amacıyla Büyük Selçuklu Devleti döneminde Vezir Nizamülmülk tarafından Bağdat ve Nişabur başta olmak üzere çeşitli merkezlerde kurulan yükseköğretim kurumlarına ne ad verilir?",
+    "choices": [
+      "Nizamiye Medreseleri",
+      "Küttaplar",
+      "Enderun Mektepleri",
+      "Ribatlar"
+    ],
+    "correct": 0,
+    "explanation": "Büyük Selçuklu Veziri Nizamülmülk'ün kurduğu ve kendi adıyla anılan yükseköğretim kurumları Nizamiye Medreseleridir.",
+    "hint": "İpucu: Kurucusunun isminden mülhem olan bu medreseler, Selçuklu eğitim teşkilatının zirvesidir."
+  },
+  {
+    "id": "DINKULTURU7-T15-S08",
+    "prompt": "Alevilik-Bektaşilik geleneğinde cem erkânı başlamadan önce ve erkânın belirli aşamalarında cemi yöneten dedenin ya da görevlilerin okuduğu; dua, niyaz ve hayır dileklerini içeren kısa, ahenkli ve kalıplaşmış sözlere ne ad verilir?",
+    "choices": [
+      "Gülbank",
+      "Mersiye",
+      "Semah",
+      "Erkân"
+    ],
+    "correct": 0,
+    "explanation": "Alevilik-Bektaşilikte cemaatin huzurunda okunan ve genellikle 'Bismişah, Allah Allah...' diye başlayan ahenkli dua formlarına gülbank denir.",
+    "hint": "İpucu: Cem ibadeti esnasında dedenin topluca okuduğu kalıplaşmış dualara verilen isimdir."
+  },
+  {
+    "id": "DINKULTURU7-T15-S09",
+    "prompt": "Semerkant’ta yaşamış, Hanefi mezhebinin fıkhi prensiplerini itikadi alanda sistemleştirerek İslam inanç esaslarını akli ve nakli delillerle savunmuştur. Türk dünyasının büyük çoğunluğu itikatta onun ekolünü benimsemiştir. Günümüze ulaşan en önemli eserleri arasında 'Kitabü't-Tevhid' ve 'Te'vilâtü'l-Kur'an' bulunmaktadır.\n\nBu metinde hakkında bilgi verilen İslam âlimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "İmam Matüridi",
+      "İmam Eş'ari",
+      "İmam Malik",
+      "İmam Gazali"
+    ],
+    "correct": 0,
+    "explanation": "Semerkant'ta doğup büyüyen, Kitabü't-Tevhid ve Te'vilâtü'l-Kur'an eserlerinin yazarı olan ve Türklerin itikatta benimsediği mezhep imamı İmam Matüridi'dir.",
+    "hint": "İpucu: Ebu Hanife'nin inanç konusundaki çizgisini sistemleştiren ve özellikle Maveraünnehir bölgesinde yetişen itikat imamıdır."
+  }
+]
