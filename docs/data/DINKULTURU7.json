@@ -2338,5 +2338,395 @@
     "correct": 2,
     "explanation": "Semerkant Rasathanesinde çalışmalar yürüten, Fatih Sultan Mehmet'in takdirini kazanarak İstanbul'a davet edilen ve Ayasofya Medresesinde müderrislik yapan ünlü astronom ve matematikçi Ali Kuşçu'dur.",
     "hint": "İpucu: Fatih Sultan Mehmet döneminde İstanbul'a gelerek Osmanlı medreselerinde astronomi ve matematik eğitimine öncülük eden Semerkantlı âlimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T19-S01",
+    "prompt": "Hz. Muhammed (sav), Bedir Savaşı’nda esir düşen müşriklerden okuma yazma bilenlerin, on Müslüman çocuğa okuma yazma öğretmeleri karşılığında serbest bırakılmasını kararlaştırmıştır.\n\nBu uygulama İslam dininin öncelikle aşağıdakilerden hangisine verdiği önemi göstermektedir?",
+    "choices": [
+      "Ticari faaliyetlerin geliştirilmesine",
+      "İlim öğrenmeye ve eğitime",
+      "Savaş aletlerinin üretilmesine",
+      "Komşu ülkelerle diplomatik ilişkilere"
+    ],
+    "correct": 1,
+    "explanation": "Hz. Peygamber'in esirlerin serbest bırakılmasını okuma yazma öğretme şartına bağlaması, İslam dininin ilme, eğitime ve okuryazarlığa verdiği hayati önemin açık bir göstergesidir.",
+    "hint": "İpucu: Esirlerin serbest kalması için çocuklara okuma yazma öğretme şartının koşulduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU7-T19-S02",
+    "prompt": "İslam medeniyetinde akıl ve ruh hastalıkları da dâhil olmak üzere hastaların tedavi edildiği, aynı zamanda hekim yetiştirilen tıp eğitimi merkezlerine verilen genel isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bimaristan",
+      "Küttâb",
+      "Ribat",
+      "Rasathane"
+    ],
+    "correct": 0,
+    "explanation": "İslam medeniyetinde hastane ve tıp eğitimi verilen kurumlara darüşşifa, şifahane veya bimaristan adı verilirdi.",
+    "hint": "İpucu: Farsça kökenli olup 'hastalar yeri / hastane' anlamına gelen bu kurum, tıp uygulamalarının yapıldığı yerdir."
+  },
+  {
+    "id": "DINKULTURU7-T19-S03",
+    "prompt": "Sıfır rakamını matematikte ilk kez kullanarak cebir ilminin kurucusu sayılan, denklemlerle ilgili yazdığı eseri yüzyıllarca Doğu ve Batı dünyasında temel kaynak olarak okutulan Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Harizmi",
+      "İbni Rüşd",
+      "Biruni",
+      "Cezeri"
+    ],
+    "correct": 0,
+    "explanation": "Harizmi, cebir ilminin kurucusu kabul edilir; 'Kitabü'l-Cebr ve'l-Mukabele' adlı eseri ve sıfır rakamını sistemli biçimde kullanmasıyla tanınır.",
+    "hint": "İpucu: Adı 'algoritma' terimine kaynaklık etmiş ve cebir alanında çığır açmış ünlü matematikçidir."
+  },
+  {
+    "id": "DINKULTURU7-T19-S04",
+    "prompt": "Anadolu’da esnaf ve zanaatkârlar arasında kardeşlik, cömertlik, dürüstlük ve dayanışmayı temel alan; mesleki eğitimin yanında ahlaki olgunlaşmayı da hedefleyen teşkilat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Küttâb",
+      "Beytülhikme",
+      "Ahilik",
+      "Nizamiye"
+    ],
+    "correct": 2,
+    "explanation": "Ahi Evran öncülüğünde kurulan Ahilik teşkilatı, esnaf ve zanaatkârlar arasında iş ahlakını, dayanışmayı ve kardeşliği örgütleyen yapıdır.",
+    "hint": "İpucu: Ahi Evran'ın Kırşehir merkezli olarak esnaf ve sanatkârlar arasında kurduğu mesleki ve ahlaki yapılanmayı düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T19-S05",
+    "prompt": "Tasavvufi düşüncede bir müridin manevi terbiyeden geçerek nefsini terbiye etmesi ve Allah’a manen yakınlaşmak için çıktığı olgunlaşma yolculuğuna ne ad verilir?",
+    "choices": [
+      "Seyrüsülük",
+      "Fakr",
+      "Semah",
+      "Ribat"
+    ],
+    "correct": 0,
+    "explanation": "Seyrüsülük, tasavvufta kişinin manevi terbiyeden geçerek kâmil insan olma yolunda gerçekleştirdiği manevi seyahati ve eğitim sürecini ifade eder.",
+    "hint": "İpucu: 'Yürümek, yol almak' kökünden gelen ve manevi bir eğitim sürecini anlatan iki kelimelik kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T19-S06",
+    "prompt": "Konya’da yaşamış, öğretilerinde sevgi, hoşgörü ve ilahi aşkı temel almış, vefat gecesi 'vuslat gecesi / Şebiarus' olarak adlandırılan mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahmed Yesevi",
+      "Mevlana Celaleddin Rumi",
+      "Hacı Bayram Veli",
+      "Sarı Saltuk"
+    ],
+    "correct": 1,
+    "explanation": "Mesnevi'nin yazarı olan ve Konya'da yaşayan Mevlana Celaleddin Rumi'nin ölüm günü ilahi sevgiliye kavuşma anlamına gelen Şebiarus olarak anılır.",
+    "hint": "İpucu: Mesnevi adlı eseriyle bilinen ve türbesi Konya'da bulunan büyük İslam mutasavvıfıdır."
+  },
+  {
+    "id": "DINKULTURU7-T19-S07",
+    "prompt": "Alevilik-Bektaşilik geleneğinde cem erkânı sırasında çırağ (kandil/mum) yakarak meydanı aydınlatma vazifesini yürüten hizmetli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Delilci (Çerağcı)",
+      "Süpürgeci (Ferraş)",
+      "İznikçi",
+      "Gözcü"
+    ],
+    "correct": 0,
+    "explanation": "On İki Hizmet arasında yer alan Delilci (Çerağcı), cemevinde kandil veya mumları yakıp nurlandırmaktan ve meydanı aydınlatmaktan sorumludur.",
+    "hint": "İpucu: Işık, nur ve kandil anlamına gelen 'çerağ' veya aydınlatan 'delil' kelimesinden türetilmiştir."
+  },
+  {
+    "id": "DINKULTURU7-T19-S08",
+    "prompt": "Optik alanında yaptığı deneylerle modern optik biliminin öncüsü kabul edilen, karanlık oda prensibini ve ışığın kırılma kanunlarını açıklayan, “Kitabü’l-Menazır” adlı eserin sahibi Müslüman bilgin aşağıdakilerden hangisidir?",
+    "choices": [
+      "İbnü’l-Heysem",
+      "Uluğ Bey",
+      "Cezeri",
+      "İbni Haldun"
+    ],
+    "correct": 0,
+    "explanation": "İbnü'l-Heysem, optik ve fizik alanındaki çalışmalarıyla tanınan, ışığın görme olayındaki rolünü deneylerle ispatlayan ve 'Kitabü'l-Menazır'ı yazan büyük bilim insanıdır.",
+    "hint": "İpucu: Görme ve ışık teorilerini deneysel metotlarla kökten değiştiren fizik ve optik bilginidir."
+  },
+  {
+    "id": "DINKULTURU7-T19-S09",
+    "prompt": "Mekanik ve sibernetik alanındaki çalışmalarıyla tanınır. Su saatleri, otomatik makineler ve çeşitli düzenekler tasarlamış; icatlarını “Kitabü’l-Hiyel” adlı eserinde çizimlerle açıklamıştır. Artuklular döneminde yaşamış ve mühendislik alanında çağının çok ötesinde buluşlar gerçekleştirmiştir.\n\nBu metinde hakkında bilgi verilen İslam bilgini aşağıdakilerden hangisidir?",
+    "choices": [
+      "Farabi",
+      "Cezeri",
+      "Biruni",
+      "Uluğ Bey"
+    ],
+    "correct": 1,
+    "explanation": "Otomatik makineler ve su saatleri tasarlayarak sibernetik ve robotik alanının öncüsü kabul edilen, 'Kitabü'l-Hiyel' adlı eserin sahibi olan bilgin el-Cezeri'dir.",
+    "hint": "İpucu: Diyarbakır ve Cizre yöresinde Artuklular sarayında başmühendis olarak görev yapmış ve makineler tasarlamıştır."
+  },
+  {
+    "id": "DINKULTURU7-T19-S10",
+    "prompt": "Alevilik-Bektaşilik kültüründe evli iki kişinin aileleriyle birlikte ikrar vererek kurduğu, maddî ve manevi alanda hayat boyu yardımlaşmayı ve dayanışmayı ifade eden “yol kardeşliği” uygulaması aşağıdakilerden hangisidir?",
+    "choices": [
+      "Düşkünlük",
+      "Gülbank",
+      "Musahiplik",
+      "Tercüman"
+    ],
+    "correct": 2,
+    "explanation": "Alevilik-Bektaşilik kültüründe iki kişinin aileleriyle birlikte cem erkânında ikrar verip birbirini kardeş edinmesi ve hayat boyu dayanışma içinde olmasına 'musahiplik' (yol kardeşliği) adı verilir.",
+    "hint": "İpucu: Hz. Peygamber’in hicret sonrası ensar ile muhacir arasında tesis ettiği kardeşlik uygulamasını temel alan kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU7-T20-S01",
+    "prompt": "“Ey iman edenler! Eğer bir fasık size bir haber getirirse onun doğruluğunu araştırın...”\n(Hucurat suresi, 6. ayet)\n\nBu ayette Müslümanlardan istenen temel tutum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilgi ve haberlerin doğruluğunu teyit etmek",
+      "İbadetleri vaktinde ve eksiksiz yerine getirmek",
+      "İhtiyaç sahiplerine gizlice sadaka vermek",
+      "İnsanlar arasındaki küslükleri barışla sonlandırmak"
+    ],
+    "correct": 0,
+    "explanation": "Ayette, doğruluğu kesin olmayan bir haber alındığında yanlış kararlar almamak için öncelikle bilginin araştırılıp teyit edilmesi gerektiği emredilmektedir.",
+    "hint": "İpucu: Ayette yer alan 'doğruluğunu araştırın' emrinin işaret ettiği amaca odaklanınız."
+  },
+  {
+    "id": "DINKULTURU7-T20-S02",
+    "prompt": "Horasan erenlerinden olup Anadolu’ya gelerek Sulucakarahöyük’e yerleşmiştir. Düşüncelerinde insan sevgisi, barış, hoşgörü ve ahlakı ön plana çıkarmış; fikirlerini \"Makâlât\" adlı eserinde toplamıştır.\n\nBu metinde hakkında bilgi verilen mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hacı Bektaş Veli",
+      "Hacı Bayram Veli",
+      "Ahmed Yesevi",
+      "Ahi Evran"
+    ],
+    "correct": 0,
+    "explanation": "Sulucakarahöyük’te (Nevşehir/Hacıbektaş) kurduğu ocakla düşüncelerini yayan ve meşhur eseri Makâlât olan şahsiyet Hacı Bektaş Veli’dir.",
+    "hint": "İpucu: 'Makâlât' adlı eseriyle bilinen ve Anadolu'nun manevi mimarlarından olan mutasavvıfı düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T20-S03",
+    "prompt": "“İnsan ölünce üç şey dışında ameli kesilir: Sadaka-i cariye, faydalanılan ilim ve kendine dua eden hayırlı evlat.”\n\nBu hadisten ilimle ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Faydalı ilmin sevabının vefat ettikten sonra da devam ettiğine",
+      "Bilimsel araştırmaların yalnızca dinî alanla sınırlı olduğuna",
+      "İlim öğrenmenin sadece erkekler için zorunlu olduğuna",
+      "Her bilginin insana mutlaka dünyevi kazanç sağlayacağına"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte, geride insanlığın istifade edebileceği faydalı bir ilim bırakan kimsenin sevabının öldükten sonra da süreceği belirtilmektedir.",
+    "hint": "İpucu: Hadiste geçen 'insan ölünce ameli kesilir, üç şey hariç' ifadesini dikkate alınız."
+  },
+  {
+    "id": "DINKULTURU7-T20-S04",
+    "prompt": "İslam medeniyetinde felsefe ve mantık alanındaki yetkinliği sebebiyle Aristo’dan (Muallim-i Evvel) sonra “Muallim-i Sâni” (İkinci Öğretmen) unvanıyla tanınan Müslüman düşünür aşağıdakilerden hangisidir?",
+    "choices": [
+      "Farabi",
+      "İbni Rüşd",
+      "Gazali",
+      "Kindi"
+    ],
+    "correct": 0,
+    "explanation": "Farabi, mantık ve felsefe ilmine getirdiği açıklamalar ve sistemleştirici rolü nedeniyle İslam ve dünya felsefe tarihinde 'Muallim-i Sâni' (İkinci Öğretmen) olarak kabul edilir.",
+    "hint": "İpucu: İlimleri tasnif eden 'İhsâü'l-Ulûm' adlı eserin de yazarı olan meşhur filozofu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T20-S05",
+    "prompt": "Tasavvufi düşüncede bir rehberin gözetiminde manevi terbiyeye giren, hakikate ulaşmayı arzulayan talebeye - - - -, ona rehberlik edip yol gösteren kâmil kimseye ise - - - - denir.\n\nBu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "mürit - mürşit",
+      "zahit - fakir",
+      "ârif - sufi",
+      "veli - derviş"
+    ],
+    "correct": 0,
+    "explanation": "Tasavvufta Hakk'a vuslatı dileyen ve bir eğitime bağlanan kişiye mürit (isteyen), ona bu yolda rehberlik eden ustaya mürşit (irşat eden) denir.",
+    "hint": "İpucu: 'İrade eden/arzu eden' ile 'doğru yolu gösteren/irşat eden' kavram çiftini arayınız."
+  },
+  {
+    "id": "DINKULTURU7-T20-S06",
+    "prompt": "Ankara ve çevresinde kurduğu dergâhında hem manevi hem de toplumsal hayata yön vermiştir. Müritlerini tarım ve zanaat gibi üretici alanlara teşvik etmiş, imece usulü dayanışmayı canlandırmıştır. Bayramiyye tarikatının kurucusudur.\n\nBu metinde hakkında bilgi verilen mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hacı Bayram Veli",
+      "Ahmed Yesevi",
+      "Sarı Saltuk",
+      "Sultan Veled"
+    ],
+    "correct": 0,
+    "explanation": "Ankara'da yaşamış, toplumsal dayanışma ve helal kazançla manevi terbiyeyi birleştirmiş olan mutasavvıf Hacı Bayram Veli'dir.",
+    "hint": "İpucu: Ankara'da adına türbe ve cami bulunan Bayramiyye tarikatının pirini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T20-S07",
+    "prompt": "Alevilik-Bektaşilik geleneğinde yılın belirli dönemlerinde yapılan, ceme katılanların birbiriyle helalleşerek dargınlıkların giderildiği ve toplum düzeninin sağlandığı cem erkânı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Görgü Cemi",
+      "Abdal Musa Cemi",
+      "Dârdan İndirme Cemi",
+      "Nevruz Cemi"
+    ],
+    "correct": 0,
+    "explanation": "Görgü cemi, toplumun birbiriyle helalleştiği, kul hakkı ve dargınlıkların giderildiği, yılda bir kez yapılan temel cemdir.",
+    "hint": "İpucu: Bütün canların birbirinden rızalık aldığı ve 'görgüden geçtiği' cem türüdür."
+  },
+  {
+    "id": "DINKULTURU7-T20-S08",
+    "prompt": "İslam medeniyetinde Hz. Peygamber’in sünnetini ve sözlerini güvenilir yollarla tespit etmek amacıyla hadis ilmi geliştirilmiştir. Bu alanda en güvenilir kabul edilen altı temel hadis eserine verilen ortak isim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kütüb-i Sitte",
+      "Hulefa-i Raşidin",
+      "Sıhah-ı Erbaa",
+      "Delailü'l-Hayrat"
+    ],
+    "correct": 0,
+    "explanation": "İslam dünyasında en sahih kabul edilen Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî ve İbni Mâce'ye ait altı hadis mecmuasına 'Kütüb-i Sitte' adı verilir.",
+    "hint": "İpucu: Arapça 'altı kitap' anlamına gelen ifadeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T20-S09",
+    "prompt": "Matematik ve astronomi alanlarında önemli çalışmalar yapmıştır. Sıfır (0) rakamını sistemli bir şekilde matematiksel işlemlerde kullanarak cebir ilminin kurucusu kabul edilmiştir. \"el-Kitâbü’l-Muhtasar fî Hısâbi’l-Cebr ve’l-Mukâbele\" isimli eseri Doğu ve Batı dünyasında yüzyıllarca temel başvuru kaynağı olmuştur.\n\nBu metinde hakkında bilgi verilen Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Harezmi",
+      "Biruni",
+      "Uluğ Bey",
+      "İbni Rüşd"
+    ],
+    "correct": 0,
+    "explanation": "Matematikte sıfır rakamını kullanan, cebir ilminin kurucusu sayılan ve 'el-Kitâbü'l-Muhtasar fî Hısâbi'l-Cebr ve'l-Mukâbele' adlı eseri yazan İslam bilgini Harezmi'dir.",
+    "hint": "İpucu: Adı cebir ilminin kuruluşuyla ve algoritma kavramının kökeniyle anılan bilgindir."
+  },
+  {
+    "id": "DINKULTURU7-T20-S10",
+    "prompt": "• Semerkant’ta dönemin en önemli rasathanesini ve medresesini inşa ettirmiştir.\n• Gezegen ve yıldızların hareketlerini gösteren \"Zîc\" adlı meşhur bir gök bilim kataloğu hazırlamıştır.\n• Ali Kuşçu ve Kadızâde-i Rûmî gibi bilginlerle ortak astronomi çalışmaları yürütmüştür.\n\nBu bilgiler aşağıdaki Türk-İslam bilim insanlarından hangisiyle ilgilidir?",
+    "choices": [
+      "Uluğ Bey",
+      "İbni Haldun",
+      "Harezmi",
+      "Kâtip Çelebi"
+    ],
+    "correct": 0,
+    "explanation": "Semerkant'ta kurduğu rasathane ve hazırladığı 'Zîc' isimli astronomi eseriyle tanınan, Ali Kuşçu'nun da hocası olan bilim insanı ve devlet adamı Uluğ Bey'dir.",
+    "hint": "İpucu: Semerkant merkezli astronomi çalışmaları ve hazırladığı yıldız kataloğuyla tanınan hükümdar-bilim insanını düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T21-S01",
+    "prompt": "İslam medeniyetinde hastaların tedavi edildiği ve aynı zamanda hekim yetiştirmek amacıyla uygulamalı tıp eğitiminin verildiği kurumlara ne ad verilirdi?",
+    "choices": [
+      "Küttâb",
+      "Bimaristan",
+      "Darülerkam",
+      "Ribat"
+    ],
+    "correct": 1,
+    "explanation": "İslam medeniyetinde hem hastane hem de tıp fakültesi işlevi gören sağlık kurumlarına bimaristan (şifahane/darüşşifa) denirdi.",
+    "hint": "İpucu: Günümüzdeki hastane ve tıp fakültesi karşılığı olan Farsça kökenli kurumu düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T21-S02",
+    "prompt": "Fatih Sultan Mehmet döneminde İstanbul’a davet edilmiş, Ayasofya Medresesi’ne başmüderris olarak tayin edilmiştir. Matematik ve astronomi alanında önemli eserler kaleme almış, Fethiye adlı astronomi kitabını padişaha takdim etmiştir.\n\nBu metinde hakkında bilgi verilen âlim aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ali Kuşçu",
+      "Kâtip Çelebi",
+      "Harezmi",
+      "İbni Heysem"
+    ],
+    "correct": 0,
+    "explanation": "Semerkant ekolünden gelen, Fatih tarafından İstanbul'a davet edilerek Ayasofya Medresesi'ne başmüderris yapılan ve 'Fethiye' adlı eseri yazan astronomi bilgini Ali Kuşçu'dur.",
+    "hint": "İpucu: Semerkant'tan İstanbul'a gelip Osmanlı astronomi eğitimine öncülük eden bilgini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T21-S03",
+    "prompt": "Tasavvufi düşüncede kişinin kötü huylardan arınıp güzel ahlak kazanmak amacıyla, bir mürşidin rehberliğinde çıktığı manevi eğitim ve nefis terbiyesi yolculuğuna ne ad verilir?",
+    "choices": [
+      "Fakr",
+      "Seyrüsülük",
+      "Zikir",
+      "Fütüvvet"
+    ],
+    "correct": 1,
+    "explanation": "Seyrüsülük, tasavvufta bir müridin manevi olgunluğa erişmek amacıyla mürşid terbiyesi altında gerçekleştirdiği manevi seyr ve yolculuğu ifade eder.",
+    "hint": "İpucu: 'Yürümek, bir yola girmek' anlamındaki kelimelerden türeyen tasavvufi eğitim sürecini düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T21-S04",
+    "prompt": "İslam medeniyetinde çocuklara ilköğretim düzeyinde okuma-yazma, Kur’an-ı Kerim, temel dinî bilgiler ve basit hesaplama kurallarının öğretildiği kurumlara ne ad verilirdi?",
+    "choices": [
+      "Medrese",
+      "Ribat",
+      "Küttâb",
+      "Beytülhikme"
+    ],
+    "correct": 2,
+    "explanation": "İslam dünyasında çocukların ilköğretim gördüğü, okuma-yazma ve Kur'an öğrendiği temel eğitim kurumlarına küttâb (mektep) adı verilirdi.",
+    "hint": "İpucu: Yükseköğretim olan medreseden önce gidilen ilk mektep kurumunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T21-S05",
+    "prompt": "İlk Türk mutasavvıfı olarak kabul edilir. Türkistan’ın Yesi şehrinde kurduğu dergâhta İslam’ın esaslarını Türklerin kolayca anlayabileceği sade bir dille ve “hikmet” adı verilen şiirlerle öğretmiştir. Düşünceleri Anadolu’nun İslamlaşmasında büyük rol oynamıştır.\n\nBu metinde hakkında bilgi verilen mutasavvıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahmed Yesevi",
+      "Sarı Saltuk",
+      "Hacı Bektaş Veli",
+      "Ahi Evran"
+    ],
+    "correct": 0,
+    "explanation": "Pîr-i Türkistan olarak anılan, Divan-ı Hikmet'in yazarı olan ve ilk Türk mutasavvıfı kabul edilen şahsiyet Hoca Ahmed Yesevi'dir.",
+    "hint": "İpucu: Yesi şehrinde yetişen ve 'hikmet'leriyle tanınan mutasavvıfı düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T21-S06",
+    "prompt": "İslam medeniyetinde dinî hükümlerin Kur’an ve sünnet gibi temel kaynaklardan nasıl çıkarılacağını, ibadetlerin yapılış biçimlerini ve insanların birbirleriyle olan hukuki ilişkilerini konu edinen ilim dalı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kelam",
+      "Tefsir",
+      "Hadis",
+      "Fıkıh"
+    ],
+    "correct": 3,
+    "explanation": "İslam hukukunu, ibadet ve muamele hükümlerini ayrıntılı delilleriyle inceleyen dinî ilim fıkıhtır.",
+    "hint": "İpucu: İslam hukuku ve ibadet uygulamalarını sistemleştiren ilim dalını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T21-S07",
+    "prompt": "Alevilik-Bektaşilik geleneğinde cem erkânında veya önemli törenlerde dede tarafından okunan, genellikle kalıplaşmış ve ahenkli ifadelerden oluşan dualara ne ad verilir?",
+    "choices": [
+      "Duvazdeh",
+      "Gülbank",
+      "Mersiye",
+      "Nefes"
+    ],
+    "correct": 1,
+    "explanation": "Alevilik-Bektaşilikte törenler sırasında veya sonunda dedenin okuduğu manzum/ahenkli dualara gülbank denir.",
+    "hint": "İpucu: 'Gül' ve 'ses/çağrı' köklerinden birleşen cem dualarını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU7-T21-S08",
+    "prompt": "İslam’ın ilk asırlarında sınır boylarında ordugâh ve askerî gözetleme amacıyla inşa edilen, zamanla sınırların genişlemesiyle birlikte tasavvufi sohbetlerin yapıldığı ve ilim tahsil edilen merkezlere dönüşen yapılar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ribat",
+      "Bimaristan",
+      "Küttâb",
+      "Suffe"
+    ],
+    "correct": 0,
+    "explanation": "Önceleri sınır karakolu ve savunma amacıyla yapılan ribatlar, barış dönemlerinde tasavvuf ve eğitim kurumları (tekke/hangâh) işlevini üstlenmiştir.",
+    "hint": "İpucu: Askerî sınır güvenliği amacıyla kurulup sonradan dergâha dönüşen yapıları düşününüz."
+  },
+  {
+    "id": "DINKULTURU7-T21-S09",
+    "prompt": "“Müminler ancak kardeştirler, öyleyse kardeşlerinizin arasını düzeltin...”\n(Hucurat suresi, 10. ayet)\n\nBu ayetten hareketle aşağıdaki yargılardan hangisine ulaşılamaz?",
+    "choices": [
+      "İman, inananlar arasında kuvvetli bir bağ oluşturur.",
+      "Müslümanlar arasında ortaya çıkan küskünlükler giderilmelidir.",
+      "Toplumdaki barışın sağlanması yalnız devlet yetkililerinin görevidir.",
+      "Toplumsal huzur ve kardeşliğin korunması dinî bir sorumluluktur."
+    ],
+    "correct": 2,
+    "explanation": "Ayet, tüm müminlere hitap ederek kardeşler arasındaki anlaşmazlıkları çözmeyi emreder; bu görev sadece devlet yetkililerine özgü değildir.",
+    "hint": "İpucu: Ayetin hitap ettiği kitleye ve sorumluluğun bireylere mi yoksa sadece resmî makamlara mı yüklendiğine dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU7-T21-S10",
+    "prompt": "Mekanik, mühendislik ve sibernetik biliminin kurucusu kabul edilir. Diyarbakır’daki Artuklu sarayında başmühendis olarak görev yapmış; su saatleri, fıskiyeler ve otomatik sistemlerle çalışan mekanik aletler tasarlamıştır. Bu icatlarını \"Kitabü’l-Hiyel\" adlı meşhur eserinde ayrıntılı çizimlerle tanıtmıştır.\n\nBu metinde hakkında bilgi verilen Müslüman bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Cezeri",
+      "Harezmi",
+      "Biruni",
+      "İbni Rüşd"
+    ],
+    "correct": 0,
+    "explanation": "Otomatlar, robotik düzenekler ve su saatleri tasarlayarak sibernetik ve mekanik alanında öncülük eden ve çalışmalarını 'Kitabü’l-Hiyel' adlı eserinde toplayan âlim Cezeri'dir.",
+    "hint": "İpucu: İlk robotik sistemlerin ve su saatlerinin tasarımcısı olan, Diyarbakır'da yaşamış mekanik dehasını düşününüz."
   }
 ]
