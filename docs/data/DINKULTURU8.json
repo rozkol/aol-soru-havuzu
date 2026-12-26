@@ -2468,5 +2468,135 @@
     "correct": 1,
     "explanation": "Hinduizm'de insanın yaptığı her türlü eylemin sonuçlarının bir sonraki doğumda karşılık bulacağını ve kişinin bir sonraki hayatındaki konumunu belirleyeceğini ifade eden sebep-sonuç kanununa \"karma\" denir. Samsara yeniden doğuş döngüsü, mokşa ise bu döngüden kurtuluştur.",
     "hint": "İpucu: Hinduizm ve Budizm'de her eylemin bir karşılığı olduğunu ve insanın kaderini kendi davranışlarıyla belirlediğini anlatan sebep-sonuç yasasını düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T20-S01",
+    "prompt": "İslam dinine göre hayat insana Allah tarafından verilmiş bir emanettir. Bu nedenle kişinin kendi hayatına son vermesi yasaklandığı gibi, tıbben iyileşme ümidi kalmadığı gerekçesiyle bir hastanın yaşamının tıbbi müdahaleyle kasıtlı olarak sonlandırılması da dinen kesinlikle caiz görülmemiştir.\n\nBu metinde bahsedilen ve İslam âlimlerince haram kabul edilen tıbbi uygulama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Otopsi",
+      "Ötenazi",
+      "Organ nakli",
+      "Biyopsi"
+    ],
+    "correct": 1,
+    "explanation": "Ötenazi, iyileşme şansı bulunmayan bir hastanın hayatına kasıtlı olarak son verilmesidir ve İslam'da can dokunulmazlığı ve intihar yasağı kapsamında kesinlikle caiz görülmez.",
+    "hint": "İpucu: Tıbben çaresiz görülen hastaların yaşamına kendi veya yakınının talebiyle kasıtlı olarak son verilmesi işlemidir."
+  },
+  {
+    "id": "DINKULTURU8-T20-S02",
+    "prompt": "İslam fıkhında ticari faaliyetlerde dürüstlük, karşılıklı rıza ve hakkaniyet esas alınmış; haksız kazanca yol açan hile, aldatma, gasp ve faiz gibi fiiller kesin olarak yasaklanmıştır.\n\nİslam dininin bu yasakları koyması, öncelikle zarurat-ı diniyye kapsamındaki hangi ilkeyi korumaya yöneliktir?",
+    "choices": [
+      "Malın korunması",
+      "Neslin korunması",
+      "Aklın korunması",
+      "Dinin korunması"
+    ],
+    "correct": 0,
+    "explanation": "Faiz, hırsızlık, gasp ve dolandırıcılık gibi haksız kazanç yollarının yasaklanması, İslam'ın temel amaçlarından olan 'malın korunması' ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: Mülkiyet hakkı, kazanç helalliği ve maddi varlıkların haksız yollarla el değiştirmesini önlemekle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU8-T20-S03",
+    "prompt": "İslam âlimlerine göre canlı veya vefat etmiş bir kişiden başka bir hastaya organ naklinin yapılabilmesi birtakım dinî ve ahlaki şartlara bağlanmıştır.\n\nAşağıdakilerden hangisi bu şartlardan biri değildir?",
+    "choices": [
+      "Naklin hastanın hayatını kurtaracak tek çare olması",
+      "Organ bağışının maddi bir menfaat karşılığı yapılmaması",
+      "Canlı vericinin kendi hayatını tehlikeye atmaması",
+      "Organ naklinin yalnızca aynı dinden olanlara yapılması"
+    ],
+    "correct": 3,
+    "explanation": "İslam'da tedavi ve can kurtarma esastır; organ bağışında din farkı gözetilmez ve sadece aynı dinden olanlara nakil yapılması gibi bir şart bulunmaz.",
+    "hint": "İpucu: İslam dininde insan hayatını kurtarma gayesi evrenseldir ve inanç ayrımı yapılmaz."
+  },
+  {
+    "id": "DINKULTURU8-T20-S04",
+    "prompt": "Hz. Muhammed (sav) bir hadisinde, \"Çalışana ücretini, alın teri kurumadan veriniz.\" buyurmuştur.\n\nBu hadis İslam’ın iktisadi hayatla ilgili ilkelerinden öncelikle hangisini vurgulamaktadır?",
+    "choices": [
+      "Emeğin karşılığını zamanında ve adil vermeyi",
+      "Tüketimde ölçülü ve kanaatkâr davranmayı",
+      "Kazancın belirli bir kısmını infak etmeyi",
+      "Miras paylaşımında eşitliği gözetmeyi"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerifte işçinin hakkının bekletilmeden, adil bir biçimde ödenmesi emredilmekte; emeğe saygı ve kul hakkının gözetilmesi öne çıkarılmaktadır.",
+    "hint": "İpucu: İşçi ile işveren arasındaki adalet ve geciktirilmeden ödenmesi gereken hak üzerinde düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T20-S05",
+    "prompt": "Hinduizm'de en yüksek ilahi gücün farklı görünümleri olarak kabul edilen üçlü bir tanrı anlayışı (Trimurti) bulunmaktadır. Bu üçlüde yer alan tanrılardan Brahma yaratıcı, Şiva ise yok edici gücü temsil eder.\n\nBu üçlü inançta varlıkların korunması ve düzenin devam ettirilmesinden sorumlu kabul edilen tanrı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vişnu",
+      "Buda",
+      "Agni",
+      "Ganeşa"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'deki Trimurti (üçleme) inancında Brahma 'yaratıcı', Vişnu 'koruyucu', Şiva ise 'yok edici' tanrıdır.",
+    "hint": "İpucu: Hinduizm'in üçlü tanrı grubunda evrenin dengesini ve sürekliliğini sağlayan koruyucu figürü hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T20-S06",
+    "prompt": "Budizm’de bir kimsenin dine kabul edilmesi ve manevi kurtuluşa yönelmesi, \"Üç Cevher\" (Triratna) olarak adlandırılan üç temel unsura sığınmasıyla gerçekleşir.\n\nAşağıdakilerden hangisi bu üç unsurdan biri değildir?",
+    "choices": [
+      "Buda (Öğretici / Yol gösterici)",
+      "Dharma (Öğreti / Kanun)",
+      "Sangha (Rahipler cemaati)",
+      "Veda (Kutsal ilahiler)"
+    ],
+    "correct": 3,
+    "explanation": "Budizm'in Üç Cevheri; Buda, Dharma ve Sangha'dır. Veda ise Hinduizm'in kutsal metinlerine verilen addır.",
+    "hint": "İpucu: Şıklardan biri Budizm'e değil, Hinduizm dininin kutsal yazılarına aittir."
+  },
+  {
+    "id": "DINKULTURU8-T20-S07",
+    "prompt": "Konfüçyanizm’de ahlak, toplumsal düzen, saygı ve devlet idaresine dair temel ilkelerin yer aldığı ve Konfüçyüs ile öğrencilerinin görüşlerini içeren en önemli yazılı kaynaklar aşağıdakilerden hangisidir?",
+    "choices": [
+      "Beş Klasik ve Dört Kitap",
+      "Tripitaka ve Mahayana",
+      "Vedalar ve Upanişadlar",
+      "Tao-Te-King ve Yin-Yang"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyanizm'in temel kutsal metinleri 'Beş Klasik' (Wu Jing) ve 'Dört Kitap' (Si Shu) olarak bilinir.",
+    "hint": "İpucu: Konfüçyüs'ün derlediği ve öğrencilerinin aktardığı metinler klasik ve kitap sayılarıyla anılır."
+  },
+  {
+    "id": "DINKULTURU8-T20-S08",
+    "prompt": "Taoizm'e göre kâinattaki her şeyin kaynağı olan, şekli ve adı bulunmayan, kavranamaz ve anlatılamaz mutlak ilkeye ne ad verilir?",
+    "choices": [
+      "Tao",
+      "Tien",
+      "Brahma",
+      "Karma"
+    ],
+    "correct": 0,
+    "explanation": "Taoizm felsefesinde 'Tao'; evrenin kaynağı, ezeli ve ebedi kanunu, anlatılamaz ana ilkesidir.",
+    "hint": "İpucu: Bu kavram dinin kendi ismine de kaynaklık eden, 'yol' veya 'düzen' anlamına gelen mutlak güçtür."
+  },
+  {
+    "id": "DINKULTURU8-T20-S09",
+    "prompt": "Buda, ortaya koyduğu öğretilerde dönemin Hindistan’ında yaygın olan bazı inanç ve gelenekleri reddetmiştir.\n\nAşağıdakilerden hangisi Budizm’in Hinduizm’e karşı çıktığı temel konulardan biridir?",
+    "choices": [
+      "Kast sistemi ve sınıfsal ayrımlar",
+      "Reenkarnasyon ve ruh göçü inancı",
+      "Nefsi arındırma ve ahlaki erdemler",
+      "İbadetlerde derin tefekkür uygulaması"
+    ],
+    "correct": 0,
+    "explanation": "Budizm, Hinduizm'in temelini oluşturan katı kast sistemini ve Brahmin din adamlarının ayrıcalıklarını kesin bir dille reddetmiştir.",
+    "hint": "İpucu: İnsanların doğuştan belirli sınıflara ayrıldığı toplumsal hiyerarşiyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T20-S10",
+    "prompt": "Konfüçyüs öğretisinde ahlaken mükemmelleşmiş, kendini erdem ve bilgiyle donatarak topluma ve devlete örnek olan ideal insan tipi için aşağıdaki kavramlardan hangisi kullanılır?",
+    "choices": [
+      "Junzi (Üstün insan)",
+      "Brahman (Din adamı)",
+      "Guru (Manevi önder)",
+      "Bodhisattva (Aydınlanmış varlık)"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyanizm'de ahlaki olgunluğa erişmiş, erdemli, adil ve örnek insan tipine 'Junzi' (üstün/kamil insan) adı verilir.",
+    "hint": "İpucu: Konfüçyüs'ün Çin kültürüne kazandırdığı, soyluluk yerine ahlaki erdemi esas alan kamil insan kavramıdır."
   }
 ]
