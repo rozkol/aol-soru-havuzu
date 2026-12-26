@@ -2988,5 +2988,135 @@
     "correct": 2,
     "explanation": "İslam'da helal ve haram koyma yetkisi yalnızca Allah'a ve O'nun bildirmesiyle Hz. Peygamber'e aittir. İnsanlar veya toplumlar kendi istek ve kanaatlerine göre helali haram, haramı helal kılamazlar. Dolayısıyla insanların kendi kendilerine yeni haramlar belirleyebileceği söylenemez.",
     "hint": "İpucu: İslam dininde helal ve haram sınırlarını belirleme yetkisinin kime ait olduğunu ve beşerî kanaatlerin bu konudaki geçerliliğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T24-S01",
+    "prompt": "İslam dininde yeni ortaya çıkan ve hakkında açık bir ayet veya hadis bulunmayan bir meselede, dönemin fıkıh âlimlerinin ortak bir dinî hüküm üzerinde görüş birliğine varmaları İslam hukukunda bağlayıcı bir delil sayılmıştır.\n\nBu parçada bahsedilen fıkhi kaynak aşağıdakilerden hangisidir?",
+    "choices": [
+      "İcma",
+      "Kıyas",
+      "İstihsan",
+      "Mekruh"
+    ],
+    "correct": 0,
+    "explanation": "Hz. Peygamber'in vefatından sonra herhangi bir asırda yaşamış İslam âlimlerinin şer'i bir meselenin hükmü üzerinde fikir birliğine varmalarına fıkıhta 'icma' adı verilir.",
+    "hint": "İpucu: Fıkıh âlimlerinin bir hüküm üzerinde ortaklaşa 'ittifak' veya 'görüş birliği' oluşturmasını ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T24-S02",
+    "prompt": "İş yerlerinde çalışanların hayatını tehlikeye atacak unsurlara karşı gerekli güvenlik önlemlerinin alınması dinî ve ahlaki bir zorunluluktur. Bu tedbirlerin ihmal edilmesi sonucu meydana gelen kazalarda ihmali olanlar sorumlu kabul edilir.\n\nİş güvenliği tedbirlerinin eksiksiz alınması, İslam'ın korunmasını emrettiği temel değerlerden (zarurat-ı diniye) öncelikle hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Aklın korunması",
+      "Canın korunması",
+      "Neslin korunması",
+      "Dinin korunması"
+    ],
+    "correct": 1,
+    "explanation": "İş sağlığı ve güvenliği tedbirleri, doğrudan insanın yaşama hakkını ve beden sağlığını korumaya yönelik olduğu için zarurat-ı diniye ilkelerinden 'canın korunması' ile ilgilidir.",
+    "hint": "İpucu: İş ortamındaki güvenlik önlemleri öncelikle insanın yaşama hakkını ve beden bütünlüğünü güvence altına almayı amaçlar."
+  },
+  {
+    "id": "DINKULTURU8-T24-S03",
+    "prompt": "Günümüz İslam âlimleri, tıbbi zorunluluk durumlarında organ naklinin belirli şartlara bağlı olarak caiz olduğuna hükmetmişlerdir.\n\nBuna göre, aşağıdakilerden hangisi organ naklinin dinen uygun görülmesi için gereken şartlardan biri değildir?",
+    "choices": [
+      "Vericinin veya yasal vasisinin hür iradesiyle onay vermesi",
+      "Organın maddi bir ücret veya menfaat karşılığında satılması",
+      "Hastanın hayatını kurtaracak başka meşru bir tedavi yolunun bulunmaması",
+      "Organ naklinin uzman hekimler tarafından gerekli görülmesi"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da insan onuru ve bedeni dokunulmaz kabul edilir; bu nedenle organ naklinde organın para veya maddi bir bedel karşılığında satılması kesinlikle caiz görülmemiştir.",
+    "hint": "İpucu: İslam dininde insan bedeni ve organları ticari bir meta veya kazanç kapısı olarak görülemez."
+  },
+  {
+    "id": "DINKULTURU8-T24-S04",
+    "prompt": "İslam dininde yiyecek ve içecekler konusunda temel kural, temiz ve insan sağlığına yararlı şeylerin serbest kılınmasıdır. Kur'an ve sünnette açıkça haram olduğu bildirilmemiş tüm gıdalar helal kabul edilir.\n\nBu kuralı ifade eden İslam fıkhı ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zaruretler haramları mubah kılar.",
+      "Eşyada asıl olan ibahadır.",
+      "Zarar vermek ve zarara zararla karşılık vermek yoktur.",
+      "Zamanın değişmesiyle hükümler değişebilir."
+    ],
+    "correct": 1,
+    "explanation": "'Eşyada asıl olan ibahadır' kuralına göre, hakkında açık bir haramlık hükmü bulunmayan maddeler ve fiiller aslen mubah (helal) kabul edilir.",
+    "hint": "İpucu: Bir şey hakkında yasaklayıcı hüküm olmadıkça onun mübah sayıldığını belirten fıkıh kuralını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T24-S05",
+    "prompt": "Hinduizm'de toplumu katı sınıflara ayıran ve dinî temellere dayandırılan kast sistemi bulunmaktadır. Kişi hangi kasta doğmuşsa ömrü boyunca o sınıfta kalır ve sınıflar arası geçişe izin verilmez.\n\nBu kast sisteminin en üstünde yer alan ve dinî ayinleri yönetme yetkisine sahip olan zümre aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kşatriyalar",
+      "Brahmanlar",
+      "Vaisyalar",
+      "Sudralar"
+    ],
+    "correct": 1,
+    "explanation": "Hinduizm kast sisteminde piramidin en tepesinde din adamları ve rahiplerden oluşan 'Brahmanlar' sınıfı yer alır.",
+    "hint": "İpucu: Hinduizm'in yaratıcı tanrısı ile benzer kökten türeyen ve rahiplerden oluşan sınıfı arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T24-S06",
+    "prompt": "Buda, hayatın acı ve ızdıraplarından kurtulabilmek için ne zevk ve sefahate dalmayı ne de bedene eziyet eden aşırı çileci bir hayatı doğru bulmuştur. İnsanın hakikate ve huzura ancak bu iki aşırılıktan uzak bir tutumla ulaşabileceğini öğretmiştir.\n\nBuda'nın önerdiği bu dengeli yaklaşım aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Kast sistemi",
+      "Wu wei",
+      "Orta yol",
+      "Nirvana"
+    ],
+    "correct": 2,
+    "explanation": "Buda, dünyevi zevklere düşkünlük ile aşırı çilecilik arasındaki dengeyi 'Orta Yol' olarak nitelendirmiş ve kurtuluş için bunu öğütlemiştir.",
+    "hint": "İpucu: İki zıt aşırılık arasında dengeyi sağlayan ve Budizm'in temel yaşam prensibi olan kavrama odaklanınız."
+  },
+  {
+    "id": "DINKULTURU8-T24-S07",
+    "prompt": "Taoizm'in kurucusu olarak kabul edilen Lao-Tzu'nun öğretilerini içeren ve \"Yol ve Erdem Kitabı\" anlamına gelen temel kutsal metin aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tao-Te-King",
+      "Tripitaka",
+      "Vedalar",
+      "Avesta"
+    ],
+    "correct": 0,
+    "explanation": "Taoizm'in temel kutsal metni, Lao-Tzu tarafından kaleme alınan 'Tao-Te-King'dir.",
+    "hint": "İpucu: Kitabın adı ile dinin adı aynı kelime kökünü barındırmaktadır."
+  },
+  {
+    "id": "DINKULTURU8-T24-S08",
+    "prompt": "I. Ruh göçü (reenkarnasyon) döngüsünü kabul etmesi\nII. Kast sistemini ve din adamlarının ayrıcalıklarını reddetmesi\nIII. İbadet merkezlerine cami adını vermesi\n\nNumaralanmış bilgilerden hangileri Budizm için doğrudur?",
+    "choices": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correct": 1,
+    "explanation": "Budizm reenkarnasyonu benimser ve Hinduizm'in kast sistemine karşı çıkar; ancak Budizm'in mabetlerine cami değil vihara ya da pagoda gibi adlar verilir (cami İslam mabetleridir).",
+    "hint": "İpucu: Cami kavramının hangi dine ait olduğunu hatırlayarak üçüncü öncülü eleyiniz."
+  },
+  {
+    "id": "DINKULTURU8-T24-S09",
+    "prompt": "İslam dini bireylerin mülk edinme hakkını tanımış ancak iktisadi hayatta ahlaki ilkelerin gözetilmesini şart koşmuştur.\n\nBuna göre, aşağıdakilerden hangisi İslam'ın benimsediği ekonomik ilkelerden biri olamaz?",
+    "choices": [
+      "Alışverişte hile ve tefecilikten uzak durmak",
+      "Haksız kazanç sağlamak amacıyla malları stoklayarak karaborsacılık yapmak",
+      "Kazanılan malın bir kısmını zekât ve infakla ihtiyaç sahiplerine aktarmak",
+      "İsraftan ve cimrilikten kaçınarak harcamalarda ölçülü olmak"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da malları piyasadan çekip fiyatların artmasını bekleyerek karaborsacılık (ihtikâr) yapmak ve haksız kazanç sağlamak kesin olarak yasaklanmıştır.",
+    "hint": "İpucu: Toplumun zararına olan, fiyatları suni şekilde artıran ve darlık yaratan uygulamayı bulunuz."
+  },
+  {
+    "id": "DINKULTURU8-T24-S10",
+    "prompt": "Buda’nın vaaz ve öğretilerinin ölümünden sonra talebeleri tarafından derlenmesiyle oluşan ve “Üç Sepet” anlamına gelen kutsal metinler bütünü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vedalar",
+      "Tripitaka",
+      "Tao-Te-King",
+      "Beş Klasik"
+    ],
+    "correct": 1,
+    "explanation": "Budizm'in kutsal metinler bütününe, kelime anlamı \"Üç Sepet\" olan \"Tripitaka\" (Pali dilinde Tipitaka) adı verilir. Vedalar Hinduizm'e, Tao-Te-King Taoizm'e, Beş Klasik ise Konfüçyanizm'e aittir.",
+    "hint": "İpucu: Kelime anlamı 'üç sepet' olan ve Buda'nın öğretilerini bir araya getiren Budizm külliyatını hatırlayınız."
   }
 ]
