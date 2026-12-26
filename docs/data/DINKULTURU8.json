@@ -1818,5 +1818,525 @@
     "correct": 0,
     "explanation": "Faiz yasağı, risk ve emek olmaksızın haksız ve emeksiz kazanç sağlamayı engellemek ve ekonomik adaleti tesis etmek amacını taşır.",
     "hint": "İpucu: Faizin taraflardan birine haksız, karşılıksız ve zahmetsiz getiri sağlamasını düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S01",
+    "prompt": "İslam dininde zamanın ilerlemesi ve hayat şartlarının değişmesiyle birlikte yeni meseleler ortaya çıkmaktadır. Bu meselelerin dinî hükmünü belirlemek amacıyla İslam hukukunun temel kaynaklarından hareketle hüküm çıkarma sürecine içtihat adı verilir. Bu faaliyetin gelişiüzel yapılamayacağı, Kur’an ve sünnet bilgisine hâkim yetkin bilginlerce yürütülmesi gerektiği vurgulanmıştır.\n\nBu metinde içtihat faaliyetiyle ilgili asıl vurgulanan husus aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sadece geçmiş dönemlerde uygulanmış bir yöntem olduğu",
+      "Belirli bir ilmî ehliyet ve uzmanlık gerektirdiği",
+      "Yalnızca ibadetlerin şekliyle sınırlı kaldığı",
+      "Toplumdaki örf ve adetleri bütünüyle reddettiği"
+    ],
+    "correct": 1,
+    "explanation": "Metinde içtihadın gelişiüzel yapılamayacağı, temel kaynaklara hâkim yetkin bilginlerce yürütülmesi gerektiği belirtilerek bu sürecin ehliyet ve uzmanlık gerektirdiği vurgulanmıştır.",
+    "hint": "İpucu: Metnin son cümlesinde içtihat yapacak kişilerin taşıması gereken niteliklere dikkat ediniz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S02",
+    "prompt": "İslam dini insan hayatını ve sağlığını korumaya büyük önem vermiş, tedaviyi teşvik etmiştir. Günümüzde başkalarının hayatını kurtarmak amacıyla yapılan kan bağışı uygulaması da İslam bilginleri tarafından değerlendirilmiştir.\n\nBuna göre günümüz İslam bilginlerinin kan bağışına yaklaşımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Maddi kazanç amacıyla satılması şartıyla serbest bırakılmıştır.",
+      "Hayat kurtarmaya vesile olduğu için dinen caiz ve tavsiye edilen bir davranıştır.",
+      "İnsanın beden bütünlüğünü zedelediği gerekçesiyle yasaklanmıştır.",
+      "Sadece aynı aile bireyleri arasında yapılması uygun görülmüştür."
+    ],
+    "correct": 1,
+    "explanation": "İslam bilginleri, kan bağışının hiçbir maddi menfaat gözetilmeksizin hayat kurtarmak ve tedavi sağlamak amacıyla yapılmasını caiz ve faziletli bir amel olarak kabul etmiştir.",
+    "hint": "İpucu: İslam'ın canı koruma ilkesi ve karşılıksız yardımlaşma anlayışı doğrultusunda düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S03",
+    "prompt": "İslam dininde hırsızlık, gasp, rüşvet, dolandırıcılık ve haksız kazanç kesin bir dille yasaklanmıştır.\n\nBu yasaklar İslam'ın korunmasını hedeflediği temel değerlerden (zarurat-ı diniyye) hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Aklın korunması",
+      "Malın korunması",
+      "Neslin korunması",
+      "Dinin korunması"
+    ],
+    "correct": 1,
+    "explanation": "Hırsızlık, rüşvet, haksız kazanç ve dolandırıcılık gibi fiiller bireylerin maddi varlıklarına saldırı niteliğinde olduğundan doğrudan 'malın korunması' ilkesi kapsamındadır.",
+    "hint": "İpucu: Yasaklanan eylemlerin bireylerin hangi meşru kazanımlarına zarar verdiğini değerlendiriniz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S04",
+    "prompt": "Hinduizm inancının temelini oluşturan, ilahi vahiy yoluyla rşilere (bilgelere) bildirildiğine inanılan ve en eski dinsel metinler kabul edilen kutsal kaynak aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vedalar",
+      "Tripitaka",
+      "Tao-Te-King",
+      "Beş Klasik"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'in en eski ve en kutsal metinleri Vedalar'dır. Tripitaka Budizm'e, Tao-Te-King Taoizm'e, Beş Klasik ise Konfüçyanizm'e aittir.",
+    "hint": "İpucu: Hint kutsal edebiyatının temelini oluşturan ve ilahi bilgi anlamına gelen metin grubunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T15-S05",
+    "prompt": "Budizm’de rahiplerin ikamet ettiği, kutsal metinlerin korunduğu, meditasyon ve ibadetlerin gerçekleştirildiği mabetlere verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Havra",
+      "Vihara",
+      "Mescit",
+      "Kilise"
+    ],
+    "correct": 1,
+    "explanation": "Budizm dinine ait manastır ve mabetlere 'vihara' adı verilmektedir.",
+    "hint": "İpucu: Budist keşişlerin tefekkür ve ibadet amacıyla bir araya geldikleri geleneksel yapı adını düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S06",
+    "prompt": "Konfüçyüs’ün ve onun takipçilerinin öğretilerini içeren, asırlar boyu Çin’de ahlak, eğitim ve bürokrasinin temel dayanağı kabul edilen kutsal metinler grubu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Zend-Avesta",
+      "Vedalar ve Upanişadlar",
+      "Beş Klasik ve Dört Kitap",
+      "Tevrat ve Mezmurlar"
+    ],
+    "correct": 2,
+    "explanation": "Konfüçyanizm'in temel kutsal metinleri 'Beş Klasik' (Vu King) ve 'Dört Kitap' (Sı Şu) olarak bilinir.",
+    "hint": "İpucu: Çin kültüründe devlet idaresi ve ahlak eğitiminde esas alınan klasik derlemeleri hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T15-S07",
+    "prompt": "Taoizm’in kurucusu sayılan, öğretilerini doğallık ve sadelik üzerine inşa eden ve \"Tao-Te-King\" adlı eseri kaleme aldığı kabul edilen düşünür aşağıdakilerden hangisidir?",
+    "choices": [
+      "Konfüçyüs",
+      "Lao-Tzu",
+      "Siddhartha Gautama",
+      "Mahavira"
+    ],
+    "correct": 1,
+    "explanation": "Taoizm'in kurucusu ve Tao-Te-King'in yazarı Lao-Tzu'dur. Konfüçyüs Konfüçyanizm'in, Siddhartha Gautama Budizm'in kurucusudur.",
+    "hint": "İpucu: Çin felsefesinde 'İhtiyar Bilge' olarak da anılan kurucu şahsiyeti düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S08",
+    "prompt": "Hinduizm’de insanın dünyadaki amellerine göre doğum-ölüm-yeniden doğuş zincirinde dönüp durmasından (samsara) nihai olarak kurtulup tanrısal gerçekliğe ulaşmasını ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mokşa",
+      "Şudra",
+      "Brahman",
+      "Parya"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'de ruhun tenasüh (samsara) döngüsünden kurtularak nihai kurtuluşa ve huzura ermesine 'mokşa' adı verilir.",
+    "hint": "İpucu: Hinduizm'de ruhun döngüden tamamen azat olup kurtuluşa ermesini belirten terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T15-S09",
+    "prompt": "İslam hukukunda hakkında Kur’an ve sünnette kesin bir haramlık veya yasaklama hükmü bulunmayan maddelerin ve fiillerin, kural olarak serbest ve mubah kabul edilmesi esastır.\n\nBu kural aşağıdaki fıkıh ilkelerinden hangisiyle ifade edilir?",
+    "choices": [
+      "Eşyada asıl olan ibahadır",
+      "Zaruretler haramları mubah kılar",
+      "Zarar vermek de zarara zararla karşılık vermek de yoktur",
+      "Zahmete göre kolaylık gösterilir"
+    ],
+    "correct": 0,
+    "explanation": "İslam fıkhında açık bir yasaklama delili bulunmayan temiz şeylerin serbest ve helal olması kuralı 'Eşyada asıl olan ibahadır' ilkesiyle ifade edilir.",
+    "hint": "İpucu: İslam'da açıkça yasaklanmamış her şeyin özünde serbest ve mübah olduğunu belirten temel fıkıh kaidesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T15-S10",
+    "prompt": "Buda’nın ahlaki öğretilerini, manastır hayatına dair kuralları ve felsefi açıklamaları içeren, kelime anlamı “Üç Sepet” olan Budizm’in kutsal metinler külliyatı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vedalar",
+      "Tripitaka",
+      "Tao-Te-King",
+      "Şi-King"
+    ],
+    "correct": 1,
+    "explanation": "Budizm'in kutsal metinler derlemesi, üç bölümden oluştuğu için 'Üç Sepet' anlamına gelen Tripitaka (Tipitaka) adıyla anılır.",
+    "hint": "İpucu: Budist öğretilerin derlendiği ve üç bölümden oluşan Pali dilindeki kutsal metin koleksiyonunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T16-S01",
+    "prompt": "Kur’an ve sünnette açık hükmü bulunmayan yeni bir meselenin dinî hükmünü, aralarındaki benzerlik veya ortak gerekçeden (illet) hareketle hükmü bilinen başka bir meseleye dayandırarak belirleme yöntemine ne ad verilir?",
+    "choices": [
+      "Kıyas",
+      "İcma",
+      "Tefsir",
+      "İbadet"
+    ],
+    "correct": 0,
+    "explanation": "Kıyas; hakkında ayet veya hadis bulunmayan bir meselenin hükmünü, aralarındaki ortak özellik ve gerekçeden yola çıkarak hükmü açıkça bilinen bir meseleye benzeterek belirleme yöntemidir.",
+    "hint": "İpucu: Hükmü bilinen ile bilinmeyen arasında benzerlik ve karşılaştırma kurma yöntemini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T16-S02",
+    "prompt": "Tıbben iyileşme ihtimali kalmayan ve dayanılmaz acılar çeken bir hastanın yaşamına, kendisinin veya yakınlarının talebi doğrultusunda hekim müdahalesiyle son verilmesi uygulamasına ne ad verilir?",
+    "choices": [
+      "Otopsi",
+      "Ötenazi",
+      "Organ nakli",
+      "Biyopsi"
+    ],
+    "correct": 1,
+    "explanation": "Dayanılmaz acılar çeken veya bilinci kapalı hastaların tıbbi müdahaleyle hayatına son verilmesine ötenazi denir. İslam dini canın dokunulmazlığını esas aldığı için ötenaziyi caiz görmemiştir.",
+    "hint": "İpucu: Tıbbi yollarla kişinin hayatına son verilmesini ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T16-S03",
+    "prompt": "İslam dini aklı zayıflatan, iradeyi ortadan kaldıran ve insana zarar veren alkol ve uyuşturucu gibi her türlü bağımlılık yapıcı maddeyi haram kılmıştır.\n\nBu yasak İslam'ın korunmasını hedeflediği beş temel değerden (zarurat-ı diniyye) hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Canın korunması",
+      "Aklın korunması",
+      "Malın korunması",
+      "Neslin korunması"
+    ],
+    "correct": 1,
+    "explanation": "Alkol ve uyuşturucu gibi bilinci ve iradeyi devre dışı bırakan maddelerin yasaklanması, İslam'ın 'aklın korunması' ilkesi kapsamında yer alır.",
+    "hint": "İpucu: Zihinsel melekeleri, düşünme ve muhakeme yeteneğini korumayı amaçlayan ilkeyi belirleyiniz."
+  },
+  {
+    "id": "DINKULTURU8-T16-S04",
+    "prompt": "Hinduizm’deki kast sisteminde toplumsal sınıflar kesin kurallarla belirlenmiştir.\n\nBuna göre, kast sisteminin en üst basamağında yer alan ve dinî ayinleri yürütmekle görevli olan zümre aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kşatriyalar",
+      "Vaisyalar",
+      "Brahmanlar",
+      "Sudralar"
+    ],
+    "correct": 2,
+    "explanation": "Hinduizm'deki kast sisteminin en tepesinde din adamları ve rahiplerden oluşan 'Brahmanlar' sınıfı yer alır.",
+    "hint": "İpucu: Kast piramidinin en üstündeki rahip ve bilginler sınıfını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T16-S05",
+    "prompt": "Budizm, ortaya çıktığı dönemde Hindistan'da yaygın olan Hinduizm’in bazı inanç ve uygulamalarına bir tepki olarak doğmuştur.\n\nBuna göre aşağıdakilerden hangisi Budizm’in karşı çıktığı ve reddettiği Hindu öğretilerinden biridir?",
+    "choices": [
+      "Kast sistemi ve sınıf ayrımcılığı",
+      "Ahlaki arınma ve meditasyon",
+      "Nefis terbiyesi ve kanaat",
+      "Canlılara zarar vermeme ilkesi"
+    ],
+    "correct": 0,
+    "explanation": "Buda, insanların doğuştan üstün veya aşağı tabakalara ayrıldığı katı kast sistemini reddetmiş, ruhani kurtuluşun her insan için eşit olduğunu savunmuştur.",
+    "hint": "İpucu: Toplumun katı ve geçişsiz sınıflara bölünmesini eleştiren yönü arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T16-S06",
+    "prompt": "Taoizm’de evrenin ve doğanın kendi akışına müdahale etmemek, sunilik ve hırstan kaçınarak tabiatın işleyişiyle uyum içinde yaşamak esastır.\n\nBu anlayışı ifade eden ve \"eylemsizlik / tabiata müdahale etmeme\" anlamına gelen ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Wu wei",
+      "Yin-Yang",
+      "Samsara",
+      "Karma"
+    ],
+    "correct": 0,
+    "explanation": "Taoizm'de doğallığı bozacak yapay müdahalelerden ve hırstan uzak durmayı, olayları tabii akışına bırakmayı ifade eden prensip 'Wu wei' (eylemsizlik) prensibidir.",
+    "hint": "İpucu: Doğanın ritmine karşı koymamayı ve hareketsiz uyumu niteleyen Taoist kavramı düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T16-S07",
+    "prompt": "Hinduizm’de evrenin varoluşunu ve devamlılığını sembolize eden üç büyük tanrı (Trimurti) bulunmaktadır.\n\nBu üçlü anlayışta evrenin \"koruyucusu ve devam ettiricisi\" olduğuna inanılan tanrı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Brahma",
+      "Vişnu",
+      "Şiva",
+      "Ganeşa"
+    ],
+    "correct": 1,
+    "explanation": "Trimurti (üçleme) inancında Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici/yıkıcı tanrıyı temsil eder.",
+    "hint": "İpucu: Evrenin dengesini ve sürekliliğini sağlayan koruyucu tanrıyı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T16-S08",
+    "prompt": "İslam dini prensip olarak haram kılınmış maddelerle tedaviyi yasaklamıştır. Ancak bazı zaruri hâllerde istisnai hükümler uygulanabilmektedir.\n\nBuna göre, normalde tüketimi haram olan bir maddenin tedavi amacıyla kullanılmasına hangi şartla cevaz verilmiştir?",
+    "choices": [
+      "Aynı etkiyi sağlayacak helal bir alternatifin bulunmaması durumunda",
+      "Haram olan ilacın piyasadaki diğer ilaçlardan daha ucuz olması hâlinde",
+      "Hastanın tedaviyi kendi evinde bizzat uygulaması şartıyla",
+      "İlacın yalnızca belirli yaş gruplarına uygulanacak olması durumunda"
+    ],
+    "correct": 0,
+    "explanation": "İslam âlimlerine göre, meşru ve helal bir alternatif ilaç veya tedavi yöntemi bulunmadığında, hayati tehlikeyi bertaraf etmek amacıyla haram maddelerin tedavide kullanılmasına zaruret gereği ruhsat verilir.",
+    "hint": "İpucu: Tıbbi zorunluluk ve helal bir seçeneğin kalmaması ilkesini göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU8-T16-S09",
+    "prompt": "İslam dini, hem piyasada adaletin sağlanmasını hem de tüketicilerin haklarının korunmasını temel ilke kabul etmiştir. Bu doğrultuda insanların temel ihtiyaç maddelerini toplayıp piyasadan çekerek fiyatların yükselmesini beklemek ve darlık oluşturarak haksız kazanç sağlamak kesin olarak yasaklanmıştır.\n\nBu metinde İslam iktisadında yasaklanan aşağıdaki uygulamalardan hangisi açıklanmaktadır?",
+    "choices": [
+      "İhtikar (Karaborsacılık)",
+      "Hibe (Bağış)",
+      "Mudarabe (Emek-sermaye ortaklığı)",
+      "İnfak (Maddi yardımda bulunma)"
+    ],
+    "correct": 0,
+    "explanation": "Piyasadaki darlık ve kıtlıktan istifade etmek amacıyla zorunlu malları depolayıp fiyatların artmasını bekleyerek haksız kazanç sağlama eylemine İslam fıkhında 'ihtikar' (karaborsacılık) adı verilir ve dinen haram kabul edilir.",
+    "hint": "İpucu: Temel gıda veya ihtiyaç maddelerini stoklayıp fiyatların yükselmesine sebep olma eylemini ifade eden iktisadi terimi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T16-S10",
+    "prompt": "Budizm’in inanç sisteminin merkezinde yer alan bu öğreti, Buda’nın aydınlandıktan sonra yaptığı ilk vaazında bildirilmiştir. Bu anlayışa göre; hayat acı ve ıstıraplarla doludur, acıların kaynağı bencilce istek ve tutkulardır, bu arzulardan vazgeçmek acıyı sona erdirir ve kurtuluşa ulaşmak için takip edilmesi gereken bir yol vardır.\n\nBu metinde Budizm’in temelini oluşturan aşağıdaki ilkelerden hangisi açıklanmaktadır?",
+    "choices": [
+      "Üç Cevher",
+      "Dört Yüce Hakikat",
+      "Beş Klasik",
+      "Wu wei"
+    ],
+    "correct": 1,
+    "explanation": "Buda'nın ilk vaazında ortaya koyduğu, hayatın ıstırap dolu olduğunu ve bundan kurtuluşun yollarını anlatan dört temel ilkeye 'Dört Yüce Hakikat' adı verilir.",
+    "hint": "İpucu: Buda'nın hayatın acılarını ve bu acıların nedenlerini açıklamak üzere belirlediği dört temel tespiti hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T17-S01",
+    "prompt": "“Ölçtüğünüz zaman tastamam ölçün ve doğru terazi ile tartın. Bu, hem daha hayırlı hem de netice bakımından daha güzeldir.”\n(İsrâ suresi, 35. ayet)\n\nBu ayet İslam dininin iktisadi hayata dair ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Dürüst ve adil ticaret yapmak",
+      "İsraftan bütünüyle kaçınmak",
+      "Farz olan zekât ibadetini yerine getirmek",
+      "Sermayeyi faiz yoluyla artırmak"
+    ],
+    "correct": 0,
+    "explanation": "Ayet, ölçü ve tartıda hile yapılmamasını, dürüst ve hakkaniyetli alışveriş yapılmasını emretmektedir.",
+    "hint": "İpucu: Ölçü ve tartıda doğru olmak, ticari hayattaki ahlaki ilkelere işaret eder."
+  },
+  {
+    "id": "DINKULTURU8-T17-S02",
+    "prompt": "İslam dini meşru bir nikâh ile aile kurulmasını teşvik etmiş, neslin bozulmasına ve toplumun ahlaken çöküntüye uğramasına yol açan gayrimeşru ilişkileri (zina vb.) kesinlikle yasaklamıştır.\n\nBu uygulama, İslam'ın koruma altına aldığı beş temel değerden (zarurat-ı diniyye) hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Canın korunması",
+      "Neslin korunması",
+      "Malın korunması",
+      "Aklın korunması"
+    ],
+    "correct": 1,
+    "explanation": "Ailenin kurulması ve gayrimeşru ilişkilerin yasaklanması, sağlıklı kuşakların yetişmesi ve 'neslin korunması' gayesine yöneliktir.",
+    "hint": "İpucu: Aile kurumu ve soyun devamlılığı ile ilişkili temel ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T17-S03",
+    "prompt": "Günümüz İslam fıkıh meclisleri ve âlimleri, bir kimsenin tıbben ve hukuken vefat etmiş sayılabilmesi ve organ naklinin caiz olabilmesi için temel şart olarak aşağıdaki durumlardan hangisinin gerçekleşmiş olmasını aramaktadır?",
+    "choices": [
+      "Beyin ölümü",
+      "Derin koma hâli",
+      "Bitkisel hayat",
+      "Hafıza kaybı"
+    ],
+    "correct": 0,
+    "explanation": "İslam âlimleri ve tıp otoriteleri, tıbbi ölümün kesinleştiği 'beyin ölümü' gerçekleşmeden bir kimseden hayati organların alınmasını caiz görmez.",
+    "hint": "İpucu: Geri dönüşü olmayan, tıbben ve dinen ölüm kabul edilen kesin durumu düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T17-S04",
+    "prompt": "Kur'an ve sünnette açık hükmü bulunmayan yeni dinî meselelerde, temel kaynakların ilke ve amaçlarına bağlı kalarak hüküm çıkarma bilgi, birikim ve yeteneğine sahip olan İslam âlimlerine ne ad verilir?",
+    "choices": [
+      "Müçtehit",
+      "Mükellef",
+      "Müezzin",
+      "Mütevelli"
+    ],
+    "correct": 0,
+    "explanation": "İçtihat yapabilme bilgi ve donanımına sahip, İslam kaynaklarından hüküm çıkaran fıkıh bilginine müçtehit denir.",
+    "hint": "İpucu: 'İçtihat' kökünden türeyen kavramı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T17-S05",
+    "prompt": "Hinduizm inancında, insanın dünyada bilerek veya bilmeyerek işlediği tüm iyi ve kötü amellerin, onun bir sonraki hayatındaki bedenini, sosyal tabakasını ve kaderini belirlediğini savunan sebep-sonuç yasasına ne ad verilir?",
+    "choices": [
+      "Karma",
+      "Samsara",
+      "Brahman",
+      "Ahimsa"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'de yapılan her eylemin bir sonraki yaşamı belirleyen ilahi sebep-sonuç kanununa Karma denir. Samsara ise bu yasanın işlediği döngüdür.",
+    "hint": "İpucu: Eylemlerin karşılığını doğuran ahlaki neden-sonuç yasasını ifade eden kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T17-S06",
+    "prompt": "Budizm’i benimsemek isteyen bir kişinin ikrar etmekle yükümlü olduğu; “Buda’ya sığınırım, Dharma’ya (öğretiye) sığınırım, Sangha’ya (rahipler topluluğuna) sığınırım” ifadeleriyle özetlenen temel inanç esası aşağıdakilerden hangisidir?",
+    "choices": [
+      "Üç Cevher (Triratna)",
+      "Dört Yüce Hakikat",
+      "Sekiz Dilimli Yol",
+      "Beş Temel İlişki"
+    ],
+    "correct": 0,
+    "explanation": "Buda, Dharma ve Sangha'ya sığınmayı ifade eden bu üçlü formül Budizm'de 'Üç Cevher' (Triratna) olarak adlandırılır.",
+    "hint": "İpucu: Buda, öğreti ve cemaatten meydana gelen üçlü sığınma ilkesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T17-S07",
+    "prompt": "Taoizm’in merkezinde yer alan “Tao” kavramı, bu dinî ve felsefi gelenekte aşağıdakilerden hangisini ifade etmektedir?",
+    "choices": [
+      "Evrendeki bütün varoluşun kaynağı ve tabiattaki ezelî düzeni",
+      "İnsanların kesinlikle uyması gereken katı kast sınıflarını",
+      "Ruhların dünyada tekrar bedenlenerek dünyaya geliş zincirini",
+      "İbadetlerin yapıldığı manastır ve keşiş teşkilatını"
+    ],
+    "correct": 0,
+    "explanation": "Tao kelime olarak 'yol' anlamına gelir; evrenin kaynağı, yaratıcı prensibi ve kainattaki doğal düzeni temsil eder.",
+    "hint": "İpucu: Evrenin yaratılışını, akışını ve tabiattaki uyumu yöneten yolu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T17-S08",
+    "prompt": "Konfüçyüs’ün öğretilerinde barış, huzur ve adaletin hâkim olduğu bir toplum ancak ahlaki olgunluğa erişmiş, erdemli, adil ve saygılı bireyler sayesinde kurulabilir.\n\nKonfüçyanizm’de bu ahlaki mükemmelliğe ulaşmış, bilge ve ideal insan modelini tanımlamak için aşağıdaki kavramlardan hangisi kullanılır?",
+    "choices": [
+      "Junzi (Üstün İnsan)",
+      "Brahman",
+      "Bodhisattva",
+      "Sudra"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyüs öğretisinde ahlakça olgunlaşmış, erdemli ve kamil insanı ifade etmek için 'Junzi' (üstün insan) kavramı kullanılır.",
+    "hint": "İpucu: Konfüçyanizm'in 'asil / üstün insan' modeli için kullandığı Çince terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T17-S09",
+    "prompt": "Hinduizm’de günahların yıkandığında affedildiğine ve ruhsal arınma sağlandığına inanılan, kıyılarında ölülerin yakılarak küllerinin sularına serpildiği en kutsal nehir aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ganj",
+      "İndus",
+      "Fırat",
+      "Brahmaputra"
+    ],
+    "correct": 0,
+    "explanation": "Ganj Nehri, Hinduizm'de kutsal kabul edilen ve sularında yıkanmanın günahlardan arındırdığına inanılan en önemli nehirdir.",
+    "hint": "İpucu: Hindistan'da Hindularca 'Tanrıça Ganga' olarak kabul edilen kutsal nehri düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T17-S10",
+    "prompt": "İslam dininde zekât, sadaka ve infak gibi mali ibadetler emredilmiş; karaborsacılık, tefecilik ve faiz ise kesin biçimde yasaklanmıştır.\n\nİslam’ın ekonomik hayata getirdiği bu kuralların temel amacı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Toplumsal adaleti sağlayıp gelir dağılımındaki uçurumu önlemek",
+      "Bireylerin özel mülkiyet ve ticari kazanç elde etmesini engellemek",
+      "Servetin ve paranın yalnızca belli zengin ailelerde toplanmasını sağlamak",
+      "Ekonomik faaliyetlerin sadece devlet eliyle yürütülmesini zorunlu kılmak"
+    ],
+    "correct": 0,
+    "explanation": "İslam iktisadının başlıca gayesi, servetin belli ellerde toplanmasını engelleyerek sosyal adaleti ve dengeli bir paylaşımı sağlamaktır.",
+    "hint": "İpucu: İnfak ve zekâtın toplumdaki zengin-fakir dengesini kurmadaki rolünü göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU8-T18-S01",
+    "prompt": "Hz. Peygamber bir hadisinde \"İşçiye ücretini, teri kurumadan veriniz.\" buyurmuştur.\n\nBu hadis İslam dininin ekonomik hayata dair ilkelerinden öncelikle hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "Emeğin karşılığını zamanında ve eksiksiz ödemek",
+      "Piyasa fiyatlarını zabıta yoluyla denetlemek",
+      "Üretim fazlası malları ihtiyaç sahiplerine dağıtmak",
+      "İsraftan kaçınarak ticari tasarrufu artırmak"
+    ],
+    "correct": 0,
+    "explanation": "Hadis-i şerif, çalışanın emeğinin kutsallığını ve hak ettiği ücretin geciktirilmeden, zamanında ödenmesi gerektiğini vurgulamaktadır.",
+    "hint": "İpucu: Çalışanın alın terinin karşılığını bekletmeden teslim etme ilkesini göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU8-T18-S02",
+    "prompt": "İslam hukukunda temel bir kural olan \"Eşyada asıl olan ibahadır.\" prensibine göre hakkında dinde açık bir yasaklama bulunmayan şeyler helal kabul edilir.\n\nBuna göre İslam'ın helal-haram anlayışıyla ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Haram kılınan şeyler helallere kıyasla sınırlı sayıdadır.",
+      "Güncel sorunların çözümünde dinî hüküm aranmaz.",
+      "İbadetlerin yapılış biçimi toplumsal örfe bırakılmıştır.",
+      "Dinde haramlar çoğunlukta olup helaller istisnadır."
+    ],
+    "correct": 0,
+    "explanation": "Eşyada asıl olanın mubahlık (serbestlik) olması, haramların sınırlı ve sayılı olduğunu; hakkında açık yasak bulunmayan tüm nimetlerin aslında helal olduğunu gösterir.",
+    "hint": "İpucu: Kural olarak her şeyin serbest olduğunu, yasakların ise özel olarak belirtildiğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T18-S03",
+    "prompt": "İslam dini; uyuşturucu maddeleri, alkollü içecekleri ve insanın sağlıklı düşünme yetisini ortadan kaldıran her türlü zararlı maddeyi kesin olarak yasaklamıştır.\n\nBu yasaklar İslam'ın güvence altına aldığı beş temel değerden (zarurat-ı diniyye) öncelikle hangisiyle ilgilidir?",
+    "choices": [
+      "Malın korunması",
+      "Aklın korunması",
+      "Neslin korunması",
+      "Dinin korunması"
+    ],
+    "correct": 1,
+    "explanation": "İnsanın temyiz kudretini ve sağlıklı muhakeme yapma yeteneğini yok eden alkol ve uyuşturucu gibi maddelerin yasaklanması aklın korunması gayesine dayanır.",
+    "hint": "İpucu: İnsanın doğru ile yanlışı ayırt etmesini sağlayan zihinsel yetinin muhafaza edilmesini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T18-S04",
+    "prompt": "İyileşme ümidi kalmayan ve dayanılmaz acılar çeken bir hastanın yaşamının; kendi talebi veya yakınlarının onayı ile tıbbi müdahale yoluyla sonlandırılması işlemidir. İslam âlimleri bu uygulamayı yaşam hakkına doğrudan bir müdahale ve cinayet kapsamında görerek kesinlikle caiz kabul etmemiştir.\n\nBu metinde bahsedilen tıbbi uygulama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Otopsi",
+      "Ötenazi",
+      "Klonlama",
+      "Organ nakli"
+    ],
+    "correct": 1,
+    "explanation": "Tıbbi yollarla acı çeken bir hastanın hayatına son verilmesi 'ötenazi' olarak adlandırılır ve İslam hukukunda can dokunulmazlığına aykırı görülerek haram sayılmıştır.",
+    "hint": "İpucu: Kelime anlamı 'kolay/huzurlu ölüm' olan ancak dinde intihar ve cinayetle bir tutulan kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T18-S05",
+    "prompt": "Hz. Peygamber'in vefatından sonraki dönemlerde, İslam âlimlerinin Kur'an ve sünnette açık hükmü bulunmayan bir dinî meselede ortak bir karara ve ittifaka varmaları İslam hukukunun temel kaynaklarından biri olarak kabul edilmiştir.\n\nBu metinde tanımlanan fıkıh kavramı aşağıdakilerden hangisidir?",
+    "choices": [
+      "İcma",
+      "Kıyas",
+      "İçtihat",
+      "Fetva"
+    ],
+    "correct": 0,
+    "explanation": "Bir asırda yaşayan müçtehitlerin dinî bir meselenin hükmü üzerinde görüş birliği etmelerine 'icma' adı verilir.",
+    "hint": "İpucu: Âlimlerin bir hüküm üzerinde fikir birliğine varması ve ittifak etmesini ifade eden fıkhi terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T18-S06",
+    "prompt": "Hinduizm'de toplumu katı sınıflara ayıran kast sisteminde en üst tabakada yer alan, dinî ayinleri yöneten ve kutsal metinleri inceleme imtiyazına sahip olan din adamları sınıfı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kşatriyalar",
+      "Vaisyalar",
+      "Brahmanlar",
+      "Sudralar"
+    ],
+    "correct": 2,
+    "explanation": "Kast sisteminde en üst sınıfı din adamları ve rahiplerden oluşan 'Brahmanlar' teşkil eder.",
+    "hint": "İpucu: Kast piramidinin en tepesinde bulunan ve din adamlarını temsil eden zümreyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T18-S07",
+    "prompt": "Budizm öğretisinde insanın dünyevi arzulardan, hırslardan, bencillikten ve bunların yol açtığı acılardan arınarak mutlak bir huzur ve nihai kurtuluşa ermesini ifade eden durum aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nirvana",
+      "Samsara",
+      "Karma",
+      "Vihara"
+    ],
+    "correct": 0,
+    "explanation": "Budizm'de tüm arzu ve ihtirasların sönmesi, ızdırabın sona ermesi ve ruhun mutlak aydınlanmaya/kurtuluşa kavuşması hâline 'Nirvana' denir.",
+    "hint": "İpucu: Bencillik ve hırsların ateşinin sönmesiyle ulaşılan en yüksek ruhanî mertebeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T18-S08",
+    "prompt": "Konfüçyüs'ün fikirlerinin sistemleşmesinde büyük rol oynayan; ahlak, terbiye, törenler ve devlet yönetimiyle ilgili prensipleri içeren temel kutsal metinler aşağıdakilerden hangisinde doğru verilmiştir?",
+    "choices": [
+      "Beş Klasik ve Dört Kitap",
+      "Vedalar ve Upanişadlar",
+      "Tripitaka ve Sutralar",
+      "Tao-Te-King ve Yin-Yang"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyanizm'in temel dinî ve ahlaki metinleri 'Beş Klasik' (Wu Jing) ve 'Dört Kitap' (Si Shu) olarak bilinir.",
+    "hint": "İpucu: Çin kültür ve ahlak sistemini yansıtan klasik derlemeleri içeren ismi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T18-S09",
+    "prompt": "Taoizm felsefesine göre varlık alemindeki her şey zıddıyla kaimdir. Zıt kutuplar birbirini tamamlar ve aralarında sürekli bir denge vardır. Yang olumlu, parlak ve aktif olanı temsil ederken Yin ise olumsuz, karanlık ve pasif olanı simgeler.\n\nBuna göre aşağıdakilerden hangisi \"Yang\" ilkesi kapsamında yer alır?",
+    "choices": [
+      "Gece",
+      "Karanlık",
+      "Aydınlık",
+      "Soğuk"
+    ],
+    "correct": 2,
+    "explanation": "Taoizm'deki Yin-Yang düalizminde aydınlık, gündüz, sıcak, eril ve aktif olan değerler 'Yang' ile ifade edilir.",
+    "hint": "İpucu: Işık, parlaklık ve gündüz ile ilişkili olan pozitif kutbu seçiniz."
+  },
+  {
+    "id": "DINKULTURU8-T18-S10",
+    "prompt": "Budizm, Hindistan'da doğduğu dönemde bölgedeki kökleşmiş bazı inanç ve uygulamalara sert tepki göstererek yeni bir öğreti olarak yayılmıştır.\n\nBuna göre aşağıdakilerden hangisi Budizm'in Hinduizm'e karşı çıktığı temel konulardan biridir?",
+    "choices": [
+      "İnsanları sınıflara ayıran kast sistemi",
+      "İç huzura ulaşmayı hedefleyen meditasyon",
+      "Canlılara şefkat gösterilmesi anlayışı",
+      "İnsanın manevi bir kurtuluş araması"
+    ],
+    "correct": 0,
+    "explanation": "Buda, insanların doğuştan üstün veya aşağı sayılamayacağını savunarak Hinduizm'in en katı temellerinden biri olan kast sistemini ve Brahmanların dinî tekelini reddetmiştir.",
+    "hint": "İpucu: Toplumu doğuştan gelen ve geçişe izin vermeyen sınıflara ayıran yapıyı hatırlayınız."
   }
 ]
