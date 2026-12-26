@@ -2338,5 +2338,135 @@
     "correct": 0,
     "explanation": "Buda, insanların doğuştan üstün veya aşağı sayılamayacağını savunarak Hinduizm'in en katı temellerinden biri olan kast sistemini ve Brahmanların dinî tekelini reddetmiştir.",
     "hint": "İpucu: Toplumu doğuştan gelen ve geçişe izin vermeyen sınıflara ayıran yapıyı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T19-S01",
+    "prompt": "Hakkında Kur'an ve sünnette açık bir hüküm bulunmayan yeni bir meselenin dinî hükmünü belirlerken, aralarındaki ortak gerekçe ve benzerlikten yola çıkarak hükmü bilinen meseleye göre çözüme kavuşturma yöntemine ne ad verilir?",
+    "choices": [
+      "Kıyas",
+      "İcma",
+      "Vakıf",
+      "İstişare"
+    ],
+    "correct": 0,
+    "explanation": "Aralarındaki benzerlik ve ortak illetten yola çıkılarak hükmü bilinen bir meseleden hareketle yeni meseleye hüküm verme yöntemine fıkıhta 'kıyas' denir.",
+    "hint": "İpucu: İki durum arasındaki benzerlikten yararlanılarak yapılan akıl yürütme ve karşılaştırma yöntemini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T19-S02",
+    "prompt": "İslam dini insan hayatına ve vücut bütünlüğüne büyük önem vermiştir. Tıbbın gelişmesiyle birlikte gündeme gelen bazı uygulamalar hakkında İslam âlimleri değerlendirmelerde bulunmuştur.\n\nBuna göre, İslam âlimlerinin kesinlikle haram kabul ettiği ve hiçbir gerekçeyle caiz görmediği uygulama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Otopsi yapılması",
+      "Ötenazi uygulanması",
+      "Gönüllü kan bağışı",
+      "Canlıdan organ nakli"
+    ],
+    "correct": 1,
+    "explanation": "Ötenazi, bir kimsenin tıbbi yolla hayatına son verilmesi anlamına gelir ve İslam'da intihar/cinayet kapsamında değerlendirildiğinden kesinlikle caiz görülmez.",
+    "hint": "İpucu: Yaşam hakkına doğrudan müdahale eden ve tıbbi yolla hayatın sonlandırılması anlamına gelen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T19-S03",
+    "prompt": "İslam dininde ekonomik hayatın dürüstlük, güven ve adalet temelleri üzerine kurulması hedeflenir. Bu doğrultuda insanların ihtiyaç duyduğu temel tüketim mallarını piyasadan toplayıp saklayarak fiyatların suni şekilde artmasına yol açmak kesinlikle yasaklanmıştır.\n\nBu metinde İslam’ın yasakladığı hangi ekonomik olumsuzluktan bahsedilmektedir?",
+    "choices": [
+      "İsraf",
+      "Karaborsacılık (İhtikâr)",
+      "Gıybet",
+      "Miras paylaşımı"
+    ],
+    "correct": 1,
+    "explanation": "Malları piyasadan çekip fiyatların yükselmesini bekleyerek haksız kazanç elde etme eylemine ihtikâr yani karaborsacılık denir.",
+    "hint": "İpucu: Malları stoklayıp darlık oluşturarak haksız fiyat artışına neden olma eylemini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T19-S04",
+    "prompt": "\"Ey iman edenler! Karşılıklı rızaya dayanan ticaret olması hali müstesna, mallarınızı aranızda haksız ve haram yollarla yemeyin...\"\n(Nisa suresi, 29. ayet)\n\nBu ayet İslam'ın korunmasına önem verdiği beş temel değerden (zarurat-ı diniyye) öncelikle hangisiyle ilgilidir?",
+    "choices": [
+      "Aklın korunması",
+      "Dinin korunması",
+      "Malın korunması",
+      "Neslin korunması"
+    ],
+    "correct": 2,
+    "explanation": "Ayet, kişilerin mallarının haksız yollarla gasbedilmesini ve hileli kazancı yasaklayarak 'malın korunması' ilkesini doğrudan vurgulamaktadır.",
+    "hint": "İpucu: Ticaret, helal kazanç ve mülkiyet haklarının güvence altına alınması hangi ilke ile ilgilidir?"
+  },
+  {
+    "id": "DINKULTURU8-T19-S05",
+    "prompt": "İslam fıkhında yiyecek ve içeceklerle ilgili temel prensiplerden biri \"Eşyada asıl olan ibahadır.\" kuralıdır.\n\nBu kurala göre bir gıdanın dinî hükmüyle ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Dinimizce haram olduğuna dair açık bir delil bulunmayan şeyler helal kabul edilir.",
+      "İnsan sağlığına zararlı olan her şey dinen helal sayılmıştır.",
+      "Haram kılınan gıdaların sayısı helal olanlardan çok daha fazladır.",
+      "Yalnızca Kur'an'da adı geçen yiyeceklerin tüketilmesi caizdir."
+    ],
+    "correct": 0,
+    "explanation": "'Eşyada asıl olan ibahadır' ilkesi gereği, hakkında yasaklayıcı (haram kılıcı) açık bir nas bulunmayan maddeler helal ve temiz sayılır.",
+    "hint": "İpucu: Bir şeyin yasak olması için açık ve kesin bir dinî yasağın bulunması zorunluluğunu göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU8-T19-S06",
+    "prompt": "Hinduizm'de toplumun kast adı verilen sınıflara ayrıldığı bilinmektedir. Bu sistemde askerler, hükümdarlar ve yöneticilerden oluşan tabaka aşağıdakilerden hangisidir?",
+    "choices": [
+      "Brahmanlar",
+      "Kşatriyalar",
+      "Vaisyalar",
+      "Sudralar"
+    ],
+    "correct": 1,
+    "explanation": "Hindu kast sisteminde Brahmanlar din adamlarını, Kşatriyalar yönetici ve savaşçıları, Vaisyalar tüccar ve çiftçileri, Sudralar ise işçileri oluşturur.",
+    "hint": "İpucu: Kast piramidinde en üstteki din adamlarının hemen altında yer alan soylu ve savaşçı sınıfı düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T19-S07",
+    "prompt": "Budizm'in kutsal kabul ettiği metinler \"Tripitaka\" (Üç Sepet) adıyla bilinir.\n\nAşağıdakilerden hangisi Tripitaka'yı oluşturan üç temel bölümden biri değildir?",
+    "choices": [
+      "Vinaya Pitaka (Disiplin Sepeti)",
+      "Sutta Pitaka (Vaazlar Sepeti)",
+      "Abhidhamma Pitaka (Öğreti Sepeti)",
+      "Rigveda (İlahiler Sepeti)"
+    ],
+    "correct": 3,
+    "explanation": "Rigveda, Budizm'e değil Hinduizm'in kutsal metinleri olan Vedalara ait bir bölümdür.",
+    "hint": "İpucu: Şıklardan biri Budizm'in değil, kökleri çok daha eskiye dayanan Hinduizm'in Veda koleksiyonunun en eskisidir."
+  },
+  {
+    "id": "DINKULTURU8-T19-S08",
+    "prompt": "Taoizm'in en önemli ahlaki ve felsefi ilkelerinden biridir. \"Eylemsizlik\" ya da \"tabiatın düzenine ve akışına müdahale etmemek\" anlamına gelir. İnsanın hırslarından arınarak olayları tabii akışına bırakmasını öğütler.\n\nBu metinde bahsedilen Taoist ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Wu wei",
+      "Tenasüh",
+      "Parya",
+      "Kast"
+    ],
+    "correct": 0,
+    "explanation": "Taoizm'de tabii akışa müdahale etmeme, zorlamama ve tabiattaki uyuma teslim olma prensibi 'Wu wei' kavramıyla ifade edilir.",
+    "hint": "İpucu: Lao-Tzu'nun benimsediği ve tabiata karşı direnç göstermemeyi anlatan ilkeyi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T19-S09",
+    "prompt": "Budizm öğretisinde yer alan \"Dört Yüce Hakikat\"in ilk maddesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hayat acı ve ıstırapla doludur.",
+      "Acıların sebebi kast sistemine uymamaktır.",
+      "Tanrılara kurban sunarak ıstıraptan kaçılır.",
+      "Acıdan kurtulmanın tek yolu bedene işkence etmektir."
+    ],
+    "correct": 0,
+    "explanation": "Budizm'deki Dört Yüce Hakikat'in ilki, var oluşun ve hayatın doğasında acı, dert ve ıstırap (dukkha) olduğunun kabul edilmesidir.",
+    "hint": "İpucu: Buda'nın aydınlanma sonrasında tespit ettiği varoluşun temel gerçeğini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T19-S10",
+    "prompt": "Hinduizm’de bireyin bu hayatında yaptığı iyi ya da kötü eylemlerin sonucuna göre gelecekteki ve bir sonraki hayatındaki durumunun belirlenmesini ifade eden ahlaki nedensellik yasasına ne ad verilir?",
+    "choices": [
+      "Samsara",
+      "Karma",
+      "Mokşa",
+      "Nirvana"
+    ],
+    "correct": 1,
+    "explanation": "Hinduizm'de insanın yaptığı her türlü eylemin sonuçlarının bir sonraki doğumda karşılık bulacağını ve kişinin bir sonraki hayatındaki konumunu belirleyeceğini ifade eden sebep-sonuç kanununa \"karma\" denir. Samsara yeniden doğuş döngüsü, mokşa ise bu döngüden kurtuluştur.",
+    "hint": "İpucu: Hinduizm ve Budizm'de her eylemin bir karşılığı olduğunu ve insanın kaderini kendi davranışlarıyla belirlediğini anlatan sebep-sonuç yasasını düşününüz."
   }
 ]
