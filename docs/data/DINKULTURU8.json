@@ -2598,5 +2598,395 @@
     "correct": 0,
     "explanation": "Konfüçyanizm'de ahlaki olgunluğa erişmiş, erdemli, adil ve örnek insan tipine 'Junzi' (üstün/kamil insan) adı verilir.",
     "hint": "İpucu: Konfüçyüs'ün Çin kültürüne kazandırdığı, soyluluk yerine ahlaki erdemi esas alan kamil insan kavramıdır."
+  },
+  {
+    "id": "DINKULTURU8-T21-S01",
+    "prompt": "Hakkında açık bir dinî hüküm bulunmayan yeni bir meseleyi, aralarındaki ortak özellik ve gerekçeden dolayı Kur'an veya sünnette hükmü açıkça belirtilmiş bir meseleye benzeterek çözüme kavuşturma yöntemine ne ad verilir?",
+    "choices": [
+      "İcma",
+      "Kıyas",
+      "Taklit",
+      "Tevil"
+    ],
+    "correct": 1,
+    "explanation": "Kıyas; aralarındaki ortak illet (gerekçe) ve benzerlik sebebiyle, hakkında hüküm bulunmayan bir konuyu hakkında ayet veya hadis bulunan bir konuya benzeterek hükme bağlamaktır.",
+    "hint": "İpucu: İki durum arasındaki benzerlikten yola çıkarak hüküm verme metodunu düşünmelisiniz."
+  },
+  {
+    "id": "DINKULTURU8-T21-S02",
+    "prompt": "İyileşme ihtimali bulunmayan ya da dayanılmaz acılar çeken bir kimsenin kendi talebi veya yakınlarının onayı ile tıbbi yöntemler kullanılarak hayatına hekim tarafından kasıtlı biçimde son verilmesi uygulamasına ne ad verilir?",
+    "choices": [
+      "Ötenazi",
+      "Otopsi",
+      "Kürtaj",
+      "Karantina"
+    ],
+    "correct": 0,
+    "explanation": "Ötenazi, tedavisi mümkün görülmeyen hastaların hayatının acı çekmemeleri gerekçesiyle tıbbi yollarla kasıtlı olarak sonlandırılmasıdır. İslamiyet can dokunulmazlığını esas aldığı için bunu caiz görmez.",
+    "hint": "İpucu: Can dokunulmazlığına aykırı görülen ve kişinin hayatına kasıtlı olarak son verilmesini ifade eden tıbbi terimi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T21-S03",
+    "prompt": "“...Allah alışverişi helal, faizi haram kılmıştır...”\n(Bakara suresi, 275. ayet)\n\nBu ayet İslam'ın ekonomik hayata dair ilkelerinden hangisiyle doğrudan ilgilidir?",
+    "choices": [
+      "İş güvenliğini sağlamak",
+      "Haksız kazançtan kaçınmak",
+      "Miras paylaşımında adil olmak",
+      "Tüketimde cömert davranmak"
+    ],
+    "correct": 1,
+    "explanation": "Ayet, meşru ticaret ve alışverişi helal kılarken emek karşılığı olmayan ve haksız bir kazanç türü olan faizi yasaklamaktadır. Bu durum haksız kazançtan kaçınma ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: Karşılıksız ve sömürüye dayalı mali gelirlerin engellenmesi ilkesini göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU8-T21-S04",
+    "prompt": "Hinduizm'de insanın doğum-ölüm-yeniden doğuş (samsara) çarkından kurtularak mutlak huzura ve nihai kurtuluşa ulaşmasını ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Karma",
+      "Mokşa",
+      "Şiva",
+      "Veda"
+    ],
+    "correct": 1,
+    "explanation": "Hinduizm'de ruhun sonsuz doğum-ölüm döngüsü olan samsaradan kurtulup Brahman ile bütünleşerek ebedî huzura ermesine 'Mokşa' adı verilir.",
+    "hint": "İpucu: Reenkarnasyon döngüsünün sona erdiği nihai kurtuluş hâlini ifade eden terimi arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T21-S05",
+    "prompt": "Budizm dininde rahiplerin barındığı, meditasyon yaptığı ve dinî öğretilerin öğrencilere aktarıldığı manastır ve tapınaklara ne ad verilir?",
+    "choices": [
+      "Havra",
+      "Mandir",
+      "Vihara",
+      "Kilise"
+    ],
+    "correct": 2,
+    "explanation": "Budist rahiplerin ikamet ettiği, dinî eğitim ve meditasyon faaliyetlerini yürüttüğü mabet/manastırlara 'Vihara' denir.",
+    "hint": "İpucu: Budist tapınak ve manastırlarına verilen özel ismi hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T21-S06",
+    "prompt": "Konfüçyanizm’in kutsal kabul ettiği dinî metinler iki ana grupta toplanır. Bunlardan ilki eski Çin gelenek ve edebiyatını içeren “Beş Klasik”tir.\n\nKonfüçyüs ve öğrencilerinin konuşmalarını da içeren diğer metin grubu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dört Kitap",
+      "Tripitaka",
+      "Vedalar",
+      "Avesta"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyanizm'in temel metinleri 'Beş Klasik' (Wu Jing) ve 'Dört Kitap' (Si Shu) olmak üzere iki gruptur.",
+    "hint": "İpucu: Konfüçyanizm'in kutsal külliyatında 'Beş Klasik' ile birlikte anılan sayısal grubu düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T21-S07",
+    "prompt": "Taoizm'in kurucusu sayılan düşünür ve onun öğretilerinin toplandığı temel kutsal metin aşağıdakilerin hangisinde doğru verilmiştir?",
+    "choices": [
+      "Buda - Tripitaka",
+      "Lao-Tzu - Tao-Te-King",
+      "Konfüçyüs - Şi King",
+      "Mahavira - Upanişad"
+    ],
+    "correct": 1,
+    "explanation": "Taoizm'in kurucusu MÖ 6. yüzyılda yaşamış olan Lao-Tzu'dur. Temel kutsal kitabı ise 'Tao-Te-King' (Yol ve Erdem Kitabı) olarak bilinir.",
+    "hint": "İpucu: Tao felsefesini ortaya koyan 'İhtiyar Bilge' ve Tao adına yazılmış kitabı hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T21-S08",
+    "prompt": "İslam âlimlerine göre kan bağışı ve organ nakli uygulamalarıyla ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+    "choices": [
+      "Vericinin hayati tehlikeye düşmemesi temel şarttır.",
+      "Organ ve dokuların ticaret ve kazanç konusu yapılması yasaktır.",
+      "Organ nakli yalnızca aynı dinden olan insanlar arasında caiz görülür.",
+      "Kişinin hür iradesiyle rızasının bulunması gerekir."
+    ],
+    "correct": 2,
+    "explanation": "İslamiyet'te bir insanın hayatını kurtarmak esastır. Bu sebeple kan bağışı ve organ naklinde alıcı veya vericinin dini, ırkı ya da cinsiyeti bir engel teşkil etmez; farklı dinden insanlara da bağış yapılabilir.",
+    "hint": "İpucu: İnsan hayatını kurtarmayı önceleyen dinî ilkelerde din veya ırk ayrımı gözetilip gözetilmediğini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T21-S09",
+    "prompt": "Hinduizm'deki kast sisteminde en alt basamakta yer alan, hizmetkâr ve işçi sınıfını oluşturan grup aşağıdakilerden hangisidir?",
+    "choices": [
+      "Brahmanlar",
+      "Kşatriyalar",
+      "Vaisyalar",
+      "Sudralar"
+    ],
+    "correct": 3,
+    "explanation": "Kast sisteminde en üstte Brahmanlar (din adamları), ardından Kşatriyalar (askerler/yöneticiler), Vaisyalar (tüccar ve çiftçiler) ve en altta Sudralar (işçiler ve hizmetkârlar) yer alır.",
+    "hint": "İpucu: Dört ana kast sınıfının tabanında bulunan ve hizmet gören zümrenin adını arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T21-S10",
+    "prompt": "Hinduizm’de insanın yaptığı iyi veya kötü eylemlerin karşılıksız kalmayacağını, bu hayattaki davranışların bir sonraki hayatın niteliğini belirlediğini ifade eden sebep-sonuç yasasına ne ad verilir?",
+    "choices": [
+      "Nirvana",
+      "Karma",
+      "Samsara",
+      "Ahimsa"
+    ],
+    "correct": 1,
+    "explanation": "Hinduizm'de insanın yaptığı her eylemin bir karşılığı olduğunu ve sonraki bedenlenişini belirlediğini savunan evrensel ahlaki sebep-sonuç yasasına 'Karma' denir.",
+    "hint": "İpucu: Kişinin eylemleri ile kaderi arasındaki neden-sonuç ilişkisini ifade eden Hint kökenli ahlaki ilkeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T22-S01",
+    "prompt": "İslam dininde hakkında açık bir hüküm bulunmayan yeni meselelerin dinî kurallara göre karara bağlanması sürecinde içtihat önemli bir yer tutar.\n\nBuna göre içtihat yapacak kimsede (müctehid) bulunması gereken nitelikler arasında aşağıdakilerden hangisi yer almaz?",
+    "choices": [
+      "Kur’an ve sünnet ilkelerine hâkim olmak",
+      "Arap dilinin kurallarını ve inceliklerini bilmek",
+      "Toplumun şartlarını ve ihtiyaçlarını gözetmek",
+      "Geçmişteki tüm içtihatları değiştirmeyi amaçlamak"
+    ],
+    "correct": 3,
+    "explanation": "Müctehid, Kur'an ve sünneti iyi bilen, Arapçaya ve toplumsal şartlara hâkim kimsedir. Geçmişteki içtihatları toptan değiştirmek gibi bir amacı olamaz; amaç yeni durumlara İslam'ın temel kaynaklarına uygun çözümler getirmektir.",
+    "hint": "İpucu: İçtihadın gayesi geçmiş birikimi yok saymak değil, yeni sorunlara temel kaynaklar ışığında çözüm üretmektir."
+  },
+  {
+    "id": "DINKULTURU8-T22-S02",
+    "prompt": "İslam fıkhında “Eşyada asıl olan ibahadır.” kuralı geçerlidir. Buna göre hakkında dinen açık bir yasaklama bulunmayan gıdalar helal kabul edilir.\n\nBuna göre Kur’an-ı Kerim’de tüketilmesinin haram olduğu açıkça bildirilen maddeler arasında aşağıdakilerden hangisi yer almaz?",
+    "choices": [
+      "Kendiliğinden ölmüş hayvan (meyte)",
+      "Akıtılmış kan",
+      "Domuz eti",
+      "Denizden elde edilen ürünler"
+    ],
+    "correct": 3,
+    "explanation": "Kur'an'da meyte (leş), kan, domuz eti ve Allah'tan başkası adına kesilen hayvanlar açıkça haram kılınmıştır. Deniz avı ve denizden çıkan temiz gıdalar ise helal sayılmıştır.",
+    "hint": "İpucu: Maide suresinde deniz avının helal olduğu açıkça belirtilmektedir."
+  },
+  {
+    "id": "DINKULTURU8-T22-S03",
+    "prompt": "Hinduizm'de toplum, katı kurallarla birbirinden ayrılmış dört ana kast sınıfından oluşur. Her kastın toplumda belirli bir görevi ve konumu vardır.\n\nBuna göre kast sisteminde askerler, hükümdarlar ve devleti yönetenlerin oluşturduğu sınıf aşağıdakilerden hangisidir?",
+    "choices": [
+      "Brahmanlar",
+      "Kşatriyalar",
+      "Vaisyalar",
+      "Sudralar"
+    ],
+    "correct": 1,
+    "explanation": "Hinduizm'deki kast sınıflarından Brahmanlar din adamlarını, Kşatriyalar yönetici ve savaşçıları, Vaisyalar tüccar ve çiftçileri, Sudralar ise işçi ve hizmetkârları oluşturur.",
+    "hint": "İpucu: Bu sınıf, toplumun savunması ve yönetiminden sorumlu olan savaşçı ve asiller zümresidir."
+  },
+  {
+    "id": "DINKULTURU8-T22-S04",
+    "prompt": "Budizm’in temelini oluşturan “Dört Yüce Hakikat” öğretisine göre hayat acı ve kederle doludur. Bu acıların temel kaynağı insanın bitmek bilmeyen bencil arzu ve istekleridir.\n\nBuna göre Budizm’de acı ve ızdıraptan kurtulmanın kesin yolu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kast sistemindeki en üst sınıfa yükselmek",
+      "Sekiz Dilimli Yol’u uygulayarak arzuları yok etmek",
+      "Brahma’ya kurban ve adaklar sunmak",
+      "Toplumsal hayattan tamamen kopup dünyayı reddetmek"
+    ],
+    "correct": 1,
+    "explanation": "Buda'ya göre acıların sona ermesi, ihtiras ve isteklerin terk edilmesiyle mümkündür; bunun yöntemi de ahlak ve meditasyonu içeren 'Sekiz Dilimli Yol'u takip etmektir.",
+    "hint": "İpucu: Budizm'de ıstırabı dindirmek için takip edilmesi gereken aşamalı ahlaki ve zihinsel yol haritasını düşünün."
+  },
+  {
+    "id": "DINKULTURU8-T22-S05",
+    "prompt": "Konfüçyanizm hakkında verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+    "choices": [
+      "Çin kökenli millî bir dindir.",
+      "Metafizik konulardan çok toplumsal ahlak ve devlet yönetimine odaklanır.",
+      "Öğretilerinde büyü, kehanet ve ruh çağırma merkezî yer tutar.",
+      "Temelinde büyüklere saygı ve atalara bağlılık esastır."
+    ],
+    "correct": 2,
+    "explanation": "Konfüçyanizm metafizik, sihir veya gizemli konularla değil; erdem, toplumsal düzen, saygı, aile ahlakı ve adil yönetimle ilgilenen akılcı bir ahlak sistemidir.",
+    "hint": "İpucu: Konfüçyüs, doğaüstü ve mistik güçlerden ziyade dünyadaki ahlaki düzene önem vermiştir."
+  },
+  {
+    "id": "DINKULTURU8-T22-S06",
+    "prompt": "Taoizm’de tabiatın kendi düzenine müdahale etmemek, olayların tabi akışına karşı koymamak ve hırslardan uzak durarak “eylemsizlik” içinde yaşamak kurtuluşun anahtarıdır.\n\nBu metinde açıklanan Taoist ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Wu wei",
+      "Samsara",
+      "Triratna",
+      "Dharma"
+    ],
+    "correct": 0,
+    "explanation": "Taoizm'deki 'Wu wei' ilkesi, tabiatın doğal işleyişine yapay müdahalelerde bulunmamayı, hareketsiz kalarak akışa uyum sağlamayı (eylemsizlik) ifade eder.",
+    "hint": "İpucu: Çince kökenli bu kavram 'hiçbir şey yapmamak veya tabi akışı bozmamak' anlamına gelir."
+  },
+  {
+    "id": "DINKULTURU8-T22-S07",
+    "prompt": "Hinduizm inancında tanrısal düzen üç temel güç veya tanrı formu (Trimurti) etrafında şekillenir. Bu anlayışta Vişnu tanrının “koruyucu” yönünü, Şiva ise “yok edici” yönünü temsil eder.\n\nBu üçlü yapıda tanrının “yaratıcı” gücünü temsil eden unsur aşağıdakilerden hangisidir?",
+    "choices": [
+      "Brahma",
+      "Karma",
+      "Nirvana",
+      "Gandi"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'deki Trimurti üçlemesinde Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici tanrı formudur.",
+    "hint": "İpucu: Kast sisteminde din adamlarına adını veren ve yaratıcı olarak kabul edilen figürdür."
+  },
+  {
+    "id": "DINKULTURU8-T22-S08",
+    "prompt": "“Kendileri ile huzur bulasınız diye sizin için kendi türünüzden eşler yaratması ve aranızda bir sevgi ve merhamet bağı kılması da O’nun varlığının delillerindendir…”\n(Rûm suresi, 21. ayet)\n\nBu ayet İslam'ın korunmasını emrettiği temel değerlerden (zarurat-ı diniyye) hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Aklın korunması",
+      "Neslin korunması",
+      "Malın korunması",
+      "Dinin korunması"
+    ],
+    "correct": 1,
+    "explanation": "Ayette aile kurma, eşler arasındaki bağ ve meşru evlilik vurgulanmaktadır. Bu durum zarurat-ı diniyyeden neslin korunması ilkesiyle doğrudan ilgilidir.",
+    "hint": "İpucu: Aile kurumu ve evlilik bağı toplumun devamlılığını ve yeni nesillerin güvenle yetişmesini sağlar."
+  },
+  {
+    "id": "DINKULTURU8-T22-S09",
+    "prompt": "İyileşme ümidi bulunmayan veya dayanılmaz acılar çeken bir hastanın hayatına, kendisinin ya da vasisinin talebiyle tıbbi yollarla son verilmesine \"ötenazi\" denir. İslam dininde bu uygulama kesinlikle caiz görülmemiştir.\n\nİslam âlimlerinin ötenaziyi caiz görmemesindeki temel gerekçe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tedavi masraflarının ekonomik açıdan yüksek olması",
+      "Canın insana emanet olması ve hayat hakkının dokunulmazlığı",
+      "Sağlık personelinin hukuki sorumluluktan korunmak istenmesi",
+      "Hasta yakınlarının mirastan doğan haklarının korunması"
+    ],
+    "correct": 1,
+    "explanation": "İslam dininde insan hayatı dokunulmazdır ve can, insana Allah tarafından verilmiş bir emanettir. Hiç kimse kendi canına veya bir başkasının canına kıyma yetkisine sahip değildir; bu nedenle ötenazi İslam'da intihar veya haksız yere cana kıyma kapsamında değerlendirilerek kesinlikle caiz görülmemiştir.",
+    "hint": "İpucu: İslam dininin korunmasını temel amaç saydığı beş temel değerden biri can emniyetidir; can insana bahşedilmiş kutsal bir emanettir."
+  },
+  {
+    "id": "DINKULTURU8-T22-S10",
+    "prompt": "Buda’nın vefatından sonra onun vaazları, manastır yaşamının kuralları ve doktrinleri takipçileri tarafından bir araya getirilmiş ve bu kutsal metinler külliyatına \"Üç Sepet\" anlamında bir isim verilmiştir.\n\nBudizm’in temel kutsal metinlerini oluşturan bu külliyat aşağıdakilerden hangisidir?",
+    "choices": [
+      "Vedalar",
+      "Tripitaka",
+      "Tao-Te-King",
+      "Beş Klasik"
+    ],
+    "correct": 1,
+    "explanation": "Budizm'in kutsal metinleri \"Üç Sepet\" anlamına gelen Tripitaka'dır (Tipitaka). Vedalar Hinduizm'e, Tao-Te-King Taoizm'e, Beş Klasik ise Konfüçyanizm'e ait metinlerdir.",
+    "hint": "İpucu: Budist öğretide \"Üç Sepet\" (Vinaya, Sutta, Abhidhamma) anlamına gelen ve Buda'nın öğretilerini içeren kutsal derlemeyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T23-S01",
+    "prompt": "İslam hukukunda hakkında açık bir ayet veya hadis bulunmayan yeni bir meselenin dinî hükmünü; aralarındaki benzerlik veya ortak gerekçe (illet) sebebiyle, hükmü Kur’an veya sünnette açıkça belirtilen bir meseleye kıyaslayarak belirleme yöntemine ne ad verilir?",
+    "choices": [
+      "İcma",
+      "Kıyas",
+      "İstihsan",
+      "İbaha"
+    ],
+    "correct": 1,
+    "explanation": "Hakkında açık hüküm bulunmayan yeni bir meseleyi, ortak bir gerekçe (illet) doğrultusunda hükmü nasla belirlenmiş olana benzeterek hükme bağlamaya kıyas denir.",
+    "hint": "İpucu: Benzer iki durum arasında ortak noktaya dayanarak akıl yürütüp hüküm verme yöntemini düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T23-S02",
+    "prompt": "Tıbbi olarak iyileşme ümidi kalmayan ve dayanılmaz acılar çeken bir hastanın, kendi rızası ya da vasisinin onayıyla tıbbi yollarla yaşamına son verilmesi anlamına gelen ötenazi, İslam dininde kesinlikle yasaklanmış ve haram kabul edilmiştir.\n\nİslam âlimlerinin ötenaziyi caiz görmemesinde öncelikli gerekçe aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aklın korunması ilkesinin çiğnenmesi",
+      "Can dokunulmazlığının esas olması ve hayatı verenin yalnız Allah olması",
+      "Tedavi masraflarının aileye ekonomik yük getirmesi",
+      "Hastanın bu süreçte ibadetlerini tam olarak yerine getirememesi"
+    ],
+    "correct": 1,
+    "explanation": "İslam'da hayat insana Allah'ın bir emanetidir; kimsenin kendi veya başkasının canına kıyma yetkisi yoktur. Bu nedenle ötenazi canın korunması ilkesine aykırıdır.",
+    "hint": "İpucu: İslam'da hayatın kime ait olduğu ve zarurat-ı diniye içindeki can güvenliği ilkesini göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU8-T23-S03",
+    "prompt": "İslam dininde dinin, canın, aklın, neslin ve malın muhafaza edilmesi \"zarurat-ı diniye\" (korunması gereken beş temel ilke) olarak kabul edilir.\n\nBuna göre İslam’ın alkol ve uyuşturucu gibi maddelerin tüketimini kesin olarak yasaklaması, öncelikle bu değerlerden hangisini korumayı amaçlar?",
+    "choices": [
+      "Dini",
+      "Malı",
+      "Aklı",
+      "Nesli"
+    ],
+    "correct": 2,
+    "explanation": "Alkol ve uyuşturucu maddeler insanın doğru düşünme, irade ve muhakeme yeteneğini ortadan kaldırdığı için öncelikle 'aklın korunması' ilkesi gereği yasaklanmıştır.",
+    "hint": "İpucu: İnsanın muhakeme yapmasını ve iradesini sağlıklı kullanmasını sağlayan zihinsel yetiyi düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T23-S04",
+    "prompt": "Hinduizm’de en yaygın tanrı anlayışı; evrenin yaratılması, korunması ve yok edilmesini temsil eden üçlü bir tanrı formu (Trimurti) etrafında şekillenir.\n\nBu inanışta evrendeki yok edici ve dönüştürücü gücü temsil eden tanrı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Brahma",
+      "Vişnu",
+      "Şiva",
+      "Ganeşa"
+    ],
+    "correct": 2,
+    "explanation": "Trimurti inancında Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici ve dönüştürücü güç olarak kabul edilir.",
+    "hint": "İpucu: Hinduizm üçlemesinde koruyucu olan Vişnu, yaratıcı olan Brahma iken yok edici güç üçüncü tanrıdır."
+  },
+  {
+    "id": "DINKULTURU8-T23-S05",
+    "prompt": "Budizm’de inancın temelini oluşturan ve her Budistin sığınması şart kabul edilen “Üç Cevher” (Triratna) bulunmaktadır.\n\nAşağıdakilerden hangisi bu “Üç Cevher” arasında yer almaz?",
+    "choices": [
+      "Buda (Aydınlanmış kişi)",
+      "Dharma (Öğreti)",
+      "Sangha (Rahipler topluluğu)",
+      "Kast (Sosyal sınıflar)"
+    ],
+    "correct": 3,
+    "explanation": "Budizm'deki Üç Cevher; Buda, Dharma (öğreti) ve Sangha'dır (rahipler topluluğu). Budizm kast sistemini tamamen reddetmiştir.",
+    "hint": "İpucu: Budizm'in Hinduizm'deki toplumsal tabakalaşmaya karşı duruşunu hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T23-S06",
+    "prompt": "Konfüçyanizm’de erdemli bir toplum kurabilmek amacıyla bireylerin ahlaken olgunlaşması büyük önem taşır. Konfüçyüs, kendisini sürekli eğiten, ahlaki kuralları içselleştiren ve topluma örnek olan ideal şahsiyeti tanımlamak için özel bir kavram kullanmıştır.\n\nKonfüçyanizm’de “üstün insan / erdemli kişi” anlamında kullanılan bu kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Junzi",
+      "Tien",
+      "Wu wei",
+      "Nirvana"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyanizm'de ideal, olgun ve erdemli insan tipini ifade etmek için 'Junzi' (üstün insan) kavramı kullanılır.",
+    "hint": "İpucu: Konfüçyüs'ün ahlak felsefesinde 'asil ve erdemli karakteri' simgeleyen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T23-S07",
+    "prompt": "Taoizm’de evrendeki her varlığın zıddıyla birlikte var olduğu ve bu karşıt güçlerin birbiriyle sürekli uyum içinde bulunduğu kabul edilir (Yin ve Yang prensibi). Yang; aydınlığı, güneşi ve aktifliği temsil ederken Yin ise bunların zıddı olan nitelikleri temsil eder.\n\nBuna göre aşağıdakilerden hangisi “Yang” nitelikleri kapsamında değerlendirilir?",
+    "choices": [
+      "Karanlık",
+      "Gece",
+      "Sıcaklık",
+      "Soğuk"
+    ],
+    "correct": 2,
+    "explanation": "Yang; aydınlık, gündüz, sıcaklık ve aktiflik gibi olumlu/etkin güçleri temsil ederken; Yin karanlık, soğuk, gece ve pasifliği temsil eder.",
+    "hint": "İpucu: Işık, gündüz ve hareketle bağdaşan sıcak unsuru göz önüne alınız."
+  },
+  {
+    "id": "DINKULTURU8-T23-S08",
+    "prompt": "Hinduizm inancına göre insan, geçmiş hayatında işlediği eylemlerin sonucunda sürekli bir doğum, ölüm ve yeniden bedenlenme döngüsüne (samsara) mahkûmdur.\n\nİnsanın bu döngüden kurtularak nihai kurtuluşa ve ebedî huzura ulaşmasını ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mokşa",
+      "Veda",
+      "Parya",
+      "Brahman"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'de karma yasası sonucu oluşan ölüm-yeniden doğum (samsara) çarkından kurtulup tanrısal gerçekliğe ulaşmaya 'Mokşa' adı verilir.",
+    "hint": "İpucu: Hinduizm'de samsara çarkının kırılmasıyla elde edilen kurtuluş terimini hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T23-S09",
+    "prompt": "Budizm ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "choices": [
+      "Hindistan topraklarında ortaya çıkmış bir inanç sistemidir.",
+      "Hinduizm’in katı kast sistemine ve din adamları egemenliğine karşı çıkmıştır.",
+      "İbadet ve meditasyon mekânlarına genel olarak vihara adı verilir.",
+      "Tanrı kavramını inancın merkezine alıp çok tanrılı bir sistem geliştirmiştir."
+    ],
+    "correct": 3,
+    "explanation": "Budizm ilahi bir yaratıcı tanrı fikri üzerine kurulmamıştır; çok tanrılı bir panteon kurmak yerine insanın dünyevi arzulardan arınarak aydınlanmasına odaklanır.",
+    "hint": "İpucu: Budizm'in tanrı inancı konusundaki felsefi ve metafizik tutumunu düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T23-S10",
+    "prompt": "İslam hukukundaki temel kurallardan biri olan “Eşyada asıl olan ibahadır (mubahlıktır).” ilkesine göre; hakkında Kur’an ve sünnette açıkça yasaklayıcı bir delil bulunmayan her şey özünde helal, temiz ve serbest kabul edilir.\n\nBu ilke dikkate alındığında helal ve haramlar ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "choices": [
+      "Bir şeyin haram sayılması için dinde açık ve kesin bir hüküm bulunmalıdır.",
+      "İslam dininde haram kılınan şeylerin sayısı helallere göre oldukça sınırlıdır.",
+      "İnsanlar ve toplumlar kendi kanaatlerine göre yeni haramlar belirleyebilirler.",
+      "Dinen açıkça yasaklanmamış temiz ve faydalı nimetlerden yararlanmak serbesttir."
+    ],
+    "correct": 2,
+    "explanation": "İslam'da helal ve haram koyma yetkisi yalnızca Allah'a ve O'nun bildirmesiyle Hz. Peygamber'e aittir. İnsanlar veya toplumlar kendi istek ve kanaatlerine göre helali haram, haramı helal kılamazlar. Dolayısıyla insanların kendi kendilerine yeni haramlar belirleyebileceği söylenemez.",
+    "hint": "İpucu: İslam dininde helal ve haram sınırlarını belirleme yetkisinin kime ait olduğunu ve beşerî kanaatlerin bu konudaki geçerliliğini düşününüz."
   }
 ]
