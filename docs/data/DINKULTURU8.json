@@ -1688,5 +1688,135 @@
     "correct": 0,
     "explanation": "Hinduizm'deki kast sisteminin en üst tabakasını din adamları ve bilginlerden oluşan Brahmanlar meydana getirir. Kşatriyalar asker ve yönetici, Vaişyalar tüccar ve çiftçi, Sudralar ise işçi sınıfını oluşturur.",
     "hint": "İpucu: Kast piramidinin en tepesinde dinsel ritüelleri idare etmekle görevli olan din adamları sınıfı yer alır."
+  },
+  {
+    "id": "DINKULTURU8-T14-S01",
+    "prompt": "“Ölçtüğünüz zaman tastamam ölçün ve doğru terazi ile tartın. Bu hem daha hayırlıdır hem de neticesi bakımından daha güzeldir.” (İsra suresi, 35. ayet)\n\nBu ayet İslam iktisadındaki aşağıdaki ilkelerden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Ticarette dürüstlük ve adalet",
+      "Tüketimde modern usulleri seçmek",
+      "Maddi kazancın tamamını hibe etmek",
+      "Yalnızca tarımsal faaliyette bulunmak"
+    ],
+    "correct": 0,
+    "explanation": "Ayet; alışverişte tartı ve ölçüyü doğru yapmayı emrederek ticarette dürüstlük, hak gözetme ve adalet ilkesine dikkat çekmektedir.",
+    "hint": "İpucu: Ölçü ve tartıda hile yapmamak, hakka riayet etmekle ilgilidir."
+  },
+  {
+    "id": "DINKULTURU8-T14-S02",
+    "prompt": "Kur'an ve sünnette açık hükmü bulunmayan yeni bir meselenin dinî hükmünü, aralarındaki ortak illet (gerekçe) ve benzerlikten yola çıkarak hükmü bilinen bir meseleye dayandırma yöntemine ne ad verilir?",
+    "choices": [
+      "Kıyas",
+      "İcma",
+      "İnfak",
+      "Tevekkül"
+    ],
+    "correct": 0,
+    "explanation": "Hakkında açık hüküm bulunmayan yeni bir meseleyi, ortak gerekçe dolayısıyla hükmü bilinen bir meseleye benzeterek çözüme kavuşturmaya kıyas denir.",
+    "hint": "İpucu: Benzerlik ve ortak gerekçeden hareketle hüküm verme yöntemidir."
+  },
+  {
+    "id": "DINKULTURU8-T14-S03",
+    "prompt": "İslam dininin temel hedeflerinden biri aklın korunmasıdır.\n\nAşağıdakilerden hangisi doğrudan aklın korunması ilkesine yönelik bir dinî yasaktır?",
+    "choices": [
+      "Alkollü içecek ve uyuşturucu tüketmek",
+      "Alışverişte hileli mal satmak",
+      "İhtiyaç fazlası harcamada bulunmak",
+      "Yetimlerin mülkünü izinsiz kullanmak"
+    ],
+    "correct": 0,
+    "explanation": "Alkol ve uyuşturucu maddeler zihinsel melekeleri, iradeyi ve aklı doğrudan zedelediği için aklın korunması ilkesi gereğince haram kılınmıştır.",
+    "hint": "İpucu: Bilinci, muhakeme yeteneğini ve iradeyi doğrudan olumsuz etkileyen maddeleri düşününüz."
+  },
+  {
+    "id": "DINKULTURU8-T14-S04",
+    "prompt": "Tıbbi yöntemlerle iyileşme ümidi kalmayan bir hastanın acılarına son vermek amacıyla hayatının kasten sonlandırılmasına \"ötenazi\" denir. İslam âlimleri ötenaziyi kesinlikle caiz görmezler.\n\nBu uygulamanın caiz görülmemesinin temel sebebi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Canın dokunulmazlığı ve hayat hakkının yalnızca Allah’a ait olması",
+      "Tıbbi tedavi masraflarının hasta yakınına yük olması",
+      "Hastanın mülkiyet haklarını devretmemiş olması",
+      "Modern tıp teknolojilerinin gelişimini yavaşlatması"
+    ],
+    "correct": 0,
+    "explanation": "İslam'da hayat hakkı kutsaldır, canın sahibi Allah'tır ve canın korunması esastır; dolayısıyla kişinin kendi isteğiyle dahi olsa hayatına son verilemez.",
+    "hint": "İpucu: Zarurat-ı diniyye ilkelerinden canın dokunulmazlığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "DINKULTURU8-T14-S05",
+    "prompt": "Hinduizm’deki kast sisteminde hükümdarlar, soylular, askerler ve savaşçılardan oluşan tabaka aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kşatriyalar",
+      "Brahmanlar",
+      "Vayşyalar",
+      "Sudralar"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm kast sisteminde din adamları Brahmanlar; yönetici ve askerler Kşatriyalar; tüccar ve çiftçiler Vayşyalar; işçi ve hizmetkârlar Sudralardır.",
+    "hint": "İpucu: Kast piramidinde din adamlarının hemen altında yer alan asker ve yönetici sınıfını hatırlayınız."
+  },
+  {
+    "id": "DINKULTURU8-T14-S06",
+    "prompt": "Budizm öğretisinin temelini oluşturan ve insanın varoluşsal ıstırabını çözmeyi amaçlayan \"Dört Yüce Hakikat\" içinde aşağıdakilerden hangisi yer almaz?",
+    "choices": [
+      "Kurtuluş ancak tanrılara kurbanlar sunmakla mümkündür.",
+      "İnsan hayatı acı, ızdırap ve kederle doludur.",
+      "Acı ve ızdırabın kaynağı dünyevi arzu ve isteklerdir.",
+      "Arzulardan kurtulmanın yolu Sekiz Dilimli Yol’dur."
+    ],
+    "correct": 0,
+    "explanation": "Budizm tanrı merkezli kurban ve ritüelleri reddeder. Dört Yüce Hakikat; hayatın acı dolu olduğunu, acının kaynağını, dindirilebileceğini ve bunun Sekiz Dilimli Yol ile sağlanacağını öğretir.",
+    "hint": "İpucu: Budizm, Brahmanların kurban ve dinî ayin tekeline tepki olarak doğmuştur."
+  },
+  {
+    "id": "DINKULTURU8-T14-S07",
+    "prompt": "Taoizm’deki Yin-Yang ilkesine göre evrendeki zıt güçler birbirini tamamlar. Yin pasif, karanlık, soğuk ve dişil özellikleri; Yang ise aktif, aydınlık, sıcak ve eril özellikleri temsil eder.\n\nBuna göre aşağıdakilerden hangisi \"Yang\" ilkesi kapsamında yer alır?",
+    "choices": [
+      "Güneş",
+      "Gece",
+      "Soğuk",
+      "Karanlık"
+    ],
+    "correct": 0,
+    "explanation": "Yang aydınlığı, sıcaklığı, gündüzü, güneşi ve aktifliği temsil ederken gece, soğuk ve karanlık Yin kapsamındadır.",
+    "hint": "İpucu: Aydınlık ve sıcaklık veren olguyu seçiniz."
+  },
+  {
+    "id": "DINKULTURU8-T14-S08",
+    "prompt": "Konfüçyanizm’de ahlaki olgunluğa erişmiş, erdemli, toplumun barışı ve adaleti için çalışan ideal insan modelini ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Junzi",
+      "Vihara",
+      "Şiva",
+      "Nirvana"
+    ],
+    "correct": 0,
+    "explanation": "Konfüçyanizm'de üstün ve olgun ahlaka sahip erdemli insan modeline 'Junzi' (beyefendi/üstün insan) denir.",
+    "hint": "İpucu: Konfüçyüs'ün hedeflediği erdemli insan tipini niteleyen kavramı arayınız."
+  },
+  {
+    "id": "DINKULTURU8-T14-S09",
+    "prompt": "Hinduizm’de insanın bu hayatındaki niyet ve davranışlarının, bir sonraki hayatında hangi bedende veya sosyal tabakada dünyaya geleceğini belirleyen sebep-sonuç kanununa ne ad verilir?",
+    "choices": [
+      "Karma",
+      "Tripitaka",
+      "Wu wei",
+      "Tien"
+    ],
+    "correct": 0,
+    "explanation": "Hinduizm'de insanın eylemlerinin sonraki hayatını ve kastını belirlediği ahlaki nedensellik yasası Karma olarak adlandırılır.",
+    "hint": "İpucu: Yapılan her eylemin gelecekteki yaşamı şekillendirmesi ilkesidir."
+  },
+  {
+    "id": "DINKULTURU8-T14-S10",
+    "prompt": "“Allah alışverişi helal, faizi ise haram kılmıştır...” (Bakara suresi, 275. ayet)\n\nBu ayet İslam iktisadında aşağıdakilerden hangisini engellemeye yöneliktir?",
+    "choices": [
+      "Emeksiz ve haksız kazanç elde edilmesini",
+      "Toplumda ticari malların dolaşımını",
+      "Şirketleşerek üretim yapılmasını",
+      "Yardımlaşma amacıyla borç verilmesini"
+    ],
+    "correct": 0,
+    "explanation": "Faiz yasağı, risk ve emek olmaksızın haksız ve emeksiz kazanç sağlamayı engellemek ve ekonomik adaleti tesis etmek amacını taşır.",
+    "hint": "İpucu: Faizin taraflardan birine haksız, karşılıksız ve zahmetsiz getiri sağlamasını düşününüz."
   }
 ]
