@@ -3248,5 +3248,265 @@
     "correct": 1,
     "explanation": "Varlığın temelinde birbirinden bağımsız ve indirgenemez iki töz (ruh ve madde) olduğunu savunan görüşe düalizm (ikicilik) adı verilir.",
     "hint": "İpucu: Varlığı tek bir ilkeye değil, ruh ve madde olmak üzere 'iki' farklı tözün birlikteliğine dayandıran felsefi anlayıştır."
+  },
+  {
+    "id": "FELSEFE2-T26-S01",
+    "prompt": "İnsanın ahlaki eylemlerinde ne mutlak bir serbestliği ne de tümüyle önceden belirlenmiş bir çaresizliği vardır. İnsan, bilgi ve deneyimini artırarak kişiliğini geliştirdiği, aklını etkin biçimde kullandığı oranda kendi kararlarını kendisi verir ve özgürleşir. Dolayısıyla özgürlük, insanın kendi çabasıyla aşama aşama kazandığı bir olanaktır.\n\nBu parçadaki görüş, ahlak felsefesinde aşağıdaki yaklaşımlardan hangisiyle açıklanır?",
+    "choices": [
+      "Determinizm",
+      "Otodeterminizm",
+      "Fatalizm",
+      "Liberteryanizm"
+    ],
+    "correct": 1,
+    "explanation": "Otodeterminizm (özbelirlemecilik), insanın bilgi ve ahlaki bilincini geliştirdiği ölçüde özgürleşebileceğini savunan görüştür.",
+    "hint": "İpucu: İnsanın kendini eğitip geliştirerek kendi kararlarını belirleyebileceğini savunan 'özbelirlemeci' anlayışı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T26-S02",
+    "prompt": "Jeremy Bentham’a göre bir eylemin ahlaki açıdan iyi ya da kötü olduğunu belirleyen şey, o eylemin sonucunda ortaya çıkan faydadır. Ancak buradaki fayda yalnızca bireyin bencil çıkarlarını kapsamaz. Bir eylem, mümkün olan en fazla sayıda insana en yüksek düzeyde mutluluk ve fayda sağlıyorsa ahlaken doğrudur.\n\nBentham’ın bu düşüncesi aşağıdaki ahlak kuramlarından hangisini örneklendirir?",
+    "choices": [
+      "Evrensel faydacılık (Utilitarizm)",
+      "Bireyci hazcılık (Hedonizm)",
+      "Kadercilik (Fatalizm)",
+      "Hiççilik (Nihilizm)"
+    ],
+    "correct": 0,
+    "explanation": "En çok sayıda kişiye en yüksek düzeyde fayda ve mutluluk sağlamayı ahlaki iyinin temeli sayan görüş utilitarizmdir (toplumsal faydacılık).",
+    "hint": "İpucu: Bireysel menfaatin ötesinde, olabildiğince çok insanın ortak yararını ve mutluluğunu hedefleyen yaklaşımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T26-S03",
+    "prompt": "Friedrich Schiller’e göre sanat, insanın gündelik yaşamın baskılarından ve doğanın zorunluluklarından kurtulduğu özgür bir alandır. Sanat etkinliği sırasında insan tıpkı bir çocuk gibi hiçbir pratik amaç, kural ya da çıkar gözetmeksizin kendini gerçekleştirebilir. Bu nedenle Schiller, “İnsan ancak oynadığı zaman tam bir insandır.” demiştir.\n\nBu parça sanatın aşağıdaki yaklaşımlardan hangisiyle açıklandığını göstermektedir?",
+    "choices": [
+      "Yansıtma ve taklit olarak sanat",
+      "Oyun olarak sanat",
+      "Yaratma olarak sanat",
+      "Toplumsal fayda olarak sanat"
+    ],
+    "correct": 1,
+    "explanation": "Schiller, sanatın insanı çıkar ve baskılardan kurtaran, oyun gibi kuralsız ve özgür bir etkinlik olduğunu öne sürmüştür (oyun olarak sanat kuramı).",
+    "hint": "İpucu: Parçada sanatın hiçbir çıkar gütmeksizin, özgürleşmeyi sağlayan çocuksu bir etkinlik ve eğlenceye benzetildiğine dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE2-T26-S04",
+    "prompt": "Kant’a göre estetik bir beğeni yargısında bulunurken kişi, nesneden herhangi bir kişisel çıkar ya da pratik fayda beklememelidir. “Bu tablo güzeldir.” derken kişi sadece kendi hazzını değil, akıl sahibi tüm varlıkların da bunu güzel bulması gerektiğini düşünür. Dolayısıyla estetik yargılar duygusal bir temele dayansa da çıkarsızlık ilkesi sayesinde herkes için geçerli evrensel bir nitelik kazanır.\n\nKant’ın bu yaklaşımından çıkarılabilecek temel yargı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Sanat yalnızca dış dünyadaki varlıkların aslına uygun kopyalanmasıdır.",
+      "Ortak estetik yargılar çıkarsız ve nesnel bir beğeniyle mümkündür.",
+      "Güzellik algısı tamamen bireysel olup herkes için değişir.",
+      "Sanat eserinin değeri sağladığı maddi kazançla ölçülür."
+    ],
+    "correct": 1,
+    "explanation": "Kant, estetik yargıların kişisel çıkarlardan arınmış olması durumunda ortak ve evrensel bir beğeni oluşturabileceğini savunur.",
+    "hint": "İpucu: Çıkarsızlığın bireysel beğenileri herkes için geçerli ortak bir zemine nasıl taşıdığına odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T26-S05",
+    "prompt": "İbn Haldun’a göre insan, tek başına ihtiyaçlarını karşılayamayacak ve diğer yırtıcı canlıların saldırılarına karşı kendini savunamayacak derecede zayıftır. Bu nedenle insanların bir arada yaşaması ve dayanışma içinde bulunması zorunludur. Ancak birlikte yaşama durumu, insanlar arasında haksızlık ve çatışma ihtimalini doğurduğundan bu kargaşayı önleyecek bir otoriteye, yani devlete ihtiyaç duyulur. Dolayısıyla devlet, insan doğasının zorunlu bir sonucudur.\n\nİbn Haldun’un bu görüşü, devletin kökenine ilişkin aşağıdaki yaklaşımlardan hangisini destekler?",
+    "choices": [
+      "Devletin insanlar arası sözleşmeyle kurulmuş yapay bir varlık olduğunu",
+      "Devletin insan doğasının gereği olarak ortaya çıkmış doğal bir kurum olduğunu",
+      "Devlet otoritesinin mutlak bir baskı aracından ibaret olduğunu",
+      "Devletin toplumun gelişimini engelleyen gereksiz bir düzen olduğunu"
+    ],
+    "correct": 1,
+    "explanation": "İbn Haldun, insanın toplumsal doğası ve korunma ihtiyacı sebebiyle devleti canlı bir organizma gibi kendiliğinden oluşan doğal bir kurum olarak görür.",
+    "hint": "İpucu: Devletin bireylerin sonradan yaptığı yapay bir anlaşmadan mı yoksa insanın biyolojik ve sosyal doğasından mı doğduğuna dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE2-T26-S06",
+    "prompt": "Bireylerin devletten kendilerine belirli olanaklar sunmasını, toplumsal ve iktisadi güvence sağlamasını talep edebildiği haklar grubudur. Kişinin insanca yaşamasını güvence altına almayı amaçlayan bu haklara eğitim hakkı, sağlık hizmetlerinden yararlanma hakkı ve çalışma hakkı örnek olarak verilebilir.\n\nBu parçada sözü edilen hak kategorisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kişisel haklar",
+      "Sosyal ve ekonomik haklar",
+      "Siyasal haklar",
+      "Aktif statü hakları"
+    ],
+    "correct": 1,
+    "explanation": "Eğitim, sağlık, çalışma ve barınma gibi devletten pozitif edimler talep eden haklar, sosyal ve ekonomik haklar grubuna girer.",
+    "hint": "İpucu: Bireye devlet tarafından eğitim, sağlık ve çalışma gibi alanlarda refah ve destek sağlayan hak türünü düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T26-S07",
+    "prompt": "Evrende muazzam bir ahenk, incelikli bir denge ve amaca yönelik işleyen bir sistem vardır. Güneş sistemindeki gezegenlerin yörüngelerinden canlıların vücutlarındaki organların kusursuz işleyişine kadar her şey, her bir parçanın bir gayeye göre planlandığını gösterir. Böylesi karmaşık ve mükemmel bir düzenin kör tesadüflerle ortaya çıkması olanaksızdır; o hâlde bu düzeni amaçlı biçimde tasarlayan üstün bir yaratıcı vardır.\n\nBu parçada Tanrı’nın varlığına ilişkin ileri sürülen argüman aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ontolojik argüman",
+      "Kozmolojik argüman",
+      "Teleolojik (düzen ve amaç) argüman",
+      "Ahlak argümanı"
+    ],
+    "correct": 2,
+    "explanation": "Evrendeki kusursuz düzeni, dengeyi ve amaca uygunluğu öne sürerek Tanrı'nın varlığını kanıtlamaya çalışan akıl yürütmeye teleolojik (gaye ve nizam) argüman denir.",
+    "hint": "İpucu: Evrendeki uyum, denge ve planlı 'amaç' unsurlarına dayanan delili arayınız."
+  },
+  {
+    "id": "FELSEFE2-T26-S08",
+    "prompt": "Din felsefesi ile teoloji birbirinden farklı hedeflere ve yöntemlere sahiptir. Teoloji, belirli bir inanç sistemini mutlak doğru kabul ederek o inancın öğretilerini savunur ve cemaatini ikna etmeyi amaçlar. Buna karşılık din felsefesi; belirli bir dine taraf olmadan tüm dinî inançları, kavramları ve iddiaları akılcı, bağımsız ve eleştirel bir yaklaşımla inceler.\n\nBu açıklamaya göre aşağıdakilerden hangisi din felsefesinin bir özelliğidir?",
+    "choices": [
+      "Ait olduğu dinin kutsal metinlerini tartışmasız kabul etmesi",
+      "İnanç konularını nesnel ve rasyonel bir temelde sorgulaması",
+      "Din karşıtı tüm görüşleri çürütmeyi görev edinmesi",
+      "Belli bir mezhebin ritüellerini meşrulaştırmaya çalışması"
+    ],
+    "correct": 1,
+    "explanation": "Din felsefesi tarafsız, nesnel ve eleştirel bir tutum sergileyerek din kavramını rasyonel yöntemlerle sorgular; savunmacı ve dogmatik değildir.",
+    "hint": "İpucu: Din felsefesinin herhangi bir dine taraf olmadan, eleştirel akıl yürüterek genel bir sorgulama yaptığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "FELSEFE2-T26-S09",
+    "prompt": "Thomas Kuhn’a göre bilim, sürekli olarak üst üste eklenen doğrularla kesintisiz bir biçimde ilerlemez. Bilimsel gelişim; belirli bir dönemde bilim insanları topluluğunca paylaşılan ortak inanç, yöntem ve ilkeler bütününün (paradigmanın) zamanla ortaya çıkan sorunları çözememesi ve yaşanan krizler sonucunda yeni bir bakış açısıyla yer değiştirmesiyle, yani devrimsel sıçramalarla gerçekleşir.\n\nBu parçaya göre Kuhn’un bilim anlayışıyla ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Bilimsel bilgi mutlak ve değişmez kesin hakikatlerden oluşur.",
+      "Bilim düz ve kesintisiz bir birikim çizgisiyle yol alır.",
+      "Bilimsel ilerleme paradigma değişimleri ve kırılmalarla meydana gelir.",
+      "Bilim insanlarının kişisel kabulleri bilimsel gelişimi asla etkilemez."
+    ],
+    "correct": 2,
+    "explanation": "Thomas Kuhn, bilimin doğrusal ve kümülatif değil; bunalımlar ve devrimsel paradigma değişimleri yoluyla sıçramalı olarak ilerlediğini savunur.",
+    "hint": "İpucu: Kuhn'un devrimci bilim modelinde yer alan 'kriz', 'sıçrama' ve 'kırılma' kavramlarına dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE2-T26-S10",
+    "prompt": "Sokrates, hiçbir geometri eğitimi almamış bir köleye yalnızca doğru sorular yönelterek zor bir geometri problemini çözdürmeyi başarmıştır. Sokrates’e göre bu durum, bilginin dış dünyadan duyular aracılığıyla zihne aktarılmadığını, aksine doğuştan insan aklında gizil olarak hazır bulunduğunu gösterir. Öğretmenin görevi yeni bilgi öğretmek değil, ruhta uyur hâlde bulunan bilgileri açığa çıkarmaktır.\n\nSokrates’in bu yaklaşımı bilgi kuramındaki aşağıdaki görüşlerden hangisine dayanmaktadır?",
+    "choices": [
+      "Duyumculuk (Sensüalizm)",
+      "Akılcılık (Rasyonalizm)",
+      "Deneycilik (Ampirizm)",
+      "Faydacılık (Pragmatizm)"
+    ],
+    "correct": 1,
+    "explanation": "Sokrates, bilgilerin doğuştan akılda var olduğunu savunan rasyonalist (akılcı) bir filozoftur. Bilgiyi sorularla açığa çıkarma yöntemine maiotik (doğurtma) adı verilir.",
+    "hint": "İpucu: Bilgilerin sonradan deneyimle değil, doğuştan akılda var olduğunu ileri süren felsefi akımı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T27-S01",
+    "prompt": "Immanuel Kant’a göre bir eylemin ahlaki değeri, o eylemin doğuracağı sonuçlara ya da sağlayacağı menfaate göre belirlenemez. Bir davranış sırf başkalarının beğenisini kazanmak veya cezadan kaçınmak amacıyla yapılmışsa ahlaki bir erdem taşımaz. Gerçek ahlaki eylem, yalnızca ödev bilinciyle ve hiçbir koşula bağlı olmaksızın sadece \"öyle yapılması gerektiği için\" yerine getirilen eylemdir.\n\nBu parçadan Kant’ın ahlak anlayışıyla ilgili aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Ahlaki eylemin amacı en yüksek düzeyde hazza ulaşmaktır.",
+      "Bir eylemin ahlaki niteliğini belirleyen temel unsur niyettir.",
+      "İyinin ve kötünün ölçütü toplumsal faydaya dayalıdır.",
+      "Bireyin ahlaki eylemlerinde evrensel bir ilkeden söz edilemez."
+    ],
+    "correct": 1,
+    "explanation": "Kant'ın ödev ahlakına göre bir eylemin ahlaki değeri sonucunda değil, eylemin arkasındaki iyi niyette ve ödeve uygunlukta yatar.",
+    "hint": "İpucu: Eylemin sonucundaki çıkar değil, eylemi yaptıran içsel ilke ve iyi niyet üzerinde durulduğuna dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE2-T27-S02",
+    "prompt": "Friedrich Nietzsche’ye göre geleneksel ahlak sistemleri, güçlü ve yaratıcı insanların potansiyelini baskılayan bir köle ahlakından ibarettir. İnsan, toplumun ve dinin dayattığı tüm hazır değerleri reddetmeli; kendi değerlerini kendisi inşa eden bir varlığa dönüşmelidir. Dolayısıyla herkes için geçerli nesnel bir ahlak yasasından söz edilemez.\n\nBu parçada savunulan görüş aşağıdaki yaklaşımlardan hangisiyle ilişkilidir?",
+    "choices": [
+      "Ahlaki nihilizm",
+      "Utilitarizm",
+      "Entüisyonizm",
+      "Deontoloji"
+    ],
+    "correct": 0,
+    "explanation": "Nietzsche, yerleşik ahlaki değerleri ve evrensel ahlak yasalarını bütünüyle reddederek ahlaki nihilizmin (hiççiliğin) temsilcisi olmuştur.",
+    "hint": "İpucu: Mevcut tüm ahlaki kuralları ve evrensel ahlak yasasını inkâr eden 'hiççilik' anlayışını düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T27-S03",
+    "prompt": "Sanat, doğada hazır bulunan varlıkların birebir kopyalanması değildir. Doğa mükemmel olmaktan uzaktır; sanatçı ise hayal gücü ve yaratıcılığı sayesinde doğada var olmayan yeni, özgün ve eşsiz bir estetik form ortaya koyar. Gerçek bir sanat eseri, ancak sanatçının zihnindeki yaratıcı dehanın bir ürünü olarak varlık kazanır.\n\nBu yaklaşım sanatın aşağıdaki kuramlarından hangisine dayanmaktadır?",
+    "choices": [
+      "Taklit olarak sanat",
+      "Oyun olarak sanat",
+      "Yaratma olarak sanat",
+      "Arınma olarak sanat"
+    ],
+    "correct": 2,
+    "explanation": "Sanatçının doğayı taklit etmekle yetinmeyip hayal gücüyle doğada olmayan özgün formlar meydana getirmesi 'yaratma olarak sanat' kuramıdır.",
+    "hint": "İpucu: Sanatçının doğayı kopyalamayıp kendi hayal gücüyle yepyeni bir form meydana getirmesine odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T27-S04",
+    "prompt": "Gelecekte teknolojinin veya baskıcı rejimlerin insanlığı götürebileceği tehlikeleri anlatmak amacıyla kurgulanan, bireysel özgürlüklerin yok edildiği ve mutsuzluğun egemen olduğu karanlık toplum tasarımlarına \"korku ütopyası\" ya da \"distopya\" denir.\n\nBuna göre aşağıdakilerden hangisi bir distopya örneğidir?",
+    "choices": [
+      "Platon - Devlet",
+      "George Orwell - 1984",
+      "Thomas More - Ütopya",
+      "Tommaso Campanella - Güneş Ülkesi"
+    ],
+    "correct": 1,
+    "explanation": "George Orwell'ın '1984' adlı eseri, bireysel özgürlüklerin yok edildiği totaliter bir geleceği anlatan istenmeyen bir ütopya (distopya) örneğidir.",
+    "hint": "İpucu: İdeal ve kusursuz bir düzen yerine, baskıcı bir geleceğe karşı uyarı niteliği taşıyan eseri hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T27-S05",
+    "prompt": "Max Weber’e göre siyasal iktidarın meşruiyeti farklı temellere dayanabilir. Eğer bir yönetimde egemenlik; toplumun geçmişten devraldığı alışkanlıklara, kutsal sayılan törelere ve babadan oğula geçen köklü adetlere dayanılarak sürdürülüyorsa bu otorite türü ortaya çıkar.\n\nBu parçada sözü edilen otorite türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasyonel-yasal otorite",
+      "Karizmatik otorite",
+      "Geleneksel otorite",
+      "Demokratik otorite"
+    ],
+    "correct": 2,
+    "explanation": "Köklü adetlere, göreneklere ve geçmişten gelen törelere dayanan meşruiyet türü geleneksel otoritedir.",
+    "hint": "İpucu: İktidarın dayanağı olarak törelere, adetlere ve geçmişten gelen alışkanlıklara vurgu yapılmıştır."
+  },
+  {
+    "id": "FELSEFE2-T27-S06",
+    "prompt": "St. Anselmus ve Descartes tarafından savunulan bu argümana göre Tanrı, kendisinden daha yetkini ve mükemmeli tasavvur edilemeyen en üstün varlıktır. Zihnimizde böylesine mükemmel bir varlık fikri varsa, mükemmellik niteliği zorunlu olarak var olmayı da içerir. Çünkü yalnızca zihinde bulunup gerçeklikte var olmamak bir eksikliktir. Dolayısıyla Tanrı kavramının bizzat tanımı gereği Tanrı vardır.\n\nBu parçada açıklanan argüman aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kozmolojik argüman",
+      "Ontolojik argüman",
+      "Teleolojik argüman",
+      "Ahlak argümanı"
+    ],
+    "correct": 1,
+    "explanation": "Doğrudan Tanrı kavramının tanımından ve 'mükemmel varlık' ideasından hareketle Tanrı'nın varlığını zorunlu gören kanıt ontolojik argümandır.",
+    "hint": "İpucu: Dış dünyadaki düzene veya evrendeki nedenselliğe değil, doğrudan zihindeki 'en yetkin varlık' kavramına dayanan kanıtı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T27-S07",
+    "prompt": "İlk Çağ filozofu Protagoras “Tanrılar hakkında ne var olduklarını ne de yok olduklarını bilebilirim; çünkü bilmemi engelleyen pek çok şey vardır: Konunun karanlığı ve insan ömrünün kısalığı.” demiştir. Bu görüşe göre Tanrı'nın varlığı ya da yokluğu insan aklının sınırlarını aştığı için bu konuda kesin bir yargıya varılamaz.\n\nBu parçada açıklanan görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Agnostisizm (Bilinemezcilik)",
+      "Deizm (Yaradanacılık)",
+      "Panteizm (Tüm-tanrıcılık)",
+      "Ateizm (Tanrıtanımazlık)"
+    ],
+    "correct": 0,
+    "explanation": "Tanrı'nın varlığının da yokluğunun da bilinemeyeceğini, insan zihninin bunu kavramaya yetmeyeceğini savunan görüş agnostisizmdir.",
+    "hint": "İpucu: Tanrı'nın varlığı veya yokluğu konusunda kesin bir hüküm vermekten kaçınan, bilinemezliği savunan anlayışı arayınız."
+  },
+  {
+    "id": "FELSEFE2-T27-S08",
+    "prompt": "Mantıkçı pozitivistlere göre bilim, bilimsel faaliyetler tamamlandıktan sonra ortaya çıkan kesin, doğrulanmış önermeler ve kurallar bütünüdür. Bilimi anlamak için bilim insanlarının psikolojik durumlarını, kişisel inançlarını ya da yaşadıkları dönemin toplumsal koşullarını incelemeye gerek yoktur; yalnızca ortaya konmuş bitmiş teoriler mantıksal çözümlemeye tabi tutulmalıdır.\n\nBu yaklaşım bilim felsefesinde aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Etkinlik olarak bilim",
+      "Sezgicilik olarak bilim",
+      "Ürün olarak bilim",
+      "Eleştirel bilim"
+    ],
+    "correct": 2,
+    "explanation": "Bilimi insan faktöründen ve süreçten bağımsız, ortaya çıkan bitmiş kuramlar ve önermeler bütünü olarak gören klasik yaklaşım 'ürün olarak bilim' anlayışıdır.",
+    "hint": "İpucu: Bilimsel süreci ve bilim insanını değil, sürecin sonunda ortaya çıkan nihai neticeyi ve teorileri temel alan bakış açısını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T27-S09",
+    "prompt": "John Locke’a göre insan zihni doğuştan \"tabula rasa\" yani boş bir levha gibidir. Doğuştan gelen hiçbir bilgi, ilke veya fikir zihinde hazır bulunmaz. Zihnimizdeki tüm tasarımlar, kavramlar ve bilgiler sonradan duyularımız ve deneyimlerimiz aracılığıyla bu boş levhaya işlenir.\n\nBu parçadan aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "Bilgilerimizin kaynağı yalnızca akılda doğuştan var olan ilkelerdir.",
+      "Doğru bilgiye ancak mistik bir sezgi yoluyla ulaşılabilir.",
+      "Deneyimden gelmeyen hiçbir bilgi zihinde var olamaz.",
+      "Dış dünyanın gerçekliğinden şüphe etmek tek yöntemdir."
+    ],
+    "correct": 2,
+    "explanation": "Locke'un ampirizminde insan zihni doğuştan boştur ve tüm bilgiler duyu ve deneyimler yoluyla sonradan edinilir.",
+    "hint": "İpucu: Zihnin başlangıçta boş olduğu ve her şeyin duyusal deneyim yoluyla kazanıldığı vurgusuna odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T27-S10",
+    "prompt": "Bir filozofun ortaya koyduğu felsefi sistemdeki önermelerin birbiriyle çelişmemesi, savunulan ana fikrin parçaları arasında mantıksal bir uyumun bulunması beklenir. Eğer bir düşünür metninin başında savunduğu bir temel ilkeyi, metnin ilerleyen bölümlerinde inkâr ediyorsa felsefi düşüncenin inandırıcılığı kaybolur.\n\nBu parçada felsefi düşüncenin aşağıdaki niteliklerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "Öznel olma",
+      "Tutarlı olma",
+      "Evrensel olma",
+      "Kümülatif olma"
+    ],
+    "correct": 1,
+    "explanation": "Düşüncelerin birbiriyle çelişmemesi ve mantıksal bir ahenk taşıması felsefi bilginin tutarlı olma özelliğidir.",
+    "hint": "İpucu: Önermeler arasında mantıksal çelişkinin bulunmaması ve fikirlerin birbiriyle uyumlu olması durumunu ifade eden kavramı düşününüz."
   }
 ]
