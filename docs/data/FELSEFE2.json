@@ -1818,5 +1818,135 @@
     "correct": 0,
     "explanation": "Dış dünyadaki olaylardan veya düzenden değil, doğrudan zihindeki mükemmel varlık kavramından ve Tanrı'nın tanımından hareketle varlığını kanıtlayan görüş ontolojik argümandır.",
     "hint": "İpucu: Evrendeki düzenden veya nedensellikten değil, doğrudan zihindeki 'mükemmel varlık' kavramının özünden yola çıkan kanıtı düşünün."
+  },
+  {
+    "id": "FELSEFE2-T15-S01",
+    "prompt": "Jeremy Bentham’a göre ahlaki eylemin temel amacı mutluluktur. Bir eylemin ahlaki açıdan \"iyi\" ya da \"doğru\" sayılması, sağladığı faydaya bağlıdır. Buradaki fayda bireyin sadece kendi bencil çıkarı değil; eylemden etkilenen olabildiğince çok sayıda insanın en yüksek düzeyde haz alması ve acıdan uzaklaşmasıdır.\n\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?",
+    "choices": [
+      "Ahlaki eylemin değeri, kişinin taşıdığı iyi niyetten kaynaklanır.",
+      "Mümkün olan en fazla kişinin mutluluğunu sağlayan eylem ahlakidir.",
+      "Evrensel bir ahlak yasasının varlığından söz etmek mümkün değildir.",
+      "Birey, yalnızca kendi hazzını gözettiği ölçüde erdemli bir yaşam sürer."
+    ],
+    "correct": 1,
+    "explanation": "Jeremy Bentham'ın faydacı ahlak anlayışına (utilitarizm) göre ahlaki iyiyi belirleyen ölçüt, mümkün olan en çok sayıda insanın en yüksek mutluluğudur.",
+    "hint": "İpucu: Metinde eylemin ahlaki değerinin toplumdaki birey sayısıyla ve sağlanan faydayla nasıl ilişkilendirildiğine dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE2-T15-S02",
+    "prompt": "İnsan, eylemlerinde bulunurken herhangi bir içsel ya da dışsal gücün baskısı altında değildir. Birey, tercihlerini hiçbir nedensel zorunluluk olmaksızın kendi iradesiyle yapar ve bu sayede eylemlerinin tüm ahlaki sorumluluğunu üstlenir. İnsanın önceden belirlenmiş bir kaderi olmadığı gibi, doğa yasaları da onun iradesini kısıtlayamaz.\n\nBu görüş, insanın ahlaki eylemlerinde özgür olup olmadığı problemiyle ilgili aşağıdaki yaklaşımlardan hangisine uygundur?",
+    "choices": [
+      "Determinizm",
+      "İndeterminizm",
+      "Fatalizm",
+      "Otodeterminizm"
+    ],
+    "correct": 1,
+    "explanation": "İndeterminizm, insanın eylemlerinde hiçbir neden veya baskı tarafından belirlenmediğini, tam bir seçim özgürlüğüne sahip olduğunu savunur.",
+    "hint": "İpucu: Bireyin hiçbir belirlenim veya zorunluluk altında olmadan mutlak serbestçe karar verebildiğini savunan kavramı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T15-S03",
+    "prompt": "Platon’a göre sanatçı, duyular dünyasındaki varlıkları taklit eder. Ancak duyusal dünya da asıl gerçeklik olan idealar dünyasının bir kopyasıdır. Bu nedenle sanatçının yaptığı şey, taklidin taklidini yapmaktan öteye gidemez. Sanat, gerçeği doğrudan yansıtamaz; sadece bir yansımayı yeniden üretir.\n\nPlaton’un bu düşüncesi sanatın doğasına ilişkin aşağıdaki kuramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Yaratma olarak sanat",
+      "Oyun olarak sanat",
+      "Taklit olarak sanat",
+      "Sezgi olarak sanat"
+    ],
+    "correct": 2,
+    "explanation": "Platon'un sanatı bir kopyanın kopyası (mimesis) olarak görmesi, sanatı 'taklit olarak sanat' kuramı çerçevesinde ele aldığını gösterir.",
+    "hint": "İpucu: Dış dünyadaki ve nesneler dünyasındaki varlıkların sanatta kopyalanması (mimesis) fikrine odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T15-S04",
+    "prompt": "Estetik bir değerlendirme sürecinde rol oynayan kavramlardan biri, sanat eserini inceleyen, ondan haz alan veya onu estetik bir duyguyla alımlayan bilinçli insanı ifade eder.\n\nBu açıklamada tanımı verilen kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Estetik özne",
+      "Estetik nesne",
+      "Estetik yargı",
+      "Estetik değer"
+    ],
+    "correct": 0,
+    "explanation": "Estetik nesneye yönelen, onu algılayan ve estetik bir duygu ya da beğeni geliştiren kişiye (alımlayıcıya) estetik özne (süje) denir.",
+    "hint": "İpucu: Sanat eserine yönelip beğeni duygusunu yaşayan 'bilinçli insan/alımlayıcı' kavramını düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T15-S05",
+    "prompt": "Thomas Hobbes’a göre insanlar, devletin bulunmadığı doğa durumunda birbirlerine karşı güvensizdir ve sürekli bir çatışma hâlindedir. İnsanlar, can ve mal güvenliklerini korumak amacıyla sahip oldukları hak ve yetkileri kendi aralarında anlaşarak mutlak bir güce (devlete) devretmişlerdir.\n\nBu parçaya göre devletin ortaya çıkışı aşağıdakilerden hangisiyle açıklanabilir?",
+    "choices": [
+      "İnsan doğasının bir uzantısı olan organik bir zorunlulukla",
+      "Bireylerin can güvenliğini sağlamak için yaptıkları uzlaşmayla",
+      "İlahi bir buyruğun toplum yaşamına aktarılmasıyla",
+      "Doğal düzenin devamını sağlayan erdemli yöneticilerin çabasıyla"
+    ],
+    "correct": 1,
+    "explanation": "Hobbes'a göre devlet, insanların doğa durumundaki güvensizlik ve çatışma ortamından kurtulmak için karşılıklı uzlaşarak (toplumsal sözleşmeyle) oluşturdukları yapay bir kurumdur.",
+    "hint": "İpucu: Doğa durumundaki kargaşadan kurtulmak için insanların karşılıklı olarak yaptıkları anlaşmayı göz önünde bulundurunuz."
+  },
+  {
+    "id": "FELSEFE2-T15-S06",
+    "prompt": "Vatandaşların devlet yönetimine katılmasını, yöneticileri belirlemesini veya denetlemesini sağlayan haklara siyasal haklar denir.\n\nBuna göre, aşağıdakilerden hangisi siyasal haklar kapsamında değerlendirilir?",
+    "choices": [
+      "Mülk edinme hakkı",
+      "Özel hayatın gizliliği hakkı",
+      "Seçme ve seçilme hakkı",
+      "Sağlık hizmetlerinden yararlanma hakkı"
+    ],
+    "correct": 2,
+    "explanation": "Seçme ve seçilme, partiye üye olma, dilekçe hakkı gibi haklar bireylerin yönetime katılmasını sağlayan siyasal (aktif statü) haklarıdır.",
+    "hint": "İpucu: Bireyin iktidarın oluşumuna ve yönetime doğrudan katılımını sağlayan hakkı arayınız."
+  },
+  {
+    "id": "FELSEFE2-T15-S07",
+    "prompt": "I. Tek bir dine ait inançları ve kutsal metinleri mutlak doğru kabul eder.\nII. İnançları eleştirel, akılcı ve nesnel bir bakış açısıyla inceler.\nIII. İnandığı dinin kabullerini savunur ve temellendirmeye çalışır.\nIV. Bütün dinlere eşit mesafede yaklaşarak din olgusunu genel olarak sorgular.\n\nNumaralanmış ifadelerden hangileri din felsefesinin özelliklerindendir?",
+    "choices": [
+      "I ve III",
+      "II ve IV",
+      "I ve IV",
+      "II ve III"
+    ],
+    "correct": 1,
+    "explanation": "Din felsefesi teolojiden farklı olarak nesnel, eleştirel, akılcıdır ve dinlere eşit mesafeden bakarak din olgusunu sorgular (II ve IV). I ve III ise teolojinin özellikleridir.",
+    "hint": "İpucu: Din felsefesinin tarafsız, bütüncül ve sorgulayıcı niteliklerini belirleyiniz."
+  },
+  {
+    "id": "FELSEFE2-T15-S08",
+    "prompt": "Tanrı ile evren bir ve aynı şeydir. Evrende var olan her şey Tanrı’nın bir parçası veya görünümüdür. Doğanın dışında veya ondan bağımsız, doğaüstü kişisel bir yaratıcı Tanrı yoktur; evren bizzat Tanrı’nın kendisidir.\n\nBu parçada açıklanan Tanrı anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deizm",
+      "Panteizm",
+      "Teizm",
+      "Agnostisizm"
+    ],
+    "correct": 1,
+    "explanation": "Tanrı ile evreni bir ve özdeş kabul eden, her şeyin Tanrı olduğunu savunan tüm-tanrıcı görüş panteizmdir.",
+    "hint": "İpucu: Evren ile Tanrı'yı özdeş kılan 'tüm-tanrıcılık' anlayışını anımsayınız."
+  },
+  {
+    "id": "FELSEFE2-T15-S09",
+    "prompt": "Thomas Kuhn’a göre bilim, geçmişten günümüze düz ve kesintisiz bir birikimle ilerlemez. Belli bir dönemde bilim insanları topluluğunun benimsediği ve olayları açıklamak için kullandığı ortak bir bakış açısı vardır. Ancak bu anlayışın çözemediği sorunlar arttığında bir bunalım dönemi yaşanır ve yerini yeni bir anlayışa bırakır.\n\nKuhn’un belirli bir dönemde bilimsel çevrelerce paylaşılan bu ortak kavramsal çerçeveyi ve dünya görüşünü ifade etmek için kullandığı kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğrulama",
+      "Paradigma",
+      "Tümevarım",
+      "Yanlışlama"
+    ],
+    "correct": 1,
+    "explanation": "Thomas Kuhn'a göre belli bir dönemde bilim topluluğunun kabul ettiği ortak inançlar, kurallar ve dünya görüşü 'paradigma' kavramıyla ifade edilir.",
+    "hint": "İpucu: Bilim insanlarının dünyayı algılamasını ve araştırmalarını yönlendiren ortak kavramsal çatıyı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T15-S10",
+    "prompt": "Bir bilginin doğruluğu; bir kişinin tek başına kabul etmesiyle değil, toplumun veya bir topluluğu oluşturan üyelerin büyük bir çoğunluğunun o bilgi üzerinde ortak bir kabule ve uzlaşmaya varmasıyla ölçülür.\n\nBu açıklama, doğru bilginin ölçütlerinden hangisine aittir?",
+    "choices": [
+      "Tümel uzlaşım",
+      "Uygunluk",
+      "Tutarlılık",
+      "Yararlılık"
+    ],
+    "correct": 0,
+    "explanation": "Bir önermenin ya da bilginin doğruluğunun herkesin veya çoğunluğun ortak kabulüne dayanması 'tümel uzlaşım' ölçütüdür.",
+    "hint": "İpucu: Bireylerin veya çoğunluğun ortak bir fikir birliğine varması anlamına gelen kavrama odaklanınız."
   }
 ]
