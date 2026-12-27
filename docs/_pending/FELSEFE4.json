@@ -1,0 +1,106 @@
+[
+  {
+    "id": "FELSEFE4-T01-S01",
+    "prompt": "18-19. yüzyıl felsefesi, aklın ve deneyin ön plana çıktığı, geleneksel ve dogmatik kabullerin sorgulandığı Aydınlanma Dönemi'ni temsil eder.\n\nBuna göre aşağıdakilerden hangisi 18-19. yüzyıl felsefesinin temel özelliklerinden biri değildir?",
+    "choices": [
+      "Aklın rehberliği ve eleştirel düşünce benimsenmiştir.",
+      "Düşünce özgürlüğü ve temel insan hakları savunulmuştur.",
+      "Bilginin doğruluğunda dinî otoritelerin görüşleri esas alınmıştır.",
+      "Toplumsal ve siyasi yaşamda akılcı reformlar önerilmiştir."
+    ],
+    "correct": 2,
+    "explanation": "18-19. yüzyıl Aydınlanma felsefesi dinî otoritelerin ve dogmaların yerine aklı, deneyi ve insan merkezli düşünceyi temel almıştır.",
+    "hint": "İpucu: Aydınlanma düşüncesinin geleneksel otoritelere karşı aklı ön plana çıkarma amacını düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T01-S02",
+    "prompt": "Kant’a göre bilginin ham maddesi duyular aracılığıyla dış dünyadan gelir; ancak bu verilerin bilgi hâline dönüşebilmesi için aklın doğuştan getirdiği kalıplarda (kategorilerde) işlenmesi gerekir. Yalnızca deney ya da yalnızca akıl tek başına bilgiyi oluşturamaz.\n\nKant’ın bu parçada açıklanan ve rasyonalizm ile empirizmi sentezleyen bilgi anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kritisizm (Eleştiricilik)",
+      "Pozitivizm (Olguculuk)",
+      "Pragmatizm (Faydacılık)",
+      "Entüisyonizm (Sezgicilik)"
+    ],
+    "correct": 0,
+    "explanation": "Kant, aklı ve deneyi birleştiren eleştirel felsefesiyle Kritisizm akımının kurucusudur.",
+    "hint": "İpucu: Akıl ile deneyimi uzlaştıran ve bilginin sınırlarını 'eleştirel' süzgeçten geçiren yaklaşımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T01-S03",
+    "prompt": "Bentham’a göre bir eylemin ahlaki açıdan değerli olup olmadığını belirleyen ölçüt, eylemin doğurduğu sonuçtur. Bir davranış ne kadar çok insana haz ve fayda sağlıyorsa o kadar ahlakidir. İnsan doğası gereği acıdan kaçıp hazza yönelir.\n\nBuna göre Bentham’ın ahlak görüşü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ödev ahlakı",
+      "Utilitarizm (Faydacılık)",
+      "Kadercilik (Fatalizm)",
+      "Kinizm (Kinik felsefe)"
+    ],
+    "correct": 1,
+    "explanation": "Bentham, ahlaki eylemin temel ölçütünü 'en fazla sayıda insanın en büyük mutluluğu/faydası' olarak gören utilitarizmin (faydacılığın) temsilcisidir.",
+    "hint": "İpucu: Ahlaki eylemin sonucunda elde edilen 'toplumsal yarar ve haz' vurgusuna odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T01-S04",
+    "prompt": "Hegel’e göre evren ve bütün varlıklar, “Geist” (Mutlak Akıl) adı verilen manevi ilkenin diyalektik bir süreçle kendisini açması sonucu oluşmuştur. Bu süreç; tez, antitez ve sentez aşamalarından geçerek sürekli bir gelişim gösterir.\n\nHegel’in bu varlık anlayışı aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Diyalektik materyalizm",
+      "Diyalektik idealizm",
+      "Yeni ontoloji",
+      "Varoluşçuluk"
+    ],
+    "correct": 1,
+    "explanation": "Hegel, temel tözün düşünce/akıl (Geist) olduğunu ve diyalektik yasalarla geliştiğini savunduğu için diyalektik idealizmin öncüsüdür.",
+    "hint": "İpucu: Temelde maddi unsurları değil, mutlak zihni veya ruhu (Geist) merkeze alan diyalektik yaklaşımı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T01-S05",
+    "prompt": "20. yüzyılda ortaya çıkan mantıkçı pozitivistlere göre bir önermenin anlamlı ve bilimsel olabilmesi için olgusal dünyada deney ve gözlem yoluyla doğrulanabilir olması gerekir. Doğrulanamayan ruh, tanrı, ölümsüzlük gibi kavramlar anlamsızdır.\n\nBuna göre mantıkçı pozitivistlerin felsefeden tamamen ayıklanmasını savunduğu alan aşağıdakilerden hangisidir?",
+    "choices": [
+      "Metafizik",
+      "Sembolik mantık",
+      "Bilim felsefesi",
+      "Epistemoloji"
+    ],
+    "correct": 0,
+    "explanation": "Mantıkçı pozitivizm deneyle doğrulanamayan metafizik önermeleri anlamsız sayarak felsefeden ayıklanması gerektiğini savunur.",
+    "hint": "İpucu: Duyusal deney alanı dışında kalan ve doğrulanamayan varlık alanını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T01-S06",
+    "prompt": "Husserl’e göre nesnelerin gündelik algılardaki renk, boyut gibi değişken özelliklerinden ve edinilmiş ön yargılardan sıyrılarak nesnenin değişmeyen özüne ulaşmak gerekir. Bunun için nesneye dair önceden bilinen her şey geçici bir süre yok sayılmalıdır.\n\nHusserl’in özü kavramak için başvurduğu bu yönteme ne ad verilir?",
+    "choices": [
+      "Diyalektik sorgulama",
+      "Paranteze alma",
+      "Metodik şüphe",
+      "Akıl yürütme"
+    ],
+    "correct": 1,
+    "explanation": "Husserl fenomenlerin özüne ulaşmak için rastlantısal özellikleri ve ön yargıları dışarıda bırakma yöntemine 'paranteze alma' demiştir.",
+    "hint": "İpucu: Varlığın özüne ulaşmak amacıyla nesneye dair bilgileri geçici olarak askıya alma işlemine verilen adı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T01-S07",
+    "prompt": "Sartre’a göre bir nesne üretilmeden önce zihinde tasarlanır; yani onun özü, varoluşundan önce gelir. Fakat insan önceden belirlenmiş bir planla dünyaya gelmez. İnsan önce var olur ve ardından aldığı kararlarla, eylemleriyle kendi özünü kendisi yaratır.\n\nSartre’ın bu düşüncesini özetleyen temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varoluş özden önce gelir.",
+      "Algılanmak var olmaktır.",
+      "Düşünüyorum, öyleyse varım.",
+      "Aklını kullanma cesaretini göster."
+    ],
+    "correct": 0,
+    "explanation": "Sartre'ın varoluşçu felsefesinin temel ilkesi insanın önce var olup ardından seçimleriyle özünü inşa ettiğini belirten 'Varoluş özden önce gelir' anlayışıdır.",
+    "hint": "İpucu: İnsanın önceden belirlenmiş bir doğası olmadığını ve önce var olduğunu vurgulayan ifadeyi arayınız."
+  },
+  {
+    "id": "FELSEFE4-T01-S08",
+    "prompt": "Dilthey, doğa bilimlerinin olayları dışarıdan gözlemleyerek \"açıkladığını\", insan ve kültür bilimlerinin ise tarihsel olayları ve insanı içeriden \"anladığını\" belirtir. İnsanın ortaya koyduğu metinleri, kültürü ve eylemleri tarihsel bağlamında yorumlamayı amaçlayan bu yaklaşım 20. yüzyılda felsefi bir disiplin hâline gelmiştir.\n\nBu parçada bahsedilen felsefi akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hermeneutik",
+      "Pragmatizm",
+      "Fenomenoloji",
+      "Yeni ontoloji"
+    ],
+    "correct": 0,
+    "explanation": "Yorumlama, anlama ve metinlerin tarihsel bağlamını kavrama üzerine kurulan felsefi yöntem hermeneutiktir.",
+    "hint": "İpucu: 'Yorumlama' ve 'anlama' sanatı olarak bilinen felsefi akımı düşününüz."
+  }
+]
