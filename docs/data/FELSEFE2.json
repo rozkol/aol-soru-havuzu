@@ -3508,5 +3508,395 @@
     "correct": 1,
     "explanation": "Düşüncelerin birbiriyle çelişmemesi ve mantıksal bir ahenk taşıması felsefi bilginin tutarlı olma özelliğidir.",
     "hint": "İpucu: Önermeler arasında mantıksal çelişkinin bulunmaması ve fikirlerin birbiriyle uyumlu olması durumunu ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T28-S01",
+    "prompt": "Epikuros’a göre insan yaşamındaki temel amaç acıdan uzak durmak ve hazza ulaşmaktır. Ancak buradaki haz; anlık ve geçici bedensel zevkler yerine, insanın zihinsel ve ruhsal bir dinginliğe (ataraxia) ulaşmasını sağlayan ölçülü bir yaşam tarzıdır.\n\nBu parçada sözü edilen ve ahlaki eylemin amacını haz olarak belirleyen yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Egoizm",
+      "Hedonizm",
+      "Deontoloji",
+      "Anarşizm"
+    ],
+    "correct": 1,
+    "explanation": "Ahlaki eylemin nihai amacının zevk ve haz olduğunu savunan felsefi görüş hedonizmdir (hazcılık).",
+    "hint": "İpucu: Yunanca 'hedone' (haz, zevk) sözcüğünden türetilen ve acıdan kaçınmayı ilke edinen ahlak kuramını düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T28-S02",
+    "prompt": "Doğru bilginin ölçütlerinden biri; zihinde ileri sürülen bir önermenin ya da bilginin, dış dünyadaki gerçek nesnesiyle veya olgusuyla tam bir örtüşme göstermesidir. Örneğin 'Dışarıda kar yağıyor' ifadesi, ancak gerçekten dışarı bakıldığında kar yağdığı görülürse doğru kabul edilir.\n\nBu açıklamada doğru bilginin hangi ölçütü tanımlanmaktadır?",
+    "choices": [
+      "Tutarlılık",
+      "Tümel uzlaşım",
+      "Uygunluk",
+      "Apaçıklık"
+    ],
+    "correct": 2,
+    "explanation": "Bir önermenin işaret ettiği nesnesiyle veya olgusuyla uyuşmasına doğruluk ölçütü olarak 'uygunluk' adı verilir.",
+    "hint": "İpucu: Düşünce ile dış dünyadaki olgunun birebir örtüşmesi ve uyuşması durumunu ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T28-S03",
+    "prompt": "Belirli bir zaman ve mekânda yer alan, duyu organlarımız aracılığıyla algılanabilen ve insan zihninden bağımsız olarak dış dünyada varlığını sürdüren varlıklara reel (gerçek) varlık adı verilir.\n\nBuna göre, aşağıdakilerden hangisi reel bir varlık örneğidir?",
+    "choices": [
+      "Geometrik kare",
+      "Deniz kızı",
+      "Çam ağacı",
+      "Sayı doğrusu"
+    ],
+    "correct": 2,
+    "explanation": "Çam ağacı doğada nesnel, maddi olarak var olan ve duyularla algılanabilen reel bir varlıktır; kare, sayı doğrusu ve deniz kızı ise zihinsel/ideal varlıklardır.",
+    "hint": "İpucu: Yalnızca insan zihninde veya soyut alemde değil, fiziksel dünyada dokunup görebileceğiniz somut bir nesneyi arayınız."
+  },
+  {
+    "id": "FELSEFE2-T28-S04",
+    "prompt": "Bir göl kenarında bulunan köylü 'Buradan tarlama ne kadar su çekebilirim?', bir balıkçı 'Göldeki balık miktarı nedir?' diye düşünürken; bir sanatçı yalnızca gölün renklerini, suyun durgunluğunu ve güneşin batışındaki uyumu hiçbir maddi çıkar gözetmeksizin seyreder.\n\nSanatçının göle karşı sergilediği bu tutum aşağıdaki kavramlardan hangisiyle adlandırılır?",
+    "choices": [
+      "Estetik tavır",
+      "Estetik yargı",
+      "Estetik nesne",
+      "Estetik kuram"
+    ],
+    "correct": 0,
+    "explanation": "Bir varlığa hiçbir pratik fayda veya çıkar gözetmeksizin yalnızca ondaki güzelliği ve estetik hazzı duyumsamak amacıyla yaklaşmaya estetik tavır denir.",
+    "hint": "İpucu: Çıkarsızca ve yalnızca güzellikten duyulan beğeniye yönelik olarak nesneye yönelme biçimini düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T28-S05",
+    "prompt": "Siyasal iktidarın kaynağını ve meşruiyetini ilahi buyruklara dayandırdığı, toplumun dini kurallar çerçevesinde yönetildiği ve din adamlarının veya dini otoritelerin yönetimde belirleyici olduğu yönetim anlayışıdır.\n\nBu parçada tanımlanan yönetim anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Monarşi",
+      "Teokrasi",
+      "Oligarşi",
+      "Cumhuriyet"
+    ],
+    "correct": 1,
+    "explanation": "Devletin dini esaslara göre yönetildiği ve meşruiyetin Tanrı iradesine dayandırıldığı siyasal sistem teokrasidir.",
+    "hint": "İpucu: Din ve devlet işlerinin bir arada yürütüldüğü, iktidarın dine dayandığı yönetim biçimini hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T28-S06",
+    "prompt": "• Tanrı ile evren bir ve aynıdır.\n• Doğa, Tanrı'nın görünüşe gelmiş hâlidir; Tanrı evrene aşkın değil, içkindir.\n• Evrende var olan her şey, tek bir tözün yani Tanrı'nın farklı biçimleridir.\n\nBu görüşler Tanrı'nın varlığı ve niteliğiyle ilgili aşağıdaki yaklaşımlardan hangisine aittir?",
+    "choices": [
+      "Agnostisizm",
+      "Deizm",
+      "Teizm",
+      "Panteizm"
+    ],
+    "correct": 3,
+    "explanation": "Tanrı ile doğayı/evreni bir ve özdeş kabul eden, Tanrı'yı evrene içkin gören anlayış panteizmdir (tümeyanrıcılık).",
+    "hint": "İpucu: Tanrı ve evreni tek bir bütün olarak gören 'tüm-tanrıcılık' anlayışını göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE2-T28-S07",
+    "prompt": "Karl Popper’a göre hiçbir bilimsel kuram, ne kadar çok doğrulanmış olursa olsun kesin hakikat sayılamaz. Çünkü milyonlarca beyaz kuğunun görülmesi 'Bütün kuğular beyazdır' iddiasını kesin kanıtlamaya yetmezken, tek bir siyah kuğunun gözlemlenmesi bu iddiayı çürütmeye yeter. Bu nedenle bilimsel araştırmalarda hipotezlerin yanlışlanabilme olasılığına açık olması şarttır.\n\nBu parçada Popper'ın bilim anlayışında öne çıkardığı temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yanlışlanabilirlik",
+      "Yararlılık",
+      "Doğrulanabilirlik",
+      "Tümdengelim"
+    ],
+    "correct": 0,
+    "explanation": "Popper'a göre bir önermenin bilimsel olabilmesi, onun gözlem ve deneylerle çürütülmeye ve sınanmaya açık olmasına yani yanlışlanabilirlik ilkesine bağlıdır.",
+    "hint": "İpucu: Doğrulamacılığa karşı öne sürülen, teorinin çürütülme ihtimaline odaklanan kavrama bakınız."
+  },
+  {
+    "id": "FELSEFE2-T28-S08",
+    "prompt": "İnsan davranışlarını etkileyen biyolojik, psikolojik ve toplumsal bazı faktörler bulunabilir. Fakat insan, bilgi ve ahlak bilincini geliştirerek, aklını etkin biçimde kullanarak bu engelleri aşabilir ve kendi kararlarını kendisi belirleyebilir. Dolayısıyla bireyin ahlaki eylemlerinde ne derece özgür olacağı tamamen kendi kendini eğitme ve yetiştirme düzeyine bağlıdır.\n\nBu parçada savunulan görüş özgürlükle ilgili aşağıdaki yaklaşımlardan hangisidir?",
+    "choices": [
+      "Determinizm",
+      "Otodeterminizm",
+      "Fatalizm",
+      "Liberteryanizm"
+    ],
+    "correct": 1,
+    "explanation": "İnsanın kişiliğini geliştirerek, bilgi ve aklını kullanarak kendi kendini belirleme yoluyla özgürleştiğini savunan görüş otodeterminizmdir.",
+    "hint": "İpucu: İnsanın kendi iradesini bilgi ve bilinçle 'kendi kendine belirlemesi' (özbelirleme) fikrini arayınız."
+  },
+  {
+    "id": "FELSEFE2-T28-S09",
+    "prompt": "Bireyin devlet yönetimine katılmasına, siyasal kararların alınmasında söz sahibi olmasına imkân tanıyan haklardır. Bu haklar yurttaşlara iktidarın belirlenmesinde rol alma fırsatı verir.\n\nBuna göre, aşağıdakilerden hangisi siyasal haklar kapsamında değerlendirilir?",
+    "choices": [
+      "Konut dokunulmazlığı",
+      "Çalışma ve dinlenme hakkı",
+      "Seçme ve seçilme hakkı",
+      "Sağlık hizmetlerinden yararlanma hakkı"
+    ],
+    "correct": 2,
+    "explanation": "Seçme ve seçilme hakkı, vatandaşın devlet yönetimine katılmasını sağlayan siyasal (aktif) bir haktır. Diğerleri kişisel ve sosyal-ekonomik haklardır.",
+    "hint": "İpucu: Doğrudan devlet yönetimine ve oy kullanma mekanizmasına katılmayı sağlayan hakkı belirleyiniz."
+  },
+  {
+    "id": "FELSEFE2-T28-S10",
+    "prompt": "Evrende gerçekleşen her olayın ve ortaya çıkan her nesnenin bir nedeni vardır. Hiçbir şey sebepsiz yere meydana gelemez. Bu nedenler zincirini sonsuza kadar geriye götürmek mantıken mümkün olmadığına göre, zincirin başında bulunan, kendisi başka bir nedene muhtaç olmayan bir 'ilk neden' var olmalıdır. Bu ilk neden de Tanrı'dır.\n\nBu açıklamada Tanrı'nın varlığına ilişkin aşağıdaki argümanlardan hangisi temellendirilmektedir?",
+    "choices": [
+      "Kozmolojik argüman",
+      "Ontolojik argüman",
+      "Ahlak argümanı",
+      "Teleolojik argüman"
+    ],
+    "correct": 0,
+    "explanation": "Evrendeki nedensellik ilkesinden ve evrenin başlangıcındaki 'ilk neden' zorunluluğundan yola çıkarak Tanrı'nın varlığını kanıtlayan görüş kozmolojik argümandır.",
+    "hint": "İpucu: Evrendeki neden-sonuç zincirinden ve evrenin varoluşundaki 'ilk neden' kavramından hareket eden kanıtı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T29-S01",
+    "prompt": "Immanuel Kant’a göre bir eylemin ahlaki değerini belirleyen şey, o eylemin sonucunda elde edilen fayda ya da mutluluk değildir. Önemli olan, eylemin hangi niyetle yapıldığıdır. Bir kimse yalnızca menfaat sağlamak ya da başkalarının takdirini kazanmak için yardım ediyorsa, bu eylem ahlaki sayılmaz. Gerçek ahlaki eylem; hiçbir karşılık beklemeden, yalnızca ahlak yasasına duyulan saygıdan ve ödev bilincinden kaynaklanmalıdır.\n\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?",
+    "choices": [
+      "Ahlaki davranışın ölçütü sağladığı bireysel faydadır.",
+      "Ahlaki değer, eylemin sonucuna değil niyetine bağlıdır.",
+      "Evrensel bir ahlak yasasının varlığından söz edilemez.",
+      "İnsan, eylemlerinde daima mutluluğu ve hazzı aramalıdır."
+    ],
+    "correct": 1,
+    "explanation": "Kant'ın ödev ahlakında eylemin ahlaki niteliğini belirleyen unsur, eylemin sonucu veya faydası değil, ödeve uygun bir iyi niyetle yapılmış olmasıdır.",
+    "hint": "İpucu: Parçada Kant'ın faydayı dışlayıp eylemin arkasındaki amaca ve ödev bilincine dikkat çektiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "FELSEFE2-T29-S02",
+    "prompt": "Bir bilginin veya önermenin doğruluğunun, belli bir toplulukta ya da toplumun genelinde kabul görmesiyle, insanların çoğunluğunun o konuda ortak bir kabule varmasıyla belirlendiğini ileri süren ölçüttür.\n\nBu tanım, doğru bilginin aşağıdaki ölçütlerinden hangisine aittir?",
+    "choices": [
+      "Tümel uzlaşım",
+      "Tutarlılık",
+      "Uygunluk",
+      "Apaçıklık"
+    ],
+    "correct": 0,
+    "explanation": "Doğru bilginin ölçütlerinden 'tümel uzlaşım', bir önermenin doğruluğunun çoğunluğun o konuda ortak fikre ve kabule varmış olmasına dayanır.",
+    "hint": "İpucu: Bilginin doğruluğunun 'çoğunluğun ortak kabulü ve fikir birliği' ile belirlenmesini ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T29-S03",
+    "prompt": "Descartes’a göre evrende iki temel töz (cevher) vardır: Düşünen töz (ruh) ve yer kaplayan töz (madde). Ruh, maddesel olmayan, bilince ve düşünceye sahip bir varlıkken; madde, uzayda yer kaplayan ancak düşünme yetisi olmayan somut varlıktır. İnsan ise bu iki tözün bir araya gelmesiyle oluşmuş bütünsel bir varlıktır.\n\nDescartes’ın varlık anlayışını niteleyen bu görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Monizm (Tekçilik)",
+      "Materyalizm (Maddecilik)",
+      "Düalizm (İkicilik)",
+      "Nihilizm (Hiççilik)"
+    ],
+    "correct": 2,
+    "explanation": "Varlığın temelinde birbirinden bağımsız iki ayrı tözün (ruh ve madde) olduğunu savunan felsefi görüşe düalizm (ikicilik) denir.",
+    "hint": "İpucu: Varlığın özünde hem ruhun hem de maddenin bir arada bulunduğunu savunan iki tözlü yaklaşımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T29-S04",
+    "prompt": "Sanat, doğayı olduğu gibi kopyalamak ya da gerçeği taklit etmek değildir. Sanatçı, doğada gördüklerini değil; kendi iç dünyasını, duygularını ve hayal gücünü özgürce kullanarak tamamen yeni, özgün ve eşsiz bir ürün ortaya koyar. Bu nedenle sanat, sanatçının zihnindeki yaratıcı gücün dışa vurumudur.\n\nBu parçada savunulan sanat anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yansıtma olarak sanat",
+      "Taklit olarak sanat",
+      "Yaratma olarak sanat",
+      "Oyun olarak sanat"
+    ],
+    "correct": 2,
+    "explanation": "Sanatçının doğada bulunmayan, tamamen kendi zihinsel gücü ve hayal dünyasıyla yeni ve özgün bir form oluşturduğunu savunan kuram yaratma olarak sanattır.",
+    "hint": "İpucu: Sanatı doğayı taklit etmek olarak değil, sanatçının özgün ve yeni bir eser var etmesi olarak tanımlayan anlayışı arayınız."
+  },
+  {
+    "id": "FELSEFE2-T29-S05",
+    "prompt": "Thomas Hobbes’a göre devletin var olmadığı doğa durumunda insanlar arasında sürekli bir rekabet, güvensizlik ve çatışma hâkimdir. Herkesin herkesle savaştığı bu ortamda insanların can ve mal güvenliği tehlikededir. İnsanlar bu güvensiz durumdan kurtulmak, barış ve düzeni sağlamak amacıyla kendi aralarında anlaşarak hak ve yetkilerini tek bir mutlak egemene devretmiş, böylece devleti oluşturmuşlardır.\n\nBu parçaya göre devletin ortaya çıkış nedeni aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğal bir organizma gibi kendiliğinden büyümesi",
+      "Güvenlik ihtiyacı ve toplumsal uzlaşma zorunluluğu",
+      "İlahi buyrukların yeryüzünde yerine getirilmesi isteği",
+      "İnsanların ekonomik zenginliklerini eşit olarak bölüşmesi"
+    ],
+    "correct": 1,
+    "explanation": "Hobbes'a göre devlet, doğa durumundaki güvensizlik ve çatışma ortamından kurtulmak için insanların güvenlik ihtiyacıyla bir sözleşme yapması sonucu ortaya çıkmıştır.",
+    "hint": "İpucu: Parçada 'can ve mal güvenliği tehlikesi' ile 'barış ve düzeni sağlama' ihtiyacının devleti nasıl oluşturduğuna odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T29-S06",
+    "prompt": "Dünyada yaşanan savaşlar, açlık, adaletsizlikler, depremler ve hastalıklar gibi sayısız fiziksel ve ahlaki olumsuzluk bulunmaktadır. Bazı düşünürler, evrende bu denli acı ve haksızlığın bulunması ile her şeye gücü yeten ve mutlak anlamda iyi olan bir Tanrı inancının bağdaşmayacağını savunarak Tanrı’nın varlığına karşı çıkarlar.\n\nBu parçada Tanrı’nın varlığı aleyhine ileri sürülen hangi argümandan söz edilmektedir?",
+    "choices": [
+      "Kozmolojik argüman",
+      "Teleolojik argüman",
+      "Ontolojik argüman",
+      "Kötülük argümanı"
+    ],
+    "correct": 3,
+    "explanation": "Evrendeki acı, haksızlık ve felaketlerden yola çıkarak mutlak iyi ve kudret sahibi bir Tanrı tasavvurunu sorgulayan kanıt kötülük argümanıdır.",
+    "hint": "İpucu: Dünyadaki acı, felaket ve olumsuzlukların varlığını temel alarak Tanrı'nın varlığını sorgulayan yaklaşıma odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T29-S07",
+    "prompt": "Bilimsel araştırma sürecinde, incelenen bir problemin çözümüne dair gözlem ve verilere dayanılarak geliştirilen, henüz doğruluğu kesinleşmemiş ancak sınanabilir nitelikte olan geçici açıklamadır.\n\nBu tanım, bilimsel yöntemin aşağıdaki basamaklarından hangisine aittir?",
+    "choices": [
+      "Hipotez kurma",
+      "Bilimsel yasa oluşturma",
+      "Kuram geliştirme",
+      "Raporlama yapma"
+    ],
+    "correct": 0,
+    "explanation": "Bilimsel araştırmada probleme yönelik sınanabilir, geçici çözüm önerisine hipotez (varsayım) denir.",
+    "hint": "İpucu: Bilimsel yöntemde araştırmanın başında test edilmek üzere ortaya atılan 'geçici açıklama' kavramını düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T29-S08",
+    "prompt": "İnsan davranışlarında hiçbir şekilde özgür değildir. İnsanın yaşamı, eylemleri ve karşılaşacağı durumlar Tanrı veya doğaüstü bir güç tarafından önceden belirlenmiştir. İnsan, kendi geleceğini değiştiremez; rüzgârın önündeki bir yaprak gibi kaderine boyun eğmek zorundadır. Bu nedenle insanın eylemlerinden sorumlu tutulması da anlamsızdır.\n\nBu parçada ahlak felsefesinin özgürlük problemiyle ilgili hangi görüş açıklanmaktadır?",
+    "choices": [
+      "İndeterminizm",
+      "Fatalizm (Kadercilik)",
+      "Liberteryanizm",
+      "Otodeterminizm"
+    ],
+    "correct": 1,
+    "explanation": "Her şeyin doğaüstü bir güç veya kader tarafından önceden belirlendiğini, insanın hiçbir iradesi ve sorumluluğu olmadığını savunan görüş fatalizmdir.",
+    "hint": "İpucu: İnsanın tüm eylemlerinin önceden belirlenmiş bir yazgıya bağlı olduğunu savunan 'kadercilik' anlayışını anımsayınız."
+  },
+  {
+    "id": "FELSEFE2-T29-S09",
+    "prompt": "Filozofların geleceğe dönük hayalî toplum ve devlet tasarımlarına ütopya denir. Bazı ütopyalar gerçekleşmesi arzulanan adil ve mutlu bir geleceği tasvir ederken; bazıları ise bilim, teknoloji ya da otoriter yönetimlerin insanlığı sürükleyebileceği baskıcı, denetimci ve korkutucu geleceği kurgular. George Orwell’ın “1984” adlı eseri bu tür tasarımların en bilinen örneklerindendir.\n\nParçada sözü edilen bu olumsuz ve korkutucu toplum tasarımlarına ne ad verilir?",
+    "choices": [
+      "Meşruiyet",
+      "Teokrasi",
+      "Bürokrasi",
+      "Distopya (Korku ütopyası)"
+    ],
+    "correct": 3,
+    "explanation": "Geleceğe ilişkin baskıcı, korkutucu ve istenmeyen toplum kurgularına distopya (ters/korku ütopyası) denir.",
+    "hint": "İpucu: 'İstenmeyen/korku ütopyası' olarak adlandırılan ve gelecekteki baskıcı düzenleri tasvir eden kavramı seçiniz."
+  },
+  {
+    "id": "FELSEFE2-T29-S10",
+    "prompt": "Bu görüşe göre evreni yaratan, doğa yasalarını koyan üstün bir Tanrı vardır. Ancak Tanrı, evreni kurup düzenledikten sonra artık ona müdahale etmez; kendi koyduğu doğa yasalarıyla baş başa bırakır. Bu nedenle vahiy, peygamber ve kutsal kitap gibi ilahi müdahaleleri reddeder.\n\nBu parçada açıklanan Tanrı anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Deizm",
+      "Ateizm",
+      "Politeizm",
+      "Teizm"
+    ],
+    "correct": 0,
+    "explanation": "Tanrı'nın evreni yarattığını ancak sonrasında evrene müdahale etmediğini, vahiy ve peygamberleri kabul etmediğini savunan görüş deizmdir.",
+    "hint": "İpucu: Yaratan bir Tanrı'yı kabul etmekle birlikte, peygamberlik ve vahiy gibi dinsel müdahaleleri reddeden görüşü düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T30-S01",
+    "prompt": "Jeremy Bentham’a göre ahlaki eylemin temel amacı, “en fazla sayıda insana en yüksek düzeyde mutluluk ve yarar sağlamak”tır. Bireyin yaptığı bir eylem, sadece kendisi için değil, o eylemden etkilenebilecek tüm bireyler açısından sonuçları değerlendirilerek ele alınmalıdır.\n\nBentham’ın bu görüşü aşağıdaki ahlak felsefesi yaklaşımlarından hangisiyle adlandırılır?",
+    "choices": [
+      "Egoizm (Bencillik)",
+      "Hedonizm (Hazcılık)",
+      "Utilitarizm (Faydacılık)",
+      "Anarşizm (Kuralsızlık)"
+    ],
+    "correct": 2,
+    "explanation": "Jeremy Bentham ve J. S. Mill tarafından savunulan ve eylemin ahlaki değerini en fazla insanın en yüksek faydasına bağlayan yaklaşım utilitarizmdir (toplumsal faydacılık).",
+    "hint": "İpucu: Eylemin ahlaki değerini bireysel çıkara değil, mümkün olan en çok sayıda kişinin ortak yarar ve mutluluğuna dayandıran ahlak teorisini hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T30-S02",
+    "prompt": "Friedrich Schiller’e göre insan, yalnızca oynadığı zaman tam anlamıyla insandır. Sanat ile oyun arasında derin bir benzerlik vardır; her ikisi de insanı gündelik hayatın zorunluluklarından, kurallarından ve faydacı kaygılarından uzaklaştırarak özgür bir dünyaya taşır. Sanatçı eserini üretirken, tıpkı oyun oynayan bir çocuk gibi hiçbir pratik çıkar gütmeden saf bir yaratma özgürlüğü yaşar.\n\nBu parçaya göre Schiller, sanatı aşağıdakilerden hangisi olarak tanımlamıştır?",
+    "choices": [
+      "Yansıtma ve taklit",
+      "Oyun",
+      "Toplumsal eleştiri",
+      "Duyusal yanılsama"
+    ],
+    "correct": 1,
+    "explanation": "Schiller, sanatı pratik faydadan uzak, insanı özgür kılan bir etkinlik olarak görür ve 'oyun olarak sanat' kuramını savunur.",
+    "hint": "İpucu: Düşünürün sanatı gündelik kaygılardan kurtulmuş, çıkar gözetmeyen çocukça bir etkinlikle özdeşleştirmesine dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE2-T30-S03",
+    "prompt": "Aristoteles’e göre insan, doğası gereği toplumsal ve siyasal bir canlıdır (zoon politikon). Kendi kendine yetemeyen bireyler, önce aileyi ve köyleri, nihayetinde ise en yüksek ahlaki ve güvenli yaşamı sağlayan devleti meydana getirirler. Dolayısıyla devlet, yapay bir uzlaşının değil, insan doğasının zorunlu ve tabii bir devamıdır.\n\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?",
+    "choices": [
+      "Devlet, insanların sonradan aralarında anlaşarak kurduğu yapay bir kurumdur.",
+      "Devlet, insanın doğasından kaynaklanan ve kendiliğinden oluşan doğal bir varlıktır.",
+      "Devletin varlığı bireysel özgürlükleri yok ettiği için gereksizdir.",
+      "Devlet, toplumdaki güçlü sınıfların zayıflar üzerindeki baskı aracıdır."
+    ],
+    "correct": 1,
+    "explanation": "Aristoteles devletin toplumsal sözleşmeyle kurulmuş yapay bir yapı olmadığını; insanın toplumsal doğasından zorunlu olarak doğan 'doğal bir kurum' olduğunu savunur.",
+    "hint": "İpucu: Metinde devletin yapay bir anlaşmadan ziyade, insan doğasının zorunlu ve tabii bir uzantısı olduğu vurgulanmaktadır."
+  },
+  {
+    "id": "FELSEFE2-T30-S04",
+    "prompt": "Thomas Kuhn’a göre bilim, sürekli ve doğrusal bir şekilde bilgi birikimiyle ilerlemez. Belli bir dönemde bilim çevrelerince kabul gören genel bakış açısı (paradigma), yeni ortaya çıkan olguları açıklamakta yetersiz kaldığında bir bunalım başlar. Bu bunalım sürecinin ardından eskisinin yerini yeni bir modelin almasıyla köklü bir zihniyet değişimi gerçekleşir.\n\nKuhn’un bu süreçte bilimin ilerlemesini sağladığını belirttiği köklü değişim evresi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Bilimsel devrim",
+      "Olağan bilim",
+      "Tümevarım",
+      "Doğrulama"
+    ],
+    "correct": 0,
+    "explanation": "Kuhn'a göre kriz/bunalım döneminin ardından eski paradigmanın terk edilip yerine yeni paradigmanın geçmesi olayına 'bilimsel devrim' adı verilir.",
+    "hint": "İpucu: Eski paradigmanın yetersizleşip terk edilmesi ve yerine bütünüyle yeni bir kuramsal çerçevenin gelmesi sürecini belirten kavramı arayınız."
+  },
+  {
+    "id": "FELSEFE2-T30-S05",
+    "prompt": "İnsan eylemlerinde hiçbir iç veya dış faktörün mutlak belirleyiciliği yoktur. Doğa yasaları, toplumsal baskılar veya psikolojik eğilimler insanın eylem anındaki kararını zorunlu kılmaz. İnsan, seçenekler arasında bütünüyle özgürce tercih yapar ve bu nedenle davranışlarının ahlaki sorumluluğunu tamamen üstlenir.\n\nBu parçada açıklanan ve iradenin tamamen serbest olduğunu öne süren görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fatalizm (Kadercilik)",
+      "Determinizm (Belirlenimcilik)",
+      "İndeterminizm (Belirlenmezcilik)",
+      "Pozitivizm (Olguculuk)"
+    ],
+    "correct": 2,
+    "explanation": "İnsanın eylemlerinde hiçbir neden tarafından sınırlandırılmadığını, mutlak bir seçme özgürlüğüne sahip olduğunu savunan görüş indeterminizmdir.",
+    "hint": "İpucu: Determinizmin (belirlenimciliğin) tam karşıtı olan, insan iradesini sınırlayan hiçbir zorunluluğun olmadığını savunan felsefi terimi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T30-S06",
+    "prompt": "Bir ormana giden oduncu için ağaçlar kereste veya yakacak kaynağıdır; bir biyolog için hücre yapıları incelenecek canlı türleridir. Ancak bir sanatsever için o orman; renklerin ahengi, ışığın gölgelerle dansı ve uyandırdığı içsel hayranlık dışında hiçbir pratik ya da bilimsel amaç güdülmeksizin seyredilir.\n\nBu parçada sanatseverin sergilediği yaklaşım aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Estetik tavır",
+      "Estetik nesne",
+      "Estetik yargı",
+      "Estetik değer"
+    ],
+    "correct": 0,
+    "explanation": "Öznenin bir varlığa veya sanat eserine hiçbir maddi çıkar, fayda ya da pratik gaye gözetmeden, yalnızca estetik haz amacıyla yönelmesine 'estetik tavır' denir.",
+    "hint": "İpucu: Kişinin nesneye fayda ya da kazanç amacıyla değil, yalnızca güzelliği duyumsamak amacıyla yönelme biçimini karşılayan terimi arayınız."
+  },
+  {
+    "id": "FELSEFE2-T30-S07",
+    "prompt": "Bireylerin devletten talep edebileceği; insanca bir yaşam sürdürmelerini, eğitim almalarını, sağlık hizmetlerinden yararlanmalarını ve adil çalışma koşullarına sahip olmalarını güvence altına alan haklara pozitif statü hakları da denir.\n\nBu açıklamada aşağıdaki hak kategorilerinden hangisi tanımlanmaktadır?",
+    "choices": [
+      "Siyasal haklar",
+      "Sosyal ve ekonomik haklar",
+      "Kişisel haklar",
+      "Düşünce hakları"
+    ],
+    "correct": 1,
+    "explanation": "Çalışma, sağlık, eğitim ve dinlenme gibi devlete bireylere imkân sağlama ödevi yükleyen haklar sosyal ve ekonomik haklardır (pozitif statü hakları).",
+    "hint": "İpucu: Bireylerin refahını, geçimini, eğitim ve sağlık güvencesini sağlamaya yönelik devlet destekli hak grubunu göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE2-T30-S08",
+    "prompt": "Bir önermenin ya da bilginin doğruluğu, onun işaret ettiği nesnesiyle ya da dış dünyadaki olgusal durumla uyuşmasına bağlıdır. Örneğin “Dışarıda yağmur yağıyor.” önermesi, gerçekten dışarıda yağmur yağdığı gözlemlendiğinde doğru kabul edilir.\n\nBu açıklamada doğru bilginin aşağıdaki ölçütlerinden hangisi vurgulanmıştır?",
+    "choices": [
+      "Apaçıklık",
+      "Tutarlılık",
+      "Uygunluk",
+      "Tümel uzlaşım"
+    ],
+    "correct": 2,
+    "explanation": "Zihindeki bilginin veya önermenin, anlattığı nesne ya da olgusal gerçeklikle birebir örtüşmesi 'uygunluk' ölçütüdür.",
+    "hint": "İpucu: Zihindeki yargının dış dünyada gerçekleşen somut olguyla birebir örtüşmesini ve uyuşmasını ifade eden terimi arayınız."
+  },
+  {
+    "id": "FELSEFE2-T30-S09",
+    "prompt": "Teoloji ve din felsefesi dini konu edinmelerine rağmen amaç ve yöntem bakımından birbirlerinden ayrılırlar.\n\nBuna göre aşağıdakilerden hangisi teolojinin özelliklerinden biri değildir?",
+    "choices": [
+      "Belli bir dine veya inanç sistemine bağlı kalarak faaliyet yürütür.",
+      "Ait olduğu inanç sisteminin doğrularını savunmayı amaçlar.",
+      "Tüm dinlere eşit mesafede durarak onları eleştirel ve tarafsız biçimde irdeler.",
+      "Kutsal metinleri ve vahyi tartışmasız doğru kabul ederek temellendirme yapar."
+    ],
+    "correct": 2,
+    "explanation": "Tüm dinlere tarafsız, eleştirel ve nesnel bir bakış açısıyla yaklaşmak teolojinin değil, din felsefesinin özelliğidir. Teoloji savunmacı ve belirli bir inanca bağlıdır.",
+    "hint": "İpucu: Hangi seçeneğin dogmatik ve savunmacı bir inanç disiplinine değil, doğrudan felsefenin objektif ve genel sorgulayıcı doğasına ait olduğunu düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T30-S10",
+    "prompt": "Bir market işletmecisi, müşterilerin güvenini kazanıp kazancını artırmak amacıyla dürüst davranmakta ve ürünleri eksiksiz tartmaktadır. Bir diğer esnaf ise aldatmanın ilkesel olarak yanlış olduğuna inandığı ve dürüstlüğü ahlaki bir vazife saydığı için aynı davranışı sergilemektedir.\n\nKant’ın ahlak felsefesine göre ikinci esnafın davranışını ahlaki kılan temel ölçüt aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eylemin sonucunda elde edilen kazanç ve fayda",
+      "Toplum tarafından kabul görüp takdir toplaması",
+      "Hiçbir çıkar gözetmeksizin salt ödev bilinciyle yapılması",
+      "Bireye vicdani rahatlık ve iç huzur sağlaması"
+    ],
+    "correct": 2,
+    "explanation": "Kant’ın ödev ahlakına göre bir eylemin ahlaki değerini belirleyen şey eylemin getirdiği sonuç, fayda veya çıkarlar değil; eylemin ardındaki 'iyi niyet' ve ahlak yasasına saygıdan doğan 'ödev' bilincidir.",
+    "hint": "İpucu: Kant'a göre ahlakilik eylemin getirdiği kazanç ya da sonuçta değil, çıkar gözetmeksizin yerine getirilen ilkesel sorumlulukta aranmalıdır."
   }
 ]
