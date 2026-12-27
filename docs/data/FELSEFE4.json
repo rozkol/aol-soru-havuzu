@@ -102,5 +102,31 @@
     "correct": 0,
     "explanation": "Yorumlama, anlama ve metinlerin tarihsel bağlamını kavrama üzerine kurulan felsefi yöntem hermeneutiktir.",
     "hint": "İpucu: 'Yorumlama' ve 'anlama' sanatı olarak bilinen felsefi akımı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T01-S09",
+    "prompt": "John Locke, insanların doğa durumunda sahip olduğu yaşama, özgürlük ve mülkiyet gibi temel hakların güvence altına alınması amacıyla kendi aralarında bir uzlaşıya vararak devleti oluşturduklarını savunur. Ona göre siyasi iktidar, meşruiyetini bu ortak uzlaşıdan alır ve temel hakları korumakla yükümlüdür.\n\nBu parçada John Locke’un devletin kökenine ilişkin açıkladığı kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mutlak monarşi",
+      "Toplumsal sözleşme",
+      "Güçler birliği",
+      "Teokratik yönetim"
+    ],
+    "correct": 1,
+    "explanation": "John Locke'a göre devlet, insanların doğuştan sahip oldukları temel hak ve özgürlükleri korumak amacıyla kendi aralarında yaptıkları bir uzlaşma, yani toplumsal sözleşme sonucunda kurulmuştur.",
+    "hint": "İpucu: İnsanların doğa durumundan siyasi topluma geçerken haklarını korumak adına karşılıklı rıza ve uzlaşmayla imzaladıkları varsayılan bağı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T01-S10",
+    "prompt": "Takiyettin Mengüşoğlu, insanı yalnızca biyolojik bir organizma ya da sadece düşünen bir akıl olarak tek boyutlu açıklayan anlayışları eleştirir. Ona göre insan; bilen, eyleyen, değerleri yaşayan, inanan ve üreten tüm yönleriyle somut bir bütündür. Bu nedenle felsefe, insanı parçalamadan bu varlık bütünlüğü içinde ele almalıdır.\n\nBu parçada bahsedilen ve Mengüşoğlu’nun benimsediği felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Felsefi antropoloji",
+      "Mantıkçı pozitivizm",
+      "Hermeneutik",
+      "Yeni ontoloji"
+    ],
+    "correct": 0,
+    "explanation": "Takiyettin Mengüşoğlu, insanı tüm yapıp etmeleriyle ve ontolojik bütünlüğü içinde araştıran 'felsefi antropoloji' (insan felsefesi) alanının Türkiye'deki öncüsüdür.",
+    "hint": "İpucu: İnsanın varlık yapısını ve bütünlüğünü merkezine alan 'insan felsefesi' disiplinini hatırlayınız."
   }
 ]
