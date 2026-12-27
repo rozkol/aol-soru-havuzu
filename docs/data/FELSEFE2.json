@@ -1948,5 +1948,135 @@
     "correct": 0,
     "explanation": "Bir önermenin ya da bilginin doğruluğunun herkesin veya çoğunluğun ortak kabulüne dayanması 'tümel uzlaşım' ölçütüdür.",
     "hint": "İpucu: Bireylerin veya çoğunluğun ortak bir fikir birliğine varması anlamına gelen kavrama odaklanınız."
+  },
+  {
+    "id": "FELSEFE2-T16-S01",
+    "prompt": "Kant'a göre bir eylemin ahlaki değeri, o eylemin sağladığı sonuçta veya bireysel faydada değil, yalnızca ödev duygusundan kaynaklanmasında ve hiçbir koşula bağlı olmayan bir ilkeye dayanmasında yatar. Eğer bir kişi bir yoksula sırf 'başkaları övsün' ya da 'kendisi huzurlu hissetsin' diye yardım ediyorsa bu eylem ahlaki değildir. Bu parçaya göre Kant'ın ahlak anlayışı için aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Ahlaki eylemler kişisel çıkar ve haz ilkesine dayandırılmalıdır.",
+      "Ahlaki doğruluk, eylemin sonuçlarının yarattığı fayda ile ölçülür.",
+      "Eylemin değeri, çıkar gözetmeksizin ödeve uygun niyetle yapılmasına bağlıdır.",
+      "Her birey kendi ahlaki ilkelerini koşullara göre değiştirebilir."
+    ],
+    "correct": 2,
+    "explanation": "Kant'ın ödev ahlakına göre bir eylemin ahlaki açıdan değeri, sonucunda elde edilecek fayda veya hazza değil; eylemin hiçbir çıkar gözetilmeksizin, yalnızca ödev bilinci ve iyi niyetle gerçekleştirilmesine bağlıdır.",
+    "hint": "İpucu: Kant, eylemin getireceği sonucu veya sağlayacağı kişisel çıkarı değil, eylemin arkasındaki koşulsuz niyeti ve ödev duygusunu merkeze alır."
+  },
+  {
+    "id": "FELSEFE2-T16-S02",
+    "prompt": "İnsanın ahlaki kararlarında tamamen serbest olduğunu, eylemlerini hiçbir dışsal ya da içsel zorunluluk olmaksızın özgür iradesiyle seçtiğini savunan görüş indeterminizmdir. Buna göre indeterminizm anlayışını benimseyen bir kişinin aşağıdakilerden hangisini savunması beklenir?",
+    "choices": [
+      "İnsan eylemleri geçmişteki nedenler zinciri tarafından kesin olarak belirlenmiştir.",
+      "Birey, ahlaki tercihlerinde özgür olduğu için eylemlerinin sorumluluğunu taşır.",
+      "Doğa yasaları ve kader insan iradesinin üstünde bir güce sahiptir.",
+      "Kişi bilgi birikimini artırdığı ölçüde özgürlüğünü kendi elde eder."
+    ],
+    "correct": 1,
+    "explanation": "İndeterminizm insan iradesinin özgür olduğunu, eylemlerini belirleyen hiçbir zorunlu etken bulunmadığını savunur. İradesinde özgür olan birey, yaptığı eylemlerin ahlaki sorumluluğunu da üstlenmek durumundadır.",
+    "hint": "İpucu: İndeterminizme göre insan iradesini sınırlayan veya zorunlu kılan hiçbir dış güç yoktur, birey seçimlerinde tam bir serbestliğe sahiptir."
+  },
+  {
+    "id": "FELSEFE2-T16-S03",
+    "prompt": "Bir ressam doğadaki bir manzarayı olduğu gibi tuvale aktarmak yerine, o manzarayı gördüğü anda iç dünyasında uyanan benzersiz duyguları ve sezgileri eserine yansıtmıştır. Bu süreç tamamen sanatçının hayal gücüne ve o anki ruh haline bağlı bir dışa vurumdur. Bu durum sanat felsefesindeki hangi kuramın görüşünü destekler?",
+    "choices": [
+      "Yaratma olarak sanat",
+      "Taklit (mimesis) olarak sanat",
+      "Oyun olarak sanat",
+      "Bilgi olarak sanat"
+    ],
+    "correct": 0,
+    "explanation": "Sanatçının doğayı doğrudan taklit etmek yerine kendi hayal gücü, sezgileri ve duygularıyla tamamen özgün, tek ve tekrarlanamaz bir eser ortaya koyması 'yaratma olarak sanat' kuramının temel düşüncesidir.",
+    "hint": "İpucu: Sanatçının doğayı kopyalamakla yetinmeyip kendi iç dünyası ve hayal gücüyle benzersiz bir içerik üretmesi vurgulanmaktadır."
+  },
+  {
+    "id": "FELSEFE2-T16-S04",
+    "prompt": "Bir bireyin bir sanat eserine veya doğa olayına herhangi bir çıkar, fayda veya pratik kaygı gözetmeksizin, sadece ondan estetik bir haz almak amacıyla yönelmesine ne ad verilir?",
+    "choices": [
+      "Estetik yargı",
+      "Estetik tavır",
+      "Estetik nesne",
+      "Estetik değer"
+    ],
+    "correct": 1,
+    "explanation": "Öznenin (alımlayıcının) bir nesneye kullanım değeri veya kişisel çıkar arayışı olmadan, sırf ondaki güzelliği ve estetik hazzı algılamak üzere yaklaşmasına 'estetik tavır' denir.",
+    "hint": "İpucu: İnsanın sanat eserine yönelirken takındığı faydasız, çıkar gözetmeyen duruş ve yaklaşım biçimini belirten kavramı arayınız."
+  },
+  {
+    "id": "FELSEFE2-T16-S05",
+    "prompt": "Platon ve Aristoteles'e göre devlet, insanın toplumsal doğasının bir gereği olarak kendiliğinden ortaya çıkmış bir organizmadır. İnsan tek başına yetersiz bir varlık olduğu için ihtiyaçlarını karşılamak ve erdemli bir yaşam sürmek adına devlete ihtiyaç duyar. Bu parçaya göre devleti 'doğal bir kurum' kabul eden anlayış aşağıdakilerden hangisini öne sürer?",
+    "choices": [
+      "Devlet, insanların kendi aralarında yaptığı sözleşme sonucu oluşmuş yapay bir yapıdır.",
+      "Devlet, toplumun düzenini sağlamak için sonradan kurgulanmış bir araçtır.",
+      "Devlet, insanın doğasından kaynaklanan ve zorunlu olarak gelişen bir yapıdır.",
+      "Devlet, egemen güçlerin kendi çıkarlarını korumak amacıyla kurduğu bir mekanizmadır."
+    ],
+    "correct": 2,
+    "explanation": "Devletin doğal bir kurum olduğunu savunan filozoflar, devletin tıpkı canlı bir organizma gibi insanın doğasında var olan toplumsallaşma ihtiyacından zorunlu olarak doğduğunu ileri sürerler.",
+    "hint": "İpucu: Doğal kurum anlayışına göre devlet, insanların iradi bir uzlaşması veya sözleşmesiyle sonradan uydurulmuş değil, insan doğasının zorunlu bir uzantısıdır."
+  },
+  {
+    "id": "FELSEFE2-T16-S06",
+    "prompt": "İktidarın kaynağını dinî kurallara ve ilahi emirlere dayandıran, devleti Tanrı adına yönettiğini iddia eden din adamlarının ya da dinî liderlerin egemen olduğu yönetim biçimidir. Bu parçada bahsedilen yönetim biçimi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teokrasi",
+      "Monarşi",
+      "Aristokrasi",
+      "Demokrasi"
+    ],
+    "correct": 0,
+    "explanation": "Siyasi iktidarın din kurallarına göre yürütüldüğü ve meşruiyetin ilahi kaynaklara dayandırıldığı yönetim biçimi teokrasidir.",
+    "hint": "İpucu: Dini inanç ve kuralların devlet yönetimine doğrudan temel oluşturduğu siyasal sistemi düşününüz."
+  },
+  {
+    "id": "FELSEFE2-T16-S07",
+    "prompt": "Din felsefesi; belirli bir dinin tarafını tutmadan, bütün dinlere eşit mesafede durarak din olgusunu, inanç kavramlarını ve Tanrı düşüncesini akılcı, eleştirel ve tarafsız bir biçimde inceler. Buna göre aşağıdakilerden hangisi din felsefesinin özelliklerinden biridir?",
+    "choices": [
+      "Belirli bir dinin doktrinlerini dogma olarak kabul edip savunmak",
+      "Dinî inançların mantıksal ve kavramsal temellerini sorgulamak",
+      "Kutsal metinlerdeki buyrukları sorgulamadan kural olarak benimsemek",
+      "İnananların inançlarını pekiştirmek için gerekçeler sunmak"
+    ],
+    "correct": 1,
+    "explanation": "Din felsefesi belirli bir inancı savunma amacı taşımaz; aksine din kavramını ve inanç esaslarını mantıksal tutarlılık, akılcılık ve eleştirellik çerçevesinde genel olarak sorgular.",
+    "hint": "İpucu: Din felsefesi inançları savunmayı değil, dini inanç ve iddiaları akılcı süzgeçten geçirerek temellerini sorgulamayı amaçlar."
+  },
+  {
+    "id": "FELSEFE2-T16-S08",
+    "prompt": "Tanrı'nın varlığını kabul etmekle birlikte, Tanrı'nın evreni yarattıktan sonra kendi yasalarıyla baş başa bıraktığını, evrene ve insan hayatına sonradan mucizeler veya peygamberler aracılığıyla müdahale etmediğini savunan görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teizm",
+      "Deizm",
+      "Panteizm",
+      "Ateizm"
+    ],
+    "correct": 1,
+    "explanation": "Deizm (Yaradancılık), evreni yaratan bir Tanrı'nın varlığına inanır fakat Tanrı'nın evrene müdahale etmediğini, vahiy ve peygamberlik kurumunun bulunmadığını savunur.",
+    "hint": "İpucu: İlk neden olarak bir yaratıcının varlığını kabul eden ancak ilahi müdahaleyi ve vahyi reddeden düşünce akımını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE2-T16-S09",
+    "prompt": "Thomas Kuhn'a göre bilimsel etkinlik, belirli bir dönemde bilim insanları topluluğu tarafından kabul gören ve dünya görüşünü şekillendiren ortak inançlar, değerler ve yöntemler bütünü çerçevesinde yürütülür. Zamanla bu çerçevenin açıklayamadığı bunalımlar ortaya çıktığında yeni bir çerçeve eskisinin yerini alır. Bu parçada bahsedilen ve bilim insanlarının ortak bakış açısını ifade eden temel kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yanlışlama",
+      "Doğrulama",
+      "Paradigma",
+      "Bilimsel yasa"
+    ],
+    "correct": 2,
+    "explanation": "Thomas Kuhn'un bilim felsefesinde belli bir dönemde bilim insanlarının ortaklaşa benimsediği kavramsal çerçeveye ve model bakış açısına 'paradigma' denir.",
+    "hint": "İpucu: Bilimsel topluluğun dünya görüşünü ve araştırma yöntemlerini belirleyen ortak zihinsel modeli ifade eden Kuhn'a özgü terimi anımsayınız."
+  },
+  {
+    "id": "FELSEFE2-T16-S10",
+    "prompt": "John Locke ve David Hume gibi düşünürlere göre insan zihni doğuştan boş bir levha (tabula rasa) gibidir. Doğru ve geçerli bilginin tek kaynağı duyu organları aracılığıyla elde edilen deneyimlerdir; zihinde önceden var olan doğuştan bilgiler yoktur. Bu parçada ifade edilen bilginin kaynağına ilişkin görüş aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasyonalizm (Akılcılık)",
+      "Empirizm (Deneycilik)",
+      "Kritisizm (Eleştiricilik)",
+      "Entüisyonizm (Sezgicilik)"
+    ],
+    "correct": 1,
+    "explanation": "İnsan zihninin doğuştan boş olduğunu ve bütün bilgilerin sonradan duyu verileri ve deneyimler yoluyla kazanıldığını ileri süren felsefi akım empirizmdir (deneycilik).",
+    "hint": "İpucu: Doğuştan gelen zihinsel içerikleri reddedip bilginin tek kaynağı olarak duyu ve tecrübeyi gören akımı düşününüz."
   }
 ]
