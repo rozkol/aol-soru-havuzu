@@ -778,5 +778,135 @@
     "correct": 0,
     "explanation": "Thomas Kuhn'un bilim felsefesinde, belirli bir dönemde bilim insanları topluluğunun ortaklaşa kabul ettiği bakış açısı, yöntem ve ilkeler bütününe 'paradigma' denir. Anomaliler arttığında bilimsel devrim gerçekleşir ve paradigma değişimi yaşanır.",
     "hint": "İpucu: Thomas Kuhn'un bilimsel devrimleri açıklarken kullandığı, bilim çevrelerince kabul gören ortak model veya kavramsal çerçeveyi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T07-S01",
+    "prompt": "18-19. yüzyıl felsefesi, insanın kendi aklıyla düşünmesini, her türlü dogmayı ve ön yargıyı sorgulamasını amaçlayan bir düşünce hareketidir. Bu dönemde akıl sayesinde insanın özgürleşeceği, bilimin ve düşüncenin toplumu ilerleteceği inancı hâkim olmuştur.\n\nBuna göre, 18-19. yüzyıl felsefesinin temel niteliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dinsel otoriteye mutlak bağlılık göstermesi",
+      "Mitolojik açıklamalara ağırlık vermesi",
+      "Aklı ve eleştirel düşünceyi merkeze alması",
+      "Metafizik kabulleri sorgulamadan benimsemesi"
+    ],
+    "correct": 2,
+    "explanation": "Aydınlanma (18-19. yüzyıl) felsefesinin en temel niteliği; aklı rehber edinmesi, dogmaları reddederek eleştirel düşünceyi ön plana çıkarmasıdır.",
+    "hint": "İpucu: Kant'ın 'Aklını kullanma cesaretini göster!' sözünü ve dönemin 'Akıl Çağı' olarak adlandırılmasını anımsayınız."
+  },
+  {
+    "id": "FELSEFE4-T07-S02",
+    "prompt": "Jean-Jacques Rousseau, insanların doğa durumunda özgür ve eşit yaşadıklarını ancak özel mülkiyetin ortaya çıkmasıyla bu eşitliğin bozulduğunu belirtir. Bozulan düzeni yeniden tesis etmek ve adaleti sağlamak için insanların kendi özgür iradeleriyle bir araya gelerek devleti oluşturduklarını savunur.\n\nRousseau’nun devletin kökenine ilişkin bu görüşü aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Toplumsal sözleşme",
+      "Kuvvetler ayrılığı",
+      "Mutlak monarşi",
+      "Bürokratik yönetim"
+    ],
+    "correct": 0,
+    "explanation": "Rousseau'ya göre devlet, insanların eşitlik ve özgürlüklerini korumak amacıyla kendi ortak iradeleriyle yaptıkları bir 'toplumsal sözleşme' ile kurulmuştur.",
+    "hint": "İpucu: İnsanların doğa durumundan toplumsal yaşama geçişte kendi aralarında uzlaşarak haklarını devrettikleri sözleşmeyi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T07-S03",
+    "prompt": "1789 yılında yayımlanan bu belge; insanların özgür ve eşit doğduklarını, egemenliğin millete ait olduğunu, mülkiyet ve güvenlik gibi hakların dokunulmaz olduğunu ilan etmiştir. Bu bildirge, modern dünyada insan hakları bilincinin evrenselleşmesinde büyük bir dönüm noktası oluşturmuştur.\n\nBu parçada sözü edilen insan hakları belgesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Magna Carta",
+      "Hammurabi Kanunları",
+      "İnsan Hakları Evrensel Bildirgesi",
+      "İnsan ve Yurttaş Hakları Bildirgesi"
+    ],
+    "correct": 3,
+    "explanation": "Fransız İhtilali sürecinde 1789'da yayımlanan ve eşitlik, özgürlük gibi ilkeleri ilan eden belge 'Fransız İnsan ve Yurttaş Hakları Bildirgesi'dir.",
+    "hint": "İpucu: 1789 Fransız İhtilali neticesinde Fransa Ulusal Meclisi tarafından kabul edilen tarihî belgeyi göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE4-T07-S04",
+    "prompt": "Jeremy Bentham’a göre bir eylemin ahlaki açıdan iyi ya da kötü olduğunu belirleyen temel ölçüt, o eylemin sonucunda sağlanan faydadır. İnsan için en yüksek iyi mutluluktur ve bu mutluluk, mümkün olan en fazla insanın en büyük yararına hizmet ettiğinde ahlaki değer kazanır.\n\nBuna göre Bentham’ın ahlak anlayışı için aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Eylemler niyetten bağımsız olarak cezalandırılmalıdır.",
+      "Ahlakın temeli çoğunluğun faydasını sağlamaktır.",
+      "Bireysel sezgiler evrensel doğruları belirler.",
+      "Ödeve uygunluk her türlü sonucun üstündedir."
+    ],
+    "correct": 1,
+    "explanation": "Bentham'ın faydacı ahlak anlayışına (utilitarizm) göre ahlaki eylemin ölçütü, olabildiğince çok kişiye en yüksek düzeyde yarar ve mutluluk sağlamaktır.",
+    "hint": "İpucu: Faydacılık ilkesinin en çok insan için en yüksek iyiyi/yararı amaçladığını dikkate alınız."
+  },
+  {
+    "id": "FELSEFE4-T07-S05",
+    "prompt": "Karl Marx, Hegel’in diyalektik yöntemini benimsemiş ancak onun temelindeki idealist anlayışı tersine çevirmiştir. Marx’a göre tarihin ve doğanın gelişimini belirleyen asıl unsur soyut zihinsel ilkeler değil, somut maddi varlık ve üretim ilişkileridir. Düşünce maddeyi değil; aksine madde düşünceyi biçimlendirir.\n\nMarx’ın bu felsefi yaklaşımı aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Diyalektik idealizm",
+      "Mantıkçı pozitivizm",
+      "Diyalektik materyalizm",
+      "Fenomenolojik yöntem"
+    ],
+    "correct": 2,
+    "explanation": "Marx, Hegel'in diyalektiğini maddeci temele oturtarak 'diyalektik materyalizm' (veya tarihsel materyalizm) yaklaşımını geliştirmiştir.",
+    "hint": "İpucu: Hegel'in 'Geist' odaklı idealist diyalektiğinin aksine temele maddeyi ve ekonomik koşulları alan sistemi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T07-S06",
+    "prompt": "20. yüzyıl felsefesi; bilimsel gelişmelerin hızlandığı, iki büyük dünya savaşının yaşandığı ve toplumsal yapıların sarsıldığı bir tarihsel süreçte şekillenmiştir.\n\nBuna göre, aşağıdakilerden hangisi 20. yüzyıl felsefesinin özelliklerinden biri değildir?",
+    "choices": [
+      "Felsefenin üniversiteler aracılığıyla kurumsallaşması",
+      "Sembolik mantık ve dil analizlerinin öne çıkması",
+      "Felsefede uzmanlaşma alanlarının ve yeni akımların belirmesi",
+      "Felsefi bilginin sadece inancı temellendirmek için kullanılması"
+    ],
+    "correct": 3,
+    "explanation": "Felsefenin yalnızca dinî inançları temellendirmek amacıyla kullanılması Orta Çağ (MS 2-15. yüzyıl) felsefesinin belirleyici özelliğidir; 20. yüzyıl felsefesine ait değildir.",
+    "hint": "İpucu: Dini merkeze alıp aklı sadece inancı savunma aracı gören tarihsel dönemi anımsayınız."
+  },
+  {
+    "id": "FELSEFE4-T07-S07",
+    "prompt": "Husserl’in fenomenolojik yönteminde fenomenin özüne ulaşabilmek için nesneye ilişkin bazı kabullerin paranteze alınması gerekir.\n\nBuna göre, bir nesnenin dış dünyada gerçekte var olup olmadığına dair varoluşsal yargıları askıya almak, Husserl’in aşağıdaki paranteze alma türlerinden hangisiyle ilgilidir?",
+    "choices": [
+      "Tarihle ilgili paranteze alma",
+      "Varoluşla ilgili paranteze alma",
+      "İdelerle ilgili paranteze alma",
+      "Mantıkla ilgili paranteze alma"
+    ],
+    "correct": 1,
+    "explanation": "Husserl'de incelenen şeylerin gerçekte var olup olmadıklarına ya da dış dünyada bulunup bulunmadıklarına dair ön kabulleri askıya alma işlemine 'varoluşla ilgili paranteze alma' adı verilir.",
+    "hint": "İpucu: Nesnenin dış gerçeklikte bulunup bulunmadığına, yani mevcudiyetine ilişkin şüpheleri askıya alma türünü düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T07-S08",
+    "prompt": "Nicolai Hartmann, varlığı metafizik spekülasyonlardan arındırıp deneysel ve ontolojik temelde incelemeyi savunmuştur. Ona göre varlık dünyası inorganik, organik, ruhsal ve tinsel olmak üzere birbiri üzerinde yükselen dört temel katmandan meydana gelir.\n\nHartmann’ın varlığı bu katmanlar eşliğinde ele alan felsefi yaklaşımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yeni ontoloji",
+      "Mantıkçı pozitivizm",
+      "Hermeneutik",
+      "Egzistansiyalizm"
+    ],
+    "correct": 0,
+    "explanation": "Nicolai Hartmann'ın varlık alanını inorganikten tinsele dört katmanda incelediği çağdaş felsefi yaklaşım 'Yeni ontoloji' olarak bilinir.",
+    "hint": "İpucu: Varlık felsefesini (ontoloji) çağdaş bilimsel verilerle yeniden inşa etmeyi amaçlayan akımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T07-S09",
+    "prompt": "Türkiye’de felsefenin kurumsallaşmasına ve tanınmasına büyük katkılar sağlamış bir düşünürdür. Özellikle değerler felsefesi, etik ve insan hakları konularındaki çalışmalarıyla dünya çapında tanınmıştır. Evrensel etik ilkelerin insan haklarının korunmasındaki rolünü savunmuş ve Uluslararası Felsefe Kuruluşları Federasyonu (FISP) başkanlığı yapmıştır.\n\nBu parçada sözü edilen Türk felsefeci aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takiyettin Mengüşoğlu",
+      "Aydın Sayılı",
+      "İoanna Kuçuradi",
+      "Nusret Hızır"
+    ],
+    "correct": 2,
+    "explanation": "Etik, değerler felsefesi ve insan hakları alanındaki özgün çalışmalarıyla bilinen, FISP başkanlığı yapmış Türk felsefeci İoanna Kuçuradi'dir.",
+    "hint": "İpucu: Türkiye Felsefe Kurumu başkanı olan ve felsefi etik ile insan hakları üzerine odaklanan kadın düşünürümüzü düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T07-S10",
+    "prompt": "“Dilimin sınırları, dünyamın sınırlarıdır.” ve “Üzerinde konuşulamayan şey hakkında susulmalıdır.” sözleriyle tanınan; felsefenin asıl görevinin metafizik iddialar üretmek değil, dilin mantıksal yapısını çözümleyerek kavram karmaşalarını gidermek olduğunu savunan 20. yüzyıl filozofu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Edmund Husserl",
+      "Ludwig Wittgenstein",
+      "Karl Jaspers",
+      "Jean-Paul Sartre"
+    ],
+    "correct": 1,
+    "explanation": "Dil felsefesinin en önemli temsilcilerinden olan ve 'Tractatus' adlı eserinde dilin sınırları ile dünyanın sınırlarını özdeşleştiren filozof Ludwig Wittgenstein'dır.",
+    "hint": "İpucu: Felsefeyi bir kuram değil, dilin mantıksal analizi ve açıklama etkinliği olarak tanımlayan düşünürü hatırlayınız."
   }
 ]
