@@ -1038,5 +1038,655 @@
     "correct": 0,
     "explanation": "Thomas Kuhn'a göre bilim insanları topluluğunun belirli bir dönem boyunca benimsediği, araştırmalarına zemin oluşturan ortak inançlar, değerler, yöntemler ve kuramsal bakış açısı bütününe 'paradigma' adı verilir.",
     "hint": "İpucu: Bilim insanları topluluğunun ortaklaşa kullandığı dünya görüşü ve model niteliğindeki kuramsal çerçeveyi ifade eden kavramı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T09-S01",
+    "prompt": "18-19. yüzyıl felsefesinin teşekkül ettiği dönemde matbaanın yaygınlaşması, okuryazarlık oranının artması ve basılan gazete ile dergilerin çoğalması felsefi fikirlerin geniş kitlelere ulaşmasını sağlamıştır. Bu sayede felsefe, yalnızca din adamlarının ve saray çevresinin tartışma konusu olmaktan çıkmış, kamusal alanda tartışılan toplumsal bir nitelik kazanmıştır.\n\nBu parçadan 18-19. yüzyıl felsefesi ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Matbaanın icadı felsefenin din merkezli yapısını güçlendirmiştir.",
+      "Felsefi düşüncenin kamusallaşmasında kitle iletişim araçları ve okuryazarlık etkili olmuştur.",
+      "Dönemin filozofları eserlerini yalnızca akademi diliyle kaleme almışlardır.",
+      "Felsefi tartışmalar saray mensuplarının denetiminde yürütülmüştür."
+    ],
+    "correct": 1,
+    "explanation": "Parçada matbaa, dergi ve gazete sayesinde felsefi düşüncelerin geniş kitlelere ulaştığı ve kamusal alana taşındığı vurgulanmaktadır.",
+    "hint": "İpucu: Felsefenin kapalı çevrelerden çıkıp geniş halk kitlelerine ve toplumsal alana ulaşmasında yayın organlarının rolüne odaklanın."
+  },
+  {
+    "id": "FELSEFE4-T09-S02",
+    "prompt": "Felsefe tarihinde bilginin kaynağı konusunda rasyonalistler bilginin doğuştan akılda var olduğunu savunurken, empiristler bilginin sonradan duyular ve deneyim aracılığıyla kazanıldığını ileri sürümlerdir. Immanuel Kant ise 'Algısız kavramlar boş, kavramsız algılar kördür.' diyerek hem aklın hem de duyusal verilerin bilginin oluşumunda zorunlu olduğunu belirtmiştir.\n\nKant'ın bu iki görüşü uzlaştırıp sentetik bir yaklaşımla ele aldığı felsefi akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm (Olguculuk)",
+      "Pragmatizm (Faydacılık)",
+      "Kritisizm (Eleştiricilik)",
+      "Entüisyonizm (Sezgicilik)"
+    ],
+    "correct": 2,
+    "explanation": "Kant, akılcı ve deneyci yaklaşımları eleştirerek birleştirdiği felsefi tutumuna Kritisizm (Eleştiricilik) adını vermiştir.",
+    "hint": "İpucu: Kant'ın bilginin imkânını ve sınırlarını sorgulayarak rasyonalizm ile empirizmi sentezlediği akımı hatırlayın."
+  },
+  {
+    "id": "FELSEFE4-T09-S03",
+    "prompt": "Immanuel Kant'ın ödev ahlakına göre bir eylemin ahlaki değer kazanması, eylemin arkasındaki niyete ve ödeve uygunluğuna bağlıdır. Kişi hiçbir kişisel menfaat, korku ya da beklenti içine girmeden sırf ödev olduğu için eylemi gerçekleştirmelidir.\n\nBuna göre aşağıdakilerden hangisi Kant'ın ödev ahlakına uygun bir davranıştır?",
+    "choices": [
+      "Gölgede boğulma tehlikesi geçiren birini sırf insanlık görevi kabul ettiği için kurtarmak",
+      "Ceza almaktan korktuğu için trafik kurallarına uymak",
+      "Müşterilerin güvenini kazanıp daha çok satış yapmak için dürüst davranmak",
+      "Çevresindekiler tarafından övülmek amacıyla muhtaç insanlara yardım etmek"
+    ],
+    "correct": 0,
+    "explanation": "Kant'a göre bir davranışın ahlaki değer taşıması ceza korkusu, çıkar veya takdir edilme arzusu gibi dış koşullara değil, sadece ödev bilincine dayanmasına bağlıdır.",
+    "hint": "İpucu: Eylemin hiçbir çıkar veya dış baskı gözetilmeksizin, sırf içsel bir görev anlayışıyla yapıldığı seçeneği arayın."
+  },
+  {
+    "id": "FELSEFE4-T09-S04",
+    "prompt": "18-19. yüzyıl felsefesinde filozoflar, düşüncelerini geniş kitlelere ulaştırmak ve dönemin siyasal-toplumsal yapısını eleştirmek amacıyla roman ve tiyatro gibi edebî türlerden faydalanmışlardır.\n\nBuna göre Jean-Jacques Rousseau'nun eğitim, insan doğası ve çocuk yetiştirme üzerine düşüncelerini edebî bir kurgu içinde aktardığı ünlü eseri aşağıdakilerden hangisidir?",
+    "choices": [
+      "Toplumsal Sözleşme",
+      "Émile",
+      "Kanunların Ruhu Üstüne",
+      "Saf Aklın Eleştirisi"
+    ],
+    "correct": 1,
+    "explanation": "Rousseau, Émile adlı kurgusal roman niteliğindeki eserinde eğitim anlayışını ve doğaya uygun insan modelini işlemiştir.",
+    "hint": "İpucu: Rousseau'nun eğitim anlayışını doğallık ve özgürlük teması üzerinden hikâyeleştirerek anlattığı eserini hatırlayın."
+  },
+  {
+    "id": "FELSEFE4-T09-S05",
+    "prompt": "Varoluşçuluk felsefesinin önde gelen temsilcilerinden Jean-Paul Sartre'a göre insan, önceden belirlenmiş bir amaca veya kurgulanmış bir melekete göre doğmaz. O, öncelikle var olur; daha sonra seçimleri, kararları ve eylemleriyle kendi özünü kendisi oluşturur.\n\nSartre'ın bu düşüncesini en net biçimde özetleyen ifade aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnsan zihni doğuştan boş bir levhadır.",
+      "Algılanmış olmak var olmaktır.",
+      "Varoluş özden önce gelir.",
+      "Düşünüyorum, o halde varım."
+    ],
+    "correct": 2,
+    "explanation": "Sartre, insanın doğuştan hazır bir öze sahip olmadığını, özgür eylemleriyle kendini inşa ettiğini 'Varoluş özden önce gelir.' ilkesiyle ifade eder.",
+    "hint": "İpucu: İnsanın önce dünyada var olduğunu, ardından kararlarıyla kendi kimliğini yarattığını savunan önermeyi hatırlayın."
+  },
+  {
+    "id": "FELSEFE4-T09-S06",
+    "prompt": "20. yüzyıl felsefesinde ortaya çıkan ve önceleri dinî veya hukuki metinlerin yorumlanması anlamına gelen, daha sonra Wilhelm Dilthey ve Hans-Georg Gadamer gibi düşünürlerce metinlerin, sanat eserlerinin ve tarihsel olayların 'anlaşılması ve yorumlanması' yöntemine dönüştürülen akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Mantıkçı Pozitivizm",
+      "Pragmatizm",
+      "Fenomenoloji",
+      "Hermeneutik"
+    ],
+    "correct": 3,
+    "explanation": "Hermeneutik, 20. yüzyılda insan bilimlerinde anlama ve yorumlama felsefesi/yöntemi haline gelen disiplindir.",
+    "hint": "İpucu: 'Yorum bilgisi' olarak da bilinen, metinlerin ve insani deneyimlerin anlamlandırılmasını hedefleyen akımı düşünün."
+  },
+  {
+    "id": "FELSEFE4-T09-S07",
+    "prompt": "Edmund Husserl'e göre nesnelerin gerçek özüne ulaşabilmek için insanda var olan ön yargıların, geçmiş tecrübelerden gelen kabullerin ve rastlantısal bilgilerin devre dışı bırakılması gerekmektedir. Husserl bu zihinsel ayıklama sürecine 'paranteze alma' adını verir.\n\nHusserl'in nesnelerin özünü kavramak için geliştirdiği bu felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fenomenoloji",
+      "Diyalektik Materyalizm",
+      "Yeni Ontoloji",
+      "Eksiztenşiyalizm"
+    ],
+    "correct": 0,
+    "explanation": "Husserl, nesnelerin rastlantısal niteliklerini paranteze alarak doğrudan özün bilincine ulaşmayı hedefleyen yönteme Fenomenoloji demiştir.",
+    "hint": "İpucu: Nesnenin duyusal ve arızi özelliklerini kenara bırakarak görüngünün özüne yönelen kuramı anımsayın."
+  },
+  {
+    "id": "FELSEFE4-T09-S08",
+    "prompt": "Türkiye'de felsefenin gelişmesine ve kurumsallaşmasına büyük katkılarda bulunan, felsefi düşünce tarihini sistemli bir şekilde kaleme aldığı 'Felsefe Tarihi' adlı ders kitabıyla tanınan Türk felsefeci aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aydın Sayılı",
+      "Macit Gökberk",
+      "Nurettin Topçu",
+      "Takiyettin Mengüşoğlu"
+    ],
+    "correct": 1,
+    "explanation": "Macit Gökberk, Türkiye'de felsefe dilinin sadeleşmesinde ve Felsefe Tarihi kitabı ile felsefe öğretiminde en önemli katkıları sağlamış felsefecilerdendir.",
+    "hint": "İpucu: Türk Felsefe Kurumu başkanlığı da yapmış, felsefe tarihi eserleriyle bilinen düşünürü düşünün."
+  },
+  {
+    "id": "FELSEFE4-T09-S09",
+    "prompt": "Auguste Comte'a göre insan zihni tarihsel süreç içerisinde olayları ve doğayı açıklarken üç farklı aşamadan geçmiştir. İnsanlık ilk olarak olayları tanrısal güçlerle açıklamış, ardından soyut kavramlarla açıklama yoluna gitmiş, nihayetinde ise bilimin ve olguların yol göstericiliğine ulaşmıştır.\n\nComte'un bu 'Üç Hâl Yasası'nda olgulara ve deneye dayalı bilginin egemen olduğu son aşama aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teolojik dönem",
+      "Metafizik dönem",
+      "Pozitivist dönem",
+      "Skolastik dönem"
+    ],
+    "correct": 2,
+    "explanation": "Comte'un Üç Hâl Yasası'na göre nihai ve en gelişmiş evre, olgusal verilere ve bilimsel kanıtlara dayanan Pozitivist evredir.",
+    "hint": "İpucu: Comte'un temsilcisi olduğu, deneye ve gözlenebilir gerçeklere dayalı bilgi dönemini hatırlayın."
+  },
+  {
+    "id": "FELSEFE4-T09-S10",
+    "prompt": "18-19. yüzyıl felsefesinde John Locke; insanların doğuştan yaşama, özgürlük ve mülkiyet gibi temel haklara sahip olduğunu savunur. Ona göre devletin temel görevi, bireylerin sahip olduğu bu hakları korumaktır. Eğer meşru bir yönetim bu hakları ihlal eder ve görevini yerine getirmezse topluluğun siyasal iktidara karşı direnme hakkı doğar.\n\nBu parçadan hareketle John Locke’un siyaset anlayışıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Devlet yetkilerinin mutlak ve sınırsız bir yapıda olmasını savunmuştur.",
+      "Bireysel hakların güvenceye alınmasını devletin ana amacı saymıştır.",
+      "Toplumsal düzen adına bireysel özgürlüklerin feda edilmesini önermiştir.",
+      "Yönetme erkinin dayanağını doğaüstü ve ilahi bir güce bağlamıştır."
+    ],
+    "correct": 1,
+    "explanation": "John Locke'un siyaset felsefesine göre devlet, insanların doğuştan sahip olduğu temel hak ve özgürlükleri korumak amacıyla kurulmuş bir kurumdur. Dolayısıyla bireysel hakların korunması devletin temel varlık nedenidir.",
+    "hint": "İpucu: Metinde devletin kuruluş amacının bireylerin doğuştan getirdiği temel hak ve özgürlükleri güvence altında tutmak olduğu vurgulanmaktadır."
+  },
+  {
+    "id": "FELSEFE4-T10-S01",
+    "prompt": "18-19. yüzyıl felsefesinde devlet ve toplum yapısını yeniden şekillendiren liberal felsefi anlayışın temellerini atan John Locke, bireyin doğuştan sahip olduğu hakların devlet tarafından koruma altına alınması gerektiğini savunmuştur. Devlete, yurttaşların temel haklarını ihlal etmeme ve onları güvenceye alma yükümlülüğü getirmiştir.\n\nBuna göre Locke’un devlet anlayışında aşağıdakilerden hangisi öne çıkmaktadır?",
+    "choices": [
+      "Yasama ve yürütmenin tek elde toplanması",
+      "Bireysel hak ve özgürlüklerin korunması",
+      "Devletin mutlak ve sınırsız güce sahip olması",
+      "Mülkiyet hakkının tamamen ortadan kaldırılması"
+    ],
+    "correct": 1,
+    "explanation": "John Locke'a göre devletin temel varlık sebebi bireylerin doğuştan sahip olduğu yaşama, özgürlük ve mülkiyet gibi temel hak ve özgürlükleri korumaktır.",
+    "hint": "İpucu: Düşünür devlete, bireylerin doğuştan getirdiği temel yaşam haklarını güvenceye alma rolü vermiştir."
+  },
+  {
+    "id": "FELSEFE4-T10-S02",
+    "prompt": "John Locke “İnsan zihni doğuştan boş bir levhadır (tabula rasa).” derken; Immanuel Kant ise “Duyusuz kavramlar boş, kavramsız duyular kördür.” ifadesiyle bilginin hem duyu verilerine hem de aklın formlarına dayandığını öne sürer.\n\nBu iki filozofun ortak olarak sorguladığı felsefi problem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ahlakın temeli",
+      "Bilginin kaynağı",
+      "Varlığın ana maddesi",
+      "Devletin doğuşu"
+    ],
+    "correct": 1,
+    "explanation": "Hem Locke (empirizm) hem de Kant (kritisizm), bilginin nereden geldiği ve nasıl oluştuğu sorusuna yani bilginin kaynağı problemine cevap aramışlardır.",
+    "hint": "İpucu: Düşünürlerin 'zihnin yapısı' ve 'duyu verileri' üzerinden cevap aradığı temel soruyu hatırla."
+  },
+  {
+    "id": "FELSEFE4-T10-S03",
+    "prompt": "Jeremy Bentham’a göre bir eylemin ahlaki açıdan niteliğini belirleyen şey, o eylemin sağladığı faydadır. İnsan doğası gereği acıdan kaçınır, hazza yönelir. Bu nedenle ahlaki eylemin amacı olabildiğince çok insanın mutluluğunu ve faydasını gözetmektir.\n\nBuna göre Bentham’ın savunmuş olduğu ahlak anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ödev ahlakı",
+      "Faydacı ahlak",
+      "Sezgici ahlak",
+      "Kötümser ahlak"
+    ],
+    "correct": 1,
+    "explanation": "Bentham, ahlakı en fazla sayıda insana en yüksek miktarda fayda ve haz sağlama ilkesine dayandıran faydacılık (utilitarizm) akımının önde gelen temsilcisidir.",
+    "hint": "İpucu: Eylemin değerini topluma veya bireye sağladığı yarar ve haz ile ölçen anlayışı düşünün."
+  },
+  {
+    "id": "FELSEFE4-T10-S04",
+    "prompt": "20. yüzyıl felsefesinde pozitivizmin kurucusu olan Auguste Comte, insanlığın düşünsel gelişiminde olayların ve doğanın yalnızca gözlem ve deneyle açıklanabileceği son bir aşamaya ulaşıldığını savunur.\n\nComte'a göre metafizik ve teolojik unsurlardan arınmış, sadece bilimsel olgulara dayanan bu dönem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Teolojik dönem",
+      "Pozitivist dönem",
+      "Skolastik dönem",
+      "Metafizik dönem"
+    ],
+    "correct": 1,
+    "explanation": "Auguste Comte'un Üç Hal Yasası'na göre insanlık teolojik ve metafizik evreleri geride bırakarak tamamen bilimsel olgulara dayanan Pozitivist (pozitif) döneme ulaşmıştır.",
+    "hint": "İpucu: Olgulara, deneye ve bilimsel veriye dayanan son evrenin adını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T10-S05",
+    "prompt": "Jean-Paul Sartre, “İnsanda varoluş özden önce gelir.” diyerek insanın önceden belirlenmiş bir doğası veya kaderi olmadığını, insanın kendi kararları ve seçimleriyle özünü sonradan oluşturduğunu ileri sürer.\n\nSartre’ın bu görüşü aşağıdaki felsefi akımlardan hangisinin temel düşüngesidir?",
+    "choices": [
+      "Varoluşçuluk",
+      "Pragmatizm",
+      "Rasyonalizm",
+      "Yeni Ontoloji"
+    ],
+    "correct": 0,
+    "explanation": "Varoluşun özden önce geldiğini ve insanın seçimleriyle kendi kendini inşa ettiğini savunan felsefi akım Varoluşçuluktur (Egzistansiyalizm).",
+    "hint": "İpucu: İnsanın önce var olduğunu, ardından kendi anlamını ve özünü inşa ettiğini savunan akımı hatırla."
+  },
+  {
+    "id": "FELSEFE4-T10-S06",
+    "prompt": "Hans-Georg Gadamer, bir metnin veya sanat yapıtının anlaşılmasında insanın kendi ön kavramları ve tarihsel bilinciyle metne yaklaştığını savunur. Anlamak, var olan bilginin aynen tekrarı değil, insan varoluşunun yeniden bir anlam üretme sürecidir.\n\nBu parçada bahsedilen ve anlamlama ile yorumlamayı merkeze alan 20. yüzyıl felsefi akımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Fenomenoloji",
+      "Hermeneutik",
+      "Mantıkçı Pozitivizm",
+      "Diyalektik Materyalizm"
+    ],
+    "correct": 1,
+    "explanation": "Hermeneutik (yorum bilgisi), metinlerin, sanat eserlerinin ve tarihsel eylemlerin anlaşılması ve yorumlanması üzerine odaklanan 20. yüzyıl felsefe akımıdır.",
+    "hint": "İpucu: Metinleri ve yaşantıları yorumlama ve anlamlandırma sanatı/yöntemi olan akımı düşünün."
+  },
+  {
+    "id": "FELSEFE4-T10-S07",
+    "prompt": "Türkiye’de felsefenin gelişmesine katkı sağlayan Takiyettin Mengüşoğlu, insanı sadece zihinsel veya biyolojik bir varlık olarak parçalamadan, bütüncül biçimde ele alan bir felsefi yaklaşım ortaya koymuştur.\n\nMengüşoğlu’nun insanı tüm varlık alanlarıyla bütüncül olarak incelediği felsefe alanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Felsefi Antropoloji",
+      "Bilim Felsefesi",
+      "Epistemoloji",
+      "Mantık"
+    ],
+    "correct": 0,
+    "explanation": "Takiyettin Mengüşoğlu Türkiye'de Felsefi Antropoloji (İnsan Felsefesi) alanında çalışmalar yapmış ve insanı bütünsel bir varlık olarak incelemiştir.",
+    "hint": "İpucu: İnsanın varlık yapısını ve niteliklerini konu edinen 'İnsan Felsefesi' kavramının diğer adını anımsayın."
+  },
+  {
+    "id": "FELSEFE4-T10-S08",
+    "prompt": "Edmund Husserl’in fenomenolojik yönteminde bir nesnenin özüne ulaşabilmek için ona ilişkin var olan ön yargıların, rastlantısal özelliklerin ve geçmiş bilgilerin devre dışı bırakılması gerekir.\n\nHusserl nesnelerin özüne ulaşmak için kullanılan bu yönteme ne ad vermektedir?",
+    "choices": [
+      "Tümdengelim",
+      "Diyalektik aşama",
+      "Paranteze alma",
+      "Metodik şüphe"
+    ],
+    "correct": 2,
+    "explanation": "Husserl, fenomenlerin özünü elde edebilmek için ön yargıların ve tesadüfi niteliklerin dışarıda tutulması işlemine 'paranteze alma' der.",
+    "hint": "İpucu: Özellikleri ve ön kabulleri geçici olarak dışarıda bırakma mantığını ifade eden kavramı hatırlayın."
+  },
+  {
+    "id": "FELSEFE4-T10-S09",
+    "prompt": "18-19. yüzyıllarda bilimsel, sınai ve toplumsal gelişmeler felsefi düşünceyi doğrudan etkilemiş; birey, özgürlük, insan hakları ve adalet gibi kavramlar edebî eserlerde de sıklıkla işlenmeye başlanmıştır.\n\nParçadaki bilgilere göre aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Felsefe ile edebiyat tamamen birbirinden bağımsız alanlardır.",
+      "Toplumsal ve bilimsel değişimler felsefi ve edebî düşünceyi biçimlendirmiştir.",
+      "Dönemin tek belirleyici faktörü dinî kabuller olmuştur.",
+      "Felsefi sorgulamalar sadece doğa bilimleri alanıyla sınırlı kalmıştır."
+    ],
+    "correct": 1,
+    "explanation": "Metinde 18-19. yüzyıldaki bilimsel ve toplumsal gelişmelerin hem felsefeye hem de edebiyata etki ettiği, duygu ve düşünce dünyasını şekillendirdiği belirtilmiştir.",
+    "hint": "İpucu: Metin felsefe ve edebiyatın toplumsal ve bilimsel gelişmelerden birlikte etkilendiğini göstermektedir."
+  },
+  {
+    "id": "FELSEFE4-T10-S10",
+    "prompt": "Jean-Jacques Rousseau’ya göre insanlar doğa durumunda özgür ve eşit yaşarken özel mülkiyetin ortaya çıkmasıyla bu huzur bozulmuş ve eşitsizlikler başlamıştır. İnsanın kaybettiği özgürlüğü toplumsal düzen içinde yeniden elde edebilmesi, bireysel iradelerin ortak iradede birleştiği bir uzlaşıyla mümkündür. Bu parçadan hareketle Rousseau’nun devlet anlayışına ilişkin aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Devlet, doğa durumunun kendiliğinden devam eden zorunlu bir uzantısıdır.",
+      "Meşru bir toplumsal düzen, bireylerin ortak iradesine dayalı bir sözleşmeyle kurulur.",
+      "Özel mülkiyetin yaygınlaşması bireysel özgürlüklerin temel güvencesidir.",
+      "İnsanların doğa durumundaki yaşam biçimine tamamen geri dönmesi gerekir."
+    ],
+    "correct": 1,
+    "explanation": "Rousseau, özel mülkiyetle yitirilen özgürlük ve eşitliğin toplum içinde yeniden tesis edilmesini, bireylerin ortak iradesine dayanan toplumsal sözleşme anlayışıyla ifade eder.",
+    "hint": "İpucu: Parçada bireysel iradelerin ortak bir iradede birleşmesi ve toplumsal uzlaşının önemi üzerinde durulmaktadır."
+  },
+  {
+    "id": "FELSEFE4-T11-S01",
+    "prompt": "Montesquieu, devlet iktidarının tek bir elde toplanmasının özgürlükleri tehlikeye atacağını savunur. Bu nedenle yasa yapma, yasaları uygulama ve yargılama yetkilerinin birbirinden bağımsız farklı organlara verilmesi gerektiğini belirtir. Montesquieu’nun bu düşüncesi aşağıdaki ilkelerden hangisinin temelini oluşturur?",
+    "choices": [
+      "Güçler ayrılığı",
+      "Doğal durum",
+      "Genel istenç",
+      "Üç hal yasası"
+    ],
+    "correct": 0,
+    "explanation": "Montesquieu'nun yasama, yürütme ve yargı güçlerinin ayrı organlar tarafından yürütülmesini savunması güçler ayrılığı ilkesidir.",
+    "hint": "İpucu: Yasama, yürütme ve yargı yetkilerinin farklı organlarda toplanmasını ifade eden siyasi kavrama odaklanmalısınız."
+  },
+  {
+    "id": "FELSEFE4-T11-S02",
+    "prompt": "Kant'a göre bir davranışın sonuçları ne kadar yararlı veya hoşa giden olursa olsun, eğer o eylem sırf bir çıkar, korku ya da eğilim doğrultusunda yapılmışsa ahlaki bir değer taşımaz. Bir eylemin ahlaki sayılabilmesi için yalnızca ödeve duyulan saygıdan ve iyiyi istemekten kaynaklanması gerekir. Bu parçaya göre Kant, ahlaki eylemin değerlendirilmesinde aşağıdakilerden hangisini esas almaktadır?",
+    "choices": [
+      "Eylemin arkasındaki niyeti ve ilkeyi",
+      "Eylemin sağladığı maddi faydayı",
+      "Toplumun eyleme verdiği tepkiyi",
+      "Eylemin getirdiği bireysel hazzı"
+    ],
+    "correct": 0,
+    "explanation": "Kant'ın ödev ahlakına göre eylemin ahlakiliğini sağlayan şey eylemin sonucu değil, arkasındaki ödeve uygun niyet ve ilkedir.",
+    "hint": "İpucu: Kant, eylemin getirdiği sonuçlara veya faydaya değil, eylemin hangi güdü ve niyetle yapıldığına bakar."
+  },
+  {
+    "id": "FELSEFE4-T11-S03",
+    "prompt": "Görüsüz kavramlar boş, kavramsız görüler kördür diyen Kant, bilginin oluşumunda hem deneyden gelen verilerin hem de zihinde doğuştan bulunan akıl formlarının zorunlu olduğunu ileri sürmüştür. Kant'ın hem empirizmi hem de rasyonalizmi sentezleyen bu felsefi yaklaşımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kritisizm (Eleştiricilik)",
+      "Pozitivizm (Olguculuk)",
+      "Pragmatizm (Faydacılık)",
+      "Eksistansiyalizm (Varoluşçuluk)"
+    ],
+    "correct": 0,
+    "explanation": "Kant'ın akıl ve deneyi birleştiren, bilginin imkânını ve sınırlarını sorgulayan felsefi yaklaşımı Kritisizm (Eleştiricilik) olarak adlandırılır.",
+    "hint": "İpucu: Aklın ve deneyin tek başına yetersiz olduğunu savunarak ikisini birleştiren eleştirel akımı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T11-S04",
+    "prompt": "Hegel'e göre evren ve tarih, Geist (Mutlak Akıl) adı verilen varlığın kendisini diyalektik süreçlerle (tez, antitez, sentez) açımlaması ve gerçekleştirmesiyle biçimlenir. Bu süreçte maddi dünya, idenin dışlaşmış halidir. Hegel'in bu varlık anlayışı aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Diyalektik İdealizm",
+      "Diyalektik Materyalizm",
+      "Fenomenoloji",
+      "Mantıkçı Pozitivizm"
+    ],
+    "correct": 0,
+    "explanation": "Hegel'in varlığın temeline ideyi veya aklı koyup diyalektik yasalarla geliştiğini savunduğu felsefesi Diyalektik İdealizm'dir.",
+    "hint": "İpucu: Varlığın temelinde ide (düşünce/akıl) olduğunu ve diyalektik adımlarla ilerlediğini ifade eden kavramı seçiniz."
+  },
+  {
+    "id": "FELSEFE4-T11-S05",
+    "prompt": "Aydınlanma'nın geleneksel değerlerini ve sürü ahlakını eleştiren filozof, insanın kendi değerlerini kendisinin yaratması gerektiğini ve üstinsan idealine ulaşması gerektiğini savunur. Düşüncelerini şiirsel ve imgesel bir dille Böyle Buyurdu Zerdüşt adlı ünlü eserinde dile getirmiştir. Bu parçada söz edilen 19-20. yüzyıl filozofu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Friedrich Nietzsche",
+      "Karl Marx",
+      "Jean-Paul Sartre",
+      "Auguste Comte"
+    ],
+    "correct": 0,
+    "explanation": "Böyle Buyurdu Zerdüşt adlı eserin yazarı, üstinsan ve değerlerin yeniden değerlendirilmesi düşüncelerini savunmuş olan Friedrich Nietzsche'dir.",
+    "hint": "İpucu: Böyle Buyurdu Zerdüşt eserinin yazarı olan ve üstinsan kavramını geliştiren Alman filozofu hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T11-S06",
+    "prompt": "20. yüzyıl felsefesinde Nicolai Hartmann, bilginin nesneden bağımsız olamayacağını belirterek bilgi kuramının (epistemoloji) yerine varlık bilimini (ontoloji) merkeze almıştır. Varlığı katmanlar halinde inceleyen bu felsefi yaklaşım, geleneksel metafizikten ayrılan yeni bir varlık alanı kurgulamıştır. Hartmann'ın öncülüğünü yaptığı bu felsefi akım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yeni Ontoloji",
+      "Hermeneutik",
+      "Pragmatizm",
+      "Sezgicilik"
+    ],
+    "correct": 0,
+    "explanation": "Nicolai Hartmann'ın bilginin önüne varlığı koyarak varlık katmanlarını incelediği felsefi akım Yeni Ontoloji'dir.",
+    "hint": "İpucu: Hartmann'ın varlığı temel alarak geliştirdiği çağdaş varlık bilimi yaklaşımını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T11-S07",
+    "prompt": "Bilim tarihi alanında dünyada verilen ilk doktora derecesinin sahibi olan Türk akademisyendir. Türk-İslam medeniyetindeki bilimsel kurumlar, gözlemevleri ve bilim insanlarının çalışmaları üzerine derin araştırmalar yaparak dünya felsefe ve bilim literatürüne büyük katkılarda bulunmuştur. Bu parçada bahsedilen Türk felsefeci/bilim insanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aydın Sayılı",
+      "Takiyettin Mengüşoğlu",
+      "Nermi Uygur",
+      "Macit Gökberk"
+    ],
+    "correct": 0,
+    "explanation": "Bilim tarihi alanında doktora yapan ilk kişi olan ve Türk-İslam dünyası bilim faaliyetleri üzerine çalışmalarıyla tanınan isim Aydın Sayılı'dır.",
+    "hint": "İpucu: Bilim tarihi alanındaki doktora derecesi ve Türk-İslam bilim kurumları üzerine çalışmalarıyla bilinen ismi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T11-S08",
+    "prompt": "Jean-Paul Sartre'a göre insan, önce var olur; daha sonra kendisini nasıl yaparsa öyle olur. Nesnelerin bir üretilme amacı önceden belirlenmişken insanın doğuştan gelen sabit bir özü yoktur. İnsan kendi seçimleriyle kendi özünü oluşturur. Sartre'ın bu anlayışını özetleyen temel felsefi ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varoluş özden önce gelir.",
+      "Algılanmış olmak var olmaktır.",
+      "Düşünüyorum o halde varım.",
+      "Dış dünyada gerçek olan tek şey olgudur."
+    ],
+    "correct": 0,
+    "explanation": "Sartre'ın varoluşçu felsefesinin temel ilkesi 'Varoluş özden önce gelir' yargısıdır.",
+    "hint": "İpucu: İnsanın önce var olduğunu, ardından seçimleriyle özünü kendisinin yarattığını savunan meşhur özdeyişi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T11-S09",
+    "prompt": "20. yüzyıl felsefesi dünyanın farklı bölgelerinde kendine özgü yaklaşımlarla gelişmiştir. Örneğin Doğu felsefesi ile Batı felsefesini harmanlamaya çalışan ve zazen (meditasyon) ile saf deneyim üzerine odaklanan Kitaro Nishida, bu coğrafyanın önemli temsilcilerindendir. Buna göre Kitaro Nishida aşağıdaki ülkelerden hangisiyle doğrudan ilişkilidir?",
+    "choices": [
+      "Japonya",
+      "Hindistan",
+      "İngiltere",
+      "Almanya"
+    ],
+    "correct": 0,
+    "explanation": "Kitaro Nishida, Kyoto Okulu'nun kurucularından olup Japonya'nın yetiştirdiği en önemli 20. yüzyıl filozoflarındandır.",
+    "hint": "İpucu: Doğu düşüncesi ve Zen geleneğiyle Batı felsefesini birleştiren Kyoto Okulu kurucusu filozofa ev sahipliği yapan Uzak Doğu ülkesini düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T11-S10",
+    "prompt": "John Locke'a göre insan zihninde doğuştan gelen hiçbir bilgi veya fikir yoktur. Zihin, doğuşta üzerine hiçbir şey yazılmamış beyaz bir kâğıt (tabula rasa) gibidir. İnsan, çevresini duyuları aracılığıyla algıladıkça ve bu algılar üzerine düşündükçe zihin bilgiyle dolmaya başlar.\n\nBu parçaya göre John Locke'un bilgi anlayışıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Bilginin biricik kaynağı doğuştan getirilen akıl ilkeleridir.",
+      "Doğru bilgiye ancak rasyonel kavrayış ve sezgiyle ulaşılır.",
+      "Zihin, bilgiyi sonradan edinilen deneyimler aracılığıyla kazanır.",
+      "Nesnelerin özüne ulaşmak için tüm duyusal veriler paranteze alınmalıdır."
+    ],
+    "correct": 2,
+    "explanation": "John Locke empirizmin (deneycilik) temsilcisidir. Ona göre zihin doğuştan boş bir levhadır (tabula rasa) ve tüm bilgiler sonradan deneyimler aracılığıyla kazanılır.",
+    "hint": "İpucu: Parçada zihnin doğuştan boş olduğu ve bilgilerin sonradan duyu organlarıyla elde edildiği vurgulanmaktadır."
+  },
+  {
+    "id": "FELSEFE4-T12-S01",
+    "prompt": "18-19. yüzyıl Aydınlanma felsefesinde düşünürler, bireyin başkalarının kılavuzluğuna ihtiyaç duymadan kendi düşünme yetisini kullanması gerektiğini savunmuşlardır. Immanuel Kant'ın \"Sapere aude! (Aklını kullanma cesaretini göster!)\" ilkesi bu dönemin simgesi hâline gelmiştir.\n\nBu açıklamada Aydınlanma felsefesinin temelinde yer alan hangi anlayış vurgulanmaktadır?",
+    "choices": [
+      "Ön yargılardan arınmış bağımsız akıl yürütme",
+      "Dinsel ilkelerin devlet yönetiminde uygulanması",
+      "Geleneksel otoritelere bağlılığın sürdürülmesi",
+      "Toplumsal sınıfların aynen korunması gerekliliği"
+    ],
+    "correct": 0,
+    "explanation": "Aydınlanma felsefesi ve Kant'ın 'Aklını kullanma cesareti göster' ilkesi, bireyin dış otoritelerin etkisinde kalmadan kendi aklıyla bağımsız ve özgür biçimde düşünmesini temel alır.",
+    "hint": "İpucu: Dış etkenlerden bağımsız olarak bireyin kendi zihinsel kapasitesine güvenmesi düşüncesini aramalısınız."
+  },
+  {
+    "id": "FELSEFE4-T12-S02",
+    "prompt": "\"Zihin başlangıçta üzerine hiçbir şey yazılmamış beyaz bir kâğıt gibidir. Zihin tüm bilgi malzemesini nereden kazanır? Bu soruya tek bir yanıtım var: Deneyimden.\"\n\nJohn Locke'un bu sözünden hareketle bilginin kaynağına ilişkin aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Doğuştan gelen zihinsel ilkelerin bilginin temeli olduğuna",
+      "Bilginin kaynağının yalnızca duyu ve deneyimler olduğuna",
+      "Aklın soyut formları olmadan bilginin elde edilemeyeceğine",
+      "Gerçek bilgiye ulaşmanın insan zihni için imkânsız olduğuna"
+    ],
+    "correct": 1,
+    "explanation": "John Locke empirist (deneyci) bir filozoftur. Zihni doğuştan boş bir levhaya (tabula rasa) benzetir ve tüm bilgilerin sonradan deneyim yoluyla kazanıldığını savunur.",
+    "hint": "İpucu: Metinde zihnin başlangıçta boş olduğu ve bilgilerin sonradan tecrübe ile edinildiği vurgulanmaktadır."
+  },
+  {
+    "id": "FELSEFE4-T12-S03",
+    "prompt": "Montesquieu \"Kanunların Ruhu Üzerine\" adlı eserinde toplumsal ilişkileri düzenleyen yasaları sınıflandırmıştır. Ona göre bir devletin kendi içindeki yönetenler ile yönetilenler arasındaki siyasi ilişkilerini düzenleyen hukuk türü bulunmaktadır.\n\nMontesquieu'nun bahsettiği bu hukuk türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Devletler hukuku",
+      "Siyasal hukuk",
+      "Medeni hukuk",
+      "Borçlar hukuku"
+    ],
+    "correct": 1,
+    "explanation": "Montesquieu'ya göre toplumlar arası ilişkileri 'devletler hukuku', devlet içindeki yöneten-yönetilen ilişkilerini 'siyasal hukuk', kişiler arası ilişkileri ise 'medeni hukuk' düzenler.",
+    "hint": "İpucu: Yöneten ve yönetilenler arasındaki siyaset odaklı ilişkiyi düzenleyen yasa türünü düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T12-S04",
+    "prompt": "18-19. yüzyıl felsefesinde Bentham, ahlakı pratik sonuçları üzerinden değerlendirir. Ona göre insan eylemlerinin amacı acıdan kaçınıp haza ulaşmaktır. Bir eylem olabildiğince çok sayıda insana en yüksek miktarda fayda ve mutluluk sağlıyorsa ahlaki açıdan iyidir.\n\nBu parçaya göre Bentham'ın ahlak anlayışının temelinde aşağıdakilerden hangisi yer alır?",
+    "choices": [
+      "Koşulsuz ödev",
+      "Faydacı anlayış",
+      "Sezgisel kavrayış",
+      "Dinsel inanç"
+    ],
+    "correct": 1,
+    "explanation": "Bentham utilitarizm (faydacılık) akımının temsilcisidir. Eylemlerin ahlaki değerini sağladığı yarar ve çok sayıda insana getirdiği mutluluk ile ölçer.",
+    "hint": "İpucu: Eylemin sonucunda elde edilen 'yarar' ve 'çok kişinin mutluluğu' kavramlarına odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T12-S05",
+    "prompt": "Auguste Comte'a göre insanlık teolojik ve metafizik aşamaları geride bırakarak pozitif döneme ulaşmıştır. Pozitif dönemde insan zihni, olayların arkasındaki doğaüstü güçleri veya soyut nedenleri araştırmayı bırakıp doğrudan gözlemlenebilen olgular arasındaki değişmez yasaları bulmaya yönelir.\n\nBuna göre pozitivist dönemin temel özelliği aşağıdakilerden hangisidir?",
+    "choices": [
+      "Olgulara ve deneye dayalı bilimsel açıklamaları esas alması",
+      "Evrendeki olayları ilahi ve doğaüstü kavramlarla açıklaması",
+      "Felsefenin merkezine soyut ve metafizik problemleri koyması",
+      "Geleneksel kabulleri sorgulamadan doğru kabul etmesi"
+    ],
+    "correct": 0,
+    "explanation": "Pozitivizm (olguculuk), metafiziği reddederek yalnızca gözlemlenebilir ve deneyimlenebilir olgulara dayalı bilimsel bilgiyi geçerli sayar.",
+    "hint": "İpucu: Metafiziğin reddedilip somut, gözlemlenebilir gerçeklere odaklanıldığı şıkkı aramalısınız."
+  },
+  {
+    "id": "FELSEFE4-T12-S06",
+    "prompt": "Edmund Husserl'in fenomenolojik yönteminde bir nesnenin özüne ulaşabilmek için rastlantısal özelliklerin, tarihsel ön kabullerin ve nesnenin uzay-zaman içindeki varlığına dair kabullerin paranteze alınması gerekir.\n\nHusserl'in bir nesnenin var veya yok oluşuna ilişkin kabulleri bir kenara bırakmayı ifade eden paranteze alma türü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tarihle ilgili paranteze alma",
+      "İdelerle ilgili paranteze alma",
+      "Varoluşla ilgili paranteze alma",
+      "Rastlantılarla ilgili paranteze alma"
+    ],
+    "correct": 2,
+    "explanation": "Husserl'in paranteze alma yönteminde nesnelerin uzay ve zaman içindeki varlığına yönelik kabullerden arınma 'varoluşla ilgili paranteze alma' olarak adlandırılır.",
+    "hint": "İpucu: Soruda nesnenin gerçekte 'var olup olmamasına' dair kabullerin devre dışı bırakılması sorulmaktadır."
+  },
+  {
+    "id": "FELSEFE4-T12-S07",
+    "prompt": "Kierkegaard, nesnel ve genelgeçer sistemler kurmaya çalışan akılcı felsefelere tepki göstermiştir. Ona göre hakikat genel olan değil, bireysel ve öznel olandır. İnsan ancak kendi kararlarını verip seçimler yaparak kendi varoluşunu gerçekleştirebilir.\n\nBu parçadan hareketle Kierkegaard'ın görüşleriyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Evrensel doğrusallığın tek ölçütünün bilimsel yöntem olduğu",
+      "Bireysel özgürlük ve seçimlerin varoluşu şekillendirdiği",
+      "Toplumsal değerlerin bireysel tercihlerden öncelikli olduğu",
+      "İnsanın özünün varolmadan önce zihinde hazır bulunduğu"
+    ],
+    "correct": 1,
+    "explanation": "Varoluşçu filozof Kierkegaard, öznel hakikate, bireysel kararlara ve seçimlere önem vererek insanın kendi varoluşunu kendisinin oluşturduğunu savunur.",
+    "hint": "İpucu: Parçada geçen 'öznel hakikat', 'kendi kararlarını verme' ve 'seçimler yapma' ifadelerine dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE4-T12-S08",
+    "prompt": "Hermeneutik akımının önemli temsilcilerinden Gadamer'e göre anlamak, bir metnin veya yapıtın yazıldığı döneme ait bilgilerin aynen aktarılması değildir. Anlama eylemi, yorumlayanın kendi ufku ile yapıtın ufkunun karşılaşması sonucunda ortaya çıkan bir süreçtir.\n\nBuna göre Gadamer'in anlama anlayışıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Anlama süreci pasif bir aktarım değil, dinamik bir yeniden üretimdir.",
+      "Metinlerin zaman ve mekândan bağımsız tek bir doğru anlamı vardır.",
+      "Tarihsel ön yargılar anlamanın gerçekleşmesini tamamen engeller.",
+      "Gerçek anlama yalnızca doğa bilimlerinin nicel yöntemleriyle mümkündür."
+    ],
+    "correct": 0,
+    "explanation": "Gadamer'e göre anlama, metnin sabit anlamını bulmak değil; yorumcunun kendi tarihsel ufkuyla metnin ufkunu birleştirerek bilgiyi yeniden üretmesidir.",
+    "hint": "İpucu: Anlamanın durağan bir kopyalama olmadığı, yeni bir yorumlama ve oluşturma süreci olduğu vurgulanmaktadır."
+  },
+  {
+    "id": "FELSEFE4-T12-S09",
+    "prompt": "Nermi Uygur, Türk düşünce hayatına ilişkin değerlendirmelerinde Batı merkezli anlayışları eleştirmiştir. Gazâlî, Fârâbî, Mevlânâ ve Yunus Emre gibi isimlerin felsefi ve düşünsel derinlik bakımından Batılı filozoflardan eksik kalır bir tarafı olmadığını belirtmiştir.\n\nNermi Uygur'un bu parçadaki yaklaşımı aşağıdakilerden hangisini desteklemektedir?",
+    "choices": [
+      "Türk-İslam düşünce birikiminin evrensel felsefi değere sahip olduğunu",
+      "Felsefi çalışmaların yalnızca Batı coğrafyasında yapılabileceğini",
+      "Doğulu düşünürlerin sadece dini konuları ele aldığını",
+      "Geleneksel düşünürlerin modern felsefeye hiçbir katkı sağlamadığını"
+    ],
+    "correct": 0,
+    "explanation": "Nermi Uygur, Türk-İslam dünyasındaki düşünürlerin felsefi değerinin Batılı filozoflarla eş değer olduğunu belirterek bu geleneğin zenginliğini ve değerini savunur.",
+    "hint": "İpucu: Metin, kendi düşünce tarihimizdeki filozof ve düşünürlerin önemini vurgulamaktadır."
+  },
+  {
+    "id": "FELSEFE4-T12-S10",
+    "prompt": "Nicolai Hartmann, 20. yüzyıl felsefesinde bilgiyi varlıktan bağımsız gören anlayışlara karşı çıkarak felsefenin merkezine varlık sorununu koymuştur. Varlığı katmanlar hâlinde ele alan ve her bilgi disiplininin kendi varlık alanını incelemesi gerektiğini savunan bir yaklaşım geliştirmiştir.\n\nHartmann'ın geliştirdiği bu felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yeni ontoloji",
+      "Fenomenoloji",
+      "Diyalektik materyalizm",
+      "Mantıkçı pozitivizm"
+    ],
+    "correct": 0,
+    "explanation": "Nicolai Hartmann, varlığı merkeze alarak onu katmanlı bir yapıda inceleyen anlayışıyla 'Yeni Ontoloji' akımının kurucusudur.",
+    "hint": "İpucu: Varlık anlamına gelen 'ontoloji' kavramı ile Hartmann'ın kurduğu yeni yaklaşımı ilişkilendiriniz."
+  },
+  {
+    "id": "FELSEFE4-T13-S01",
+    "prompt": "18-19. yüzyıl felsefesi, Sanayi Devrimi ile başlayan ekonomik dönüşümlerin ve toplumsal hareketlerin yoğun olarak yaşandığı bir dönemde şekillenmiştir. Buhar gücünün üretime girmesi ve fabrikalaşma, yeni bir toplumsal sınıfın ortaya çıkmasına ve ekonomik ilişkilerin yeniden düzenlenmesine yol açmıştır. Fransa'da mutlak monarşiye karşı gerçekleşen halk hareketleri ise adalet, eşitlik ve özgürlük gibi ilkelerin anayasal güvenceye kavuşmasını sağlamıştır.\n\nBu parçada 18-19. yüzyıl felsefesinin arka planında yer alan aşağıdaki tarihsel olaylardan hangilerine değinilmiştir?",
+    "choices": [
+      "Sanayi Devrimi ve Fransız İhtilali",
+      "Coğrafi Keşifler ve Reform Hareketleri",
+      "Rönesans ve Haçlı Seferleri",
+      "Akıl Çağı ve Doğal Savaş Dönemi"
+    ],
+    "correct": 0,
+    "explanation": "Parçada buhar gücünün üretime girmesiyle yaşanan ekonomik değişim Sanayi Devrimi'ne, mutlak monarşinin yıkılıp adalet ve özgürlük düşüncelerinin öne çıktığı halk hareketi ise Fransız İhtilali'ne karşılık gelmektedir.",
+    "hint": "İpucu: Parçada geçen fabrikalaşma/üretim teknolojik gelişmeyi, halkın krala karşı adalet ve eşitlik arayışıyla ayaklanması ise Fransız siyasal olayını ifade eder."
+  },
+  {
+    "id": "FELSEFE4-T13-S02",
+    "prompt": "I. Zihinde doğuştan gelen hiçbir bilgi ve ilke yoktur; tüm bilgilerimizin kaynağı duyular ve sonradan edinilen deneyimdir.\nII. Doğru bilgi, duyusal verilerin zihnin doğuştan getirdiği kategori ve formlarda işlenmesiyle oluşur.\nIII. Gerçek ve kesin bilgiye yalnızca aklın doğuştan sahip olduğu ilkeler kullanılarak hiçbir dış deneyime başvurmadan ulaşılır.\n\nBilginin kaynağına ilişkin bu yargılardan hangileri empirist (deneyci) felsefe anlayışını temsil etmektedir?",
+    "choices": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+    ],
+    "correct": 0,
+    "explanation": "John Locke gibi empirist düşünürlere göre zihin doğuştan boş bir levhadır (tabula rasa) ve tüm bilgiler deneyim yoluyla sonradan kazanılır. Bu durum yalnız I. öncülde açıklanmıştır.",
+    "hint": "İpucu: Empirizm, bilginin tek kaynağının deneyim ve duyu verileri olduğunu, doğuştan bilgi bulunmadığını savunur."
+  },
+  {
+    "id": "FELSEFE4-T13-S03",
+    "prompt": "1789 yılında Fransa'da kabul edilen; insanların doğuştan özgür, haklar bakımından eşit olduğunu ilan eden ve mutlak monarşilerin otoritesini sınırlandırarak insan haklarını evrensel düzeyde dile getiren tarihsel belge aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnsan ve Yurttaş Hakları Bildirgesi",
+      "Hammurabi Kanunları",
+      "Magna Carta",
+      "Hukuk-ı Aile Kararnamesi"
+    ],
+    "correct": 0,
+    "explanation": "1789 Fransız Devrimi sonrası yayımlanan İnsan ve Yurttaş Hakları Bildirgesi, insanın doğuştan gelen eşit ve devredilemez haklarını güvence altına alan tarihsel bir belgedir.",
+    "hint": "İpucu: Fransa'da gerçekleşen toplumsal dönüşüm sonrasında kabul edilen metni düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T13-S04",
+    "prompt": "Kant'a göre bir eylemin sonuçları ne kadar faydalı olursa olsun, eğer o eylem kişisel bir çıkar, sevilme arzusu veya acıma gibi duygusal dürtülerle yapılmışsa ahlaki bir değer taşımaz. Bir davranışın ahlaki olabilmesi için yalnızca ödev bilinciyle ve iyiyi sırf iyi olduğu için isteyen bir iradeyle yapılması gerekir.\n\nBu parçaya göre Kant'ın ahlak anlayışı aşağıdakilerden hangisini reddeder?",
+    "choices": [
+      "Eylemin ahlaki değerinin pragmatik ve faydacı sonuçlara göre belirlenmesini",
+      "Akılcı iradenin eylemlerde yol gösterici olarak kabul edilmesini",
+      "İnsanın ödeve uygun ilkeler doğrultusunda hareket etmesini",
+      "Ahlak yasasının evrensel bir nitelik taşıması gerekliliğini"
+    ],
+    "correct": 0,
+    "explanation": "Kant ödev ahlakında sonuççuluğu ve faydacılığı (pragmatizmi) reddeder. Eylemin ahlaki değerini sonucundaki faydaya değil, arkasındaki niye/iyiniyete (ödeve) bağlar.",
+    "hint": "İpucu: Kant, eylemin 'sonucunda elde edilecek çıkar veya faydayı' ahlakın temeli sayan yaklaşımlara eleştirel bakar."
+  },
+  {
+    "id": "FELSEFE4-T13-S05",
+    "prompt": "Montesquieu \"Kanunların Ruhu Üzerine\" adlı eserinde; devlet bünyesinde yasama, yürütme ve yargı yetkilerinin tek bir elde toplanmasının özgürlükleri yok edeceğini vurgular. Ona göre bireysel özgürlüklerin korunması için bu güçlerin birbirini denetleyen ayrı organlara verilmesi zorunludur.\n\nMontesquieu'nun bu yaklaşımı aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Güçler ayrılığı",
+      "Toplumsal sözleşme",
+      "Doğal durum",
+      "Çoğulcu monarşi"
+    ],
+    "correct": 0,
+    "explanation": "Yasama, yürütme ve yargı yetkilerinin farklı devlet organları arasında bölünmesi ve birbirini denetlemesi ilkesine 'güçler ayrılığı' adı verilir.",
+    "hint": "İpucu: Devlete ait üç temel yetkinin (yasa yapma, yürütme, yargılama) birbirinden ayrılmasını ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T13-S06",
+    "prompt": "Auguste Comte, insan düşüncesinin teolojik ve metafizik aşamaları geride bıraktığını, günümüzde ise olgulara dayalı pozitif döneme ulaştığını belirtir. Pozitivist anlayış, metafizik açıklamaları reddederek bilimin yöntemini felsefenin merkezine koyar.\n\nBuna göre aşağıdakilerden hangisi Comte'un ifade ettiği pozitivist dönemin temel ilkesidir?",
+    "choices": [
+      "Gerçek bilginin yalnızca gözlemlenebilir olgulara ve deneye dayanması",
+      "Varlığın temelinde somut dünyayı aşan metafizik ilkelerin aranması",
+      "Bilginin kaynağının sezgisel deneyimlerle temellendirilmesi",
+      "Evrenin gizeminin aşkın kavramlar ve inanç ilkeleriyle açıklanması"
+    ],
+    "correct": 0,
+    "explanation": "Pozitivizm (olguculuk), metafizik unsurları reddederek gerçek bilginin ancak gözlemlenebilir ve deneylenebilir olgular vasıtasıyla elde edileceğini savunur.",
+    "hint": "İpucu: Pozitivizm denilince akla 'olgu', 'deney' ve 'bilimsel yöntem' kavramları gelmelidir."
+  },
+  {
+    "id": "FELSEFE4-T13-S07",
+    "prompt": "Jean-Paul Sartre, insanın nesneler gibi önceden belirlenmiş bir amaç veya özle dünyaya gelmediğini savunur. İnsan önce var olur; ardından özgür kararları, tercihleri ve eylemleriyle kendi özünü kendisi yaratır.\n\nSartre'ın bu ifadelerinden hareketle aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "choices": [
+      "İnsanın özü varoluşundan sonra kendi özgür seçimleriyle biçimlenir.",
+      "İnsan davranışları doğuştan gelen değişmez bir kaderle önceden çizilmiştir.",
+      "İnsanın özü, toplumsal kurumlar tarafından doğduğu an belirlenir.",
+      "Özgürlük, bireyin eylemlerinin sorumluluğundan kaçabilmesidir."
+    ],
+    "correct": 0,
+    "explanation": "Sartre'ın 'Varoluş özden önce gelir' ilkesine göre insan önceden belirlenmiş bir kalıba sahip değildir; seçimleri ve kararlarıyla özünü sonradan oluşturur.",
+    "hint": "İpucu: Varoluşçulukta insan, kendi kendini inşa eden özgür ve sorumlu bir varlıktır."
+  },
+  {
+    "id": "FELSEFE4-T13-S08",
+    "prompt": "Hermeneutik akımının kurucularından Gadamer'e göre anlamak, sadece bir metnin veya yapıtın yazıldığı dönemi teknik olarak çözümlemek değildir. Anlamak, insanın dünyadaki kendi varoluşunu kavrama kabiliyetidir ve geçmişte üretilmiş anlamın günümüzde yeniden üretilmesi sürecidir.\n\nParçaya göre Gadamer'in \"anlama\" kavramına ilişkin görüşü aşağıdakilerden hangisidir?",
+    "choices": [
+      "Anlamak, pasif bir aktarım değil, dinamik bir yeniden üretim sürecidir.",
+      "Anlamak, geçmişteki metinleri hiçbir yorum katmadan harfi harfine kopyalamaktır.",
+      "Anlamak, ön yargılardan tamamen arınarak nesnel doğa bilimleri yöntemini kullanmaktır.",
+      "Anlamak, sadece dinî metinlerin çözümlenmesiyle sınırlı bir yöntemdir."
+    ],
+    "correct": 0,
+    "explanation": "Gadamer'e göre anlamak durğan bir tekrar veya geçmişin aynen kopyalanması değildir; yeni bir bağlamda bilginin ve anlamın yeniden üretilmesidir.",
+    "hint": "İpucu: Metindeki 'üretilmiş bilginin yeniden üretilmesidir' ifadesini dikkate alınız."
+  },
+  {
+    "id": "FELSEFE4-T13-S09",
+    "prompt": "20. yüzyılda insanı tek taraflı (sadece akıl sahibi veya sadece biyolojik bir canlı olarak) ele alan görüşleri eleştiren Takiyettin Mengüşoğlu; insanın inanan, eyleyen, değerleri duyan, bilen ve tarihsel özellikleri olan bir bütün olarak incelenmesi gerektiğini savunmuştur.\n\nMengüşoğlu'nun insanı tüm bu boyutlarıyla bir bütün olarak ele aldığı felsefe alanı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Felsefi antropoloji (İnsan felsefesi)",
+      "Epistemoloji (Bilgi felsefesi)",
+      "Bilim felsefesi",
+      "Siyaset felsefesi"
+    ],
+    "correct": 0,
+    "explanation": "Takiyettin Mengüşoğlu, Türk felsefesinde insanı somut ve bütünsel bir varlık olarak inceleyen 'felsefi antropoloji' (insan felsefesi) alanındaki çalışmalarıyla öne çıkmıştır.",
+    "hint": "İpucu: İnsanın varlık yapısını ve özelliklerini bütüncül bir yaklaşımla inceleyen alanı arayınız."
+  },
+  {
+    "id": "FELSEFE4-T13-S10",
+    "prompt": "20. yüzyıl felsefesi farklı coğrafyalarda özgün temsilciler yetiştirmiştir. Bu dönemde Batı düşüncesi ile kendi yerel kültürünü harmanlayan düşünürler çıkmıştır. Örneğin Doğu felsefesi ile Batı felsefesi arasında bir sentez oluşturan ve saf deneyim kavramıyla Japon felsefe ekolünü kuran filozof aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kitaro Nishida",
+      "Muhammed İkbal",
+      "Ludwig Wittgenstein",
+      "Karl Popper"
+    ],
+    "correct": 0,
+    "explanation": "20. yüzyıl felsefesinde Doğu (Japon) felsefesiyle Batı felsefesini sentezleyerek Kyoto Okulu'nun kurucusu olan düşünür Kitaro Nishida'dır.",
+    "hint": "İpucu: 20. yüzyıl felsefesi dünya haritası ve temsilcileri konusunda Japonya temsilcisi olan filozofu hatırlayınız."
   }
 ]
