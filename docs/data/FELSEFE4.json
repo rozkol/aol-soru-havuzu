@@ -1688,5 +1688,395 @@
     "correct": 0,
     "explanation": "20. yüzyıl felsefesinde Doğu (Japon) felsefesiyle Batı felsefesini sentezleyerek Kyoto Okulu'nun kurucusu olan düşünür Kitaro Nishida'dır.",
     "hint": "İpucu: 20. yüzyıl felsefesi dünya haritası ve temsilcileri konusunda Japonya temsilcisi olan filozofu hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T14-S01",
+    "prompt": "Immanuel Kant, \"Aydınlanma Nedir?\" başlıklı makalesinde insanın kendi suçu ile düşmüş olduğu ergin olmama durumundan kurtulmasını aydınlanma olarak tanımlar. Ergin olmama durumu ise insanın kendi aklını başkasının kılavuzluğu olmadan kullanamayışıdır.\n\nBu parçaya göre, Aydınlanma Dönemi'nin temel ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aklın bağımsız ve özgürce kullanılması",
+      "Dini otoritelerin kurallarına harfiyen uyulması",
+      "Geleneğe ve geçmiş birikimlere tamamen bağlı kalınması",
+      "Toplumsal düzen için bireysel isteklerden vazgeçilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Kant, aydınlanmayı insanın aklını kendisinin özgürce kullanabilmesi olarak tanımlar.",
+    "hint": "İpucu: Parçada insanın kendi aklını başkasının yönlendirmesi olmaksızın kullanabilme vurgusuna odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T14-S02",
+    "prompt": "John Locke’a göre insan zihni doğuştan boş bir levhadır (tabula rasa). Zihin, doğuşta hiçbir bilgiye sahip değilken zamanla deneyimler ve duyumlar yoluyla bu levhayı doldurur.\n\nBu parçadan hareketle Locke’un bilgi anlayışıyla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Bilginin doğuştan gelen akıl ilkelerine dayandığına",
+      "Doğru bilginin kaynağının sonradan edinilen tecrübeler olduğuna",
+      "İnsan zihninin hiçbir zaman doğru bilgiye ulaşamayacağına",
+      "Bilginin tek kaynağının sezgiler ve mistik yaşantılar olduğuna"
+    ],
+    "correct": 1,
+    "explanation": "Locke empirist bir filozoftur; bilginin kaynağının doğuştan değil, sonradan edinilen tecrübeler (deneyimler) olduğunu savunur.",
+    "hint": "İpucu: 'Tabula rasa' kavramı zihnin doğuştan boş olduğunu ve deneyimle dolduğunu ifade eder."
+  },
+  {
+    "id": "FELSEFE4-T14-S03",
+    "prompt": "Montesquieu, \"Kanunların Ruhu Üzerine\" adlı eserinde bir devlette yasa yapan, bu yasaları uygulayan ve anlaşmazlıkları çözen yetkilerin aynı elde toplanmasının özgürlükleri tehlikeye düşüreceğini savunur. Bu nedenle devlet organlarının yetkilerinin birbirinden ayrılması gerektiğini öne sürer.\n\nMontesquieu’nun bu parçada savunduğu ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Güçler ayrılığı ilkesi",
+      "Doğal hukuk anlayışı",
+      "Mutlak monarşi rejimi",
+      "Çoğunlukçu demokrasi"
+    ],
+    "correct": 0,
+    "explanation": "Montesquieu yasama, yürütme ve yargı yetkilerinin farklı organlarda toplanmasını ifade eden güçler ayrılığı ilkesini savunmuştur.",
+    "hint": "İpucu: Yasa yapma, uygulama ve yargılama yetkilerinin tek bir elde değil, farklı organlarda bulunması fikrini düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T14-S04",
+    "prompt": "Jeremy Bentham’a göre doğa, insanlığı acı ve haz gibi iki egemen efendinin yönetimine bırakmıştır. İnsan eylemlerinde acıdan kaçıp hazzı arar. Bentham için bir eylemin ahlaki değeri, o eylemin olabildiğince çok sayıdaki insana sağladığı fayda ve mutluluk miktarı ile ölçülür.\n\nBuna göre Bentham’ın ahlak anlayışı için aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Eylemin sonucundaki yararı temele aldığı",
+      "Eylemi sırf ödev duygusuyla gerçekleştirdiği",
+      "Toplumsal kuralları ve gelenekleri tamamen reddettiği",
+      "Bireysel sorumluluktan ziyade kadere inandığı"
+    ],
+    "correct": 0,
+    "explanation": "Bentham'ın faydacılık (utilitarizm) anlayışında ahlaki eylemin değeri, sonuçta sağladığı yarar ve mutluluğa bağlıdır.",
+    "hint": "İpucu: Eylemin ahlakiliği değerlendirilirken acı-haz dengesi ve sağlanan 'fayda' ölçütüne dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE4-T14-S05",
+    "prompt": "1789 yılında Fransa'da yayımlanan bu belge, insanların doğuştan özgür olduğunu ve eşit haklara sahip bulunduğunu ilan etmiştir. Belgede egemenliğin kaynağının millete ait olduğu belirtilmiş, mülkiyet, güvenlik ve baskıya karşı direnme hakları güvence altına alınmıştır.\n\nBu parçada bahsedilen tarihsel gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "İnsan ve Yurttaş Hakları Bildirgesi",
+      "Hammurabi Kanunları",
+      "Magna Carta Libertatum",
+      "Veda Hutbesi"
+    ],
+    "correct": 0,
+    "explanation": "1789 Fransız İhtilali sürecinde yayımlanan metin 'İnsan ve Yurttaş Hakları Bildirgesi'dir.",
+    "hint": "İpucu: 1789 yılında Fransa'da ilan edilen ve tüm vatandaşların eşitliğini vurgulayan bildirgeyi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T14-S06",
+    "prompt": "Auguste Comte, insan düşüncesinin teolojik ve metafizik aşamaları tamamlayarak son aşama olan pozitif döneme ulaştığını savunur. Bu dönemde insanlık, gizemli güçleri ve soyut kavramları araştırmayı bırakmış; doğrudan gözlemlenebilir olgulara ve bilimsel yasalara yönelmiştir.\n\nBuna göre Comte’un pozitif dönemiyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Bilginin temeline olguları ve deneyi alması",
+      "Metafizik açıklamaları felsefenin merkezine koyması",
+      "Dini inançların toplumsal düzeni sağladığını kabul etmesi",
+      "Sezgisel kavrayışı bilimsel yöntemin üstünde tutması"
+    ],
+    "correct": 0,
+    "explanation": "Comte'un pozitivist anlayışı olgulara, deneye ve bilimsel yasalara dayanarak metafiziği reddeder.",
+    "hint": "İpucu: Pozitivizm (olguculuk), gözlemlenebilir nesnel gerçeklikleri ve bilimsel deneyi temel alır."
+  },
+  {
+    "id": "FELSEFE4-T14-S07",
+    "prompt": "Jean-Paul Sartre’a göre insan dışındaki varlıkların özü varoluşlarından önce gelir; örneğin bir masa yapılmadan önce zihinde tasarımı mevcuttur. Ancak insan önce var olur, dünyaya gelir ve ardından yaptığı seçimlerle kendi özünü kendisi oluşturur.\n\nSartre’ın bu görüşünden hareketle aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "İnsanın özgür seçimleriyle kendi geleceğini ve değerlerini yarattığına",
+      "İnsan kaderinin doğuştan belirlenmiş kurallarla yönetildiğine",
+      "Evrendeki tüm varlıkların ortak bir amaçla meydana geldiğine",
+      "Bireyin toplumsal kurallara mutlak uyum sağlamak zorunda olduğuna"
+    ],
+    "correct": 0,
+    "explanation": "Sartre 'Varoluş özden önce gelir' diyerek insanın önceden belirlenmiş bir özü olmadığını, özünü seçimleriyle kendisinin inşa ettiğini savunur.",
+    "hint": "İpucu: Sartre'a göre insan, seçim yapma özgürlüğüne sahip olduğu için özünü kendisi biçimlendirir."
+  },
+  {
+    "id": "FELSEFE4-T14-S08",
+    "prompt": "Husserl’e göre bir nesnenin özüne ulaşabilmek için ona ilişkin daha önceden edinilmiş duyusal bilgileri, rastlantısal özellikleri ve ön yargıları kenara bırakmak gerekir. Bu duruma \"paranteze alma\" adı verilir.\n\nBuna göre Husserl'in \"paranteze alma\" yöntemiyle ulaşmak istediği temel hedef aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nesnenin değişmeyen öz bilgisine ulaşmak",
+      "Nesneleri deneysel laboratuvar koşullarında ölçmek",
+      "Varlığın metafizik yapısını tamamen reddetmek",
+      "Bilimsel teorilerin yanlışlanabilirliğini kanıtlamak"
+    ],
+    "correct": 0,
+    "explanation": "Husserl fenomenoloji yönteminde rastlantısal verileri paranteze alarak nesnenin 'öz'üne (öz bilgisine) ulaşmayı hedefler.",
+    "hint": "İpucu: Fenomenolojik yöntemin temel amacı nesnelerin ikincil niteliklerinden arınarak onların değişmez yapısını bulmaktır."
+  },
+  {
+    "id": "FELSEFE4-T14-S09",
+    "prompt": "Takiyettin Mengüşoğlu, insanı sadece akıl sahibi bir varlık ya da biyolojik bir canlı olarak tek taraflı ele alan felsefi yaklaşımları eleştirir. Ona göre insan; bilen, eyleyen, inanan, değerleri duyan ve varlık yapısı bütünsel olan karmaşık bir canlıdır.\n\nMengüşoğlu’nun bu yaklaşımı felsefenin aşağıdaki hangi alanına girmektedir?",
+    "choices": [
+      "Felsefi antropoloji",
+      "Bilim felsefesi",
+      "Mantık felsefesi",
+      "Din felsefesi"
+    ],
+    "correct": 0,
+    "explanation": "Takiyettin Mengüşoğlu, insanı tüm boyutlarıyla bütünsel olarak inceleyen 'Felsefi antropoloji' (insan felsefesi) alanının Türkiye'deki öncülerindendir.",
+    "hint": "İpucu: İnsanın varlık yapısını bir bütün olarak ele alan felsefe disiplinini hatırda tutunuz."
+  },
+  {
+    "id": "FELSEFE4-T14-S10",
+    "prompt": "Gadamer’e göre bir metni veya tarihsel eseri anlamak, yalnızca yazıldığı dönemin kurallarını aktarmak değildir. Anlamak; geçmiş ile bugünün, yorumlayan kişinin birikimleri ile metnin dünyasının karşılaşması ve \"ufukların kaynaşması\" ile gerçekleşen canlı bir süreçtir.\n\nParçadan hareketle Gadamer’in anlamaya ilişkin görüşü için aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Anlamanın durağan bir aktarım değil, yeniden üretim süreci olduğu",
+      "Yorumlamada nesnelliğin sağlanması için geçmişin unutulması gerektiği",
+      "Sanat eserlerinin yalnızca yazıldığı dönemin diliyle anlaşılabileceği",
+      "Metinlerin herkes için tek ve değişmez bir anlam barındırdığı"
+    ],
+    "correct": 0,
+    "explanation": "Gadamer'in hermeneutik anlayışında anlamak, hazır bir anlamın pasif alımı değil, okurun kendi ufkuyla metnin ufkunun kaynaşarak anlamı yeniden üretmesidir.",
+    "hint": "İpucu: Anlama eyleminin sabit bir kopyalama değil, dönemin ve yorumcunun etkileşimiyle gerçekleşen bir süreç olduğuna dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE4-T15-S01",
+    "prompt": "18-19. yüzyıl felsefesinin ortaya çıkışında hem bilimsel devrimin doğaya bakışı değiştirmesi hem de Sanayi Devrimi ile birlikte yaşanan toplumsal ve ekonomik dönüşümler etkili olmuştur. İngiltere'de başlayan üretim tarzı değişimi, kentleşmeyi ve yeni bir sosyal sınıf yapısını beraberinde getirmiştir. Bununla birlikte mutlak monarşilere karşı geliştirilen özgürlük ve eşitlik arayışı, toplumsal hareketleri tetikleyerek rejimin değişmesine zemin hazırlamıştır.\n\nBu parçaya göre 18-19. yüzyıl felsefesinin arka planında aşağıdakilerden hangisinin etkili olduğu söylenemez?",
+    "choices": [
+      "Sanayileşmeyle birlikte değişen toplumsal ve ekonomik yapının",
+      "Bilimsel gelişmelerin doğaya ve bilgiye bakışı dönüştürmesinin",
+      "Mutlakiyetçi yönetimlere karşı geliştirilen eşitlik arayışının",
+      "Orta Çağ skolastik anlayışının kilise otoritesini pekiştirmesinin"
+    ],
+    "correct": 3,
+    "explanation": "18-19. yüzyıl Aydınlanma felsefesi Orta Çağ skolastik düşüncesine ve kilise otoritesine bir tepki olarak gelişmiştir; skolastiğin pekişmesi bu dönemin arka planını oluşturan etkenlerden değildir.",
+    "hint": "İpucu: Aydınlanma Dönemi'nin akılcı yapısı ile Orta Çağ'ın din merkezli otoriter anlayışının çeliştiğini göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE4-T15-S02",
+    "prompt": "Kant, bilginin kaynağı konusunda rasyonalistlerin \"bütün bilgiler doğuştan aılda vardır\" ve empiristlerin \"bilginin tek kaynağı duyusal deneyimdir\" şeklindeki aşırı uç tutumlarını eleştirmiştir. Ona göre duyulardan gelen hammaddeler, aklın doğuştan getirdiği formlar ve kategoriler tarafından işlenmedikçe bilgiye dönüşemez.\n\nBu parçadan hareketle Kant'ın bilgi anlayışına ilişkin aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "İnsan zihni doğuşta tamamen boş bir levhadan ibarettir.",
+      "Doğru bilgiye yalnızca mistik sezgiler aracılığıyla ulaşılır.",
+      "Bilgi, hem duyusal verilerin hem de aklın formlarının ortak ürünüdür.",
+      "Zihindeki kavramlar dış dünyadan bağımsız olarak bilgi üretir."
+    ],
+    "correct": 2,
+    "explanation": "Kant'ın kritisizm (eleştirel felsefe) anlayışına göre bilgi, duyular aracılığıyla gelen hammaddelerin aklın formları tarafından işlenmesiyle oluşur.",
+    "hint": "İpucu: Kant'ın 'Algısız kavramlar boş, kavramsız algılar kördür' sözünü ve empirizm ile rasyonalizmi nasıl uzlaştırdığını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T15-S03",
+    "prompt": "Rousseau'ya göre insanlar doğa durumunda özgür ve mutlu yaşarken, özel mülkiyetin ortaya çıkmasıyla toplumsal eşitsizlikler başlamıştır. İnsanların bozulan bu yapıyı düzeltmek ve özgürlüklerini koruyarak birlikte yaşayabilmek için ortak iradelerini tek bir güç altında birleştirmeleri, toplumsal bir uzlaşı oluşturmaları gerekmiştir.\n\nRousseau'nun parçada ifade edilen bu görüşü aşağıdaki siyaset felsefesi kavramlarından hangisiyle açıklanır?",
+    "choices": [
+      "Güçler ayrılığı",
+      "Toplumsal sözleşme",
+      "Bürokratik egemenlik",
+      "Teokratik yönetim"
+    ],
+    "correct": 1,
+    "explanation": "Rousseau, insanların doğa durumundan toplumsal yaşama geçerken özgürlüklerini korumak amacıyla bir uzlaşı kurmalarını 'Toplumsal Sözleşme' kavramıyla açıklar.",
+    "hint": "İpucu: Bireylerin kendi iradelerini ortak bir toplumsal uzlaşma ve ortak irade altında birleştirmesi fikrini göz önüne getiriniz."
+  },
+  {
+    "id": "FELSEFE4-T15-S04",
+    "prompt": "Bir esnaf sırf müşterilerinin güvenini kazanıp daha çok kazanç elde etmek amacıyla dürüst davranıyorsa, Kant'a göre bu davranış ahlaki bir değer taşımaz. Ancak aynı esnaf, \"çıkarı ne olursa olsun dürüst olmak bir ödevdir\" düşüncesiyle hareket ederse eylemi ahlaki nitelik kazanır.\n\nBu örneğe göre Kant'ın ahlak anlayışında bir eylemin ahlaki olabilmesinin temel koşulu aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eylemin sonucunda elde edilecek kişisel faydanın yüksek olması",
+      "Eylemin bireye sağladığı haz ve mutluluk oranının fazla olması",
+      "Eylemin hiçbir çıkar gözetilmeksizin sırf ödev duygusuyla yapılması",
+      "Eylemin toplumun genel beklentilerine ve geleneklerine uygun düşmesi"
+    ],
+    "correct": 2,
+    "explanation": "Kant'ın ödev ahlakına göre bir eylemin ahlaki olabilmesi, eylemin sonucuna veya çıkarına değil, sadece ve sadece ödeve uygun olarak iyi niyetle yapılmasına bağlıdır.",
+    "hint": "İpucu: Eylemin arkasındaki amaca ve koşulsuz buyruk (ödev) ilkesine odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T15-S05",
+    "prompt": "Husserl'e göre günlük yaşamda nesnelere ilişkin edindiğimiz pratik bilgiler, ön yargılar ve nesnelerin renk, biçim, boyut gibi duyusal özellikleri onların gerçek yapısını kavramamızı engeller. İnsan, nesnenin asıl yapısına ulaşabilmek için bu rastlantısal özellikleri ve ön kabullerini paranteze almalıdır.\n\nHusserl'in paranteze alma yöntemiyle ulaşmayı amaçladığı temel hedef aşağıdakilerden hangisidir?",
+    "choices": [
+      "Nesnelerin değişmeyen ve varlığını oluşturan öz bilgisine ulaşmak",
+      "Nesnelerin zihinden tamamen bağımsız var olmadığını kanıtlamak",
+      "Bilimsel yöntemlerin yetersizliğini gösterip mistik anlayışa yönelmek",
+      "Toplumsal değerlerin birey üzerindeki baskısını ortadan kaldırmak"
+    ],
+    "correct": 0,
+    "explanation": "Husserl fenomenolojik yöntemde rastlantısal özellikleri ve ön yargıları paranteze alarak nesnelerin özüne (eidos) ulaşmayı hedefler.",
+    "hint": "İpucu: Fenomenoloji akımında paranteze alma eyleminin nesnenin özünü açığa çıkarma amacını düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T15-S06",
+    "prompt": "Kierkegaard, Hegel'in insanı büyük bir akılsal sistemin veya nesnel tarihin pasif bir parçası olarak gören felsefesine karşı çıkmıştır. Ona göre soyut ve genel sistemler somut insan tecrübesini açıklayamaz. Gerçek olan; kendi eylemlerini seçen, karar veren ve kendi varoluşunu inşa eden bireydir.\n\nBu parçaya göre Kierkegaard'ın felsefi yaklaşımıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Nesnel ve rasyonel yasalara dayalı genel geçer bilgiye önem verir.",
+      "Bireyin öznel varoluşunu ve özgür seçimlerini merkeze alır.",
+      "İnsan davranışlarını tamamen biyolojik evrim yasalarıyla açıklar.",
+      "Metafiziği reddedip yalnızca olgusal-bilimsel verilere dayanır."
+    ],
+    "correct": 1,
+    "explanation": "Kierkegaard varoluşçu anlayışın öncülerindendir; genel ve nesnel sistemler yerine bireyin öznel varoluşunu, seçimlerini ve kararlarını savunur.",
+    "hint": "İpucu: Parçada genelin yerine özelin, nesnel sistemler yerine bireysel seçimlerin vurgulandığına dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE4-T15-S07",
+    "prompt": "Dilthey, doğa bilimleri ile insan bilimlerinin (tınsal bilimler) yöntemlerinin birbirinden farklı olması gerektiğini savunur. Doğa bilimleri dışsal olguları açıklama (nedensellik kurma) amacı taşırken; tarih, edebiyat ve felsefe gibi beşerî bilimler insanın içsel dünyasını ve yaşantılarını anlama amacını güder.\n\nBu parçadan hareketle hermeneutik anlayışına ilişkin aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Bütün bilim dallarının tek ortak yöntemi doğa bilimlerinin deney yöntemidir.",
+      "İnsan ve kültür ürünlerini anlamak, doğa olaylarını açıklamaktan farklı bir yöntem gerektirir.",
+      "Geçmişte yazılmış metinler zaman ve mekândan bağımsız tek bir mutlak anlam taşır.",
+      "Nesnel bilgiye ancak mantıksal ve matematiksel semboller kullanılarak ulaşılabilir."
+    ],
+    "correct": 1,
+    "explanation": "Hermeneutik yaklaşımında doğayı 'açıklamak' ile insanı ve kültür ürünlerini 'anlamak/yorumlamak' arasında temel bir yöntem farkı vardır.",
+    "hint": "İpucu: Doğa bilimlerinin 'açıklama' yöntemi ile insan bilimlerinin 'anlama' yöntemi arasındaki ayrıma odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T15-S08",
+    "prompt": "Nicolai Hartmann, felsefenin merkezine yalnızca bilgi teorisini koyan yaklaşımlara karşı çıkarak varlık sorununu yeniden felsefenin merkezine taşımıştır. Ona göre varlık; organik olmayan, organik, ruhsal ve tınsal (kültürel) olmak üzere katmanlardan oluşur ve her katmanın kendine özgü varlık yasaları bulunur.\n\nHartmann'ın bu parçada öne çıkan felsefi yaklaşımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Pozitivizm",
+      "Yeni Ontoloji",
+      "Diyalektik Materyalizm",
+      "Pragmatizm"
+    ],
+    "correct": 1,
+    "explanation": "Hartmann, varlığı katmanlar halinde ele alan ve varlık sorununu felsefenin merkezine koyan 'Yeni Ontoloji' akımının kurucusudur.",
+    "hint": "İpucu: Varlık bilimi (ontoloji) alanında geliştirdiği katmanlar kuramını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T15-S09",
+    "prompt": "18. yüzyıl filozofu John Locke, zihnin doğuştan hiçbir bilgi veya kavrama sahip olmadığını savunur. Ona göre doğuşta zihin, üzerine henüz hiçbir şey yazılmamış beyaz bir kâğıt (tabula rasa) gibidir. İnsan, tüm bilgi birikimini duyu organları vasıtasıyla kazandığı deneyimler sonucunda elde eder.\n\nJohn Locke’un bu parçada dile getirilen bilgi anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasyonalizm (Akılcılık)",
+      "Empirizm (Deneycilik)",
+      "Kritisizm (Eleştiricilik)",
+      "Entüisyonizm (Sezgicilik)"
+    ],
+    "correct": 1,
+    "explanation": "John Locke, bilginin kaynağında doğuştan gelen fikirleri reddederek sonradan edinilen deneyimleri ve duyu verilerini temele alan empirizm (deneycilik) akımının en önemli temsilcilerindendir.",
+    "hint": "İpucu: Zihnin doğuştan boş bir levha olduğunu ve bilginin sonradan duyusal tecrübelerle kazanıldığını savunan akımı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T15-S10",
+    "prompt": "20. yüzyıl felsefe akımlarından varoluşçuluk (ekzistansiyalizm), insanın önceden belirlenmiş sabit bir kalıba veya özgül bir kadere sahip olmadığını savunur. İnsan önce var olur; daha sonra yaptığı özgür seçimler, kararlar ve eylemlerle kendi özünü ve değerlerini oluşturur.\n\nBuna göre varoluşçu felsefe anlayışıyla ilgili aşağıdakilerden hangisine ulaşılamaz?",
+    "choices": [
+      "İnsanın kendi varoluşunu özgür kararlarıyla biçimlendirdiğine",
+      "Bireyin eylemlerinin sonuçlarından sorumlu olduğuna",
+      "İnsanın doğuştan hazır ve değişmez bir öze sahip olduğuna",
+      "Seçim yapma özgürlüğünün insana yükümlülük getirdiğine"
+    ],
+    "correct": 2,
+    "explanation": "Varoluşçulukta 'varoluş özden önce gelir'. Bu nedenle insan doğuştan hazır ve değişmez bir öze sahip olarak dünyaya gelmez; özünü yaptığı seçimlerle sonradan kendisi yaratır.",
+    "hint": "İpucu: Varoluşçuluğa göre insanın doğuştan tanımı yapılmış, sabit ve kaderci bir yapısı bulunmaz."
+  },
+  {
+    "id": "FELSEFE4-T16-S01",
+    "prompt": "18-19. yüzyıl felsefesinde devleti oluşturan unsurlar, yurttaşların hakları ve yönetimin meşruiyet kaynağı üzerine yoğun tartışmalar yürütülmüştür. Rousseau’nun toplumsal sözleşme kuramı ile Montesquieu’nun güçler ayrılığı ilkesi bu dönemde şekillenmiştir.\n\nBu tartışmalar 18-19. yüzyıl felsefesinin öne çıkan hangi ana problemiyle doğrudan ilgilidir?",
+    "choices": [
+      "Bilginin kaynağı ve sınırları",
+      "Birey - devlet ilişkisi",
+      "Ahlakın ilkesi ve amacı",
+      "Varlığın oluşu ve niteliği"
+    ],
+    "correct": 1,
+    "explanation": "Toplumsal sözleşme, güçler ayrılığı ve yurttaş hakları kavramları 18-19. yüzyıl felsefesindeki 'birey - devlet ilişkisi' problemi kapsamında ele alınır.",
+    "hint": "İpucu: Yönetim biçimleri, yasalar ve vatandaşlık hakları üzerine yapılan tartışmaları düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T16-S02",
+    "prompt": "18. yüzyıl filozofu Immanuel Kant, bilgi anlayışında empirizm (deneycilik) ve rasyonalizmi (akılcılık) birleştirmeye çalışmıştır. Ona göre bilgi, duyular aracılığıyla gelen hammaddenin aklın formlarında işlenmesiyle meydana gelir. Duyusuz akıl formları boş, akılsız duyu verileri kördür.\n\nKant’ın bilginin kaynağına ilişkin bu uzlaştırıcı yaklaşımına verilen ad aşağıdakilerden hangisidir?",
+    "choices": [
+      "Rasyonalizm",
+      "Empirizm",
+      "Kritisizm",
+      "Pozitivizm"
+    ],
+    "correct": 2,
+    "explanation": "Kant'ın hem aklı hem de deneyi kapsayan, her iki akımı da eleştirerek sentezleyen yaklaşımına 'Kritisizm' (Eleştirel Felsefe) denir.",
+    "hint": "İpucu: Akıl ile deneyim verilerini eleştirel bir süzgeçten geçirip sentezleyen felsefi akımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T16-S03",
+    "prompt": "Kant’a göre bir eylemin ahlaki bir değer taşıyabilmesi için, hiçbir çıkar veya beklenti gözetilmeksizin sırf 'ödev' duygusuyla yapılmış olması gerekir. Eylemin sonucu değil, arkasındaki niyet ve ilke önemlidir.\n\nBuna göre Kant’ın ahlak anlayışında bir davranışın değerini belirleyen temel unsur aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eylemin sağladığı fayda ve getirdiği haz",
+      "Toplumun ve yetkili kişilerin takdirini kazanmak",
+      "Eylemin arkasındaki iyi istenç ve ödeve uygunluk",
+      "Kişisel arzuların ve güdülerin tatmin edilmesi"
+    ],
+    "correct": 2,
+    "explanation": "Kant'ın ödev ahlakında önemli olan sonuç değil, eylemin 'iyi istenç' ile sırf ödeve uygun olarak yerine getirilmesidir.",
+    "hint": "İpucu: Çıkar ve kişisel kazanç gözetmeden sırf yükümlülük gereği hareket etme ilkesine odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T16-S04",
+    "prompt": "18-19. yüzyıl felsefesinde düşünürler, fikirlerini geniş halk kitlelerine ulaştırmak amacıyla tiyatro, roman ve mektup gibi edebî türleri aktif bir şekilde kullanmışlardır. Bu dönemde edebiyat ve felsefe iç içe geçmiş, toplumsal eleştiriler edebî yapıtlar üzerinden yürütülmüştür.\n\nAşağıdaki filozoflardan hangisi toplumsal sözleşme ve eğitim alanındaki felsefi görüşlerini 'Emile' ve 'Toplum Sözleşmesi' gibi edebî ve felsefi eserleriyle dile getirmiştir?",
+    "choices": [
+      "Jean-Jacques Rousseau",
+      "Thomas Aquinas",
+      "Plotinos",
+      "Epiktetos"
+    ],
+    "correct": 0,
+    "explanation": "Jean-Jacques Rousseau, eğitim anlayışını 'Emile' adlı eserinde, siyaset felsefesini ise 'Toplum Sözleşmesi' eserinde anlatarak Aydınlanma Dönemi'nin öne çıkan isimlerinden olmuştur.",
+    "hint": "İpucu: Doğal yaşamı ve insan özgürlüğünü savunan Aydınlanma Çağı düşünürünü hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T16-S05",
+    "prompt": "Hegel’e göre evren ve tarih, 'Geist' adını verdiği mutlak ruhun veya idenin diyalektik bir süreç (tez-antitez-sentez) içinde kendini gerçekleştirmesidir. Gerçek olan her şey akılsaldır, akılsal olan her şey gerçektir.\n\nHegel’in bu varlık anlayışı felsefe tarihinde aşağıdakilerden hangisiyle adlandırılır?",
+    "choices": [
+      "Fenomenoloji",
+      "Diyalektik İdealizm",
+      "Pragmatizm",
+      "Yeni Ontoloji"
+    ],
+    "correct": 1,
+    "explanation": "Hegel, varlığın temeline zihinsel/ruhsal ilke olan ideyi koyduğu ve bunu diyalektik süreçle açıkladığı için felsefesi 'Diyalektik İdealizm' olarak adlandırılır.",
+    "hint": "İpucu: İdeaya (düşünceye) dayalı diyalektik anlayışı ifade eden kavramı seçiniz."
+  },
+  {
+    "id": "FELSEFE4-T16-S06",
+    "prompt": "20. yüzyılda dünya savaşlarının getirdiği yıkımlar, hızlı teknolojik gelişmeler ve bilimsel teorilerdeki değişimler felsefenin yapısını etkilemiştir.\n\nBuna göre aşağıdakilerden hangisi 20. yüzyıl felsefesinin genel özelliklerinden biridir?",
+    "choices": [
+      "Felsefenin ve bilginin temeline yalnızca dinî dogmaların konulması",
+      "Felsefenin kurumsallaşması ve felsefi uzmanlaşmaların artması",
+      "İnsan aklının değersiz görülüp bilimsel çalışmaların durdurulması",
+      "Antik Çağ doğa felsefesine geri dönülerek bilimin reddedilmesi"
+    ],
+    "correct": 1,
+    "explanation": "20. yüzyıl felsefesinde üniversiteler aracılığıyla kurumsallaşma artmış, sembolik mantık, fenomenoloji, varoluşçuluk gibi spesifik uzmanlaşma alanları doğmuştur.",
+    "hint": "İpucu: Çağdaş dönemde akademilerde ve özel alanlarda felsefe disiplininin geçirdiği değişimi göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE4-T16-S07",
+    "prompt": "Edmund Husserl, fenomenolojik yöntemde nesnelerin özüne ulaşabilmek için bazı bilgilerin geçici olarak kenara bırakılmasını, yani 'paranteze alınmasını' önerir. Kişinin nesneye ilişkin ön yargılardan, tarihsel öğrenmelerden ve duyusal niteliklerden sıyrılması gerektiğini belirtir.\n\nBuna göre bir nesnenin rengi, ağırlığı ve biçimi gibi değişken niteliklerini bir kenara bırakma işlemi, Husserl'in paranteze alma türlerinden hangisinin kapsamına girer?",
+    "choices": [
+      "Tarihle ilgili paranteze alma",
+      "Varoluşla ilgili paranteze alma",
+      "Rastlantılarla ilgili paranteze alma",
+      "İdelerle ilgili paranteze alma"
+    ],
+    "correct": 2,
+    "explanation": "Nesnelerin renk, biçim, boyut gibi rastlantısal ve duyusal özelliklerini kenara koymak Husserl'de 'rastlantılarla ilgili paranteze alma' adını alır.",
+    "hint": "İpucu: Nesnenin özüyle doğrudan ilgili olmayan, değişebilen dışsal niteliklere dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE4-T16-S08",
+    "prompt": "Varoluşçu felsefenin öncülerinden kabul edilen, nesnel ve genel geçer sistem felsefelerine tepki göstererek 'öznel hakikat' kavramını öne çıkaran, bireyin kendi seçimleriyle ve varoluşsal kararlarıyla kendini biçimlendirdiğini savunan Danimarkalı filozof aşağıdakilerden hangisidir?",
+    "choices": [
+      "Søren Kierkegaard",
+      "Thomas Hobbes",
+      "Francis Bacon",
+      "René Descartes"
+    ],
+    "correct": 0,
+    "explanation": "Søren Kierkegaard, 19. yüzyılda nesnel sistemlere tepki gösterip bireysel varoluş ve öznel hakikati savunarak 20. yüzyıl varoluşçuluğuna öncülük etmiş Danimarkalı düşünürdür.",
+    "hint": "İpucu: Nesnel sistem felsefelerine karşı çıkıp öznel varoluşu vurgulayan Danimarkalı filozofu hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T16-S09",
+    "prompt": "Rousseau, “İnsan özgür doğar oysa her yerde zincire vurulmuştur.” sözüyle insanın doğal durumundaki özgürlüğünü kaybettiğine dikkat çeker. Ona göre bu durumdan kurtulmanın yolu, bireylerin kendi iradelerini ortak bir güçte birleştirdiği toplumsal sözleşmedir. Bireyler, toplumsal sözleşme aracılığıyla oluşturdukları “genel iradeye” uyduklarında aslında yine kendi koydukları yasalara uymuş olurlar ve özgürlüklerini korurlar.\n\nBuna göre Rousseau’nun devlet anlayışıyla ilgili aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Devlet, bireysel çıkarların korunması için kurulmuş baskıcı bir aygıttır.",
+      "Meşru yönetimin kaynağı, halkın ortak iradesine dayanan toplumsal sözleşmedir.",
+      "İnsan doğal durumdaki sınırsız özgürlüğünü hiçbir yasa ile sınırlandırmamalıdır.",
+      "Devlet otoritesi, doğuştan gelen ilahi bir hakka dayanmalıdır."
+    ],
+    "correct": 1,
+    "explanation": "Parçada Rousseau'nun insanların özgürlüğünü koruyabilmek adına genel iradeye dayalı bir toplumsal sözleşmeyle meşru yönetimi ve devleti oluşturdukları vurgulanmaktadır.",
+    "hint": "İpucu: Düşünür, toplumsal yaşamda özgürlüğü korumanın yolunu bireylerin ortak kararına bağlar."
+  },
+  {
+    "id": "FELSEFE4-T16-S10",
+    "prompt": "Takiyettin Mengüşoğlu, insanı yalnızca akıl sahibi bir varlık veya sadece biyolojik bir canlı olarak tek taraflı ele alan klasik anlayışları eleştirir. Ona göre insan; eylemleri, kararları, başarıları, değerleri ve tarihsel yapısıyla tek bir bütündür. İnsanı kavrayabilmek için onu tüm bu somut yapıp-etmeleriyle ele alan felsefi antropolojiye (insan felsefesi) ihtiyaç vardır.\n\nBuna göre Takiyettin Mengüşoğlu'nun felsefi yaklaşımıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "İnsan, yalnızca soyut akıl yürütme yetisinden ibaret zihinsel bir varlıktır.",
+      "İnsanın özü, toplumsal kurallardan bağımsız biyolojik dürtülerle açıklanır.",
+      "İnsan, tüm somut eylemleri ve değerleriyle bir bütün olarak ele alınmalıdır.",
+      "İnsanı inceleyen tek geçerli felsefe alanı doğa felsefesidir."
+    ],
+    "correct": 2,
+    "explanation": "Mengüşoğlu, insanı parçalamadan; eylemleri, değerleri ve bütünsel varlık yapısıyla felsefi antropoloji temelinde ele almak gerektiğini savunur.",
+    "hint": "İpucu: Düşünür, insanı parçalayarak tek bir yöne indirgemek yerine tüm yönleriyle bir arada görmeyi savunur."
   }
 ]
