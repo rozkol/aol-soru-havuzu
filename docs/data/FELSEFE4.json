@@ -128,5 +128,135 @@
     "correct": 0,
     "explanation": "Takiyettin Mengüşoğlu, insanı tüm yapıp etmeleriyle ve ontolojik bütünlüğü içinde araştıran 'felsefi antropoloji' (insan felsefesi) alanının Türkiye'deki öncüsüdür.",
     "hint": "İpucu: İnsanın varlık yapısını ve bütünlüğünü merkezine alan 'insan felsefesi' disiplinini hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T02-S01",
+    "prompt": "Buhar makinesinin icadıyla başlayan sanayileşme süreci, fabrikaların kurulmasına ve üretim biçimlerinin kökten değişmesine yol açmıştır. Kırsaldan kentlere yapılan kitlesel göçler, ağır çalışma koşulları ve gelir dağılımındaki adaletsizlikler yeni toplumsal sınıfların doğmasına zemin hazırlamıştır. Bu durum, dönemin düşünürlerini mülkiyet, adalet ve eşitlik kavramlarını yeniden sorgulamaya yöneltmiştir.\n\nBu parçada 18-19. yüzyıl felsefesini etkileyen aşağıdaki tarihsel olayların hangisinden söz edilmektedir?",
+    "choices": [
+      "Coğrafi Keşifler",
+      "Rönesans Hareketi",
+      "Sanayi Devrimi",
+      "Reform Hareketleri"
+    ],
+    "correct": 2,
+    "explanation": "Buhar gücünün üretime uygulanması, fabrikalaşma ve işçi sınıfının doğuşu Sanayi Devrimi'nin temel sonuçlarıdır ve 18-19. yüzyıl felsefesini derinden etkilemiştir.",
+    "hint": "İpucu: Buhar gücünün kullanımı ve fabrika temelli üretim tarzı ile başlayan ekonomik dönüşümü düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T02-S02",
+    "prompt": "Montesquieu, siyasal özgürlüğün korunabilmesi için devlet idaresinde güçlerin tek bir kişide veya zümrede toplanmaması gerektiğini savunur. Ona göre yasa yapan meclis ile bu yasaları uygulayan ve denetleyen organlar birbirinden bağımsız olmalı ve birbirlerini denetleyebilmelidir.\n\nMontesquieu’nun bu yaklaşımı aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "choices": [
+      "Mutlak monarşi",
+      "Güçler ayrılığı",
+      "Toplumsal tabakalaşma",
+      "Doğrudan demokrasi"
+    ],
+    "correct": 1,
+    "explanation": "Yasama, yürütme ve yargı erklerinin bağımsız ellerde bulunup birbirini denetlemesi ilkesine güçler ayrılığı denir.",
+    "hint": "İpucu: Yasama, yürütme ve yargı erklerinin birbirinden bağımsız olmasını ifade eden kavramı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T02-S03",
+    "prompt": "Kant’a göre bir dükkân sahibinin, müşterilerini kaybetmemek veya ticari itibarını korumak amacıyla dürüst davranıp eksik tartı yapmaması ahlaki açıdan \"ödeve uygun\" bir eylem olsa da gerçek anlamda \"ahlaki bir eylem\" sayılamaz. Bir eylemin tam anlamıyla ahlaki değer taşıması için hiçbir kişisel çıkar veya beklenti gözetmeksizin, yalnızca ahlak yasasına saygıdan dolayı ve iyi niyetle yapılması gerekir.\n\nBuna göre Kant, bir eylemin ahlaki sayılmasında aşağıdakilerden hangisini temel ölçüt kabul eder?",
+    "choices": [
+      "Eylemin arkasındaki iyi niyet ve ödevi",
+      "Sağladığı maddi ve toplumsal yararı",
+      "Toplum tarafından takdir görmesini",
+      "Kişiye yaşattığı dünyevi hazzı"
+    ],
+    "correct": 0,
+    "explanation": "Kant'ın ödev ahlakında önemli olan eylemin sonucu ya da menfaati değil, eylemin ödevden dolayı ve iyi niyetle (iyi istenç) yapılmış olmasıdır.",
+    "hint": "İpucu: Kant'a göre eylemin sonucundaki fayda değil, niyet ve vazife bilinci esastır."
+  },
+  {
+    "id": "FELSEFE4-T02-S04",
+    "prompt": "\"İnsan özgür doğar, oysa her yerde zincire vurulmuştur.\" sözüyle toplumsal yaşamdaki eşitsizlikleri eleştiren Rousseau; insanların temel hak ve özgürlüklerini korumak amacıyla bir araya gelerek ortak bir iradeye dayalı bir yönetim oluşturduklarını savunur.\n\nRousseau’nun birey ve devlet ilişkisini açıklamak için temele aldığı bu kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kast sistemi",
+      "Toplumsal sözleşme",
+      "Aristokrasi",
+      "Meşruti krallık"
+    ],
+    "correct": 1,
+    "explanation": "Rousseau, bireylerin kendi aralarında uzlaşarak haklarını ortak bir genel iradeye devrettiği 'Toplumsal Sözleşme' kuramını savunmuştur.",
+    "hint": "İpucu: İnsanların doğal durumdan toplumsal düzene geçişte ortak iradeyle yaptıkları varsayılan anlaşmayı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T02-S05",
+    "prompt": "Aşağıdakilerden hangisi 20. yüzyıl felsefesinin öne çıkan temel özelliklerinden biri değildir?",
+    "choices": [
+      "Felsefenin üniversiteler aracılığıyla kurumsallaşması",
+      "Sembolik mantık ve dil analizlerine ağırlık verilmesi",
+      "Felsefi düşüncenin yalnızca dinî kabullerle sınırlandırılması",
+      "Felsefede uzmanlaşmanın ve yeni akımların ortaya çıkması"
+    ],
+    "correct": 2,
+    "explanation": "Düşüncenin tamamen dinî dogmalarla sınırlandırılması Orta Çağ (MS 2-15. yüzyıl) felsefesinin özelliğidir. 20. yüzyıl felsefesi akıl, bilim, dil ve varoluş merkezlidir.",
+    "hint": "İpucu: Orta Çağ felsefesinin temel niteliği olan din merkezli düşünceyi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T02-S06",
+    "prompt": "Husserl’e göre bir nesnenin özüne ulaşabilmek için o nesneye dair ön yargılardan, bilimsel varsayımlardan, nesnenin zamanından ve mekânından sıyrılmak gerekir. Örneğin bir kalemin rengi, boyutu ya da piyasa değeri gibi rastlantısal özellikleri göz ardı edilerek zihinde saf varlığı yakalanmalıdır.\n\nHusserl’in nesnenin özüne ulaşmak amacıyla önerdiği bu yöntem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diyalektik yöntem",
+      "Paranteze alma",
+      "Mantıksal doğrulama",
+      "Metodik şüphe"
+    ],
+    "correct": 1,
+    "explanation": "Husserl fenomenolojisinde nesnenin özüne ulaşmak için ona ait rastlantısal ve ikincil özelliklerin zihinde dışarıda bırakılmasına 'paranteze alma' denir.",
+    "hint": "İpucu: Nesnenin özü dışındaki unsurları askıya alma ya da ayraç içine alma işlemine verilen adı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T02-S07",
+    "prompt": "Sartre’a göre bir marangoz bir sandalyeyi yapmadan önce onun tasarımını ve işlevini zihninde belirler; yani sandalyenin özü varoluşundan önce gelir. Fakat insan için durum tam tersidir. İnsan önce dünyaya gelir, var olur ve daha sonra yaptığı özgür seçimlerle kendi özünü, kişiliğini ve değerlerini kendisi oluşturur.\n\nBu parçaya göre varoluşçuluğun temel ilkesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varoluş özden önce gelir.",
+      "Düşünüyorum, öyleyse varım.",
+      "İnsan zihni doğuştan boş bir levhadır.",
+      "Bütün varlıklar maddeden ibarettir."
+    ],
+    "correct": 0,
+    "explanation": "Sartre'ın varoluşçu felsefesinin en temel ilkesi 'Varoluş özden önce gelir' yargısıdır; insan önceden belirlenmiş bir doğayla gelmez, seçimleriyle kendini kurar.",
+    "hint": "İpucu: Sartre'ın insanın önceden belirlenmiş bir doğası olmadığını belirten ünlü felsefi sloganını hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T02-S08",
+    "prompt": "Nicolai Hartmann, varlığı tek bir ilkeye indirgeyen idealizm ve materyalizm gibi yaklaşımları eleştirerek varlığın farklı düzeylerden oluştuğunu ileri sürer. Ona göre varlık; inorganik, organik, ruhsal ve tinsel olmak üzere birbirine dayanan fakat birbirinden bağımsız yasalara sahip dört temel tabakadan meydana gelir.\n\nHartmann’ın varlığı bu şekilde katmanlar hâlinde inceleyen felsefi yaklaşımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Yeni ontoloji",
+      "Mantıkçı pozitivizm",
+      "Diyalektik materyalizm",
+      "Pragmatizm"
+    ],
+    "correct": 0,
+    "explanation": "Nicolai Hartmann'ın varlığı tabakalara ayırarak inceleyen çağdaş varlık felsefesi yaklaşımı 'Yeni Ontoloji' olarak adlandırılır.",
+    "hint": "İpucu: Varlık felsefesini modern yöntemlerle yeniden ele alan 'yeni varlıkbilim' anlamına gelen kavramı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T02-S09",
+    "prompt": "Hermeneutiği yöntem bilimsel bir araç olmaktan çıkarıp bir hakikat arayışına dönüştüren Gadamer’e göre anlamak; sadece metin yazarının iç dünyasını yeniden keşfetmek değildir. Anlamak; geçmişin kültürel ufkunu bugünün anlama ufkuyla birleştirmek ve metni yeniden üretmektir.\n\nBuna göre Gadamer’in anlamaya ilişkin görüşü aşağıdakilerden hangisiyle ifade edilebilir?",
+    "choices": [
+      "Anlamak, yorumlayıcı ile metnin ufuklarının kaynaşmasıdır.",
+      "Anlamak, olguların yalnızca laboratuvarda ölçülmesidir.",
+      "Her metnin geçmişte kalmış tek ve değişmez bir anlamı vardır.",
+      "Anlamak için aklın doğuştan getirdiği formlar tek başına yeterlidir."
+    ],
+    "correct": 0,
+    "explanation": "Gadamer'e göre anlama faaliyeti, metnin ait olduğu tarihsel ufuk ile yorumcunun ufkunu bir araya getiren 'ufukların kaynaşması' sürecidir.",
+    "hint": "İpucu: Gadamer'in geçmiş ile bugünün bakış açılarının birbiriyle bütünleşmesini ifade eden kavramını anımsayınız."
+  },
+  {
+    "id": "FELSEFE4-T02-S10",
+    "prompt": "İnsanı yalnızca düşünen bir akıl ya da yalnızca biyolojik bir canlı olarak parçalara ayırarak değil, bütün yapıp etmeleri ve etkinlikleriyle somut bir bütün olarak ele almayı savunan \"felsefi antropoloji\" (insan felsefesi) anlayışının Türkiye’deki en önemli temsilcisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Takiyettin Mengüşoğlu",
+      "Macit Gökberk",
+      "Nusret Hızır",
+      "Aydın Sayılı"
+    ],
+    "correct": 0,
+    "explanation": "Türkiye'de felsefi antropolojinin (insan felsefesi) öncüsü olan ve insanı somut bir bütünlük içinde ele alan düşünür Takiyettin Mengüşoğlu'dur.",
+    "hint": "İpucu: 'İnsan Felsefesi' ve 'İnsan Felsefesi Açısından Biyoloji Felsefesi' adlı eserleriyle tanınan düşünürü düşününüz."
   }
 ]
