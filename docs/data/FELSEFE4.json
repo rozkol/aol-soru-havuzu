@@ -908,5 +908,135 @@
     "correct": 1,
     "explanation": "Dil felsefesinin en önemli temsilcilerinden olan ve 'Tractatus' adlı eserinde dilin sınırları ile dünyanın sınırlarını özdeşleştiren filozof Ludwig Wittgenstein'dır.",
     "hint": "İpucu: Felsefeyi bir kuram değil, dilin mantıksal analizi ve açıklama etkinliği olarak tanımlayan düşünürü hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S01",
+    "prompt": "Kant’ın ahlak anlayışına göre bir esnafın, sırf müşterilerini kaybetmemek ve ticari kazancını korumak amacıyla dürüst tartması ahlaki bir eylem sayılmaz. Bir davranışın gerçek anlamda ahlaki olabilmesi için menfaat ve sonuç gözetilmeksizin, yalnızca ahlak yasasına ve göreve saygı duyularak yapılması gerekir.\n\nBu parçaya göre Kant’ın ahlak anlayışında bir eylemin ahlaki değerini belirleyen temel ölçüt aşağıdakilerden hangisidir?",
+    "choices": [
+      "Eylemin ödeve uygun bir iyi niyetle yapılması",
+      "Toplumun çoğunluğuna en yüksek faydayı sağlaması",
+      "Kişiye içsel bir haz ve mutluluk vermesi",
+      "Gelenek ve göreneklere tam bir uyum göstermesi"
+    ],
+    "correct": 0,
+    "explanation": "Kant'ın ödev ahlakında bir eylemin ahlaki olabilmesi, sonucunda elde edilecek faydaya veya menfaate değil, ödev bilinciyle ve iyi niyetle (koşulsuz buyruk doğrultusunda) yapılmış olmasına bağlıdır.",
+    "hint": "İpucu: Düşünürün ahlakı sonuçlara veya çıkara değil, sırf görev bilincine ve niyete dayandırdığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "FELSEFE4-T08-S02",
+    "prompt": "Montesquieu’ya göre bir devlette yasama, yürütme ve yargı erklerinin tek bir kişide veya zümrede toplanması, özgürlüklerin sona ermesine ve keyfî yönetimin doğmasına neden olur. Kişi hak ve özgürlüklerinin güvenceye alınabilmesi için bu güçlerin birbirinden bağımsız olması ve birbirini denetlemesi gerekir.\n\nMontesquieu’nun bu yaklaşımı 18-19. yüzyıl felsefesinde aşağıdaki kavramlardan hangisiyle açıklanır?",
+    "choices": [
+      "Mutlak monarşi",
+      "Güçler ayrılığı",
+      "Toplumsal tabakalaşma",
+      "Doğa durumu"
+    ],
+    "correct": 1,
+    "explanation": "Yasama, yürütme ve yargı organlarının birbirinden ayrılmasını ve birbirini denetlemesini savunan ilkeye Montesquieu'da 'güçler ayrılığı' adı verilir.",
+    "hint": "İpucu: Yasama, yürütme ve yargı yetkilerinin tek bir merkezde toplanmayıp bağımsız kılınmasını niteleyen kavramı arayınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S03",
+    "prompt": "John Locke’a göre insan zihninde doğuştan gelen hiçbir ilke ya da fikir bulunmaz. Zihin başlangıçta üzerine henüz hiçbir şey yazılmamış beyaz bir kâğıt ya da boş bir levha gibidir. İnsan, sonradan elde ettiği tüm bilgi ve kavramları duyu organları aracılığıyla deneyimleyerek kazanır.\n\nLocke’un bu görüşü bilgi felsefesindeki yaklaşımlardan hangisine aittir?",
+    "choices": [
+      "Rasyonalizm",
+      "Kritisizm",
+      "Empirizm",
+      "Septisizm"
+    ],
+    "correct": 2,
+    "explanation": "Bilginin doğuştan değil, sonradan duyular ve deneyimler aracılığıyla kazanıldığını ve insan zihninin 'tabula rasa' (boş levha) olduğunu savunan akım empirizmdir (deneycilik).",
+    "hint": "İpucu: Zihnin boş bir levha olduğunu ve bilginin duyusal tecrübeyle oluştuğunu öne süren deneyci akımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S04",
+    "prompt": "1948 yılında Birleşmiş Milletler Genel Kurulu tarafından kabul edilen bu belgede; insanların ırk, renk, cinsiyet, dil ve din ayrımı gözetilmeksizin eşit haklara sahip oldukları, hiç kimsenin kölelik ya da işkenceye maruz bırakılamayacağı kesin ilkelerle belirtilmiştir.\n\nBu parçada söz edilen uluslararası insan hakları belgesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Magna Carta",
+      "Hammurabi Kanunları",
+      "İnsan Hakları Evrensel Bildirgesi",
+      "On İki Levha Kanunları"
+    ],
+    "correct": 2,
+    "explanation": "İkinci Dünya Savaşı sonrasında 1948 yılında Birleşmiş Milletler tarafından kabul edilen ve tüm insanların eşit ve özgür doğduğunu ilan eden temel metin İnsan Hakları Evrensel Bildirgesi'dir.",
+    "hint": "İpucu: II. Dünya Savaşı'nın ardından Birleşmiş Milletler çatısı altında kabul edilen küresel haklar beyannamesini düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T08-S05",
+    "prompt": "Comte’un ortaya koyduğu Üç Hâl Yasası’na göre insan zihni sırasıyla teolojik ve metafizik evrelerden geçerek nihai aşamaya ulaşmıştır. Bu son aşamada insanlık, doğaüstü veya soyut güçleri bir kenara bırakmış; yalnızca olguları gözlemleyip olaylar arasındaki nedensellik ilişkilerini bilimsel yasalarla açıklamaya yönelmiştir.\n\nComte’un düşüncesine göre ulaşılan bu son evre aşağıdakilerden hangisidir?",
+    "choices": [
+      "Skolastik dönem",
+      "Rönesans dönemi",
+      "Pozitivist dönem",
+      "Dogmatik dönem"
+    ],
+    "correct": 2,
+    "explanation": "Comte'un Üç Hâl Yasası'ndaki aşamalar Teolojik, Metafizik ve Pozitivist (bilimsel/olgusal) evrelerdir.",
+    "hint": "İpucu: Olgulara, deneye ve bilime dayalı felsefi akımı temsil eden evreyi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S06",
+    "prompt": "Hegel’e göre varlık, mutlak zihin ya da ruh olan Geist’ın kendini gerçekleştirmesiyle meydana gelir. Bu gerçekleşme süreci çelişkilerin çatışması ve uzlaşması esasına dayanır: Bir sav (tez) ortaya konur, bu sav kendi karşıtını (antitez) üretir ve bu iki zıt durum yeni bir birlik ve aşamada (sentez) birleşir.\n\nHegel’in varlığın oluşum ve değişimini açıkladığı bu yöntem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diyalektik yöntem",
+      "Sezgici yöntem",
+      "Metodik şüphe yöntemi",
+      "Pragmatik yöntem"
+    ],
+    "correct": 0,
+    "explanation": "Tez, antitez ve sentez üçlü adımıyla varlığın ve düşüncenin gelişimini açıklayan mantıksal süreç Hegel'in 'diyalektik' yöntemidir.",
+    "hint": "İpucu: Karşıtların çatışması ve senteze ulaşması yoluyla ilerleyen mantıksal düşünme biçimini göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S07",
+    "prompt": "Sartre’a göre bir nesnenin, örneğin bir makasın yapılış amacı ve özellikleri onu yapan ustanın zihninde önceden belirlenmiştir; dolayısıyla makasta öz, varoluştan önce gelir. Oysa insan önceden belirlenmiş bir plan ve amaca göre yaratılmamıştır; o önce dünyaya gelir, var olur ve ardından yapacağı özgür seçimlerle kendi özünü kendisi kurar.\n\nSartre’ın bu düşüncesini özetleyen temel felsefi ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Düşünüyorum, öyleyse varım.",
+      "Varoluş özden önce gelir.",
+      "İnsan, doğası gereği bilmeyi ister.",
+      "Algılanmış olmak var olmaktır."
+    ],
+    "correct": 1,
+    "explanation": "Sartre'ın varoluşçu felsefesinin temel ilkesi, insanın önceden belirlenmiş bir özle doğmayıp seçimleriyle kendi özünü sonradan yarattığını ifade eden 'Varoluş özden önce gelir' sözüdür.",
+    "hint": "İpucu: İnsanın önce var olduğunu, ardından kendi karakterini ve yaşam amacını oluşturduğunu ifade eden varoluşçu önermeyi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T08-S08",
+    "prompt": "Husserl, fenomenolojide bir nesnenin özüne ulaşabilmek için ona ait rastlantısal özellikleri, dış dünyanın varlığına ilişkin kabulleri ve geçmişten taşınan hazır bilgileri geçici olarak bir kenara bırakmayı savunur.\n\nHusserl’in fenomenolojik yönteminde kullanılan bu kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "İdealleştirme",
+      "Paranteze alma",
+      "Diyalektik aşma",
+      "Tümevarım"
+    ],
+    "correct": 1,
+    "explanation": "Husserl, nesnenin saf özünü yakalayabilmek için ön yargıların, rastlantısal niteliklerin ve önceden edinilmiş bilgilerin askıya alınması işlemine 'paranteze alma' (epokhe) demiştir.",
+    "hint": "İpucu: Özü kavramak amacıyla ön kabulleri ve tesadüfi nitelikleri geçici olarak devre dışı bırakma işlemine verilen adı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S09",
+    "prompt": "20. yüzyıl felsefesinde metinlerin, sanat yapıtlarının ve tarihsel eylemlerin anlaşılması ve yorumlanması amacıyla geliştirilen; hakikati bir anlama ve yeniden üretme çabası olarak gören felsefe akımı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hermeneutik",
+      "Pozitivizm",
+      "Materyalizm",
+      "Entüisyonizm"
+    ],
+    "correct": 0,
+    "explanation": "Metinleri, kültürel ve tarihsel olguları anlama ve yorumlama sanatı/felsefesi olarak öne çıkan 20. yüzyıl akımı hermeneutiktir (yorum bilimi).",
+    "hint": "İpucu: Dilthey ve Gadamer ile sistemleşen, temelinde 'yorumlama ve anlama' bulunan felsefi yaklaşımı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T08-S10",
+    "prompt": "Thomas Kuhn’a göre bilim, düz bir çizgide sürekli biriken bilgilerle değil, devrimsel kırılmalar ve dönüşümlerle ilerler. Belirli bir dönemde bilim insanları topluluğunun araştırmalarına yön veren, dünyayı açıklamakta temel aldıkları ortak inançlar, kabuller, kurallar ve yöntemler bütünü bulunmaktadır. Zamanla karşılaşılan ve çözülemeyen yeni problemler mevcut çerçeveyi krize soktuğunda, bilimsel bir devrim yaşanır ve eski çerçevenin yerini yenisi alır.\n\nBu parçada sözü edilen, bilim insanlarının belirli bir dönemde paylaştığı ortak kuramsal çerçeveyi ifade eden kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Paradigma",
+      "Yanlışlanabilirlik",
+      "Doğrulanabilirlik",
+      "Diyalektik"
+    ],
+    "correct": 0,
+    "explanation": "Thomas Kuhn'a göre bilim insanları topluluğunun belirli bir dönem boyunca benimsediği, araştırmalarına zemin oluşturan ortak inançlar, değerler, yöntemler ve kuramsal bakış açısı bütününe 'paradigma' adı verilir.",
+    "hint": "İpucu: Bilim insanları topluluğunun ortaklaşa kullandığı dünya görüşü ve model niteliğindeki kuramsal çerçeveyi ifade eden kavramı düşününüz."
   }
 ]
