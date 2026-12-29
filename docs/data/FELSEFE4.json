@@ -3638,5 +3638,265 @@
     "correct": 1,
     "explanation": "Popper'ın bilim felsefesindeki temel tezi yanlışlanabilirlik ilkesidir. Bir iddianın bilimsel sayılabilmesi, onun aksini gösterebilecek bir deney veya gözlemin tasarlanabilmesine bağlıdır.",
     "hint": "İpucu: Popper'ın 'yanlışlanabilirlik' kavramını ve siyah kuğu örneğindeki çürütülme imkânını düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T29-S01",
+    "prompt": "Kant, bilginin yalnızca akıldan geldiğini savunan rasyonalizm ile bilginin yalnızca duyumlara dayandığını ileri süren ampirizmi uzlaştırmaya çalışmıştır. Ona göre bilgi deneyle başlar fakat deneyden çıkmaz; aklın doğuştan getirdiği formlarla duyu verileri işlenerek doğru bilgiye ulaşılır.\n\nKant’ın bilginin kaynağına ilişkin geliştirdiği ve hem deneyi hem aklı zorunlu gören bu felsefi yaklaşım aşağıdakilerden hangisidir?",
+    "choices": [
+      "Kritisizm (Eleştirel felsefe)",
+      "Pozitivizm (Olguculuk)",
+      "Pragmatizm (Faydacılık)",
+      "Entüisyonizm (Sezgicilik)"
+    ],
+    "correct": 0,
+    "explanation": "Kant, rasyonalizm ile ampirizmi sentezleyerek bilginin deney ve aklın a priori kategorilerinin birleşimiyle oluştuğunu savunduğu Kritisizm (Eleştirel Felsefe) akımını kurmuştur.",
+    "hint": "İpucu: Aklı ve deneyi tek başına yeterli görmeyip bilginin sınırlarını sorgulayan eleştirel felsefeyi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T29-S02",
+    "prompt": "Rousseau’ya göre toplumu oluşturan bireyler, haklarını ve güçlerini ortaklaşa bir iradeye devrederler. Bu irade, kişisel çıkarların basit bir toplamı değil; bütün toplumun ortak yararını, adaletini ve kamu düzenini gözeten üstün bir kılavuzdur.\n\nRousseau’nun siyaset felsefesinde devletin meşruiyet temeli olarak gördüğü bu kavram aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğa durumu",
+      "Kuvvetler ayrılığı",
+      "Genel irade",
+      "Mutlak monarşi"
+    ],
+    "correct": 2,
+    "explanation": "Rousseau, toplumsal sözleşme teorisinde ortak çıkar ve kamu yararını temsil eden kolektif iradeye 'genel irade' adını vermiştir.",
+    "hint": "İpucu: Toplumdaki tüm bireylerin ortak iyisini ve kamu menfaatini temsil eden kavramı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T29-S03",
+    "prompt": "Hegel’e göre evrendeki her şey akılsal bir ilkeden (Geist) türemiştir ve sürekli bir gelişim içindedir. Bu süreçte bir düşünce veya varlık önce kendi varlığını ortaya koyar (tez), ardından kendi zıddıyla karşılaşır (antitez) ve son olarak bu iki zıt durum yeni ve üst bir boyutta birleşir (sentez).\n\nHegel’in varlığın oluşumunu ve düşüncenin gelişimini açıkladığı bu yöntem aşağıdakilerden hangisidir?",
+    "choices": [
+      "Diyalektik",
+      "Fenomenolojik",
+      "Hermeneutik",
+      "Analitik"
+    ],
+    "correct": 0,
+    "explanation": "Hegel, varlığın ve düşüncenin tez-antitez-sentez adımlarıyla çatışarak geliştiğini savunduğu diyalektik idealizm yöntemini kullanmıştır.",
+    "hint": "İpucu: Karşıtların çatışması ve senteze ulaşması yoluyla işleyen yöntemi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T29-S04",
+    "prompt": "Jeremy Bentham ve John Stuart Mill’e göre bir eylemin ahlaki açıdan iyi ya da kötü olduğunu belirleyen şey, eylemin doğurduğu sonuçlardır. Bir davranış mümkün olan en fazla sayıda insana en yüksek derecede fayda ve mutluluk sağlıyorsa ahlaken doğrudur.\n\nBu parçada açıklanan ve eylemlerin sonucundaki toplumsal yararı temel alan ahlak anlayışı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Ödev ahlakı",
+      "Egoizm (Bencillik)",
+      "Fatalizm (Kadercilik)",
+      "Utilitarizm (Faydacılık)"
+    ],
+    "correct": 3,
+    "explanation": "Bentham ve Mill'in temsil ettiği utilitarizm (faydacılık), en çok sayıda insana en yüksek düzeyde mutluluk ve fayda sağlayan eylemleri ahlaki kabul eder.",
+    "hint": "İpucu: Eylemin değerini getirdiği fayda ve yarar ile ölçen ahlak teorisini hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T29-S05",
+    "prompt": "1776 yılında kabul edilen bu tarihi belgede; bütün insanların eşit yaratıldığı, yaratıcıları tarafından kendilerine devredilemez bazı hakların bahşedildiği, bu hakların başında yaşama, özgürlük ve mutluluğu arama hakkının geldiği açıkça ilan edilmiştir.\n\nBu parçada sözü edilen insan hakları belgesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "Magna Carta",
+      "Veda Hutbesi",
+      "Amerikan Bağımsızlık Bildirgesi"
+    ],
+    "correct": 3,
+    "explanation": "Yaşama, özgürlük ve mutluluğu arama haklarını devredilemez temel haklar olarak 1776 yılında ilan eden belge Amerikan Bağımsızlık Bildirgesi'dir.",
+    "hint": "İpucu: 18. yüzyılın son çeyreğinde Kuzey Amerika'da bağımsızlık sürecinde yayımlanan bildirgeyi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T29-S06",
+    "prompt": "Husserl’e göre nesnelerin gerçek özüne ulaşabilmek için nesneye ilişkin tüm ön yargılardan, bilimsel kabullerden, mekân ve zamana bağlı rastlantısal niteliklerden zihni arındırmak gerekir. Ancak bu unsurlar bir kenara bırakıldığında bilincin doğrudan kavradığı saf öze ulaşılabilir.\n\nHusserl’in fenomenolojik yönteminde kullandığı bu zihinsel arındırma işlemine ne ad verilir?",
+    "choices": [
+      "Doğrulama",
+      "Paranteze alma",
+      "Yanlışlama",
+      "Tümevarım"
+    ],
+    "correct": 1,
+    "explanation": "Husserl, fenomenlerin özünü yakalamak için nesneye dair ön kabulleri ve rastlantısal özellikleri dışarıda bırakma işlemine 'paranteze alma' (epoché) demiştir.",
+    "hint": "İpucu: Bilgileri ve ön yargıları saf öze ulaşana kadar askıya alma işlemine verilen adı hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T29-S07",
+    "prompt": "Wilhelm Dilthey, bilimleri 'doğa bilimleri' ve 'tinsel (insani) bilimler' olarak ikiye ayırmıştır. Ona göre doğa bilimleri fiziksel olayları dışarıdan gözlemleyerek neden-sonuç bağıyla 'açıklamaya' çalışırken; tarih, sanat ve dil gibi tinsel bilimler insan yaşantısını içeriden kavramaya ve - - - - yönelir.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "ölçmeye",
+      "anlamaya",
+      "varsaymaya",
+      "deneylemeye"
+    ],
+    "correct": 1,
+    "explanation": "Dilthey'a göre doğa bilimlerinin yöntemi 'açıklamak', tinsel/insani bilimlerin (tin bilimlerinin) yöntemi ise insan ürünlerini ve yaşantısını 'anlamak'tır.",
+    "hint": "İpucu: Hermeneutiğin temel amacı olan, insanın iç dünyasını ve ürettiği manayı kavrama eylemini düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T29-S08",
+    "prompt": "Nietzsche, bireyin toplumsal kalıplara ve sürü ahlakına körü körüne boyun eğmesini eleştirir. Ona göre insan, mevcut geleneksel değerlerin ötesine geçmeli, kendi yaşamına ve değerlerine kendi iradesiyle anlam kazandırmalıdır. Bu aşamaya ulaşabilen insan, kendini aşmış ve özgürleşmiş bireydir.\n\nNietzsche’nin bu düşüncelerle tanımladığı insan tipi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Geist",
+      "Tabula rasa",
+      "Üstinsan",
+      "Monad"
+    ],
+    "correct": 2,
+    "explanation": "Nietzsche, köle ve sürü ahlakını aşarak kendi değerlerini kendisi inşa eden bağımsız insana 'üstinsan' (Übermensch) demiştir.",
+    "hint": "İpucu: Kendisini ve toplumun dayattığı değerleri aşan insan tasarımını ifade eden kavrama odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T29-S09",
+    "prompt": "Mantıkçı pozitivistlere göre bir cümlenin bilimsel ve anlamlı olabilmesi için doğrulanabilir olması, yani duyu deneyimiyle olgusal karşılığının gösterilebilmesi gerekir. 'Ruh ölümsüzdür' ya da 'Evrenin bir başlangıcı vardır' gibi önermeler ise duyu organlarıyla test edilemez ve denetlenemez.\n\nBuna göre, mantıkçı pozitivizmin metafiziksel önermeleri reddetme gerekçesi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Olgusal olarak doğrulanamamaları",
+      "Mantık ilkelerine aykırı olmaları",
+      "Toplumsal değerlere ters düşmeleri",
+      "Bireysel sezgilerden kaynaklanmaları"
+    ],
+    "correct": 0,
+    "explanation": "Mantıkçı pozitivistler (neopozitivistler), duyu deneyimiyle sınanamayan ve olgusal olarak doğrulanması mümkün olmayan tüm metafizik ifadeleri anlamsız sayarlar.",
+    "hint": "İpucu: Bir cümlenin anlamlı olması için somut deney ve gözlemle desteklenebilmesi koşulunu göz önüne alınız."
+  },
+  {
+    "id": "FELSEFE4-T29-S10",
+    "prompt": "Etik (ahlak felsefesi) ve insan hakları alanında yaptığı özgün çalışmalarla hem ülkemizde hem de uluslararası düzeyde tanınan bir Türk filozofudur. Türkiye Felsefe Kurumu Başkanlığı ve Dünya Felsefe Kuruluşları Federasyonu Başkanlığı görevlerini yürütmüştür. 'İnsan ve Değerleri' ile 'Etik' gibi yapıtlarıyla felsefe literatürüne önemli katkılar sunmuştur.\n\nBu parçada tanıtılan çağdaş Türk felsefecisi aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aydın Sayılı",
+      "Nusret Hızır",
+      "İoanna Kuçuradi",
+      "Rıza Tevfik Bölükbaşı"
+    ],
+    "correct": 2,
+    "explanation": "İoanna Kuçuradi, değerler felsefesi, etik ve insan hakları konularındaki çalışmalarıyla ve Türkiye Felsefe Kurumu başkanlığıyla bilinen önemli çağdaş Türk filozofudur.",
+    "hint": "İpucu: Uluslararası felsefe federasyonu başkanlığı yapmış, değerler ve insan hakları üzerine odaklanmış kadın filozofumuzu düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T30-S01",
+    "prompt": "Immanuel Kant, \"Aydınlanma Nedir?\" adlı yazısında Latince \"Sapere Aude!\" yani \"Aklını kendin kullanma cesaretini göster!\" sözünü Aydınlanma'nın sloganı olarak kabul eder. Kant’a göre bireyin ergin olmayış durumundan kurtulması, başkalarının kılavuzluğuna başvurmaksızın kendi aklını özgürce kullanabilmesiyle mümkündür.\n\nBuna göre 18-19. yüzyıl Aydınlanma felsefesiyle ilgili aşağıdakilerden hangisi söylenebilir?",
+    "choices": [
+      "Bilginin temelinde vahiy ve doğmalar yer almalıdır.",
+      "Birey, düşüncelerinde mutlak otoritelere teslim olmalıdır.",
+      "İnsan, yaşamında rehber olarak aklını merkeze almalıdır.",
+      "Toplumsal düzen akıldan ziyade geleneklerle kurulmalıdır."
+    ],
+    "correct": 2,
+    "explanation": "Kant, Aydınlanma'yı insanın aklını başkasının yönlendirmesine ihtiyaç duymadan kullanabilmesi olarak tanımlar ve aklın merkezde olmasını savunur.",
+    "hint": "İpucu: Parçada geçen 'Aklını kendin kullanma cesaretini göster!' sloganının bireye yüklediği temel aracı düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T30-S02",
+    "prompt": "John Locke, rasyonalistlerin savunduğu gibi insan zihninde doğuştan gelen hiçbir bilgi bulunmadığını öne sürer. Ona göre yeni doğan bir insanın zihni, üzerine henüz hiçbir şey yazılmamış beyaz ve boş bir levhaya (tabula rasa) benzer. Bu levha, zaman içinde çevreden gelen verilerle dolar ve bilgiye dönüşür.\n\nLocke’un bu düşüncesine göre bilginin asıl kaynağı aşağıdakilerden hangisidir?",
+    "choices": [
+      "Doğuştan zihinde var olan ideler",
+      "Duyu organlarıyla elde edilen deneyimler",
+      "Mistik ve sezgisel içe doğuşlar",
+      "Metafiziksel ve soyut akıl yürütmeler"
+    ],
+    "correct": 1,
+    "explanation": "Locke empirist bir filozoftur ve bilginin kaynağının doğuştan gelen fikirler değil, sonradan duyu ve deneyimler yoluyla kazanıldığını öne sürer.",
+    "hint": "İpucu: Boş bir levhanın dış dünyadan gelen izlerle dolması, duyu verilerine ve tecrübeye işaret eder."
+  },
+  {
+    "id": "FELSEFE4-T30-S03",
+    "prompt": "Montesquieu, \"Kanunların Ruhu\" adlı eserinde bir devlette bireysel özgürlüklerin güvence altına alınabilmesi için yasama, yürütme ve yargı yetkilerinin tek bir kişide veya organda toplanmaması gerektiğini belirtir. Bu üç gücün birbirinden bağımsız olması ve birbirini denetlemesi zorunludur.\n\nMontesquieu’nun bu yaklaşımı siyaset felsefesinde aşağıdakilerden hangisiyle ifade edilir?",
+    "choices": [
+      "Güçler ayrılığı",
+      "Doğrudan demokrasi",
+      "Mutlak monarşi",
+      "Sivil itaatsizlik"
+    ],
+    "correct": 0,
+    "explanation": "Yasama, yürütme ve yargı erklerinin farklı organlara verilerek birbirini denetlemesi ilkesine 'güçler ayrılığı' adı verilir.",
+    "hint": "İpucu: Yasama, yürütme ve yargı erklerinin birbirinden ayrı kurumlarda bulunması durumunu hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T30-S04",
+    "prompt": "18 ve 19. yüzyıllarda felsefi düşünceler yalnızca kuramsal felsefe metinleriyle sınırlı kalmamış; roman, tiyatro ve deneme gibi edebî türler aracılığıyla geniş kitlelere ulaştırılmıştır. Örneğin Voltaire, \"Candide\" adlı eserinde dönemin felsefi yaklaşımlarını hicvederken Jean-Jacques Rousseau da \"Emile\" adlı eserinde eğitim ve doğallık konularını edebî bir kurgu içinde ele almıştır.\n\nBu parçadan hareketle 18-19. yüzyıl felsefesi ile edebiyat ilişkisine dair aşağıdakilerden hangisine ulaşılabilir?",
+    "choices": [
+      "Edebî eserler yalnızca soyut metafizik konulara odaklanmıştır.",
+      "Felsefi düşüncelerin yayılmasında edebiyat araç olarak kullanılmıştır.",
+      "Edebiyatçılar dönemin toplumsal ve siyasal sorunlarına kayıtsız kalmıştır.",
+      "Felsefe ile edebiyat arasındaki etkileşim bu dönemde son bulmuştur."
+    ],
+    "correct": 1,
+    "explanation": "Metinde filozofların roman ve hikâye gibi edebî türlerle felsefi fikirlerini geniş halk kitlelerine ulaştırdıkları, yani edebiyatı bir aktarım aracı olarak kullandıkları belirtilmektedir.",
+    "hint": "İpucu: Felsefi metinlerin halka aktarılmasında roman ve tiyatro gibi kurgusal türlerin üstlendiği işleve odaklanınız."
+  },
+  {
+    "id": "FELSEFE4-T30-S05",
+    "prompt": "1215 yılında İngiltere'de kral ile soylular arasında kabul edilen bu belgeyle tarihte ilk kez bir hükümdarın yetkileri sınırlandırılmış ve kralın da yasalara bağlı olduğu kabul edilmiştir. Belgede, hiçbir özgür insanın yürürlükteki kanunlara dayanılmaksızın keyfî biçimde cezalandırılamayacağı hükme bağlanmıştır.\n\nİnsan haklarının ve anayasal düzenin gelişiminde önemli bir basamak sayılan bu tarihsel gelişme aşağıdakilerden hangisidir?",
+    "choices": [
+      "Hammurabi Kanunları",
+      "İnsan Hakları Evrensel Bildirgesi",
+      "Magna Carta",
+      "Veda Hutbesi"
+    ],
+    "correct": 2,
+    "explanation": "1215 yılında imzalanan ve kralın yetkilerini yasalarla kısıtlayan ilk önemli belge Magna Carta'dır.",
+    "hint": "İpucu: 1215 yılında İngiltere'de imzalanan ve kralın yetkilerini yasalar karşısında ilk kez sınırlayan belgeyi düşününüz."
+  },
+  {
+    "id": "FELSEFE4-T30-S06",
+    "prompt": "20. yüzyıl felsefesi, felsefenin üniversiteler bünyesinde kurumsal bir yapıya kavuştuğu ve akademik uzmanlaşmanın yoğunlaştığı bir dönemdir. Bu çağda düşünürler felsefenin alt dallarında derinlemesine çalışmalar yürütmüş, felsefi sorunlar yöntemsel ve kuramsal olarak ayrıntılı bir biçimde ele alınmıştır.\n\nBu parçada 20. yüzyıl felsefesinin aşağıdaki özelliklerinden hangisi vurgulanmaktadır?",
+    "choices": [
+      "Felsefenin tek konusunun din olması",
+      "Felsefenin kurumsallaşması ve uzmanlaşması",
+      "Metafiziksel kabullerin mutlak kabul edilmesi",
+      "Bilimsel araştırmaların felsefeden uzaklaşması"
+    ],
+    "correct": 1,
+    "explanation": "Parçada felsefenin üniversiteler bünyesinde akademik olarak icra edilmesi ve düşünürlerin belli alanlarda derinleşmesi yani kurumsallaşması ve uzmanlaşması anlatılmaktadır.",
+    "hint": "İpucu: Metinde üniversiteler bünyesinde yürütülen çalışmalara ve alt dallarda derinleşmeye yapılan vurguyu değerlendiriniz."
+  },
+  {
+    "id": "FELSEFE4-T30-S07",
+    "prompt": "Husserl’in fenomenolojik yönteminde bir nesnenin özüne ulaşabilmek için nesnenin mekân ve zamana bağlı fiziksel niteliklerinden, pratik amaçlarından ve onun gerçekten var olup olmadığına dair yargılardan uzak durulması gerekir. Nesnenin varlığını ya da yokluğunu paranteze almak, bilincin sadece nesnenin özüne odaklanmasını sağlar.\n\nHusserl’in yöntemindeki bu yaklaşım aşağıdaki paranteze alma türlerinden hangisiyle adlandırılır?",
+    "choices": [
+      "Tarihle ilgili paranteze alma",
+      "İdelerle ilgili paranteze alma",
+      "Varoluşla ilgili paranteze alma",
+      "Gelecekle ilgili paranteze alma"
+    ],
+    "correct": 2,
+    "explanation": "Husserl'de nesnenin dış dünyada gerçekte var olup olmadığına ilişkin kabullerin askıya alınması 'varoluşla ilgili paranteze alma' olarak adlandırılır.",
+    "hint": "İpucu: Nesnenin somut olarak var olup olmadığına dair yargıların askıya alınması durumunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "FELSEFE4-T30-S08",
+    "prompt": "Jean-Paul Sartre’a göre bir bıçak ya da masa yapılmadan önce onu üreten ustanın zihninde bir amaç ve tasarı olarak mevcuttur. Bu nedenle nesnelerde öz, varoluştan önce gelir. Oysa insanda önceden belirlenmiş sabit bir doğa yoktur; insan önce dünyaya gelir, var olur ve ardından yapacağı özgür eylemlerle kendi değerini ve anlamını kendisi inşa eder.\n\nBuna göre Sartre’ın varoluşçu anlayışını ifade eden temel ilke aşağıdakilerden hangisidir?",
+    "choices": [
+      "Varoluş özden önce gelir.",
+      "Düşünüyorum, öyleyse varım.",
+      "Gerçek olan akılsal, akılsal olan gerçektir.",
+      "Algılanmış olmak var olmaktır."
+    ],
+    "correct": 0,
+    "explanation": "Sartre, insanın önce var olduğunu, ardından kendi seçimleriyle özünü inşa ettiğini belirterek 'Varoluş özden önce gelir' tezini savunur.",
+    "hint": "İpucu: İnsanın önceden tanımlanmış bir öze sahip olmayıp önce dünyaya gelmesini vurgulayan ünlü varoluşçu ilkeyi hatırlayınız."
+  },
+  {
+    "id": "FELSEFE4-T30-S09",
+    "prompt": "Gadamer'e göre anlamak, geçmişte yazılmış bir eseri yazarın zihnindeki niyetle birebir kopyalamak değildir. Metni yorumlayan insan, bugünkü tarihsel ve kültürel birikimiyle metne yaklaşır ve onunla karşılıklı bir diyalog kurar. Dolayısıyla hermeneutikte anlama eylemi, üretilmiş bilginin yorumcu tarafından yeniden üretilmesidir.\n\nBu parçaya göre Gadamer’in yaklaşımında \"anlamak\" süreci aşağıdakilerden hangisiyle nitelendirilebilir?",
+    "choices": [
+      "Geçmiş metinlerin birebir ezberlenmesiyle",
+      "Yazarın duygu dünyasının tamamen taklit edilmesiyle",
+      "Metnin anlamının bugünde yeniden üretilmesiyle",
+      "Kültürel ve tarihsel birikimlerin terk edilmesiyle"
+    ],
+    "correct": 2,
+    "explanation": "Gadamer'e göre anlamak pasif bir aktarım değil, yorumcunun metinle girdiği etkileşim sonucu mananın güncel olarak yeniden üretilmesidir.",
+    "hint": "İpucu: Parçanın son cümlesindeki 'üretilmiş bilginin yeniden üretilmesi' ifadesine dikkat ediniz."
+  },
+  {
+    "id": "FELSEFE4-T30-S10",
+    "prompt": "Türkiye’de felsefenin gelişmesine ve kurumsallaşmasına büyük katkılar sağlayan bu düşünürümüz; İstanbul Üniversitesi Edebiyat Fakültesinde uzun yıllar felsefe tarihi dersleri vermiş ve Türk Dil Kurumu başkanlığı yapmıştır. Felsefe kavramlarının Türkçeleştirilmesi yönünde yoğun emek harcamış ve kaleme aldığı \"Felsefe Tarihi\" adlı eseriyle felsefenin ülkemizde tanınmasına öncülük etmiştir.\n\nBu parçada söz edilen Türk felsefeci aşağıdakilerden hangisidir?",
+    "choices": [
+      "Aydın Sayılı",
+      "Takiyettin Mengüşoğlu",
+      "Hilmi Ziya Ülken",
+      "Macit Gökberk"
+    ],
+    "correct": 3,
+    "explanation": "Türk Dil Kurumu başkanlığı yapan, felsefe dilinin sadeleşmesine çalışan ve 'Felsefe Tarihi' adlı meşhur yapıtı yazan Türk düşünürü Macit Gökberk'tir.",
+    "hint": "İpucu: Türk Dil Kurumu başkanlığı yapmış olması ve 'Felsefe Tarihi' adlı eseriyle bilinmesi önemli bir ayırt edicidir."
   }
 ]
