@@ -1,0 +1,132 @@
+[
+  {
+    "id": "INGILIZCE3-T01-S01",
+    "prompt": "Clara : - - - -?\nPaul : Twice a month.",
+    "choices": [
+      "Where do you usually spend your holidays",
+      "How often do you go to the cinema",
+      "What time do you leave home in the morning",
+      "Why do you prefer travelling by plane"
+    ],
+    "correct": 1,
+    "explanation": "Paul'ün verdiği 'Twice a month' (Ayda iki kez) cevabı bir sıklık bildirdiği için soru 'How often' (Ne sıklıkla) soru kalıbıyla sorulmalıdır.",
+    "hint": "İpucu: Cevaptaki 'Twice a month' bir eylemin ne sıklıkla yapıldığını gösterir."
+  },
+  {
+    "id": "INGILIZCE3-T01-S02",
+    "prompt": "Martin has already bought his train ticket. He - - - - his grandparents in İzmir tomorrow.",
+    "choices": [
+      "is going to visit",
+      "visited",
+      "used to visit",
+      "was visiting"
+    ],
+    "correct": 0,
+    "explanation": "Biletin önceden alınmış olması geleceğe yönelik planlanmış kesin bir eylemi gösterdiğinden 'be going to' kalıbı (is going to visit) kullanılmalıdır.",
+    "hint": "İpucu: Önceden planlanmış ve hazırlığı yapılmış gelecek zaman eylemlerini ifade eden kalıbı düşününüz."
+  },
+  {
+    "id": "INGILIZCE3-T01-S03",
+    "prompt": "While Mark was riding his bicycle, he - - - - a wallet on the road.",
+    "choices": [
+      "finds",
+      "will find",
+      "found",
+      "is finding"
+    ],
+    "correct": 2,
+    "explanation": "'While' ile devam eden Past Continuous cümledeki devam eden eylemi bölen anlık geçmiş olay Simple Past Tense (found) ile ifade edilir.",
+    "hint": "İpucu: 'While'lı cümlenin geçmişte devam eden bir eylemi anlattığına ve diğer cümlenin geçmiş zamanda tamamlanmış bir olayı bildirdiğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T01-S04",
+    "prompt": "My uncle - - - - in a quiet village when he was young, but now he lives in a crowded city.",
+    "choices": [
+      "is living",
+      "used to live",
+      "will live",
+      "lives"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte geçerli olan ancak günümüzde devam etmeyen durumlar ve alışkanlıklar 'used to + fiil' yapısı ile anlatılır.",
+    "hint": "İpucu: 'when he was young' ve 'but now...' ifadeleri geçmişte olup artık değişmiş bir durumu işaret eder."
+  },
+  {
+    "id": "INGILIZCE3-T01-S05",
+    "prompt": "Oliver watched the documentary about space yesterday, - - - - he?",
+    "choices": [
+      "doesn't",
+      "won't",
+      "didn't",
+      "isn't"
+    ],
+    "correct": 2,
+    "explanation": "Ana cümlenin yüklemi geçmiş zamanda (watched) ve olumlu olduğundan, 'question tag' kısmı geçmiş zaman yardımcı fiili ile ve olumsuz olmalıdır (didn't he?).",
+    "hint": "İpucu: Cümlenin zamanına (past tense) ve olumlu oluşuna dikkat ederek uygun soru kuyruğunu belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE3-T01-S06",
+    "prompt": "Receptionist : - - - -?\nGuest : A single room with a sea view, please.",
+    "choices": [
+      "How did you travel to the seaside",
+      "When did you arrive at the airport",
+      "What kind of room would you like to book",
+      "How much money do you spend on holiday"
+    ],
+    "correct": 2,
+    "explanation": "Misafirin 'Deniz manzaralı tek kişilik bir oda lütfen' cevabına uygun soru, ne tür bir oda ayırtmak istediğini soran 'What kind of room would you like to book' seçeneğidir.",
+    "hint": "İpucu: Otel resepsiyonunda oda türünü öğrenmek için yöneltilen soru kalıbını arayınız."
+  },
+  {
+    "id": "INGILIZCE3-T01-S07",
+    "prompt": "Sandra : How long have you worked at this hospital?\nDoctor Brian : - - - -.",
+    "choices": [
+      "By bus",
+      "With my colleagues",
+      "For six years",
+      "At ten o'clock"
+    ],
+    "correct": 2,
+    "explanation": "'How long' (Ne kadar süredir) sorusu bir sürecin uzunluğunu sorar ve Present Perfect Tense ile sorulan bu soruya 'for' veya 'since' içeren zaman ifadeleriyle (For six years) yanıt verilir.",
+    "hint": "İpucu: Süre belirten 'How long' sorusuna bir zaman periyoduyla yanıt verilmelidir."
+  },
+  {
+    "id": "INGILIZCE3-T01-S08",
+    "prompt": "Yesterday, my sister went to the supermarket. First, she bought some vegetables. Then, she picked up some fresh bread. - - - -, she paid for everything and returned home.",
+    "choices": [
+      "While",
+      "Finally",
+      "Because",
+      "Before"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişteki eylemler sıralanırken 'First' (İlk olarak), 'Then' (Daha sonra) ve son adım için 'Finally' (Son olarak) bağlacı kullanılır.",
+    "hint": "İpucu: Bir olayın adımlarını anlatırken sürecin en son aşamasını bildiren sıralama sözcüğünü düşününüz."
+  },
+  {
+    "id": "INGILIZCE3-T01-S09",
+    "prompt": "Tom's Weekly Routine\nMonday : Tennis\nTuesday : Swimming\nWednesday : Tennis\nThursday : Reading\nFriday : Tennis\n\nBu tabloya göre, aşağıdaki ifadelerden hangisi doğrudur?",
+    "choices": [
+      "Tom never plays tennis.",
+      "Tom swims three times a week.",
+      "Tom plays tennis three days a week.",
+      "Tom reads a book every day."
+    ],
+    "correct": 2,
+    "explanation": "Tabloya göre Tom pazartesi, çarşamba ve cuma olmak üzere haftada 3 gün tenis oynamaktadır (three days a week).",
+    "hint": "İpucu: Tabloda tenis etkinliğinin hangi günlerde tekrarlandığını sayınız."
+  },
+  {
+    "id": "INGILIZCE3-T01-S10",
+    "prompt": "Ahmet is 16 years old. He lives in Bursa with his family. He always walks to school because his house is very close. In his free time, he enjoys playing the guitar and listening to music.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How old is Ahmet?",
+      "Where does Ahmet live?",
+      "How does Ahmet go to school?",
+      "What time does Ahmet wake up?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Ahmet'in kaç yaşında olduğu (16), nerede yaşadığı (Bursa) ve okula nasıl gittiği (walks) belirtilmiştir; fakat saat kaçta uyandığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde geçen bilgileri şıklardaki soru kelimeleriyle (How old, Where, How, What time) eşleştiriniz."
+  }
+]
