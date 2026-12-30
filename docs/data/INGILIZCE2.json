@@ -388,5 +388,135 @@
     "correct": 3,
     "explanation": "Metinde pandaların nerede yaşadığı (bamboo forests of China), ne yedikleri (bamboo leaves) ve neden tehlikede oldukları (destroy natural habitats) açıklanmıştır; ancak günümüzde doğada kaç panda kaldığına (sayı bilgisine) değinilmemiştir.",
     "hint": "İpucu: Metinde pandaların yaşam alanı, beslenmesi ve tehlikede olma sebepleri yer alırken sayısal bir verinin olup olmadığını kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T04-S01",
+    "prompt": "Liam : What are you doing right now?\nSophie : - - - -.",
+    "choices": [
+      "We lived in an old cottage",
+      "I am vacuuming the carpet in the living room",
+      "He prefers watching science fiction films",
+      "They always visit their grandparents"
+    ],
+    "correct": 1,
+    "explanation": "Liam 'right now' (şu anda) ne yaptığını sormaktadır. Present Continuous Tense (Şimdiki Zaman) yapısına uygun cevap 'I am vacuuming the carpet in the living room' cümlesidir.",
+    "hint": "İpucu: Soru şimdiki zamanda (am/is/are + -ing) sorulduğu için cevabın da şu an yapılan bir eylemi bildirmesi gerekir."
+  },
+  {
+    "id": "INGILIZCE2-T04-S02",
+    "prompt": "George : Which of the following is an electrical household appliance?\nClara : - - - -.",
+    "choices": [
+      "Armchair",
+      "Refrigerator",
+      "Wardrobe",
+      "Curtain"
+    ],
+    "correct": 1,
+    "explanation": "'Electrical household appliance' elektrikli ev aleti demektir. Seçenekler arasında 'refrigerator' (buzdolabı) bir elektrikli ev aletidir.",
+    "hint": "İpucu: Elektrik enerjisiyle çalışan bir mutfak eşyası aramalısınız."
+  },
+  {
+    "id": "INGILIZCE2-T04-S03",
+    "prompt": "- - - - is an important ingredient made from flour and water. People use it to make pastry, bread, and pasta.",
+    "choices": [
+      "Honey",
+      "Dough",
+      "Juice",
+      "Spice"
+    ],
+    "correct": 1,
+    "explanation": "Un ve suyla hazırlanan, ekmek ve hamur işi yapımında kullanılan malzeme 'dough' (hamur)dur.",
+    "hint": "İpucu: Un (flour) ve suyun karıştırılmasıyla ekmek ve börek yapımında elde edilen temel maddeyi düşününüz."
+  },
+  {
+    "id": "INGILIZCE2-T04-S04",
+    "prompt": "Kevin : - - - -?\nLaura : Only two days, on Saturday and Sunday.",
+    "choices": [
+      "Where do people hold the festival",
+      "How long does the food festival last",
+      "What kind of dishes do they cook",
+      "Why do you celebrate this event"
+    ],
+    "correct": 1,
+    "explanation": "Cevapta 'Only two days' (Sadece iki gün) denilerek bir süre belirtilmiştir. Bir etkinliğin ne kadar sürdüğünü sormak için 'How long does ... last?' kalıbı kullanılır.",
+    "hint": "İpucu: Yanıtta belirtilen gün sayısı etkinliğin süresini (ne kadar sürdüğünü) ifade etmektedir."
+  },
+  {
+    "id": "INGILIZCE2-T04-S05",
+    "prompt": "Because of climate change and deforestation, many wild species are facing the risk of - - - -.",
+    "choices": [
+      "celebration",
+      "reservation",
+      "extinction",
+      "direction"
+    ],
+    "correct": 2,
+    "explanation": "İklim değişikliği ve ormansızlaşma nedeniyle yabani türler 'extinction' (neslin tükenmesi) tehlikesiyle karşı karşıyadır.",
+    "hint": "İpucu: Yaşam alanları yok olan canlı türlerinin tamamen yok olma tehlikesini anlatan kelimeyi arayınız."
+  },
+  {
+    "id": "INGILIZCE2-T04-S06",
+    "prompt": "Doctor : You have got a severe cough and a runny nose. You had better - - - - some cold syrup.",
+    "choices": [
+      "taking",
+      "took",
+      "to take",
+      "take"
+    ],
+    "correct": 3,
+    "explanation": "'Had better' kalıbından sonra fiil hiçbir ek almadan yalın hâlde (bare infinitive) kullanılır: 'take'.",
+    "hint": "İpucu: 'Had better' tavsiye kalıbından sonra fiilin birinci (yalın) hâli tercih edilir."
+  },
+  {
+    "id": "INGILIZCE2-T04-S07",
+    "prompt": "Last winter, we - - - - to Uludağ for our holiday and stayed at a cosy hotel.",
+    "choices": [
+      "travel",
+      "travelled",
+      "will travel",
+      "are travelling"
+    ],
+    "correct": 1,
+    "explanation": "'Last winter' (Geçen kış) ifadesi geçmiş zaman (Past Simple Tense) gerektirir. Düzenli bir fiil olan 'travel', '-ed' takısı alarak 'travelled' olur.",
+    "hint": "İpucu: Geçmişte tamamlanmış bir tatili anlatan zaman zarfına (last winter) dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T04-S08",
+    "prompt": "Customer : Excuse me, could we have the bill, please?\nWaiter : Certainly, sir. - - - -?\nCustomer : By credit card, please.",
+    "choices": [
+      "What would you like to eat",
+      "Would you like some dessert",
+      "How would you like to pay",
+      "Who recommended this restaurant"
+    ],
+    "correct": 2,
+    "explanation": "Müşterinin 'Kredi kartı ile lütfen' yanıtına karşılık garsonun ödeme yöntemini sorması gerekir: 'How would you like to pay?' (Nasıl ödemek istersiniz?).",
+    "hint": "İpucu: Müşterinin cevabında bir ödeme yöntemi belirtilmiştir."
+  },
+  {
+    "id": "INGILIZCE2-T04-S09",
+    "prompt": "Cinema critics believe that virtual reality technology - - - - the way we experience movies in twenty years.",
+    "choices": [
+      "changed",
+      "will change",
+      "was changing",
+      "had changed"
+    ],
+    "correct": 1,
+    "explanation": "'In twenty years' geleceğe yönelik bir tahmin bildirmektedir. Gelecek zaman tahminlerinde 'will' kullanılır.",
+    "hint": "İpucu: 'In twenty years' (yirmi yıl içinde) ifadesi geleceğe dönük bir öngörüyü işaret eder."
+  },
+  {
+    "id": "INGILIZCE2-T04-S10",
+    "prompt": "Dear Friends,\nI am organizing a graduation party on Sunday, 24th May. It will take place at the Blue Cafe. The party will start at 7.00 p.m.\nHope to see you all!\n                    Tom\n\nBu davetiyede aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "When is the party?",
+      "What time does the party start?",
+      "Where is the party?",
+      "What should guests wear?"
+    ],
+    "correct": 3,
+    "explanation": "Davetiyede gün/tarih (Sunday, 24th May), saat (7.00 p.m.) ve yer (Blue Cafe) verilmiştir; ancak davetlilerin ne giymesi gerektiğine (kıyafet kuralına) dair bilgi yoktur.",
+    "hint": "İpucu: Metinde tarih, saat ve mekan ayrıntılarına yer verilmiştir; misafirlerin kıyafetiyle ilgili bir ifade aranmalıdır."
   }
 ]
