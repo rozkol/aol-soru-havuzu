@@ -1,0 +1,392 @@
+[
+  {
+    "id": "INGILIZCE2-T01-S01",
+    "prompt": "Tim : - - - -?\nSam : I am setting the table for dinner in the dining room.",
+    "choices": [
+      "Where did you buy the modern furniture",
+      "What are you doing at the moment",
+      "How many chairs do you need in the hall",
+      "When will the guests arrive at the house"
+    ],
+    "correct": 1,
+    "explanation": "Sam şimdiki zaman kullanarak (I am setting...) yemek masasını hazırladığını söylemiştir. Bu cevaba en uygun soru 'Şu anda ne yapıyorsun?' (What are you doing at the moment) sorusudur.",
+    "hint": "İpucu: Sam'in verdiği cevaptaki şimdiki zaman (-ing) yapısına ve yapılan eyleme dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T01-S02",
+    "prompt": "Waiter : How would you like to pay for your meal?\nCustomer : - - - -, please. Here is the money.",
+    "choices": [
+      "In cash",
+      "On the menu",
+      "As a starter",
+      "With dessert"
+    ],
+    "correct": 0,
+    "explanation": "Garsonun 'Yemeğinizi nasıl ödemek istersiniz?' sorusuna ve müşterinin para uzatmasına en uygun ifade 'Nakit olarak' anlamına gelen 'In cash' seçeneğidir.",
+    "hint": "İpucu: Müşterinin para uzattığını belirten 'Here is the money' ifadesi ödeme yöntemini işaret etmektedir."
+  },
+  {
+    "id": "INGILIZCE2-T01-S03",
+    "prompt": "Two years ago, my family and I traveled to Rome. We visited the Colosseum and - - - - many historical monuments.",
+    "choices": [
+      "explore",
+      "explored",
+      "will explore",
+      "are exploring"
+    ],
+    "correct": 1,
+    "explanation": "'Two years ago' (iki yıl önce) ifadesi ve 'traveled', 'visited' fiilleri cümlenin geçmiş zamanda (Simple Past Tense) olduğunu gösterir. Bu yüzden fiilin ikinci hali olan 'explored' kullanılmalıdır.",
+    "hint": "İpucu: Cümlede geçmiş zamanı işaret eden 'Two years ago' ve 'visited' ifadelerine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T01-S04",
+    "prompt": "Jack : I have got a terrible toothache.\nLinda : You had better - - - - a dentist as soon as possible.",
+    "choices": [
+      "to visit",
+      "visited",
+      "visiting",
+      "visit"
+    ],
+    "correct": 3,
+    "explanation": "Öğüt bildiren 'had better' yapısından sonra fiil hiçbir ek almadan yalın halde (bare infinitive) kullanılır. Doğru kullanım 'visit'tir.",
+    "hint": "İpucu: 'Had better' kalıbından sonra fiilin hangi biçimde geldiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE2-T01-S05",
+    "prompt": "In order to protect wildlife, governments should prevent - - - - in national parks.",
+    "choices": [
+      "illegal hunting",
+      "clean energy",
+      "planting trees",
+      "saving habitats"
+    ],
+    "correct": 0,
+    "explanation": "Yaban hayatını korumak için hükümetlerin milli parklarda engellemesi (prevent) gereken olumsuz davranış 'yasa dışı avlanma' (illegal hunting) faaliyetidir.",
+    "hint": "İpucu: Yaban hayatına zarar veren ve engellenmesi gereken olumsuz eylemi düşününüz."
+  },
+  {
+    "id": "INGILIZCE2-T01-S06",
+    "prompt": "Kevin : - - - -?\nLaura : Science fiction and comedy films.",
+    "choices": [
+      "Where do you usually buy cinema tickets",
+      "How much time do you spend on the internet",
+      "What types of films do you enjoy watching",
+      "Why did you leave the cinema early yesterday"
+    ],
+    "correct": 2,
+    "explanation": "Laura 'Bilim kurgu ve komedi filmleri' yanıtını vermiştir. Bu cevabı gerektiren soru film türlerini soran 'What types of films do you enjoy watching'dir.",
+    "hint": "İpucu: Cevaptaki bilim kurgu ve komedi gibi film türlerini soran soru kökünü bulunuz."
+  },
+  {
+    "id": "INGILIZCE2-T01-S07",
+    "prompt": "Secretary : Good morning, Sunrise Company. How can I help you?\nJason : Hello, - - - - to Mr. Davis, please?\nSecretary : Hold on a minute, I will connect you.",
+    "choices": [
+      "could you cook dinner",
+      "may I speak",
+      "did you watch the news",
+      "can we order food"
+    ],
+    "correct": 1,
+    "explanation": "Jason telefonda sekretere Mr. Davis ile görüşmek istediğini bildirmektedir. Telefon konuşmalarında birine bağlanmak için 'May I speak to...?' kalıbı kullanılır.",
+    "hint": "İpucu: Telefon görüşmelerinde yetkili biriyle görüşmek için kullanılan nezaket kalıbını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE2-T01-S08",
+    "prompt": "Chef : - - - -?\nAssistant : Flour, sugar, butter, and milk.",
+    "choices": [
+      "What are the main ingredients of this cake",
+      "When does the cooking competition start",
+      "How many guests are invited to the dinner",
+      "Where can we find fresh strawberries"
+    ],
+    "correct": 0,
+    "explanation": "Asistanın saydığı un, şeker, tereyağı ve süt kekin malzemeleridir. Bu nedenle soru 'Bu kekin ana malzemeleri nelerdir?' olmalıdır.",
+    "hint": "İpucu: Cevapta verilen malzeme listesini (ingredients) hangi sorunun sorduğunu belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE2-T01-S09",
+    "prompt": "We bought a new flat yesterday, so we are going to buy essential kitchen appliances such as a - - - -.",
+    "choices": [
+      "refrigerator and a microwave",
+      "wardrobe and a bedside table",
+      "sofa and a bookcase",
+      "carpet and curtains"
+    ],
+    "correct": 0,
+    "explanation": "'Kitchen appliances' mutfak aletleri/cihazları demektir. Buzdolabı ve mikrodalga fırın (refrigerator and a microwave) mutfak aletleridir.",
+    "hint": "İpucu: 'Kitchen appliances' ifadesinin mutfakta kullanılan elektrikli aletleri kapsadığını unutmayınız."
+  },
+  {
+    "id": "INGILIZCE2-T01-S10",
+    "prompt": "Dear Lisa,\nI am organizing a graduation party on Saturday, 20th May. The party will take place at the Green Garden Restaurant. All our classmates will be there. I hope you can join us.\nLove,\nSam\n\nBu davet mektubunda aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "What time does the party start?",
+      "Where will the party take place?",
+      "Who is organizing the party?",
+      "What kind of party is it?"
+    ],
+    "correct": 0,
+    "explanation": "Mektupta partinin yeri (Green Garden Restaurant), düzenleyicisi (Sam), türü (graduation party) ve tarihi (Saturday, 20th May) belirtilmiştir ancak partinin saat kaçta başlayacağına dair bir bilgi verilmemiştir.",
+    "hint": "İpucu: Metinde saat (zaman dilimi) verilip verilmediğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T02-S01",
+    "prompt": "Philip : - - - -?\nGeorge : I am vacuuming the floor in the living room.",
+    "choices": [
+      "Where does your brother study",
+      "What are you doing right now",
+      "How many bedrooms are there",
+      "When do they clean the house"
+    ],
+    "correct": 1,
+    "explanation": "Cevapta 'I am vacuuming...' denilerek şu an yapılan bir eylem (Present Continuous Tense) ifade edilmiştir. Bu yüzden 'Şu an ne yapıyorsun?' anlamına gelen 'What are you doing right now?' sorusu getirilmelidir.",
+    "hint": "İpucu: Cevaptaki şimdiki zaman (-ing) yapısına dikkat ederek yapılan işi soran soru kalıbını arayınız."
+  },
+  {
+    "id": "INGILIZCE2-T02-S02",
+    "prompt": "A - - - - is a room where people cook meals and wash the dishes.",
+    "choices": [
+      "kitchen",
+      "balcony",
+      "bedroom",
+      "corridor"
+    ],
+    "correct": 0,
+    "explanation": "Yemeklerin pişirildiği ve bulaşıkların yıkandığı ev bölümü 'kitchen' (mutfak) kelimesidir.",
+    "hint": "İpucu: Yemek hazırlamak ve bulaşık yıkamak için kullanılan evin bölümünü düşününüz."
+  },
+  {
+    "id": "INGILIZCE2-T02-S03",
+    "prompt": "Waiter : Would you like anything to drink with your meal?\nCustomer : - - - -.",
+    "choices": [
+      "In a local restaurant",
+      "A glass of orange juice, please",
+      "Every Sunday afternoon",
+      "Because I am very full"
+    ],
+    "correct": 1,
+    "explanation": "Garsonun 'Yemeğinizin yanında içecek bir şey ister misiniz?' sorusuna içecek siparişi olan 'A glass of orange juice, please' (Bir bardak portakal suyu, lütfen) şeklinde yanıt verilir.",
+    "hint": "İpucu: Garsonun içecek bir şey isteyip istemediğini sorduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE2-T02-S04",
+    "prompt": "Last year, we traveled to Cappadocia and - - - - in a hot-air balloon.",
+    "choices": [
+      "will ride",
+      "rode",
+      "ride",
+      "are riding"
+    ],
+    "correct": 1,
+    "explanation": "'Last year' geçmiş zaman bildiren bir zaman zarfıdır ve bağlaçtan önceki 'traveled' fiili de ikinci haldedir (Past Simple). Bu nedenle 'ride' fiilinin ikinci hali olan 'rode' getirilmelidir.",
+    "hint": "İpucu: Cümlenin başındaki 'Last year' ifadesi ve 'traveled' fiilinin geçmiş zaman formuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T02-S05",
+    "prompt": "Doctor : What is the matter with you?\nPatient : My stomach hurts badly. I have got a severe - - - -.",
+    "choices": [
+      "headache",
+      "earache",
+      "stomach ache",
+      "backache"
+    ],
+    "correct": 2,
+    "explanation": "Hastanın midesi çok ağrıdığı için ('My stomach hurts badly'), sahip olduğu rahatsızlık 'stomach ache' (mide/karın ağrısı) olur.",
+    "hint": "İpucu: Ağrıyan organ ile hastalık ismi arasındaki doğrudan bağlantıya odaklanınız."
+  },
+  {
+    "id": "INGILIZCE2-T02-S06",
+    "prompt": "Oceans and seas are the natural - - - - of marine animals like sharks and dolphins.",
+    "choices": [
+      "threats",
+      "habits",
+      "habitats",
+      "destructions"
+    ],
+    "correct": 2,
+    "explanation": "Okyanuslar ve denizler köpek balığı ve yunus gibi deniz canlılarının doğal yaşam alanlarıdır. Yaşam alanı anlamına gelen sözcük 'habitats'tır.",
+    "hint": "İpucu: Canlıların doğal olarak yaşadıkları ve barındıkları çevreyi ifade eden terimi seçiniz."
+  },
+  {
+    "id": "INGILIZCE2-T02-S07",
+    "prompt": "Nancy : I have a high fever and a sore throat.\nDoctor : You had better - - - - in bed and drink warm tea.",
+    "choices": [
+      "rest",
+      "resting",
+      "to rest",
+      "rested"
+    ],
+    "correct": 0,
+    "explanation": "'Had better' yapısından sonra fiil hiçbir ek almadan yalın halde (V1) kullanılır. Bu yüzden 'rest' doğru cevaptır.",
+    "hint": "İpucu: 'Had better' tavsiye kalıbından sonra fiilin yalın halde geldiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE2-T02-S08",
+    "prompt": "Caller : Hello, could you put me through to Mr. Green, please?\nSecretary : - - - -. I'm connecting you now.",
+    "choices": [
+      "Hold on a minute",
+      "I'm sorry to hear that",
+      "He dislikes calling",
+      "You called the wrong person"
+    ],
+    "correct": 0,
+    "explanation": "Arayan kişi hatta bağlanmak istediğinde sekreter 'Hold on a minute' (Bir dakika bekleyin) diyerek bağlayacağını belirtir.",
+    "hint": "İpucu: Telefon konuşmalarında birini diğerine bağlarken söylenen bekleme ifadesini arayınız."
+  },
+  {
+    "id": "INGILIZCE2-T02-S09",
+    "prompt": "In the future, advanced robots - - - - in dangerous rescue missions instead of humans.",
+    "choices": [
+      "will work",
+      "worked",
+      "are working",
+      "were working"
+    ],
+    "correct": 0,
+    "explanation": "'In the future' gelecekle ilgili tahmin ve öngörü bildiren bir ifadedir. Gelecek zaman için 'will' + fiilin yalın hali ('will work') kullanılır.",
+    "hint": "İpucu: Cümle başındaki 'In the future' zaman belirtecine göre uygun gelecek zaman yapısını seçiniz."
+  },
+  {
+    "id": "INGILIZCE2-T02-S10",
+    "prompt": "Dear David,\nI am organizing a picnic by the lake this Sunday. We are going to meet at 10.00 in the morning. Don't forget to bring some drinks!\nLove,\nBrian\n\nBu davetiyede aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Who organizes the picnic?",
+      "What time will they meet?",
+      "Where is the picnic going to take place?",
+      "How many people will attend the picnic?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde pikniği kimin düzenlediği (Brian), buluşma saati (10.00) ve yeri (by the lake) belirtilmiştir; ancak kaç kişinin katılacağı ('How many people will attend') bilgisi verilmemiştir.",
+    "hint": "İpucu: Metinde kişi sayısı ile ilgili sayısal bir bilginin bulunup bulunmadığını kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S01",
+    "prompt": "Arthur : What is your brother doing in the garden?\nBrian : - - - -.",
+    "choices": [
+      "He lives in a small cottage",
+      "He is watering the flowers",
+      "The garden is behind the house",
+      "We always eat dinner at seven"
+    ],
+    "correct": 1,
+    "explanation": "Arthur şimdiki zamanda (Present Continuous Tense) erkek kardeşinin bahçede ne yaptığını sormuştur. Buna uygun şimdiki zaman eylemi bildiren cevap 'He is watering the flowers' (Çiçekleri suluyor) ifadesidir.",
+    "hint": "İpucu: Soru şimdiki zamanda ('-ing' ekiyle) şu an yapılan bir eylemi sormaktadır."
+  },
+  {
+    "id": "INGILIZCE2-T03-S02",
+    "prompt": "- - - - is a sweet natural food produced by bees. People often eat it with butter at breakfast.",
+    "choices": [
+      "Honey",
+      "Pepper",
+      "Salt",
+      "Meat"
+    ],
+    "correct": 0,
+    "explanation": "Arılar tarafından üretilen ve kahvaltıda tereyağıyla tüketilen tatlı doğal yiyecek 'Honey' (bal) sözcüğüdür.",
+    "hint": "İpucu: Arıların ürettiği tatlı kahvaltılık besini düşününüz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S03",
+    "prompt": "Customer : Can we have the - - - -, please? We want to choose our dinner.\nWaiter : Of course, sir. Here it is.",
+    "choices": [
+      "bill",
+      "cash",
+      "menu",
+      "fork"
+    ],
+    "correct": 2,
+    "explanation": "Müşteri akşam yemeğini seçmek istediğini belirterek yemek listesini istemektedir. Restoranda yiyeceklerin listelendiği şeye 'menu' denir.",
+    "hint": "İpucu: Bir restoranda yemekleri seçmek için garsonun getirdiği listeyi düşününüz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S04",
+    "prompt": "Two years ago, my family and I - - - - to Rome and visited historical places.",
+    "choices": [
+      "traveled",
+      "travel",
+      "will travel",
+      "are traveling"
+    ],
+    "correct": 0,
+    "explanation": "Cümle 'Two years ago' (İki yıl önce) ifadesi ile geçmiş zamanda (Past Simple) kurulmuştur. Bu nedenle fiilin ikinci hali olan 'traveled' kullanılmalıdır.",
+    "hint": "İpucu: 'Two years ago' geçmiş zaman zarfıdır; fiilin geçmiş zaman halini seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S05",
+    "prompt": "Sam : I have a very bad headache and I feel exhausted.\nDoctor : You should - - - - and get some rest.",
+    "choices": [
+      "gain more weight",
+      "catch a cold",
+      "break an arm",
+      "take some medicine"
+    ],
+    "correct": 3,
+    "explanation": "Şiddetli baş ağrısı olan ve yorgun hisseden birine doktorun vereceği en uygun tavsiye 'take some medicine' (ilaç almak) ve dinlenmektir.",
+    "hint": "İpucu: Baş ağrısı çeken bir hastaya doktorun yapmasını önereceği sağlıklı davranışı arayınız."
+  },
+  {
+    "id": "INGILIZCE2-T03-S06",
+    "prompt": "Deforestation and forest fires - - - - the natural habitats of wild animals.",
+    "choices": [
+      "protect",
+      "destroy",
+      "clean",
+      "support"
+    ],
+    "correct": 1,
+    "explanation": "Orman tahribatı ve orman yangınları yabani hayvanların doğal yaşam alanlarına zarar verir, onları yok eder. Bu anlamı karşılayan kelime 'destroy' (yok etmek, zarar vermek) fiilidir.",
+    "hint": "İpucu: Yangın ve ağaç kesimlerinin doğal çevreye verdiği olumsuz etkiyi anlatan fiili bulunuz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S07",
+    "prompt": "Mark : Hello, this is Mark. May I speak to Mr. Adams, please?\nSecretary : I'm sorry, he is not in his office right now. Would you like to - - - -?",
+    "choices": [
+      "leave a message",
+      "hold the line",
+      "dial the wrong number",
+      "call 9-1-1 immediately"
+    ],
+    "correct": 0,
+    "explanation": "Telefonda aranan kişi ofisinde bulunmadığında sekreterin yönelteceği en yaygın kalıp 'Would you like to leave a message?' (Mesaj bırakmak ister misiniz?) ifadesidir.",
+    "hint": "İpucu: Aranan kişi yerinde olmadığında sekreterin arayana yönelttiği nezaket teklifini düşününüz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S08",
+    "prompt": "Many scientists believe that people - - - - electric cars more commonly in the near future.",
+    "choices": [
+      "used",
+      "will drive",
+      "were driving",
+      "had used"
+    ],
+    "correct": 1,
+    "explanation": "'In the near future' (yakın gelecekte) ve 'believe' ifadeleri geleceğe yönelik bir tahminde bulunulduğunu gösterir. Gelecek zaman için 'will drive' yapısı uygundur.",
+    "hint": "İpucu: 'In the near future' ifadesi geleceğe yönelik bir tahmini gösterir."
+  },
+  {
+    "id": "INGILIZCE2-T03-S09",
+    "prompt": "Jack : Watching documentaries is both entertaining and educational.\nChloe : - - - -. I always learn amazing facts about wildlife from them.",
+    "choices": [
+      "I completely agree with you",
+      "Never in a million years",
+      "I don't think so",
+      "That is totally wrong"
+    ],
+    "correct": 0,
+    "explanation": "Chloe belgesellerden vahşi yaşam hakkında harika bilgiler öğrendiğini belirterek Jack'in görüşünü desteklemiştir. Bu nedenle hemfikir olduğunu belirten 'I completely agree with you' (Sana tamamen katılıyorum) ifadesi doğrudur.",
+    "hint": "İpucu: İkinci cümlenin anlamına bakarak konuşmacının önceki görüşe katılıp katılmadığını belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE2-T03-S10",
+    "prompt": "Giant pandas are among the most endangered animals in the world. They live in the bamboo forests of China and eat mostly bamboo leaves. Unfortunately, they face serious threats because humans destroy their natural habitats.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where do giant pandas live?",
+      "What do giant pandas eat?",
+      "Why are giant pandas in danger?",
+      "How many giant pandas live in the wild today?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde pandaların nerede yaşadığı (bamboo forests of China), ne yedikleri (bamboo leaves) ve neden tehlikede oldukları (destroy natural habitats) açıklanmıştır; ancak günümüzde doğada kaç panda kaldığına (sayı bilgisine) değinilmemiştir.",
+    "hint": "İpucu: Metinde pandaların yaşam alanı, beslenmesi ve tehlikede olma sebepleri yer alırken sayısal bir verinin olup olmadığını kontrol ediniz."
+  }
+]
