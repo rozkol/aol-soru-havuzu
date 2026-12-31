@@ -2208,5 +2208,1695 @@
     "correct": 2,
     "explanation": "Dün akşam geçmişte belirli bir anda devam etmekte olan bir eylemden bahsedildiği için \"Past Continuous Tense\" (was/were + V-ing) kullanılır.",
     "hint": "İpucu: Geçmişte belirli bir anda yapılmakta olan eylemleri ifade ederken \"was / were + -ing\" yapısı tercih edilir."
+  },
+  {
+    "id": "INGILIZCE3-T18-S01",
+    "prompt": "Nancy : - - - -?\nKevin : Twice a week.",
+    "choices": [
+      "What time do you wake up",
+      "How often do you go swimming",
+      "Where do you spend your holiday",
+      "Who do you play tennis with"
+    ],
+    "correct": 1,
+    "explanation": "Kevin'in 'Twice a week' (Haftada iki kez) cevabı sıklık bildirdiği için soru 'How often' (Ne sıklıkla) ifadesiyle sorulmalıdır.",
+    "hint": "İpucu: Verilen cevap eylemin ne sıklıkla yapıldığını açıklamaktadır."
+  },
+  {
+    "id": "INGILIZCE3-T18-S02",
+    "prompt": "Paul : Have you decided about your summer holiday?\nMark : Yes, we bought the tickets yesterday. We - - - - to Rome.",
+    "choices": [
+      "travel",
+      "traveled",
+      "are going to travel",
+      "used to travel"
+    ],
+    "correct": 2,
+    "explanation": "Biletlerin önceden alınmış olması eylemin planlandığını gösterir. Geleceğe dönük planlı eylemlerde 'be going to' yapısı kullanılır.",
+    "hint": "İpucu: Önceden planlanmış ve hazırlığı yapılmış gelecek zaman eylemlerini ifade eden kalıba odaklanınız."
+  },
+  {
+    "id": "INGILIZCE3-T18-S03",
+    "prompt": "I dropped my keys while I - - - - for the bus.",
+    "choices": [
+      "wait",
+      "was waiting",
+      "will wait",
+      "am waiting"
+    ],
+    "correct": 1,
+    "explanation": "'While' bağlacından sonra geçmişte bir süre devam eden eylemleri anlatmak için Past Continuous Tense (was/were + V-ing) kullanılır.",
+    "hint": "İpucu: 'While' bağlacı geçmişte belirli bir süreçte devam etmekte olan eylemlerle birlikte kullanılır."
+  },
+  {
+    "id": "INGILIZCE3-T18-S04",
+    "prompt": "Before the invention of electric lights, people - - - - candles at night.",
+    "choices": [
+      "use",
+      "will use",
+      "are using",
+      "used to use"
+    ],
+    "correct": 3,
+    "explanation": "Geçmişte geçerli olan ancak günümüzde geçerliliğini yitiren durum ve alışkanlıkları ifade etmek için 'used to' kalıbı kullanılır.",
+    "hint": "İpucu: Geçmişteki durum ve alışkanlıkları anlatan yapıya dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T18-S05",
+    "prompt": "Mary lives near the city centre, - - - - she?",
+    "choices": [
+      "won’t",
+      "didn’t",
+      "doesn’t",
+      "isn’t"
+    ],
+    "correct": 2,
+    "explanation": "Geniş zamanda (Simple Present Tense) kurulmuş olumlu bir cümlenin soru eklentisinde (tag question) 'doesn't' yardımcı fiili kullanılır.",
+    "hint": "İpucu: Cümlenin zamanına (Simple Present) ve olumlu anlamına uygun yardımcı fiili arayınız."
+  },
+  {
+    "id": "INGILIZCE3-T18-S06",
+    "prompt": "Yesterday, Alan had a busy morning. First, he walked the dog. Then, he washed his car. After that, he cleaned the kitchen. - - - -, he had lunch at one o’clock.",
+    "choices": [
+      "Before",
+      "Finally",
+      "While",
+      "Because"
+    ],
+    "correct": 1,
+    "explanation": "Bir dizi olayın sıralanmasında 'First, Then, After that' adımlarından sonra son adımı belirtmek için 'Finally' (Son olarak) kullanılır.",
+    "hint": "İpucu: Yapılan eylemler dizisinin son aşamasını belirten bağlacı bulunuz."
+  },
+  {
+    "id": "INGILIZCE3-T18-S07",
+    "prompt": "Martin : - - - -?\nLucas : For about five years.",
+    "choices": [
+      "How long have you worked at this hospital",
+      "When did you start your new job",
+      "Where did you meet your colleagues",
+      "What kind of work do you like most"
+    ],
+    "correct": 0,
+    "explanation": "'For about five years' (Yaklaşık beş yıldır) cevabı bir eylemin süresini belirttiğinden soru 'How long' (Ne kadar süredir) ile sorulmalıdır.",
+    "hint": "İpucu: Cevaptaki zaman sürecini sorgulayan soru kalıbını arayınız."
+  },
+  {
+    "id": "INGILIZCE3-T18-S08",
+    "prompt": "Receptionist : Good morning, how can I help you?\nTourist : - - - - for two nights, please.",
+    "choices": [
+      "I want to book a double room",
+      "I enjoy sunbathing on the beach",
+      "I prefer riding a bicycle to work",
+      "I used to stay in an old tent"
+    ],
+    "correct": 0,
+    "explanation": "Otel resepsiyonunda görevliye verilebilecek en mantıklı talep oda rezervasyonu ('book a double room') yaptırmaktır.",
+    "hint": "İpucu: Otel görevlisine hitaben yapılabilecek konaklama talebini düşününüz."
+  },
+  {
+    "id": "INGILIZCE3-T18-S09",
+    "prompt": "Doctor : You should protect your health. What will you do?\nPatient : I - - - -.",
+    "choices": [
+      "will drink more water every day",
+      "missed the appointment yesterday",
+      "went to bed late last weekend",
+      "am living in a crowded city"
+    ],
+    "correct": 0,
+    "explanation": "Doktorun sağlığı korumak için ne yapacaksın sorusuna gelecek zamanlı ve sağlıklı bir alışkanlığı belirten 'will drink more water every day' cevabı uygundur.",
+    "hint": "İpucu: Geleceğe yönelik sağlıklı bir yaşam alışkanlığı vaat eden seçeneği işaretleyiniz."
+  },
+  {
+    "id": "INGILIZCE3-T18-S10",
+    "prompt": "Celine : - - - -\nDavid : We are going to explore the ancient ruins.",
+    "choices": [
+      "Where did you buy your flight ticket",
+      "What are you going to do in Antalya",
+      "How long did you stay at the seaside",
+      "Who told you about this traditional food"
+    ],
+    "correct": 1,
+    "explanation": "David, geleceğe yönelik bir plandan bahsederek 'Antik kalıntıları keşfedeceğiz' (We are going to explore...) cevabını vermiştir. Bu cevaba en uygun soru 'Antalya'da ne yapacaksınız?' anlamına gelen 'What are you going to do in Antalya?' sorusudur.",
+    "hint": "İpucu: Cevaptaki 'are going to' yapısı geleceğe dair bir plana veya aktiviteye işaret etmektedir; sorunun da bu eylemi sorması gerekir."
+  },
+  {
+    "id": "INGILIZCE3-T19-S01",
+    "prompt": "Pamela : - - - -?\nGary : Once a month.",
+    "choices": [
+      "When do you go to bed",
+      "How often do you visit your grandparents",
+      "What time do you wake up",
+      "Why do you study English"
+    ],
+    "correct": 1,
+    "explanation": "'Once a month' (ayda bir kez) ifadesi sıklık bildirdiği için bir eylemin ne sıklıkla yapıldığını soran 'How often' soru kalıbı kullanılmalıdır.",
+    "hint": "İpucu: Cevaptaki 'ayda bir kez' ifadesinin hangi soru kelimesine karşılık geldiğini düşünün."
+  },
+  {
+    "id": "INGILIZCE3-T19-S02",
+    "prompt": "Clara has already packed her suitcase. She - - - -\nher aunt in İzmir tomorrow.",
+    "choices": [
+      "is going to visit",
+      "visits",
+      "visited",
+      "was visiting"
+    ],
+    "correct": 0,
+    "explanation": "Önceden bavulunu hazırlamış olması geleceğe yönelik planlanmış ve niyet edilmiş bir eylemi gösterir; bu yüzden 'be going to' yapısı (is going to visit) uygundur.",
+    "hint": "İpucu: Önceden hazırlığı yapılmış ve planlanmış gelecek zaman eylemlerini ifade eden kalıbı hatırlayın."
+  },
+  {
+    "id": "INGILIZCE3-T19-S03",
+    "prompt": "The electricity went off while my mother - - - -\ndinner in the kitchen.",
+    "choices": [
+      "cooks",
+      "is cooking",
+      "was cooking",
+      "will cook"
+    ],
+    "correct": 2,
+    "explanation": "'While' bağlacı geçmişte devam eden bir eylemi anlatırken Past Continuous Tense (was/were + V-ing) ile kullanılır.",
+    "hint": "İpucu: Geçmişte bir olay gerçekleştiği sırada devam etmekte olan süreci anlatan zaman yapısını arayın."
+  },
+  {
+    "id": "INGILIZCE3-T19-S04",
+    "prompt": "In the nineteenth century, people - - - - horses\nfor transportation because there were no cars.",
+    "choices": [
+      "will use",
+      "used to use",
+      "are using",
+      "use"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte geçerli olan ancak günümüzde değişmiş alışkanlık ve durumları anlatmak için 'used to' kalıbı kullanılır.",
+    "hint": "İpucu: 19. yüzyıldaki geçmiş alışkanlıkları ve artık geçerli olmayan durumları ifade eden yapıyı belirleyin."
+  },
+  {
+    "id": "INGILIZCE3-T19-S05",
+    "prompt": "Your brother watched that documentary yesterday,\n- - - - he?",
+    "choices": [
+      "doesn't",
+      "didn't",
+      "hasn't",
+      "isn't"
+    ],
+    "correct": 1,
+    "explanation": "Cümle olumlu ve Simple Past Tense (watched) yapısındadır. Bu nedenle soru takısı (question tag) olumsuz geçmiş zaman yardımcı fiili olan 'didn't' olmalıdır.",
+    "hint": "İpucu: Cümlenin geçmiş zaman (Past Simple) ve olumlu olduğuna dikkat ederek uygun soru takısını seçin."
+  },
+  {
+    "id": "INGILIZCE3-T19-S06",
+    "prompt": "Carol : - - - -?\nThomas : Since last Monday.",
+    "choices": [
+      "Where did you buy that novel",
+      "How long has she been ill",
+      "Who sent this postcard to you",
+      "Why will you cancel the trip"
+    ],
+    "correct": 1,
+    "explanation": "'Since last Monday' (geçen pazartesiden beri) ifadesi bir sürecin başlangıcını belirtir ve ne kadar süredir devam ettiğini soran 'How long' sorusuna yanıt verir.",
+    "hint": "İpucu: 'Since' ile başlayan süre bildiren yanıta hangi soru ifadesiyle ulaşılabileceğine odaklanın."
+  },
+  {
+    "id": "INGILIZCE3-T19-S07",
+    "prompt": "Hotel clerk : Welcome to Grand Hotel. - - - -?\nCustomer : A single room with a sea view, please.",
+    "choices": [
+      "How did you travel to the city",
+      "What kind of room would you like",
+      "When did you leave your luggage",
+      "Why did you miss your flight"
+    ],
+    "correct": 1,
+    "explanation": "Müşterinin 'Deniz manzaralı tek kişilik bir oda lütfen' yanıtı, resepsiyon görevlisinin oda türü tercihini sorduğunu gösterir.",
+    "hint": "İpucu: Müşterinin istediği oda tipini belirttiği cevaba uygun otel görevlisi sorusunu bulun."
+  },
+  {
+    "id": "INGILIZCE3-T19-S08",
+    "prompt": "Scientists believe that robots - - - - dangerous\njobs in factories in the future.",
+    "choices": [
+      "did",
+      "will do",
+      "are doing",
+      "used to do"
+    ],
+    "correct": 1,
+    "explanation": "'In the future' ve 'believe' ifadeleri geleceğe yönelik bir tahmini gösterdiği için 'will' kullanılır.",
+    "hint": "İpucu: 'In the future' zaman zarfı ve kişisel tahmin bildiren 'believe' fiili gelecek zaman kipine işaret eder."
+  },
+  {
+    "id": "INGILIZCE3-T19-S09",
+    "prompt": "Merve is 22 years old. She is a university\nstudent in Eskişehir. She usually rides her\nbicycle to the campus. In the evenings, she\nlistens to pop music in her room.\n\nBu metinde aşağıdaki sorulardan hangisinin\ncevabı yoktur?",
+    "choices": [
+      "How old is Merve?",
+      "Where does she study?",
+      "What time does she have lunch?",
+      "How does she go to the campus?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Merve'nin yaşı (22), nerede okuduğu (Eskişehir) ve kampüse nasıl gittiği (bisikletle) belirtilmiştir; fakat öğle yemeğini saat kaçta yediğine dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde geçen bilgileri şıklardaki sorularla eşleştirin ve değinilmeyen saat/zaman bilgisini bulun."
+  },
+  {
+    "id": "INGILIZCE3-T19-S10",
+    "prompt": "Murat went to Trabzon last summer. He stayed in a small wooden house. During the day, he walked in the green forests and took photos. In the evening, he ate delicious local fish with his cousins.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How did Murat travel to Trabzon?",
+      "Where did Murat stay in Trabzon?",
+      "What did Murat eat in the evening?",
+      "When did Murat go to Trabzon?"
+    ],
+    "correct": 0,
+    "explanation": "Metinde Murat'ın Trabzon'a ne zaman gittiği (last summer), nerede kaldığı (in a small wooden house) ve akşam ne yediği (delicious local fish) belirtilmiştir. Ancak oraya hangi ulaşım aracıyla gittiğinden (How) bahsedilmemiştir.",
+    "hint": "İpucu: Metindeki zaman, yer ve yiyecek bildiren ifadeleri şıklardaki soru kelimeleriyle (When, Where, What, How) eşleştiriniz."
+  },
+  {
+    "id": "INGILIZCE3-T20-S01",
+    "prompt": "Teacher : - - - -?\nBrad : History, because I love learning about past events.",
+    "choices": [
+      "Which subject do you like most",
+      "How do you prepare for the exams",
+      "Who is your history teacher",
+      "Where do you study your lessons"
+    ],
+    "correct": 0,
+    "explanation": "Brad cevabında bir okul dersini (History - Tarih) ve nedenini belirttiği için soru 'En çok hangi dersi seversin?' (Which subject do you like most) olmalıdır.",
+    "hint": "İpucu: Brad'in cevabında geçen 'History' (Tarih) bir okul dersidir."
+  },
+  {
+    "id": "INGILIZCE3-T20-S02",
+    "prompt": "George bought some paint yesterday. He - - - -\nhis bedroom walls blue this Saturday.",
+    "choices": [
+      "painted",
+      "is going to paint",
+      "paints",
+      "was painting"
+    ],
+    "correct": 1,
+    "explanation": "Önceden boya satın alınmış olması geleceğe yönelik planlanmış ve niyet edilmiş bir eylemi gösterir. Bu tür planlı gelecekte 'be going to' kalıbı kullanılır.",
+    "hint": "İpucu: Önceden hazırlığı yapılmış ve bu cumartesi yapılması planlanan bir eylem için hangi gelecek zaman yapısı kullanılır?"
+  },
+  {
+    "id": "INGILIZCE3-T20-S03",
+    "prompt": "My father dropped his car keys while he - - - -\ninto the car.",
+    "choices": [
+      "will get",
+      "was getting",
+      "gets",
+      "is getting"
+    ],
+    "correct": 1,
+    "explanation": "'While' bağlacı geçmişte devam eden bir eylemi anlatırken Past Continuous Tense (was/were + V-ing) ile kullanılır.",
+    "hint": "İpucu: 'While' bağlacından sonra geçmişte o anda devam etmekte olan bir süreci anlatan zaman yapısını aramalısınız."
+  },
+  {
+    "id": "INGILIZCE3-T20-S04",
+    "prompt": "In ancient times, people - - - - fires to send\nsignals to other villages.",
+    "choices": [
+      "will light",
+      "used to light",
+      "are lighting",
+      "light"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte yapılmış ama artık günümüzde geçerli olmayan eski alışkanlık ve durumları ifade etmek için 'used to + V1' kullanılır.",
+    "hint": "İpucu: 'In ancient times' (eski zamanlarda) ifadesi geçmişte yinelenen alışkanlıkları anlatan yapıyı gerektirir."
+  },
+  {
+    "id": "INGILIZCE3-T20-S05",
+    "prompt": "Brian lives near the seaside, - - - - he?",
+    "choices": [
+      "didn’t",
+      "won’t",
+      "hasn’t",
+      "doesn’t"
+    ],
+    "correct": 3,
+    "explanation": "Cümle geniş zamanda (lives) ve olumlu kurulmuştur. Geniş zamanın 'he' öznesi için olumsuz soru eki 'doesn't'tır.",
+    "hint": "İpucu: Geniş zamanda kurulan olumlu bir cümlenin 'tag question' (onay sorusu) eki olumsuz yardımcı fiil gerektirir."
+  },
+  {
+    "id": "INGILIZCE3-T20-S06",
+    "prompt": "Fiona : - - - -?\nDerek : Since eight o'clock this morning.",
+    "choices": [
+      "How long have you waited here",
+      "Where did you buy your ticket",
+      "What time will the train arrive",
+      "Why do you travel by train"
+    ],
+    "correct": 0,
+    "explanation": "'Since eight o'clock' (sabah saat sekizden beri) cevabı bir sürecin başlangıcını belirtir. Ne kadar süredir sorusu 'How long' ile sorulur.",
+    "hint": "İpucu: 'Since' ile verilen bir zaman ifadesi sürecin ne kadar sürdüğünü soran bir soru kalıbına yanıt olur."
+  },
+  {
+    "id": "INGILIZCE3-T20-S07",
+    "prompt": "Hotel receptionist : - - - -?\nGuest : By credit card, please.",
+    "choices": [
+      "How would you like to pay",
+      "When did you arrive at the airport",
+      "Where are you going to stay",
+      "Which room do you prefer"
+    ],
+    "correct": 0,
+    "explanation": "Müşteri 'Kredi kartıyla, lütfen' yanıtını verdiğine göre resepsiyonist ödemenin nasıl yapılacağını sormuştur.",
+    "hint": "İpucu: 'By credit card' (kredi kartıyla) ifadesi bir ödeme yöntemini açıklar."
+  },
+  {
+    "id": "INGILIZCE3-T20-S08",
+    "prompt": "Simon has an allergy to seafood, so he - - - -\neats fish.",
+    "choices": [
+      "always",
+      "usually",
+      "often",
+      "never"
+    ],
+    "correct": 3,
+    "explanation": "Simon'ın deniz ürünlerine alerjisi olduğu için asla balık yemez. Olumsuzluk ve sıfır sıklık anlamı veren sıklık zarfı 'never'dır.",
+    "hint": "İpucu: Alerjisi olan birinin o yiyeceği hiç tüketmemesi beklenir."
+  },
+  {
+    "id": "INGILIZCE3-T20-S09",
+    "prompt": "Arthur : What are your future plans about education?\nCem : I believe I - - - - engineering at university.",
+    "choices": [
+      "study",
+      "will study",
+      "was studying",
+      "studied"
+    ],
+    "correct": 1,
+    "explanation": "'I believe' gibi kişisel tahmin ve inanç belirten ifadelerle geleceğe dair konuşurken 'will + V1' kullanılır.",
+    "hint": "İpucu: 'I believe' ve 'in the future' geleceğe yönelik bir tahmin ve beklenti ifade eder."
+  },
+  {
+    "id": "INGILIZCE3-T20-S10",
+    "prompt": "Selin is 28 years old. She lives in İzmir and works as an English teacher at a high school. In her free time, she enjoys playing the violin and cooking traditional meals. Every Sunday, she walks by the sea with her dog.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where does Selin live?",
+      "What is Selin’s job?",
+      "What time does Selin wake up on Sundays?",
+      "What does Selin like doing in her free time?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Selin'in nerede yaşadığı (İzmir), mesleği (English teacher) ve boş zaman hobileri (playing the violin, cooking) belirtilmiştir; ancak pazar günleri saat kaçta uyandığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Seçeneklerdeki soruların metinde saat veya zaman ayrıntısıyla yanıtlanıp yanıtlanmadığına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T21-S01",
+    "prompt": "Oliver packed his suitcase yesterday. He - - - - to Rome for his summer vacation tomorrow.",
+    "choices": [
+      "flew",
+      "is going to fly",
+      "used to fly",
+      "was flying"
+    ],
+    "correct": 1,
+    "explanation": "Önceden hazırlığı ve planı yapılmış gelecekteki eylemler (tomorrow) için 'be going to' yapısı kullanılır.",
+    "hint": "İpucu: Cümlede geçmişte yapılan bir hazırlık (valiz toplamak) ve gelecek zaman zarfı (tomorrow) bulunmaktadır."
+  },
+  {
+    "id": "INGILIZCE3-T21-S02",
+    "prompt": "While my brother - - - - a book in the living room, the doorbell rang.",
+    "choices": [
+      "reads",
+      "was reading",
+      "will read",
+      "is going to read"
+    ],
+    "correct": 1,
+    "explanation": "'While' bağlacından sonra geçmişte devam eden bir eylemi anlatmak için Past Continuous Tense (was/were + V-ing) kullanılır.",
+    "hint": "İpucu: Geçmişte bir eylem devam ederken başka bir eylemin gerçekleştiğini anlatan zaman yapısını düşününüz."
+  },
+  {
+    "id": "INGILIZCE3-T21-S03",
+    "prompt": "Yesterday, Jane had a very busy morning. First, she made breakfast. Then, she washed the dishes. After that, she cleaned her room. - - - -, she left the house to meet her friends at noon.",
+    "choices": [
+      "Finally",
+      "While",
+      "When",
+      "Before"
+    ],
+    "correct": 0,
+    "explanation": "Olayları sıraya koyarken kullanılan 'First, Then, After that' diziliminin son aşamasını belirtmek için 'Finally' (Son olarak) kullanılır.",
+    "hint": "İpucu: Birbiri ardına yapılan eylemler zincirinin en son adımını gösteren bağlacı bulunuz."
+  },
+  {
+    "id": "INGILIZCE3-T21-S04",
+    "prompt": "I hope people - - - - flying cars in the near future.",
+    "choices": [
+      "drove",
+      "are driving",
+      "will drive",
+      "were driving"
+    ],
+    "correct": 2,
+    "explanation": "'I hope' gibi umut ve geleceğe yönelik tahmin bildiren ifadelerle ve 'in the near future' zaman zarfıyla Future Simple (will) kullanılır.",
+    "hint": "İpucu: Geleceğe dair bir umut (hope) ve tahmin belirten ifadeye odaklanınız."
+  },
+  {
+    "id": "INGILIZCE3-T21-S05",
+    "prompt": "David can speak three foreign languages, - - - - he?",
+    "choices": [
+      "isn't",
+      "can't",
+      "doesn't",
+      "won't"
+    ],
+    "correct": 1,
+    "explanation": "Cümle 'can' yardımcı fiili ile kurulmuş olumlu bir cümledir. Soru takısı (question tag) olumsuz olmalı ve aynı yardımcı fiili içermelidir: 'can't he?'.",
+    "hint": "İpucu: Cümlede kullanılan yardımcı fiilin (can) olumlu mu olumsuz mu olduğuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T21-S06",
+    "prompt": "I feel very tired tonight, so I think I - - - - to bed early.",
+    "choices": [
+      "go",
+      "will go",
+      "went",
+      "was going"
+    ],
+    "correct": 1,
+    "explanation": "'I think' ifadesi anlık karar veya kişisel tahmin bildirdiği için gelecek zaman yapısı olan 'will' ile tamamlanır.",
+    "hint": "İpucu: Cümledeki 'I think' (bence/sanırım) ifadesinin geleceğe yönelik bir tahmin veya anlık karar bildirdiğini göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE3-T21-S07",
+    "prompt": "Fifty years ago, people - - - - handwritten letters to communicate with their friends far away.",
+    "choices": [
+      "used to send",
+      "are sending",
+      "will send",
+      "send"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte düzenli olarak yapılan ancak günümüzde geçerliliğini yitirmiş alışkanlıkları anlatmak için 'used to + fiil' yapısı kullanılır.",
+    "hint": "İpucu: Cümlenin başındaki 'Fifty years ago' (Elli yıl önce) ifadesine ve geçmişteki alışkanlıklara odaklanınız."
+  },
+  {
+    "id": "INGILIZCE3-T21-S08",
+    "prompt": "Kerem is 16 years old. He lives in Bursa with his family. He usually goes to school by bicycle. In the evenings, he likes playing the guitar in his room.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where does Kerem live?",
+      "How old is Kerem?",
+      "What time does Kerem wake up?",
+      "How does Kerem go to school?"
+    ],
+    "correct": 2,
+    "explanation": "Parçada Kerem'in yaşı (16), yaşadığı yer (Bursa) ve okula ulaşım şekli (by bicycle) belirtilmiştir; ancak uyanma saatine (What time does Kerem wake up?) dair bir bilgi bulunmamaktadır.",
+    "hint": "İpucu: Metinde Kerem'in yaşı, yaşadığı şehir ve okula ulaşım şekli hakkında bilgi verilip verilmediğini kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T21-S09",
+    "prompt": "While we - - - - dinner yesterday evening, the electricity went off.",
+    "choices": [
+      "have",
+      "were having",
+      "will have",
+      "are having"
+    ],
+    "correct": 1,
+    "explanation": "\"While\" bağlacı geçmişte devam eden bir eylemi anlatırken Past Continuous Tense (was/were + V-ing) ile kullanılır. Cümlenin devamındaki eylem de geçmiş zamanda (went off) gerçekleştiği için doğru ifade \"were having\"dir.",
+    "hint": "İpucu: Geçmişte bir olay gerçekleştiği sırada devam etmekte olan bir süreci anlatan zaman kalıbına odaklanınız."
+  },
+  {
+    "id": "INGILIZCE3-T21-S10",
+    "prompt": "Receptionist : Welcome to Grand Hotel. - - - -?\nMr. Palmer : Three nights, from Friday to Monday.",
+    "choices": [
+      "Where did you buy the tickets",
+      "How long are you going to stay",
+      "Which city would you like to visit",
+      "What time does the museum open"
+    ],
+    "correct": 1,
+    "explanation": "Diyalogda Mr. Palmer \"Three nights, from Friday to Monday\" (Üç gece, cumadan pazartesiye) diyerek kalacağı süreyi belirtmiştir. Bir eylemin ne kadar süreceğini sormak için \"How long...?\" soru kalıbı kullanılır.",
+    "hint": "İpucu: Verilen cevapta geçen \"üç gece\" ifadesi bir eylemin süresini belirtmektedir. Ne kadar süre kalınacağını soran soru ifadesine odaklanınız."
+  },
+  {
+    "id": "INGILIZCE3-T22-S01",
+    "prompt": "Clara : - - - -?\nMark : History. I find learning about the past fascinating.",
+    "choices": [
+      "Where do you study for exams",
+      "Which subject do you enjoy most",
+      "How do you travel to school",
+      "Who is your favourite teacher"
+    ],
+    "correct": 1,
+    "explanation": "Cevapta 'History' (Tarih) bir ders adı olarak belirtilmiştir. Bu nedenle soru 'Hangi dersi en çok seversin?' anlamına gelen 'Which subject do you enjoy most?' olmalıdır.",
+    "hint": "İpucu: Mark bir okul dersinin adını söyleyerek cevap veriyor."
+  },
+  {
+    "id": "INGILIZCE3-T22-S02",
+    "prompt": "While my father - - - - the car in the garden, it started to rain heavily.",
+    "choices": [
+      "was washing",
+      "washes",
+      "will wash",
+      "has washed"
+    ],
+    "correct": 0,
+    "explanation": "'While' bağlacı geçmişte devam eden bir eylemi anlatırken 'Past Continuous Tense' (was/were + V-ing) ile kullanılır.",
+    "hint": "İpucu: 'While' bağlacından sonra geçmişte o anda devam etmekte olan bir eylemi anlatan zaman yapısını aramalısınız."
+  },
+  {
+    "id": "INGILIZCE3-T22-S03",
+    "prompt": "Amanda bought some paint yesterday. She - - - - her bedroom wall this weekend.",
+    "choices": [
+      "painted",
+      "is going to paint",
+      "was painting",
+      "paints"
+    ],
+    "correct": 1,
+    "explanation": "Daha önceden planlanmış, hazırlığı yapılmış (boya alınmış) geleceğe yönelik niyet ve planlar için 'be going to' kalıbı kullanılır.",
+    "hint": "İpucu: Önceden hazırlığı yapılmış ve bu hafta sonu için planlanmış bir gelecek zaman eylemi söz konusudur."
+  },
+  {
+    "id": "INGILIZCE3-T22-S04",
+    "prompt": "Brian attended the international science fair yesterday, - - - - he?",
+    "choices": [
+      "doesn't",
+      "didn't",
+      "wasn't",
+      "won't"
+    ],
+    "correct": 1,
+    "explanation": "Cümle 'Past Simple' (geçmiş zaman) yapısında ve olumlu bir fiil ('attended') içermektedir. Bu nedenle soru takısı (tag question) geçmiş zamanın olumsuz yardımcı fiili olan 'didn't' ile kurulur.",
+    "hint": "İpucu: Cümledeki ana fiil geçmiş zaman (V2) ve olumlu formdadır; soru takısı buna uygun yardımcı fiille olumsuz yapılmalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T22-S05",
+    "prompt": "Brian : - - - -?\nCeline : Seaside holidays. I really love swimming and sunbathing.",
+    "choices": [
+      "How much did you pay for the flight",
+      "When are you going to return home",
+      "What kind of holiday do you prefer",
+      "Where have you stayed in Antalya"
+    ],
+    "correct": 2,
+    "explanation": "Celine 'Deniz tatillerini. Yüzmeyi ve güneşlenmeyi çok severim' diyerek tercih ettiği tatil türünü açıklamaktadır. Bu nedenle doğru soru 'What kind of holiday do you prefer?' olmalıdır.",
+    "hint": "İpucu: Cevapta yüzme ve güneşlenme içeren bir tatil türü tercihinden bahsedilmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T22-S06",
+    "prompt": "I don't think humans - - - - on Mars within the next twenty years.",
+    "choices": [
+      "lived",
+      "will live",
+      "were living",
+      "used to live"
+    ],
+    "correct": 1,
+    "explanation": "'I don't think...' kalıbı ve 'within the next twenty years' ifadesi geleceğe yönelik bir tahmin bildirdiği için 'will' ile tamamlanır.",
+    "hint": "İpucu: Gelecek yirmi yıla ilişkin kişisel bir tahmin ve beklenti ifade edilmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T22-S07",
+    "prompt": "Ahmet is 45 years old. In his childhood, he used to live in a small coastal town. He used to go fishing with his grandfather on Sundays. They used to catch fresh fish and cook it together.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did Ahmet use to live?",
+      "What did they use to catch?",
+      "What time did they wake up?",
+      "How old is Ahmet?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Ahmet'in nerede yaşadığı (a small coastal town), ne yakaladıkları (fresh fish) ve kaç yaşında olduğu (45 years old) yer almaktadır; ancak saat kaçta uyandıklarına dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde saat veya uyanma eylemine dair bir ayrıntı verilip verilmediğini kontrol edin."
+  },
+  {
+    "id": "INGILIZCE3-T22-S08",
+    "prompt": "Gary works at an international company in Ankara, - - - - he?",
+    "choices": [
+      "isn't",
+      "doesn't",
+      "didn't",
+      "hasn't"
+    ],
+    "correct": 1,
+    "explanation": "Cümle geniş zamanda (Simple Present Tense) ve olumlu bir yapıdadır ('works'). Bu nedenle cümlenin sonundaki onay sorusu (tag question) olumsuz yardımcı fiil olan 'doesn't' ile kurulmalıdır.",
+    "hint": "İpucu: Cümlenin fiilinin hangi zamanda olduğuna ve cümlenin olumlu/olumsuz yapısına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T22-S09",
+    "prompt": "George : - - - -?\nFiona : Once a week, usually on Saturday mornings.",
+    "choices": [
+      "Where do you meet your classmates",
+      "What is your favourite subject at school",
+      "How often do you clean your bedroom",
+      "Who cooks dinner in your family"
+    ],
+    "correct": 2,
+    "explanation": "Fiona'nın verdiği 'Once a week' (Haftada bir kez) cevabı bir eylemin yapılma sıklığını belirtir. Bu tür cevaplar 'How often' (Ne sıklıkla) soru kalıbıyla sorulan sorulara verilir.",
+    "hint": "İpucu: Verilen cevap bir yer, kişi veya nesne değil; bir eylemin yinelenme sıklığını belirtmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T22-S10",
+    "prompt": "Can is 17 years old. He lives in Trabzon with his grandparents. Every Sunday, he goes trekking in the forest with his dog. He enjoys taking photographs of nature.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where does Can live?",
+      "What time does Can wake up?",
+      "How often does Can go trekking?",
+      "Who does Can live with?"
+    ],
+    "correct": 1,
+    "explanation": "Metinde Can'in nerede yaşadığı (Trabzon), kiminle yaşadığı (grandparents) ve ne sıklıkla yürüyüşe çıktığı (Every Sunday) belirtilmiştir; ancak saat kaçta uyandığına ('What time does Can wake up?') dair bir bilgi yer almamaktadır.",
+    "hint": "İpucu: Metindeki bilgileri şıklardaki soru sözcükleri (Where, What time, How often, Who) ile tek tek eşleştiriniz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S01",
+    "prompt": "Olivia : - - - -?\nSophia : I go to the library twice a week.",
+    "choices": [
+      "How often do you go to the library",
+      "Where do you read books with your friends",
+      "What time do you usually wake up on Sundays",
+      "Why do you want to learn foreign languages"
+    ],
+    "correct": 0,
+    "explanation": "Cevapta 'twice a week' (haftada iki kez) sıklık bildirildiği için soru 'How often...?' (Ne sıklıkla...?) kalıbı ile sorulmalıdır.",
+    "hint": "İpucu: Yanıtta verilen sıklık ifadesine (twice a week) uygun soru kalıbını düşününüz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S02",
+    "prompt": "Sandra has already bought her ticket. She - - - - to Rome next month.",
+    "choices": [
+      "travelled",
+      "is going to travel",
+      "travels",
+      "was travelling"
+    ],
+    "correct": 1,
+    "explanation": "Önceden planlanmış ve bileti alınmış eylemler geleceğe yönelik niyet ve plan bildirdiği için 'be going to' yapısı (is going to travel) kullanılır.",
+    "hint": "İpucu: Önceden yapılmış kesin bir plan ve hazırlığı anlatan gelecek zaman yapısını tercih ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S03",
+    "prompt": "While Tom - - - - his homework last night, the phone rang.",
+    "choices": [
+      "is doing",
+      "was doing",
+      "will do",
+      "does"
+    ],
+    "correct": 1,
+    "explanation": "'While' bağlacından sonra geçmişte devam eden eylemi belirtmek için Past Continuous Tense (was/were + V-ing) kullanılır.",
+    "hint": "İpucu: Geçmişte bir eylem devam ederken başka bir eylemin gerçekleştiğini gösteren yapıya dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S04",
+    "prompt": "My grandfather - - - - a horse when he was young, but now he drives a car.",
+    "choices": [
+      "used to ride",
+      "will ride",
+      "is riding",
+      "rides"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişteki alışkanlıkları ve artık yapılmayan durumları ifade etmek için 'used to' kalıbı kullanılır.",
+    "hint": "İpucu: Eskiden yapılıp günümüzde terk edilmiş alışkanlıkları ifade eden yapıyı hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE3-T23-S05",
+    "prompt": "To make a simple cake, first mix the eggs and sugar. Then, add milk and flour. - - - -, bake it in the oven for thirty minutes.",
+    "choices": [
+      "While",
+      "Finally",
+      "Because",
+      "When"
+    ],
+    "correct": 1,
+    "explanation": "Bir sürecin veya tarifin son adımını belirtmek için 'Finally' (Son olarak) bağlacı kullanılır.",
+    "hint": "İpucu: Süreç sıralamasında 'first' ve 'then' aşamalarından sonra gelen son adımı belirten bağlacı bulunuz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S06",
+    "prompt": "Receptionist : - - - -?\nMr. Brown : I would like a double room with a sea view, please.",
+    "choices": [
+      "How did you travel to the city",
+      "What type of room do you need",
+      "When will you leave the hotel",
+      "Why did you choose this resort"
+    ],
+    "correct": 1,
+    "explanation": "Müşteri çift kişilik deniz manzaralı oda talep ettiği için resepsiyonist oda tipini soran 'What type of room do you need?' sorusunu yöneltmiştir.",
+    "hint": "İpucu: İstenen oda türü yanıtlandığına göre resepsiyonistin sorduğu soru kalıbını tespit ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S07",
+    "prompt": "Mete is 14 years old. He lives in Antalya. He usually plays basketball with his friends on Saturdays. He loves geography.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How old is Mete?",
+      "Where does Mete live?",
+      "How does Mete go to school?",
+      "Which subject does Mete love?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Mete'nin yaşı (14), yaşadığı yer (Antalya) ve sevdiği ders (geography) açıklanmıştır ancak okula nasıl gittiğine (How does Mete go to school?) dair bilgi bulunmamaktadır.",
+    "hint": "İpucu: Metindeki cümleleri şıklardaki sorularla eşleştirip hakkında bilgi verilmeyen eylemi bulunuz."
+  },
+  {
+    "id": "INGILIZCE3-T23-S08",
+    "prompt": "While I - - - - my books in the library yesterday evening, the lights suddenly went out.",
+    "choices": [
+      "read",
+      "was reading",
+      "will read",
+      "am going to read"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte belli bir anda devam etmekte olan eylemleri anlatmak için 'while' bağlacından sonra Past Continuous Tense (was/were + V-ing) yapısı kullanılır.",
+    "hint": "İpucu: 'While' bağlacı, geçmişte bir eylem devam ederken başka bir olayın gerçekleştiğini ifade eder ve Past Continuous Tense gerektirir."
+  },
+  {
+    "id": "INGILIZCE3-T23-S09",
+    "prompt": "Kevin : You lived in London for two years when you were at university, - - - - you?\nClara : Yes, that’s right. It was a great experience.",
+    "choices": [
+      "don’t",
+      "didn’t",
+      "haven’t",
+      "won’t"
+    ],
+    "correct": 1,
+    "explanation": "Cümlenin ana fiili geçmiş zamanda (lived - Simple Past Tense) ve olumlu olduğu için eklenti soru (tag question) kısmında olumsuz geçmiş zaman yardımcı fiili olan 'didn't' kullanılır.",
+    "hint": "İpucu: Ana cümle Simple Past Tense yapısında ve olumlu ise, eklenti soruda (tag question) 'didn't' yardımcı fiili tercih edilir."
+  },
+  {
+    "id": "INGILIZCE3-T23-S10",
+    "prompt": "Selin is 16 years old. She lives in İzmir with her family. She usually goes cycling in the park on Sundays. Her favourite school subject is history.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How old is Selin?",
+      "Where does Selin live?",
+      "What time does Selin wake up?",
+      "Which subject does Selin like most?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Selin'in yaşı (16), yaşadığı yer (İzmir) ve en sevdiği ders (history) belirtilmiştir; ancak saat kaçta uyandığına (What time does Selin wake up?) dair bir bilgi verilmemiştir.",
+    "hint": "İpucu: Metni okuyarak Selin'in yaşı, yaşadığı şehir ve sevdiği dersle ilgili bilgileri kontrol edin; bahsi geçmeyen eylemi bulun."
+  },
+  {
+    "id": "INGILIZCE3-T24-S01",
+    "prompt": "Brian : - - - -?\nChloe : I usually take the bus to go to school.",
+    "choices": [
+      "What time do you wake up",
+      "How do you go to school",
+      "Who do you go to school with",
+      "Where do you have lunch"
+    ],
+    "correct": 1,
+    "explanation": "Chloe okula otobüsle gittiğini (ulaşım biçimini) belirttiği için Brian ona ulaşım yöntemini soran 'How do you go to school?' (Okula nasıl gidersin?) sorusunu sormuştur.",
+    "hint": "İpucu: Cevaptaki 'take the bus' ifadesi bir ulaşım yöntemi bildirmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T24-S02",
+    "prompt": "Martha has already made her plan. She - - - - an art gallery next Friday.",
+    "choices": [
+      "visited",
+      "is going to visit",
+      "was visiting",
+      "visits"
+    ],
+    "correct": 1,
+    "explanation": "Önceden planlanmış geleceğe yönelik eylemleri ve niyetleri anlatırken 'be going to + V1' yapısı kullanılır. 'next Friday' ve planın önceden yapılmış olması bu yapıyı gerektirir.",
+    "hint": "İpucu: Önceden planlanmış gelecekteki eylemler için kullanılan yapıya dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T24-S03",
+    "prompt": "My grandmother - - - - flowers in her garden every afternoon when she lived in the village, but now she lives in an apartment.",
+    "choices": [
+      "used to plant",
+      "is planting",
+      "will plant",
+      "plants"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte düzenli olarak yapılan fakat günümüzde artık yapılmayan alışkanlıkları ifade ederken 'used to + V1' yapısı kullanılır.",
+    "hint": "İpucu: Geçmişteki alışkanlıkları ve artık devam etmeyen durumları ifade eden yapıyı arayınız."
+  },
+  {
+    "id": "INGILIZCE3-T24-S04",
+    "prompt": "You visited your grandparents last weekend, - - - - you?",
+    "choices": [
+      "don’t",
+      "didn’t",
+      "won’t",
+      "can’t"
+    ],
+    "correct": 1,
+    "explanation": "Cümlenin ana fiili Simple Past Tense ('visited') ve olumlu olduğu için onaylama sorusu (Tag Question) olumsuz geçmiş zaman yardımcı fiili olan 'didn't' ile kurulur.",
+    "hint": "İpucu: Olumlu geçmiş zaman cümlelerinin sonuna eklenen onaylama ekinin fiil zamanına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T24-S05",
+    "prompt": "Hotel Clerk : - - - -?\nCustomer : Three nights, from Friday to Monday.",
+    "choices": [
+      "How many people are coming with you",
+      "What type of room do you want",
+      "How long are you going to stay",
+      "When would you like to check in"
+    ],
+    "correct": 2,
+    "explanation": "Müşteri 'Üç gece' diyerek kalacağı süreyi belirttiği için otel görevlisi 'How long are you going to stay?' (Ne kadar süre kalacaksınız?) sorusunu sormuştur.",
+    "hint": "İpucu: Cevaptaki zaman ve gece sayısı bilgisi bir süreyi işaret etmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T24-S06",
+    "prompt": "Tim : Have you ever been to Rome?\nPaul : Yes, I have been there - - - -.",
+    "choices": [
+      "two years ago",
+      "last summer",
+      "twice",
+      "yesterday"
+    ],
+    "correct": 2,
+    "explanation": "Present Perfect Tense ile sorulan ve deneyimlerden bahsedilen cümlelerde belirli geçmiş zaman belirteçleri (ago, last summer, yesterday) yerine eylemin kaç kez yapıldığını belirten 'twice' (iki kez) gibi ifadeler kullanılır.",
+    "hint": "İpucu: Present Perfect Tense kullanılan cümlelerde zamanın tam olarak ne zaman olduğu değil, eylemin sıklığı veya deneyimi vurgulanır."
+  },
+  {
+    "id": "INGILIZCE3-T24-S07",
+    "prompt": "David : You stayed at a boutique hotel during your trip, - - - - you?\nHelen : Yes, we did. It was very comfortable.",
+    "choices": [
+      "don’t",
+      "won’t",
+      "didn’t",
+      "can’t"
+    ],
+    "correct": 2,
+    "explanation": "Geçmiş zamandaki olumlu cümlelerin onaylama sorularında (question tag) 'didn't' yardımcı fiili kullanılır.",
+    "hint": "İpucu: Cümlede geçmiş zaman (stayed) kullanıldığı için onaylama sorusunda da geçmiş zamana uygun olumsuz yardımcı fiil seçilmelidir."
+  },
+  {
+    "id": "INGILIZCE3-T24-S08",
+    "prompt": "George : What are your plans for next summer?\nOliver : I - - - - a language course in London.",
+    "choices": [
+      "am going to attend",
+      "was attending",
+      "attended",
+      "used to attend"
+    ],
+    "correct": 0,
+    "explanation": "Gelecek zaman planlarından bahsederken 'be going to' yapısı kullanılır.",
+    "hint": "İpucu: Soru gelecek zaman planlarını (plans for next summer) sorduğu için geleceğe yönelik niyet belirten yapıyı tercih etmelisiniz."
+  },
+  {
+    "id": "INGILIZCE3-T24-S09",
+    "prompt": "Ahmet is 75 years old. In the past, he used to live in a small village in Rize. He used to drink fresh milk every morning. After school, he used to play marbles with his childhood friends.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How old is Ahmet?",
+      "Where did Ahmet use to live?",
+      "What time does Ahmet go to bed?",
+      "What did Ahmet use to drink every morning?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Ahmet'in kaç yaşında olduğu, nerede yaşadığı ve sabahları ne içtiği bilgisi vardır ancak saat kaçta yattığı bilgisi yoktur.",
+    "hint": "İpucu: Metindeki cümleleri dikkatle inceleyerek şıklardaki sorulardan hangisinin yanıtının parçada geçmediğini bulunuz."
+  },
+  {
+    "id": "INGILIZCE3-T24-S10",
+    "prompt": "Receptionist : - - - -?\nGuest : For five days, from Monday to Friday.",
+    "choices": [
+      "What kind of room would you like to book",
+      "How long are you going to stay",
+      "When do you want to check in",
+      "How much is a single room per night"
+    ],
+    "correct": 1,
+    "explanation": "Cevapta verilen 'For five days' (Beş gün boyunca) ifadesi kalınacak süreyi belirtir. Bir eylemin veya konaklamanın ne kadar süreceğini sormak için 'How long...?' (Ne kadar süre...?) soru kalıbı kullanılır.",
+    "hint": "İpucu: Cevaptaki zaman aralığı ve süre belirten 'For five days' ifadesini göz önüne alarak eylemin süresini soran soru kalıbını seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE3-T25-S01",
+    "prompt": "I think scientists - - - - new medicine for many diseases in the future.",
+    "choices": [
+      "discovered",
+      "will discover",
+      "were discovering",
+      "used to discover"
+    ],
+    "correct": 1,
+    "explanation": "'I think' tahmini ve 'in the future' gelecek zamanı belirttiği için 'will discover' kullanımı doğrudur.",
+    "hint": "İpucu: Geleceğe dair tahmin yürütürken ve 'I think' yapısıyla birlikte 'will' kalıbı tercih edilir."
+  },
+  {
+    "id": "INGILIZCE3-T25-S02",
+    "prompt": "While my mother - - - - dinner yesterday evening, the telephone rang.",
+    "choices": [
+      "cooks",
+      "will cook",
+      "was cooking",
+      "is going to cook"
+    ],
+    "correct": 2,
+    "explanation": "'While' bağlacı geçmişte devam etmekte olan süregelen eylemleri anlatmak için Past Continuous (was cooking) gerektirir.",
+    "hint": "İpucu: Geçmişte bir eylem devam ederken başka bir olayın gerçekleştiğini anlatan 'While' bağlacından sonra Past Continuous Tense kullanılır."
+  },
+  {
+    "id": "INGILIZCE3-T25-S03",
+    "prompt": "When my father was a university student, he - - - - to school by bicycle every day.",
+    "choices": [
+      "used to go",
+      "is going",
+      "will go",
+      "goes"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte kalan düzenli durum ve alışkanlıklar 'used to' kalıbı ile ifade edilir.",
+    "hint": "İpucu: Geçmişte sıklıkla yapılan fakat günümüzde geçerli olmayan alışkanlıklar 'used to' yapısı ile anlatılır."
+  },
+  {
+    "id": "INGILIZCE3-T25-S04",
+    "prompt": "Clara : - - - -?\nEthan : In a small village near Paris.",
+    "choices": [
+      "When did you complete your project",
+      "Where were you born",
+      "Who did you travel with",
+      "Why did you leave the hotel"
+    ],
+    "correct": 1,
+    "explanation": "'In a small village near Paris' bir yer belirttiği için 'Where...?' (Nerede/Nereye...?) sorusuyla uyumludur.",
+    "hint": "İpucu: Cevaptaki yer ifadesi göz önüne alındığında mekan soran soru kelimesine odaklanılmalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T25-S05",
+    "prompt": "Yesterday morning, Timothy got up early. First, he made his bed. Next, he had a big breakfast with his family. - - - -, he left home and caught the school bus.",
+    "choices": [
+      "Before",
+      "While",
+      "Finally",
+      "Always"
+    ],
+    "correct": 2,
+    "explanation": "Olay sırasını belirtirken 'First' ve 'Next' adımlarından sonra dizinin son basamağını anlatmak için 'Finally' (Son olarak) kullanılır.",
+    "hint": "İpucu: Olay anlatımındaki adımların sonuncusunu ifade eden sıralama bağlacını seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE3-T25-S06",
+    "prompt": "Hakan is 82 years old. In the past, he used to live in a small wooden house in Bolu. He used to drink linden tea every winter evening. He used to listen to traditional songs on the radio with his wife.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did Hakan use to live?",
+      "What did Hakan use to drink in winter evenings?",
+      "What time did Hakan go to bed?",
+      "What did Hakan and his wife use to listen to?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Hakan'ın yaşadığı yer (Bolu), içeceği (linden tea) ve dinlediği müzik (traditional songs) belirtilmiş; ancak saat kaçta yattığı bilgisine yer verilmemiştir.",
+    "hint": "İpucu: Parçada Hakan'ın yaşadığı ev, akşamları içtiği çay ve eşiyle dinlediği yayınlar anlatılmış fakat uyku saati hakkında bilgi verilmemiştir."
+  },
+  {
+    "id": "INGILIZCE3-T25-S07",
+    "prompt": "Mary : You live in a quiet neighborhood near the lake, - - - - you?\nJason : Yes, I do. It is very peaceful.",
+    "choices": [
+      "don't",
+      "didn't",
+      "won't",
+      "can't"
+    ],
+    "correct": 0,
+    "explanation": "Geniş zamanda (Simple Present Tense) kurulmuş olumlu bir cümlenin soru takısı (question tag) 'don't/doesn't + özne' şeklinde olumsuz yapılır.",
+    "hint": "İpucu: Ana cümlenin zaman yapısına (Geniş Zaman) ve olumlu olmasına dikkat ederek uygun onay sorusu ekini seçin."
+  },
+  {
+    "id": "INGILIZCE3-T25-S08",
+    "prompt": "Kevin : - - - -?\nSandra : We usually prefer camping by the sea.",
+    "choices": [
+      "What type of holiday do you prefer",
+      "How did you go to the museum",
+      "When are you leaving the hotel",
+      "Who did you call last night"
+    ],
+    "correct": 0,
+    "explanation": "Cevapta deniz kenarında kamp yapmanın tercih edildiği belirtildiği için soru tatil türü/tercihi hakkında olmalıdır.",
+    "hint": "İpucu: Verilen cevapta geçen 'camping' (kamp yapma) eylemi bir tatil türü ifade eder."
+  },
+  {
+    "id": "INGILIZCE3-T25-S09",
+    "prompt": "Before smartphones were invented, people - - - - letters to stay in touch with their distant friends.",
+    "choices": [
+      "used to write",
+      "are writing",
+      "will write",
+      "writes"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte düzenli olarak yapılan ancak günümüzde terk edilmiş alışkanlık ve durumları anlatmak için 'used to + fiil' yapısı kullanılır.",
+    "hint": "İpucu: Akıllı telefonlar icat edilmeden önceki geçmişe ait alışkanlıkları ifade eden yapıyı aramalısınız."
+  },
+  {
+    "id": "INGILIZCE3-T25-S10",
+    "prompt": "While Mr. Clark - - - - the garden yesterday afternoon, he found an old key.",
+    "choices": [
+      "cleans",
+      "will clean",
+      "was cleaning",
+      "is going to clean"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte bir eylem devam ederken (Past Continuous) başka bir olay gerçekleştiğinde 'while' yapısından sonra 'was/were + V-ing' kullanılır.",
+    "hint": "İpucu: 'While' bağlacı, geçmişte belli bir süreçte devam etmekte olan bir eylemi ifade ederken kullanılır."
+  },
+  {
+    "id": "INGILIZCE3-T26-S01",
+    "prompt": "Mark : - - - -?\nSarah : Science fiction movies are my favourite.",
+    "choices": [
+      "How often do you go to the cinema",
+      "What kind of movies do you like",
+      "Where do you watch movies",
+      "Who is your favourite movie actor"
+    ],
+    "correct": 1,
+    "explanation": "Sarah en sevdiği film türünü belirttiği için Mark ona hangi tür filmleri sevdiğini sormuştur.",
+    "hint": "İpucu: Sarah'nın verdiği cevaptaki film türüne dikkat ederek buna uygun soru kalıbını aramalısınız."
+  },
+  {
+    "id": "INGILIZCE3-T26-S02",
+    "prompt": "While Julia - - - - the street yesterday afternoon, she dropped her bag.",
+    "choices": [
+      "crosses",
+      "will cross",
+      "was crossing",
+      "is going to cross"
+    ],
+    "correct": 2,
+    "explanation": "'While' bağlacından sonra geçmişte bir süre devam eden eylemi bildirmek için Past Continuous Tense (was crossing) kullanılır.",
+    "hint": "İpucu: Geçmişte devam eden bir eylem sırasında meydana gelen başka bir olayı anlatan zaman yapısına odaklanın."
+  },
+  {
+    "id": "INGILIZCE3-T26-S03",
+    "prompt": "Your brother went to the swimming pool yesterday, - - - - he?",
+    "choices": [
+      "doesn't",
+      "isn't",
+      "didn't",
+      "won't"
+    ],
+    "correct": 2,
+    "explanation": "Cümle olumlu ve Simple Past Tense (went) ile kurulduğu için soru takısının olumsuz ve geçmiş zamanda (didn't) olması gerekir.",
+    "hint": "İpucu: Cümlenin zamanına (Past Simple) ve olumlu/olumsuz durumuna uygun olan yardımcı fiili seçin."
+  },
+  {
+    "id": "INGILIZCE3-T26-S04",
+    "prompt": "Receptionist : - - - -?\nCustomer : Single, please.",
+    "choices": [
+      "How long are you going to stay",
+      "What type of room would you like",
+      "When are you planning to check in",
+      "How much does a double room cost"
+    ],
+    "correct": 1,
+    "explanation": "Müşteri 'Tek kişilik lütfen' yanıtını verdiği için resepsiyonist oda tipini soran soruyu yöneltmiştir.",
+    "hint": "İpucu: Müşterinin tek kişilik oda seçimi yanıtına uyan resepsiyonist sorusuna odaklanın."
+  },
+  {
+    "id": "INGILIZCE3-T26-S05",
+    "prompt": "Yesterday afternoon, Leo cleaned his room. First, he made his bed. Then, he dusted the shelves. - - - -, he took out the rubbish.",
+    "choices": [
+      "While",
+      "Because",
+      "Finally",
+      "Before"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişteki eylemler sırayla anlatılırken son adımı ifade etmek için 'Finally' (Son olarak) kullanılır.",
+    "hint": "İpucu: Kronolojik sıralamada en son aşamayı belirtmek için kullanılan geçiş kelimesini seçin."
+  },
+  {
+    "id": "INGILIZCE3-T26-S06",
+    "prompt": "Brian’s Weekly Routine\nMonday: Read a novel\nTuesday: Play tennis\nWednesday: Go swimming\nThursday: Go swimming\nFriday: Play tennis\n\nBu tabloya göre, aşağıdaki ifadelerden hangisi doğrudur?",
+    "choices": [
+      "Brian reads a novel three times a week.",
+      "Brian goes swimming twice a week.",
+      "Brian plays tennis every day.",
+      "Brian never plays sports."
+    ],
+    "correct": 1,
+    "explanation": "Tabloya bakıldığında Brian Çarşamba ve Perşembe günleri olmak üzere haftada iki kez yüzmeye gitmektedir.",
+    "hint": "İpucu: Tablodaki günleri ve aktivitelerin tekrar sıklığını inceleyerek seçenekleri karşılaştırın."
+  },
+  {
+    "id": "INGILIZCE3-T26-S07",
+    "prompt": "Emel is 78 years old. She used to live in a small village in Bursa. She used to ride a horse to go to the local market. On Sunday evenings, she and her friends used to listen to the radio together.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did Emel use to live?",
+      "How old is Emel?",
+      "How did Emel use to go to the market?",
+      "What did Emel use to eat for breakfast?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Emel'in yaşadığı yer, yaşı ve pazara nasıl gittiği anlatılmaktadır ancak kahvaltıda ne yediğine dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde geçen bilgileri seçeneklerdeki sorularla eşleştirin ve değinilmeyen konuyu bulun."
+  },
+  {
+    "id": "INGILIZCE3-T26-S08",
+    "prompt": "While Samuel - - - - the books in the library, he met his old friend.",
+    "choices": [
+      "is reading",
+      "was reading",
+      "will read",
+      "used to read"
+    ],
+    "correct": 1,
+    "explanation": "'While' bağlacı geçmişte devam eden bir eylemi belirttiği için boşluk 'Past Continuous Tense' (was reading) yapısı ile tamamlanmalıdır.",
+    "hint": "İpucu: 'While' bağlacı geçmişte belirli bir anda devam etmekte olan eylemleri ifade ederken kullanılır."
+  },
+  {
+    "id": "INGILIZCE3-T26-S09",
+    "prompt": "Grace : You visited the museum last Saturday, - - - - you? Oliver : Yes, it was an amazing experience.",
+    "choices": [
+      "don't",
+      "didn't",
+      "won't",
+      "can't"
+    ],
+    "correct": 1,
+    "explanation": "Cümle geçmiş zamanda (Past Simple) ve olumlu olarak başladığı için onaylama sorusu (tag question) olumsuz geçmiş zaman yardımcı fiili olan 'didn't' ile kurulmalıdır.",
+    "hint": "İpucu: Ana cümle geçmiş zamanda olumlu bir fiil içerdiğinden, onaylama takısı olumsuz ve geçmiş zamanda olmalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T26-S10",
+    "prompt": "Ahmet is 85 years old. In the past, he used to live in a small town in Trabzon. He used to go fishing in the lake every weekend. After dinner, he used to listen to the radio with his family. Bu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did Ahmet use to live?",
+      "What did Ahmet use to do at weekends?",
+      "How old is Ahmet?",
+      "What time did Ahmet use to go to bed?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Ahmet'in nerede yaşadığı, hafta sonları ne yaptığı ve kaç yaşında olduğu belirtilmiştir; ancak saat kaçta yattığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Metindeki bilgileri dikkatlice inceleyin; Ahmet'in uyku saatiyle ilgili bir ayrıntı bulunmamaktadır."
+  },
+  {
+    "id": "INGILIZCE3-T27-S01",
+    "prompt": "Clara : - - - -?\nDaniel : History is my favourite.",
+    "choices": [
+      "What do you do after school",
+      "Which subject do you like most",
+      "How do you travel to school",
+      "Who is your English teacher"
+    ],
+    "correct": 1,
+    "explanation": "Daniel en sevdiği dersin tarih olduğunu belirttiği için Clara hangi dersi en çok sevdiğini sormuştur.",
+    "hint": "İpucu: Cevaptaki 'History' kelimesi bir okul dersini ifade etmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T27-S02",
+    "prompt": "I don't have any work tomorrow, so I - - - - my grandparents in the village.",
+    "choices": [
+      "visited",
+      "will visit",
+      "was visiting",
+      "used to visit"
+    ],
+    "correct": 1,
+    "explanation": "Gelecek zamana ait 'tomorrow' zaman ifadesi kullanıldığı için gelecek zaman eki olan 'will visit' doğru yapıdır.",
+    "hint": "İpucu: Cümledeki 'tomorrow' kelimesi eylemin gelecekte gerçekleşeceğini gösterir."
+  },
+  {
+    "id": "INGILIZCE3-T27-S03",
+    "prompt": "You visited the art gallery in İstanbul last month, - - - - you?",
+    "choices": [
+      "don't",
+      "didn't",
+      "won't",
+      "can't"
+    ],
+    "correct": 1,
+    "explanation": "Soru takılarında (Tag Questions) ana cümle olumlu ve geçmiş zaman (visited) ise takı kısmı olumsuz geçmiş zaman 'didn't' olur.",
+    "hint": "İpucu: Cümlenin fiili geçmiş zamandadır (visited) ve olumlu bir yapıya sahiptir."
+  },
+  {
+    "id": "INGILIZCE3-T27-S04",
+    "prompt": "Hotel Receptionist : - - - -?\nGuest : I would like to stay for five nights.",
+    "choices": [
+      "How long are you going to stay",
+      "Which city did you travel from",
+      "How did you book the room",
+      "What time do you have breakfast"
+    ],
+    "correct": 0,
+    "explanation": "Konuk 'Beş gece kalmak istiyorum' cevabını verdiği için resepsiyon görevlisi ne kadar süre kalacağını sormuştur.",
+    "hint": "İpucu: Cevaptaki 'for five nights' kalış süresini belirtmektedir."
+  },
+  {
+    "id": "INGILIZCE3-T27-S05",
+    "prompt": "While my uncle - - - - the car, he found his lost wallet under the seat.",
+    "choices": [
+      "was cleaning",
+      "cleans",
+      "will clean",
+      "is going to clean"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte devam etmekte olan bir eylemi anlatan 'while'lı cümlede Past Continuous Tense (was/were + V-ing) kullanılır.",
+    "hint": "İpucu: 'While' bağlacından sonra geçmişte bir süre devam eden eylemi belirten zaman yapısını tercih etmelisiniz."
+  },
+  {
+    "id": "INGILIZCE3-T27-S06",
+    "prompt": "Paul : - - - -?\nMary : We are going to visit the museum.",
+    "choices": [
+      "When did you buy the camera",
+      "What are your plans for Saturday",
+      "How long will you stay at the hotel",
+      "Why did you call the receptionist"
+    ],
+    "correct": 1,
+    "explanation": "Cevaptaki 'are going to' yapısı geleceğe dair bir plandan bahsedildiğini gösterdiğinden soru da hafta sonu planını sorgulamaktadır.",
+    "hint": "İpucu: Cevaptaki plan bildiren 'be going to' yapısına uygun olan soru kalıbını arayınız."
+  },
+  {
+    "id": "INGILIZCE3-T27-S07",
+    "prompt": "Kemal is 80 years old. In the past, he used to live in a small village in Bolu. He used to work on a farm and ride a bicycle to the market. In the evenings, he used to listen to the radio with his family.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did Kemal use to live?",
+      "How old is Kemal?",
+      "How did he use to go to the market?",
+      "What time did he go to sleep?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Kemal'in kaç yaşında olduğu, nerede yaşadığı ve pazara nasıl gittiği yer alırken, ne zaman uyuduğuna dair bir bilgi bulunmamaktadır.",
+    "hint": "İpucu: Şıklardaki soruları metindeki ifadelerle eşleştirerek cevabı olmayan seçeneği belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE3-T27-S08",
+    "prompt": "Nancy: - - - -?\nSarah: I am going to see my dentist for a check-up.",
+    "choices": [
+      "What are your plans for the afternoon",
+      "How often do you go to the dentist",
+      "Who did you see at the clinic yesterday",
+      "Where were you going when we met"
+    ],
+    "correct": 0,
+    "explanation": "Diyalogda Sarah bir gelecek zaman planından bahsettiği için soru da gelecek zamanla (are your plans) ilgili olmalıdır.",
+    "hint": "İpucu: Cevap cümlesindeki 'going to' ifadesine odaklanarak zaman uyumunu kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T27-S09",
+    "prompt": "While the students - - - - the history project in the library, the teacher came in.",
+    "choices": [
+      "prepare",
+      "were preparing",
+      "will prepare",
+      "are preparing"
+    ],
+    "correct": 1,
+    "explanation": "While ile kurulan cümlelerde genellikle geçmişte devam eden bir eylem (past continuous) ve o eylemi bölen kısa bir eylem (simple past) kullanılır.",
+    "hint": "İpucu: 'While' bağlacı genellikle devam eden bir eylemi ifade eder, cümlenin geri kalanındaki fiilin zamanına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE3-T27-S10",
+    "prompt": "Ali is 75 years old. In his youth, he used to live in a small coastal town. He used to swim in the sea every morning and help his father with the boat. He was a very active young man.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did Ali use to live?",
+      "What did Ali use to do in the morning?",
+      "How old is Ali now?",
+      "Why did he move to a big city?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Ali'nin nerede yaşadığı, sabahları ne yaptığı ve kaç yaşında olduğu belirtilmiştir ancak neden taşındığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde verilen bilgileri şıklarla tek tek eşleştirerek metinde geçmeyen ifadeyi bulunuz."
+  },
+  {
+    "id": "INGILIZCE3-T28-S01",
+    "prompt": "Jessica : - - - -?\nKevin : I prefer doing mountain biking.",
+    "choices": [
+      "How often do you go to the cinema",
+      "Which activity do you like on holiday",
+      "Where are you going to stay tonight",
+      "Who is your best friend in the team"
+    ],
+    "correct": 1,
+    "explanation": "Cevap, bir tercih veya aktivite sorusu olmalıdır. Mountain biking bir aktivite olduğu için B seçeneği uygundur.",
+    "hint": "İpucu: Verilen cevap bir etkinlik türünü belirttiği için soru da etkinlik tercihi ile ilgili olmalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T28-S02",
+    "prompt": "I don't have any plans for the weekend, so I - - - - at home and watch movies.",
+    "choices": [
+      "am going to stay",
+      "was staying",
+      "used to stay",
+      "stay"
+    ],
+    "correct": 0,
+    "explanation": "Gelecek zamanlı bir plan ifade edildiği için 'am going to' yapısı kullanılır.",
+    "hint": "İpucu: Cümle gelecekte yapılacak bir eylemden bahsettiği için 'be going to' yapısını düşünün."
+  },
+  {
+    "id": "INGILIZCE3-T28-S03",
+    "prompt": "While the children - - - - in the garden, they found an old key.",
+    "choices": [
+      "play",
+      "were playing",
+      "will play",
+      "played"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte devam eden bir eylem sırasında başka bir eylemin gerçekleştiği durumlarda 'past continuous' (were playing) kullanılır.",
+    "hint": "İpucu: 'While' bağlacından sonra genellikle geçmişte süreklilik bildiren bir ifade gelir."
+  },
+  {
+    "id": "INGILIZCE3-T28-S04",
+    "prompt": "Sarah : - - - -?\nDeniz : In 2018.",
+    "choices": [
+      "How long have you lived here",
+      "When did you move to this city",
+      "Why are you leaving so early",
+      "Where did you work last year"
+    ],
+    "correct": 1,
+    "explanation": "Cevap bir tarih belirttiği için soru 'When' (Ne zaman) ile başlamalıdır.",
+    "hint": "İpucu: Cevap bir zaman dilimi içerdiği için soru 'ne zaman' anlamını taşımalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T28-S05",
+    "prompt": "My grandfather - - - - in a tent when he was a soldier, but now he lives in a big house.",
+    "choices": [
+      "uses to live",
+      "is used to living",
+      "used to live",
+      "will live"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte kalan alışkanlıkları ifade etmek için 'used to' yapısı kullanılır.",
+    "hint": "İpucu: Geçmişteki ancak artık devam etmeyen alışkanlıklar için kullanılan kalıbı hatırlayın."
+  },
+  {
+    "id": "INGILIZCE3-T28-S06",
+    "prompt": "Receptionist : - - - -?\nGuest : I would like to book a single room for three nights.",
+    "choices": [
+      "How can I help you",
+      "Where is the hotel lobby",
+      "Who is your company",
+      "When did you arrive"
+    ],
+    "correct": 0,
+    "explanation": "Otele gelen bir müşteriye yardımcı olmak için 'Size nasıl yardımcı olabilirim?' sorusu sorulur.",
+    "hint": "İpucu: Resepsiyondaki görevli misafire genellikle ne istediğini sormak için bir kalıp kullanır."
+  },
+  {
+    "id": "INGILIZCE3-T28-S07",
+    "prompt": "Melis : What are you going to do this summer?\nCem : I am going to - - - -.",
+    "choices": [
+      "visit my relatives in İzmir",
+      "I was very busy last week",
+      "my brother is a good student",
+      "it was raining all day"
+    ],
+    "correct": 0,
+    "explanation": "Soru gelecek planı (going to) hakkında olduğu için cevap da aynı yapıda ve bir plan içermelidir.",
+    "hint": "İpucu: Gelecek zamanlı bir plan sorusuna cevap veriyorsunuz, seçeneklerde bir eylem planı arayın."
+  },
+  {
+    "id": "INGILIZCE3-T28-S08",
+    "prompt": "Ayşe is 70 years old. She used to work as a teacher in a small town. She used to read books to her students every afternoon. In the evenings, she used to walk by the river.\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "What was her job?",
+      "Where did she work?",
+      "What did she do in the evenings?",
+      "Why did she leave the town?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Ayşe'nin neden kasabadan ayrıldığına dair hiçbir bilgi yer almamaktadır.",
+    "hint": "İpucu: Seçeneklerdeki bilgileri metinle tek tek karşılaştırın; metinde geçmeyen ifadeyi bulun."
+  },
+  {
+    "id": "INGILIZCE3-T28-S09",
+    "prompt": "Ali's Daily Schedule\nMonday: Visit grandparents\nTuesday: Do homework\nWednesday: Play football\nThursday: Play football\nFriday: Read a book\nBu tabloya göre, aşağıdaki ifadelerden hangisi doğrudur?",
+    "choices": [
+      "Ali plays football only on Monday.",
+      "Ali does his homework on Friday.",
+      "Ali plays football twice a week.",
+      "Ali never visits his grandparents."
+    ],
+    "correct": 2,
+    "explanation": "Tabloya göre Ali Çarşamba ve Perşembe günü futbol oynadığı için haftada iki kez futbol oynar.",
+    "hint": "İpucu: Tablodaki etkinlikleri ve günleri dikkatlice inceleyerek seçenekleri eleyin."
+  },
+  {
+    "id": "INGILIZCE3-T28-S10",
+    "prompt": "Alice : - - - -?\nSandra : I am going to join a cooking course next week.",
+    "choices": [
+      "What are your plans for the near future",
+      "How do you learn to cook delicious meals",
+      "When did you attend the cooking course",
+      "Why do you like cooking at home"
+    ],
+    "correct": 0,
+    "explanation": "Sandra'nın verdiği cevap bir plan bildirdiği için soru 'What are your plans' şeklinde olmalıdır.",
+    "hint": "İpucu: Cevap cümlesinde geçen 'going to' yapısı, sorunun gelecek zaman planı ile ilgili olması gerektiğini gösterir."
+  },
+  {
+    "id": "INGILIZCE3-T29-S01",
+    "prompt": "I don't have any specific plans for tomorrow, so I - - - - at home and read a book.",
+    "choices": [
+      "am going to stay",
+      "stayed",
+      "was staying",
+      "used to stay"
+    ],
+    "correct": 0,
+    "explanation": "Gelecek zaman planı ifade edildiği için 'am going to' yapısı kullanılır.",
+    "hint": "İpucu: Cümle 'yarın' (tomorrow) ile ilgili bir gelecek zaman planından bahsediyor."
+  },
+  {
+    "id": "INGILIZCE3-T29-S02",
+    "prompt": "While the students - - - - in the park, they saw a cute rabbit.",
+    "choices": [
+      "play",
+      "are playing",
+      "were playing",
+      "played"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte devam eden bir eylemi anlatan 'While' yapısında past continuous kullanılır.",
+    "hint": "İpucu: Ana cümledeki 'saw' fiili geçmiş zamandadır, dolayısıyla boşluk da geçmiş zaman olmalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T29-S03",
+    "prompt": "Timothy : - - - -?\nGeorge : I am going to attend a guitar course.",
+    "choices": [
+      "How long is the course",
+      "What are your plans for next week",
+      "Who is your music teacher",
+      "Why do you like playing guitar"
+    ],
+    "correct": 1,
+    "explanation": "Cevap bir gelecek planı olduğu için soru plan sormaya yöneliktir.",
+    "hint": "İpucu: Verilen cevap bir eylem planı içeriyor."
+  },
+  {
+    "id": "INGILIZCE3-T29-S04",
+    "prompt": "When my father was young, he - - - - to work by bus every day.",
+    "choices": [
+      "is travelling",
+      "will travel",
+      "used to travel",
+      "travels"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişteki alışkanlıkları ifade etmek için 'used to' yapısı kullanılır.",
+    "hint": "İpucu: Cümle 'gençken' (when he was young) ifadesiyle geçmişteki bir alışkanlığa atıfta bulunuyor."
+  },
+  {
+    "id": "INGILIZCE3-T29-S05",
+    "prompt": "Mark : - - - -?\nSally : In 2020.",
+    "choices": [
+      "When did you move to this city",
+      "Where do you live now",
+      "How long have you been here",
+      "Who did you come with"
+    ],
+    "correct": 0,
+    "explanation": "Cevap bir yıl belirttiği için soru zamanı sormalıdır.",
+    "hint": "İpucu: 'In 2020' bir zaman zarfıdır, soru zamanı sormalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T29-S06",
+    "prompt": "Receptionist : - - - -?\nGuest : I would like to check in, please.",
+    "choices": [
+      "How many days will you stay",
+      "How can I help you",
+      "What is your name",
+      "Where is your hotel"
+    ],
+    "correct": 1,
+    "explanation": "Otele gelen bir misafire resepsiyonist genellikle nasıl yardımcı olabileceğini sorar.",
+    "hint": "İpucu: Bir müşteri hizmetleri diyaloğunun başlangıcını düşün."
+  },
+  {
+    "id": "INGILIZCE3-T29-S07",
+    "prompt": "Mr. Brown - - - - his car when the accident happened.",
+    "choices": [
+      "was driving",
+      "is driving",
+      "drives",
+      "will drive"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte başka bir olay olduğunda sürmekte olan eylem 'was driving' ile ifade edilir.",
+    "hint": "İpucu: Kaza olduğu anda devam eden bir eylemden bahsediliyor."
+  },
+  {
+    "id": "INGILIZCE3-T29-S08",
+    "prompt": "Ayşe is 65 years old. She lives in Ankara. She often knits sweaters for her grandchildren. She loves reading historical novels.\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How old is Ayşe?",
+      "Where does she live?",
+      "What does she like reading?",
+      "What time does she wake up?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Ayşe'nin kaçta uyandığına dair hiçbir bilgi yer almamaktadır.",
+    "hint": "İpucu: Metindeki cümleleri tek tek kontrol et, hangi sorunun cevabı metinde geçmiyor?"
+  },
+  {
+    "id": "INGILIZCE3-T29-S09",
+    "prompt": "Jane loves nature, - - - - she?",
+    "choices": [
+      "don't",
+      "doesn't",
+      "isn't",
+      "won't"
+    ],
+    "correct": 1,
+    "explanation": "Geniş zaman ve tekil özne (Jane) olduğu için soru etiketi 'doesn't' olmalıdır.",
+    "hint": "İpucu: Cümlenin zamanına ve öznesine uygun yardımcı fiili seç."
+  },
+  {
+    "id": "INGILIZCE3-T29-S10",
+    "prompt": "Susan : - - - -?\nAlice : I used to play hide-and-seek with my friends in the garden.",
+    "choices": [
+      "What are you doing in the garden now",
+      "What did you use to do when you were a child",
+      "How often do you play games with your friends",
+      "Where are you going to play games tomorrow"
+    ],
+    "correct": 1,
+    "explanation": "Alice'in cevabı geçmişteki bir alışkanlıktan (used to) bahsettiği için soru da 'geçmişte ne yapardın' anlamında olmalıdır.",
+    "hint": "İpucu: Cevap cümlesindeki 'used to' kalıbına odaklanarak geçmiş zamanla ilgili bir soru yapısını seçmelisin."
+  },
+  {
+    "id": "INGILIZCE3-T30-S01",
+    "prompt": "Can is 80 years old. He used to be a fisherman in a small coastal town. He used to wake up early every morning to go to the sea. He used to catch fresh fish and sell them at the local market.\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "What was his job in the past",
+      "What time did he go to the sea",
+      "Where did he sell the fish",
+      "Why did he leave his job"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Can'ın mesleği, ne yaptığı ve nerede sattığı bilgisi vardır ancak neden işini bıraktığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde verilen bilgilerin dışındaki bir durumu sorgulayan şıkkı bulun."
+  },
+  {
+    "id": "INGILIZCE3-T30-S02",
+    "prompt": "Melis : What are your plans for the upcoming holiday?\nCem : I am going to - - - -.",
+    "choices": [
+      "visit my relatives in the village",
+      "did my homework yesterday",
+      "usually wake up at 8 o'clock",
+      "used to play tennis with friends"
+    ],
+    "correct": 0,
+    "explanation": "Gelecek zaman planı sorulduğu için 'be going to' yapısına uygun bir gelecek zaman ifadesi seçilmelidir.",
+    "hint": "İpucu: Sorudaki 'going to' ifadesi bir gelecek zaman planı bildirir."
+  },
+  {
+    "id": "INGILIZCE3-T30-S03",
+    "prompt": "Nancy : - - - -?\nBarbara : I usually go hiking and take photos.",
+    "choices": [
+      "How often do you go to the cinema",
+      "What do you like doing in your spare time",
+      "Where are you going to spend your holiday",
+      "Who did you meet at the park yesterday"
+    ],
+    "correct": 1,
+    "explanation": "Cevap, boş zaman aktiviteleriyle ilgili bir soru kökü gerektirdiği için doğru seçenek B'dir.",
+    "hint": "İpucu: Cevap kısmındaki 'hiking' ve 'take photos' aktiviteleri birer hobidir."
+  },
+  {
+    "id": "INGILIZCE3-T30-S04",
+    "prompt": "My brother - - - - any plans for the next week, so he will probably stay at home.",
+    "choices": [
+      "hasn't made",
+      "didn't make",
+      "won't make",
+      "isn't making"
+    ],
+    "correct": 0,
+    "explanation": "Cümle henüz gerçekleşmemiş bir durumu ve plan eksikliğini belirttiği için 'hasn't made' yapısı uygundur.",
+    "hint": "İpucu: Boşluktan sonraki 'any plans' ifadesi present perfect tense kullanımına işaret eder."
+  },
+  {
+    "id": "INGILIZCE3-T30-S05",
+    "prompt": "While the children - - - - in the garden, it started to rain suddenly.",
+    "choices": [
+      "play",
+      "are playing",
+      "were playing",
+      "played"
+    ],
+    "correct": 2,
+    "explanation": "Past continuous tense, geçmişte süregelen bir eylemi anlatan 'while' bağlacı ile kullanılır.",
+    "hint": "İpucu: Cümlenin ikinci kısmındaki 'started' ifadesi olayın geçmişte olduğunu gösterir."
+  },
+  {
+    "id": "INGILIZCE3-T30-S06",
+    "prompt": "Paul : - - - -?\nJessica : Since 2015.",
+    "choices": [
+      "How many languages do you speak",
+      "Where did you work in the past",
+      "When will you start a new job",
+      "How long have you lived here"
+    ],
+    "correct": 3,
+    "explanation": "Since, süreç bildiren zaman ifadeleriyle kullanıldığı için 'How long' sorusuna yanıt verir.",
+    "hint": "İpucu: 'Since' kelimesi bir başlangıç zamanı belirtir."
+  },
+  {
+    "id": "INGILIZCE3-T30-S07",
+    "prompt": "When my mother was a young girl, she - - - - in a big house with her family.",
+    "choices": [
+      "used to live",
+      "is living",
+      "will live",
+      "lives"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte kalan ve artık devam etmeyen alışkanlıklar veya durumlar için 'used to' kullanılır.",
+    "hint": "İpucu: 'When my mother was a young girl' ifadesi geçmişteki bir durumu vurgular."
+  },
+  {
+    "id": "INGILIZCE3-T30-S08",
+    "prompt": "You have visited many historical places in Rome, - - - - you?",
+    "choices": [
+      "don't",
+      "haven't",
+      "won't",
+      "can't"
+    ],
+    "correct": 1,
+    "explanation": "Question tag yapısında ana cümle olumlu ise tag olumsuz olmalıdır (have -> haven't).",
+    "hint": "İpucu: Cümledeki yardımcı fiil 'have' olduğu için tag kısmında da bu fiil kullanılmalıdır."
+  },
+  {
+    "id": "INGILIZCE3-T30-S09",
+    "prompt": "Tourist : - - - -?\nReceptionist : You can check in after 2 p.m.",
+    "choices": [
+      "How much is the room per night",
+      "Where is the nearest restaurant",
+      "When can I check in",
+      "Who is the manager of the hotel"
+    ],
+    "correct": 2,
+    "explanation": "Resepsiyon görevlisinin verdiği cevap saatle ilgili olduğu için 'When' sorusu uygundur.",
+    "hint": "İpucu: Cevap kısmındaki 'after 2 p.m.' bir zaman dilimidir."
+  },
+  {
+    "id": "INGILIZCE3-T30-S10",
+    "prompt": "Ahmet is 60 years old. He lives in a quiet town. He likes gardening and spending time with his cat. He often goes to the local market on Saturdays.\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How old is Ahmet",
+      "Where does he live",
+      "What are his hobbies",
+      "What is his cat's name"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Ahmet'in kedisinin ismiyle ilgili herhangi bir bilgi verilmemiştir.",
+    "hint": "İpucu: Metinde verilen bilgileri tek tek seçeneklerle karşılaştırınız."
   }
 ]
