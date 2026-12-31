@@ -908,5 +908,135 @@
     "correct": 2,
     "explanation": "'would rather' yapısından sonra tercih edilen eylemi belirten fiil hiçbir ek almadan yalın hâliyle (bare infinitive / V1) kullanılır. Bu nedenle doğru cevap 'eat' şeklindedir.",
     "hint": "İpucu: 'would rather' ifadesinden sonra fiilin ek alıp almadığını ve yalın kullanımını göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE4-T08-S01",
+    "prompt": "George : I have a terrible headache, and I cannot concentrate on my studies.\nLinda : If I were you, I - - - - some rest and drink water.",
+    "choices": [
+      "took",
+      "would take",
+      "will take",
+      "am taking"
+    ],
+    "correct": 1,
+    "explanation": "\"If I were you, I would...\" yapısı ikinci tip koşul cümlesi (Type 2) olup karşıdaki kişiye tavsiye vermek amacıyla kullanılır.",
+    "hint": "İpucu: 'If I were you' kalıbının temel cümlesinde bir modal yardımcı fiili arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T08-S02",
+    "prompt": "I want to buy a laptop - - - - has a long battery life.",
+    "choices": [
+      "who",
+      "which",
+      "where",
+      "whose"
+    ],
+    "correct": 1,
+    "explanation": "Cansız varlıkları ve nesneleri (a laptop) niteleyen sıfat cümleciklerinde (relative clause) 'which' veya 'that' kullanılır.",
+    "hint": "İpucu: Boşluktan önceki kelime bir eşya / cihaz adıdır."
+  },
+  {
+    "id": "INGILIZCE4-T08-S03",
+    "prompt": "David : Can you lend me your dictionary for the exam?\nOscar : I wish I - - - - it with me, but I left it at home.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "Şimdiki zamana ait gerçekleşmemiş bir dilek veya pişmanlık belirtilirken 'I wish' yapısından sonra Past Simple (V2) kullanılır.",
+    "hint": "İpucu: 'Wish' kalıbından sonra gelen fiilin bir derece geçmiş zaman biçimini düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T08-S04",
+    "prompt": "Customer : Excuse me, where can I try these trousers on?\nShop assistant : - - - -.",
+    "choices": [
+      "In cash or by credit card",
+      "They are forty-five euros",
+      "The changing rooms are over there",
+      "We only have size medium"
+    ],
+    "correct": 2,
+    "explanation": "Müşteri pantolonu nerede deneyebileceğini sorduğu için satış görevlisi soyunma kabinlerinin yerini göstermelidir.",
+    "hint": "İpucu: 'Try on' (denemek) eyleminin mağazada nerede yapıldığını anlatan ifadeye odaklanınız."
+  },
+  {
+    "id": "INGILIZCE4-T08-S05",
+    "prompt": "Sarah : Why do you prefer online shopping?\nTom : Because - - - -.",
+    "choices": [
+      "it is faster and saves a lot of time",
+      "screen lights damage our eyes",
+      "items are always very expensive",
+      "delivery is sometimes quite slow"
+    ],
+    "correct": 0,
+    "explanation": "Online alışverişi tercih etme nedenini açıklayan mantıklı ve olumlu gerekçe 'daha hızlı olması ve zaman kazandırması'dır.",
+    "hint": "İpucu: Bir tercihin olumlu gerekçesini bildiren seçeneği arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T08-S06",
+    "prompt": "To make tomato soup, melt the butter in a pan. Then, add flour and stir it for two minutes. Next, pour the tomato puree and water into the pot. Finally, - - - - some salt and boil it for ten minutes.",
+    "choices": [
+      "slice",
+      "add",
+      "peel",
+      "chop"
+    ],
+    "correct": 1,
+    "explanation": "Çorba yapımının son aşamasında tuz ekleme eylemi için 'add' (eklemek) fiili kullanılır.",
+    "hint": "İpucu: Tuzun bir yemeğe dökülmesi/katılması anlamına gelen fiili seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T08-S07",
+    "prompt": "City A: Average temperature in July is 32°C.\nCity B: Average temperature in July is 24°C.\n\nAccording to the information above, City A is - - - - than City B in July.",
+    "choices": [
+      "hotter",
+      "colder",
+      "the hottest",
+      "the coldest"
+    ],
+    "correct": 0,
+    "explanation": "Sıcaklığı 32°C olan City A, 24°C olan City B'den daha sıcaktır; iki nesne kıyaslandığı ve 'than' kullanıldığı için 'hotter' doğru cevaptır.",
+    "hint": "İpucu: İki şehrin sıcaklık derecelerini karşılaştırarak 'daha sıcak' anlamına gelen yapıyı bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T08-S08",
+    "prompt": "If you want to live a healthy life, you should - - - -.",
+    "choices": [
+      "eat junk food every day",
+      "avoid physical exercise",
+      "drink enough water daily",
+      "spend too much time on screen"
+    ],
+    "correct": 2,
+    "explanation": "Sağlıklı bir yaşam sürdürmek isteyen birine verilebilecek doğru tavsiye 'her gün yeterince su içmek'tir.",
+    "hint": "İpucu: Sağlığı olumlu yönde etkileyen tek alışkanlığı belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE4-T08-S09",
+    "prompt": "Sabiha Gökçen was born in Bursa in 1913. She was one of the adopted daughters of Mustafa Kemal Atatürk. She was interested in aviation and became the world's first female combat pilot. She completed her flight training at the Turkish Bird Flight School and later received training in Russia. In her aviation career, she flew 22 different types of aircraft.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where was Sabiha Gökçen born?",
+      "When did she pass away?",
+      "Where did she complete her flight training?",
+      "How many types of aircraft did she fly?"
+    ],
+    "correct": 1,
+    "explanation": "Metinde doğum yeri (Bursa), uçuş eğitimini nerede tamamladığı ve kaç farklı türde uçak uçurduğu belirtilmiştir; ancak ne zaman vefat ettiği bilgisi bulunmamaktadır.",
+    "hint": "İpucu: Metinde ölüm veya vefat yılına dair herhangi bir tarih verilip verilmediğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T08-S10",
+    "prompt": "During the spring festival, traditional folk dances - - - - by young students in the town square.",
+    "choices": [
+      "perform",
+      "performed",
+      "are performed",
+      "are performing"
+    ],
+    "correct": 2,
+    "explanation": "Cümlede eylemi yapan kişi 'by young students' (genç öğrenciler tarafından) şeklinde belirtilmiştir. 'Geleneksel halk dansları sergilenir' anlamını veren geniş zaman edilgen (Simple Present Passive: am/is/are + V3) yapı 'are performed' doğru cevaptır.",
+    "hint": "İpucu: Cümlede eylemin 'kimin tarafından' yapıldığını gösteren 'by' edatına ve cümlenin edilgen (Passive Voice) anlamına dikkat ediniz."
   }
 ]
