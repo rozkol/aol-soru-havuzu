@@ -1,0 +1,119 @@
+[
+  {
+    "id": "INGILIZCE4-T13-S01",
+    "prompt": "In Türkiye, tea - - - - in large amounts in the Black Sea region.",
+    "choices": [
+      "grows",
+      "is grown",
+      "will grow",
+      "is growing"
+    ],
+    "correct": 1,
+    "explanation": "Çay kendi kendine yetişmekten ziyade insanlar tarafından yetiştirildiği için Geniş Zaman Edilgen Yapı (is grown) kullanılır.",
+    "hint": "İpucu: Özne nesne konumunda olduğundan 'am/is/are + V3' biçimindeki pasif yapıyı tercih ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T13-S02",
+    "prompt": "I enjoy hanging out with friends - - - - have a good sense of humor.",
+    "choices": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correct": 0,
+    "explanation": "İnsanları nitelerken ilgi cümleciklerinde (Relative Clause) 'who' zamiri kullanılır.",
+    "hint": "İpucu: İnsan isimlerini ve kişileri niteleyen ilgi zamirini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T13-S03",
+    "prompt": "If I had enough money, I - - - - a new bicycle for my brother.",
+    "choices": [
+      "buy",
+      "will buy",
+      "would buy",
+      "am buying"
+    ],
+    "correct": 2,
+    "explanation": "Type 2 Conditional yapısında 'if'li kısımda Simple Past (had), ana cümlede ise 'would + V1' kullanılır.",
+    "hint": "İpucu: Gerçek dışı/varsayımsal durum bildiren koşul cümlelerinde ana cümleye getirilecek yardımcı fiili düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T13-S04",
+    "prompt": "Helen : Are you coming to my birthday party tonight? Mark : I wish I - - - -, but I have to study for an exam.",
+    "choices": [
+      "can",
+      "could",
+      "will",
+      "may"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamana ilişkin yetenek veya imkânsızlık belirten dilek cümlelerinde 'I wish + could' yapısı kullanılır.",
+    "hint": "İpucu: 'Wish' kalıbında yetenek/imkân bildirmek için 'can' fiilinin geçmiş zaman halini seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T13-S05",
+    "prompt": "First, wash all the vegetables carefully. Next, chop the onions and tomatoes into small pieces. Then, fry them in a pan. Finally, - - - - hot.",
+    "choices": [
+      "heat the oven",
+      "crack the eggs",
+      "serve the meal",
+      "buy some sugar"
+    ],
+    "correct": 2,
+    "explanation": "Yemek tarifinin son aşamasını bildiren 'Finally' ifadesinden sonra yemeğin servis edilmesi (serve the meal) tamamlayıcıdır.",
+    "hint": "İpucu: Yemek hazırlama sürecinin en son adımı olan servis etme eylemini arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T13-S06",
+    "prompt": "Traveling by plane is - - - - than traveling by train because it saves a lot of time.",
+    "choices": [
+      "fast",
+      "faster",
+      "the fastest",
+      "very fast"
+    ],
+    "correct": 1,
+    "explanation": "İki ulaşım aracı kıyaslanırken ve cümlede 'than' yapısı varken sıfatın comparative hali olan 'faster' seçilmelidir.",
+    "hint": "İpucu: Cümledeki 'than' ipucuna bakarak karşılaştırma (comparative) ekini tespit ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T13-S07",
+    "prompt": "One of the main positive effects of technology is that people can - - - -.",
+    "choices": [
+      "easily access information from anywhere",
+      "suffer from severe back pain",
+      "become addicted to online games",
+      "damage their brain cells"
+    ],
+    "correct": 0,
+    "explanation": "Teknolojinin olumlu etkisi (positive effect) sorulduğu için her yerden bilgiye kolayca erişim seçeneği doğrudur.",
+    "hint": "İpucu: Seçenekler arasından olumsuz bir sağlık veya alışkanlık sorununu değil, faydalı bir durumu arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T13-S08",
+    "prompt": "Nikola Tesla was born in Croatia in 1856. He was a famous inventor and electrical engineer. He is best known for his contributions to the design of the modern alternating current electricity supply system. He moved to the United States in 1884 to work on his inventions. Bu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where was Nikola Tesla born?",
+      "What was Nikola Tesla's profession?",
+      "Why did Nikola Tesla leave the United States?",
+      "When was Nikola Tesla born?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Tesla'nın nerede, ne zaman doğduğu ve mesleği anlatılmıştır ancak ABD'den neden ayrıldığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Paragraftaki bilgileri inceleyip yer almayan soru konusunu belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE4-T13-S09",
+    "prompt": "Sarah : I have a bad headache and I cannot focus on my study.  \nTom : If I were you, I - - - - a doctor immediately.",
+    "choices": [
+      "would see",
+      "see",
+      "will see",
+      "saw"
+    ],
+    "correct": 0,
+    "explanation": "'If I were you' (Senin yerinde olsaydım) tavsiye kalıbından sonra 'would + fiilin yalın hali' (Type 2 Conditional) tercih edilir.",
+    "hint": "İpucu: Varsayımsal durum veya tavsiye bildiren koşul cümlelerinde (Type 2) 'would + fiil' kullanılır."
+  }
+]

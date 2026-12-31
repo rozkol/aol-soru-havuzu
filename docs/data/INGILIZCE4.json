@@ -1038,5 +1038,525 @@
     "correct": 2,
     "explanation": "Cümlede eylemi yapan kişi 'by young students' (genç öğrenciler tarafından) şeklinde belirtilmiştir. 'Geleneksel halk dansları sergilenir' anlamını veren geniş zaman edilgen (Simple Present Passive: am/is/are + V3) yapı 'are performed' doğru cevaptır.",
     "hint": "İpucu: Cümlede eylemin 'kimin tarafından' yapıldığını gösteren 'by' edatına ve cümlenin edilgen (Passive Voice) anlamına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T09-S01",
+    "prompt": "Tom : I need to move these heavy boxes to the store room. - - - -?\nJerry : Of course, I can help you with them.",
+    "choices": [
+      "Could you please give me a hand",
+      "Would you like to buy a new box",
+      "Should I take a short break",
+      "Can you wash the dishes first"
+    ],
+    "correct": 0,
+    "explanation": "'Give someone a hand' kalıbı birine yardım etmek anlamına gelir. Jerry 'Of course, I can help you' dediği için Tom yardım istemiştir.",
+    "hint": "İpucu: Tom ağır kutuları taşımak için karşısındakinden yardım talep etmektedir."
+  },
+  {
+    "id": "INGILIZCE4-T09-S02",
+    "prompt": "If you have a sore throat and a high fever, you - - - -.",
+    "choices": [
+      "should eat too much junk food",
+      "should see a doctor immediately",
+      "have to stay up late at night",
+      "will buy a new laptop"
+    ],
+    "correct": 1,
+    "explanation": "Boğaz ağrısı ve yüksek ateşi olan birisinin hemen doktora görünmesi (should see a doctor) uygun bir tavsiyedir.",
+    "hint": "İpucu: Sağlık sorunu yaşayan bir kişinin yapması gereken mantıklı tavsiyeyi seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T09-S03",
+    "prompt": "In many Mediterranean countries, fresh vegetables and fruits - - - - at local markets every weekend.",
+    "choices": [
+      "sell",
+      "are sold",
+      "were selling",
+      "will sell"
+    ],
+    "correct": 1,
+    "explanation": "Geniş zamanda edilgen (Present Simple Passive) cümle yapısı 'am/is/are + V3' şeklindedir. Çoğul özne için 'are sold' kullanılır.",
+    "hint": "İpucu: Öznenin eylemi yapan değil, eylemden etkilenen nesne olduğunu göz önünde bulundurarak edilgen (passive) yapıyı bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T09-S04",
+    "prompt": "I want to join a book club - - - - organizes weekly reading events for teenagers.",
+    "choices": [
+      "who",
+      "which",
+      "whose",
+      "where"
+    ],
+    "correct": 1,
+    "explanation": "Cansız varlık veya bir organizasyonu/kulübü nitelemek için 'which' ilgi zamiri (relative pronoun) kullanılır.",
+    "hint": "İpucu: Bir kulübü veya cansız varlığı tanımlarken kullanılan ilgi zamirini tercih ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T09-S05",
+    "prompt": "If Sarah - - - - more spare time, she would learn how to play the piano.",
+    "choices": [
+      "has",
+      "had",
+      "will have",
+      "is having"
+    ],
+    "correct": 1,
+    "explanation": "Type 2 Conditional yapısında 'If'li cümlede Simple Past Tense (V2) kullanılır. Bu nedenle 'had' doğru yanıttır.",
+    "hint": "İpucu: Şu anki hayali durumları anlatan Type 2 Conditional yapısının 'If' cümlesindeki zaman çekimini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T09-S06",
+    "prompt": "This red coat costs 400 TL, but the brown coat costs 750 TL. \nTherefore, the red coat is - - - - than the brown coat.",
+    "choices": [
+      "cheap",
+      "cheaper",
+      "the cheapest",
+      "more expensive"
+    ],
+    "correct": 1,
+    "explanation": "400 TL olan kaban, 750 TL olan kabandan daha ucuzdur. Karşılaştırma yapısı 'cheaper than' şeklinde tamamlanır.",
+    "hint": "İpucu: İki ürünün fiyatı karşılaştırılmaktadır ve 'than' yapısına dikkat edilmelidir."
+  },
+  {
+    "id": "INGILIZCE4-T09-S07",
+    "prompt": "Customer : How much are these leather boots?\nShop assistant : They are 850 TL.\nCustomer : Okay, I’ll buy them. - - - -?\nShop assistant : You can pay with credit card or in cash over there.",
+    "choices": [
+      "Where can I park my car",
+      "What is the ingredient of this cake",
+      "How can I pay for them",
+      "What time does the film start"
+    ],
+    "correct": 2,
+    "explanation": "Tezgâhtarın 'kredi kartı veya nakit ile ödeyebilirsiniz' cevabına karşılık müşteri 'Nasıl ödeyebilirim?' (How can I pay for them?) sorusunu sormalıdır.",
+    "hint": "İpucu: Tezgahtarın ödeme seçeneklerini açıkladığı cevaba karşılık gelen soruyu seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T09-S08",
+    "prompt": "First, slice the bread. Next, spread some butter on it. Then, add a slice of cheese. Finally, - - - -.",
+    "choices": [
+      "chop the onions into small pieces",
+      "boil the water in a large pot",
+      "toast the sandwich for two minutes",
+      "peel the apples carefully"
+    ],
+    "correct": 2,
+    "explanation": "Sandviç hazırlama adımlarının son aşaması (Finally) sandviçi ısıtmak/tost yapmaktır ('toast the sandwich for two minutes').",
+    "hint": "İpucu: Sandviç hazırlama sürecinin son aşamasıyla mantıksal olarak uyuşan adımı seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T09-S09",
+    "prompt": "Oktay Sinanoğlu was born in Bari, Italy in 1935. He was a famous Turkish chemist and academician. He became a full professor at Yale University at the age of 26, making him one of the youngest professors in Yale's history. He published many research papers on molecular biology and quantum chemistry.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "When was Oktay Sinanoğlu born?",
+      "Where was Oktay Sinanoğlu born?",
+      "What was Oktay Sinanoğlu's profession?",
+      "How many books did Oktay Sinanoğlu write?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Oktay Sinanoğlu'nun doğum yılı (1935), doğum yeri (Bari, Italy) ve mesleği (chemist and academician) belirtilmiştir. Kaç tane kitap yazdığına dair bilgi yer almamaktadır.",
+    "hint": "İpucu: Metinde doğum tarihi, doğum yeri ve meslek bilgisi verilmiştir; fakat yazılan kitap sayısı yer almamaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T09-S10",
+    "prompt": "Waiter : Would you like anything else after your meal?\nCustomer : No, thank you. - - - -?\nWaiter : Sure, sir. I’ll bring it right away.",
+    "choices": [
+      "What time does the movie start",
+      "Could I have the bill, please",
+      "Where is the nearest supermarket",
+      "How do you cook traditional dishes"
+    ],
+    "correct": 1,
+    "explanation": "Yemeğin sonunda müşterinin 'Başka bir şey ister misiniz?' sorusuna verileceği en uygun yanıt hesabı istemektir ('Could I have the bill, please?'). Garsonun 'Hemen getiriyorum' yanıtı da bunu doğrular.",
+    "hint": "İpucu: Yemeğin sonunda restoranda garsona yöneltilen ve garsonun 'hemen getiriyorum' diyerek yanıtlayabileceği isteği düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T10-S01",
+    "prompt": "Paul : I can’t carry these heavy grocery bags alone. - - - -?\nDavid : Sure, let me help you.",
+    "choices": [
+      "Could you give me a hand",
+      "Should I take a coat",
+      "Do you eat vegetables",
+      "Will you go to bed early"
+    ],
+    "correct": 0,
+    "explanation": "\"Could you give me a hand?\" (Bana yardım edebilir misin?) ricası, \"Sure, let me help you.\" cevabı ile tam bir uyum sağlar.",
+    "hint": "İpucu: Karşı taraftan yardım istemek için kullanılan kibar rica kalıbını aramalısınız."
+  },
+  {
+    "id": "INGILIZCE4-T10-S02",
+    "prompt": "In our school, recycling bins - - - - by students to keep the environment clean.",
+    "choices": [
+      "are used",
+      "used",
+      "will use",
+      "is using"
+    ],
+    "correct": 0,
+    "explanation": "\"Recycling bins\" çoğul öznedir ve edilgen (passive voice) geniş zaman yapısında \"are used\" kullanılır.",
+    "hint": "İpucu: Cümlenin öznesi olan \"recycling bins\" çoğuldur ve geniş zaman edilgen (passive) yapı gerektirir."
+  },
+  {
+    "id": "INGILIZCE4-T10-S03",
+    "prompt": "Carol : What do people do during the Harvest Festival?\nBrian : - - - -.",
+    "choices": [
+      "It is in the middle of winter",
+      "Fresh fruits and vegetables are shared",
+      "It costs twenty dollars",
+      "I bought a new sweater yesterday"
+    ],
+    "correct": 1,
+    "explanation": "Festival süresince ne yapıldığı sorusuna verilecek en uygun yanıt \"Fresh fruits and vegetables are shared\" (Taze meyve ve sebzeler paylaşılır) seçeneğidir.",
+    "hint": "İpucu: Festivalde gerçekleştirilen bir etkinliği veya geleneği tarif eden seçeneğe odaklanın."
+  },
+  {
+    "id": "INGILIZCE4-T10-S04",
+    "prompt": "I prefer using a computer - - - - has a high-speed Internet connection.",
+    "choices": [
+      "who",
+      "which",
+      "when",
+      "where"
+    ],
+    "correct": 1,
+    "explanation": "\"A computer\" bir cansız varlık/eşya olduğu için bağlaç olarak \"which\" sıfat cümleciği zamiri kullanılır.",
+    "hint": "İpucu: Nitelediği isim bir nesne (\"computer\") olduğunda hangi bağlacın (relative pronoun) kullanıldığını hatırlayın."
+  },
+  {
+    "id": "INGILIZCE4-T10-S05",
+    "prompt": "I don't have enough money today. If I - - - - extra money, I would buy that blue suit.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "If Clause Type 2 (varsayımsal/hayali durumlar) yapısında \"if\" ile başlayan cümlecikte Simple Past Tense (\"had\") kullanılır.",
+    "hint": "İpucu: Ana cümlede \"would buy\" (would + V0) kullanıldığı için yan cümlede geçmiş zaman (Simple Past) hali seçilmelidir."
+  },
+  {
+    "id": "INGILIZCE4-T10-S06",
+    "prompt": "Kevin : I feel very tired because I have a very busy work schedule.\nTina : I wish you - - - - more free time to rest.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "are having"
+    ],
+    "correct": 0,
+    "explanation": "Şimdiki zamanda bulunulan durumla ilgili dilek ifade edilirken \"I wish\" kalıbından sonra fiilin geçmiş zaman hali (\"had\") tercih edilir.",
+    "hint": "İpucu: Şu anki duruma yönelik dilek bildiren \"I wish\" yapısından sonra fiilin hangi zamanda çekimlendiğine dikkat edin."
+  },
+  {
+    "id": "INGILIZCE4-T10-S07",
+    "prompt": "Shop assistant : How would you like to pay for these boots?\nCustomer : - - - -.",
+    "choices": [
+      "In cash",
+      "It is size 40",
+      "They look very small",
+      "I like the red one"
+    ],
+    "correct": 0,
+    "explanation": "Mağaza görevlisinin ödemenin ne şekilde yapılacağını sorması üzerine müşteri \"In cash\" (Nakit olarak) şeklinde yanıt verir.",
+    "hint": "İpucu: Mağaza görevlisinin ödeme yöntemini soran sorusuna yanıt oluşturan ifadeyi bulun."
+  },
+  {
+    "id": "INGILIZCE4-T10-S08",
+    "prompt": "To make a delicious cake, first put flour, sugar and cocoa in a bowl. Then, add milk and oil. - - - - all the ingredients together before baking.",
+    "choices": [
+      "Peel",
+      "Mix",
+      "Boil",
+      "Chop"
+    ],
+    "correct": 1,
+    "explanation": "Tarif adımında malzemelerin fırınlanmadan önce bir arada karıştırılması gerektiği belirtilmektedir (\"Mix\").",
+    "hint": "İpucu: Malzemeleri fırına vermeden önce bir kapta homojen hale getirme eylemini gösteren kelimeyi seçin."
+  },
+  {
+    "id": "INGILIZCE4-T10-S09",
+    "prompt": "Cahit Arf was born in 1910 in Thessaloniki. He was a Turkish mathematician. He is known for the Arf invariant in mathematics. He studied at École Normale Supérieure in Paris and completed his doctorate at the University of Göttingen. He received the TÜBİTAK Science Award in 1974.\n\nWhich question DOES NOT have an answer in the text?",
+    "choices": [
+      "Where was Cahit Arf born?",
+      "What was his profession?",
+      "How many books did he write?",
+      "When did he receive the TÜBİTAK Science Award?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde doğum yeri (Thessaloniki), mesleği (mathematician) ve ödül tarihi (1974) yer almaktadır; ancak kaç kitap yazdığı bilgisi (How many books did he write?) yoktur.",
+    "hint": "İpucu: Metinde verilen bilgileri inceleyerek hakkında hiçbir detay bulunmayan soruyu tespit edin."
+  },
+  {
+    "id": "INGILIZCE4-T10-S10",
+    "prompt": "My sister prefers working with colleagues - - - - are friendly and helpful.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correct": 1,
+    "explanation": "Cümlede insanları (meslektaşları) niteleyen bir ilgi zamiri (relative pronoun) kullanılması gerekmektedir. İnsanları nitelemek için 'who' kelimesi kullanılır.",
+    "hint": "İpucu: Boşluktan önceki 'colleagues' (meslektaşlar) ismi insanları ifade ettiği için kişileri niteleyen ilgi zamirini tercih etmelisiniz."
+  },
+  {
+    "id": "INGILIZCE4-T11-S01",
+    "prompt": "Arthur : I can’t carry this heavy box to the car by myself. - - - -?\nLiam : Of course! Let’s lift it together.",
+    "choices": [
+      "Could you please give me a hand",
+      "Should I buy a new suitcase",
+      "Would you like to watch a movie",
+      "Do you want to go to the park"
+    ],
+    "correct": 0,
+    "explanation": "Arthur tek başına ağır kutuyu taşıyamadığı için yardım istemektedir. 'Could you please give me a hand?' (Bana yardım edebilir misiniz?) ifadesi bu duruma uygundur.",
+    "hint": "İpucu: Birinden fiziksel bir iş için yardım isterken kullanılan nazik rica kalıbını aramalısınız."
+  },
+  {
+    "id": "INGILIZCE4-T11-S02",
+    "prompt": "If you want to protect your skin from harmful sun rays in summer, you - - - -.",
+    "choices": [
+      "should wear sunscreen regularly",
+      "must waste too much water",
+      "have to eat junk food every day",
+      "should sleep very late at night"
+    ],
+    "correct": 0,
+    "explanation": "Yazın cildi zararlı güneş ışınlarından korumak için tavsiye edilen eylem 'güneş kremi sürmek'tir (should wear sunscreen regularly).",
+    "hint": "İpucu: Güneşin zararlı ışınlarına karşı cilt sağlığını koruyacak mantıklı tavsiyeyi seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE4-T11-S03",
+    "prompt": "I read an inspiring article yesterday about a female scientist - - - - invented a portable medical device for children.",
+    "choices": [
+      "which",
+      "when",
+      "who",
+      "where"
+    ],
+    "correct": 2,
+    "explanation": "Nitelediğimiz sözcük bir insan (a female scientist) olduğu için ilgi zamiri (Relative Pronoun) olarak 'who' tercih edilir.",
+    "hint": "İpucu: Nitelediğimiz isim bir insan (bilim insanı) olduğu için kişileri niteleyen bağlacı seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE4-T11-S04",
+    "prompt": "Daniel : Why don't you travel around South America this summer?\nOliver : I would definitely go there if I - - - - enough savings in my bank account.",
+    "choices": [
+      "have",
+      "had",
+      "will have",
+      "am having"
+    ],
+    "correct": 1,
+    "explanation": "Gerçekleşmesi varsayımsal/hayali olan durumlar için Type 2 Conditional yapısı kullanılır. 'would + V1' ana cümlede yer aldığı için if'li kısım Simple Past Tense (had) olmalıdır.",
+    "hint": "İpucu: ikinci tip şart cümlelerinde (Type 2 Conditional), 'If' ile başlayan yan cümlede geçmiş zaman (Past Simple) kullanılır."
+  },
+  {
+    "id": "INGILIZCE4-T11-S05",
+    "prompt": "I am very busy with my final exams this week. I wish I - - - - free time to go to the concert with my friends.",
+    "choices": [
+      "have",
+      "will have",
+      "had",
+      "am having"
+    ],
+    "correct": 2,
+    "explanation": "Şu anki zamanla ilgili dilek ve pişmanlıklar söylenirken 'I wish' kalıbından sonra fiilin geçmiş zaman hali (Past Simple -> had) kullanılır.",
+    "hint": "İpucu: Şu anki duruma dair gerçekleşmesi istenen dileklerde (Wish Clause) Simple Past Tense tercih edilir."
+  },
+  {
+    "id": "INGILIZCE4-T11-S06",
+    "prompt": "Device | Battery Life\nSmartwatch | 24 hours\nTablet | 10 hours\nE-reader | 40 hours\n\nAccording to the table above, the e-reader has - - - - battery life of all three devices.",
+    "choices": [
+      "longer",
+      "the longest",
+      "long",
+      "as long as"
+    ],
+    "correct": 1,
+    "explanation": "Üç cihaz arasında karşılaştırma yapılıp e-okuyucunun en uzun pil ömrüne sahip olduğu gösterilmektedir. 'of all' kalıbı en üstünlük (Superlative -> the longest) gerektirir.",
+    "hint": "İpucu: İki şeyden fazlası karşılaştırılırken ve grubun en üstünü belirtilirken Superlative (the + -est) yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE4-T11-S07",
+    "prompt": "First, wash the vegetables carefully. Next, chop the tomatoes and cucumbers into small pieces. Then, add olive oil and lemon juice into the bowl. Finally, - - - - well before serving.",
+    "choices": [
+      "heat the oven to 200 degrees",
+      "mix all the ingredients",
+      "peel the potatoes slowly",
+      "crack three fresh eggs"
+    ],
+    "correct": 1,
+    "explanation": "Tarifin son adımında malzemeler kaseye eklendikten sonra servis yapmadan önce 'tüm malzemeleri iyice karıştırın' (mix all the ingredients) ifadesi mantıklıdır.",
+    "hint": "İpucu: Salata yapımının son aşamasında sos ve doğranmış malzemeler eklendikten sonra ne yapılması gerektiğini bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T11-S08",
+    "prompt": "Prof. Dr. Mazhar Osman was a pioneer of modern psychiatry in Türkiye. He founded the Bakırköy Psychiatric Hospital in İstanbul. Throughout his life, he dedicated himself to improving mental health treatments and educating young medical professionals in the country.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Who was Prof. Dr. Mazhar Osman?",
+      "What did he establish in İstanbul?",
+      "What was his main area of work?",
+      "When was he born?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Mazhar Osman'ın kim olduğu (pioneer of modern psychiatry), neresi kurduğu (Bakırköy Psychiatric Hospital) ve uzmanlık alanı anlatılmaktadır ancak doğum yılı/tarihi (When was he born?) verilmemiştir.",
+    "hint": "İpucu: Metinde zaman belirten sayısal bir veri (doğum yılı) bulunup bulunmadığını kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T11-S09",
+    "prompt": "During the spring festival, delicious traditional dishes - - - - to all the guests in the village.",
+    "choices": [
+      "prepare",
+      "are prepared",
+      "prepared",
+      "will prepare"
+    ],
+    "correct": 1,
+    "explanation": "Cümle geniş zamanda pasif (Passive Voice) yapı gerektirmektedir. Özne çoğul (dishes) olduğu için 'are prepared' doğru cevaptır.",
+    "hint": "İpucu: Cümlede eylemi yapan değil eylemden etkilenen nesne öne geçmiştir; geniş zaman edilgen (Passive Voice) yapısını dikkate alınız."
+  },
+  {
+    "id": "INGILIZCE4-T11-S10",
+    "prompt": "Shop assistant : May I help you find something?\nCustomer : Yes, I am looking for a coat.\nShop assistant : What colour do you prefer?\nCustomer : - - - -.",
+    "choices": [
+      "I wear medium size",
+      "A dark green one, please",
+      "I will pay by credit card",
+      "It is over ninety TL"
+    ],
+    "correct": 1,
+    "explanation": "Tezgahtarın 'Hangi rengi tercih edersiniz?' (What colour do you prefer?) sorusuna verilecek uygun yanıt renk belirten 'A dark green one, please' ifadesidir.",
+    "hint": "İpucu: Tezgahtarın sorusundaki 'colour' (renk) kelimesine dikkat ederek uygun seçeneği belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S01",
+    "prompt": "David : I can't reach the top shelf to get that dictionary. - - - -?\nPaul : Sure, I'll get it for you right away.",
+    "choices": [
+      "Could you please give me a hand",
+      "Should I buy a new dictionary",
+      "Will you watch TV with me",
+      "Can I borrow your pencil"
+    ],
+    "correct": 0,
+    "explanation": "David yardım istediği ve Paul da 'Sure, I'll get it for you...' (Tabii, hemen alayım) şeklinde yanıt verdiği için 'Could you please give me a hand?' (Bana yardım edebilir misin?) ricası uygundur.",
+    "hint": "İpucu: Birinden yardım isterken kullanılan nazik rica kalıbını ve diyaloğun devamındaki yanıtı göz önüne alınız."
+  },
+  {
+    "id": "INGILIZCE4-T12-S02",
+    "prompt": "If you have a very bad headache and feel dizzy, you - - - -.",
+    "choices": [
+      "should see a doctor as soon as possible",
+      "must eat a lot of junk food",
+      "should turn up the volume of the radio",
+      "have to sleep late at night"
+    ],
+    "correct": 0,
+    "explanation": "Şiddetli baş ağrısı ve baş dönmesi gibi bir sağlık şikâyeti durumunda 'en kısa sürede bir doktora görünmelisin' (should see a doctor as soon as possible) tavsiyesi mantıklı ve doğrudur.",
+    "hint": "İpucu: Sağlık rahatsızlığına yönelik uygun tavsiye belirten kalıbı seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S03",
+    "prompt": "Every year, colorful lanterns - - - - in the streets by the local people to celebrate the festival.",
+    "choices": [
+      "hung",
+      "are hung",
+      "will hang",
+      "are hanging"
+    ],
+    "correct": 1,
+    "explanation": "Cümlenin öznesi 'colorful lanterns' eylemi yapan değil etkilenen durumundadır. Geniş zamanda edilgen yapı (are + V3 = are hung) kullanılması gerekir.",
+    "hint": "İpucu: 'Fenerler sokaklara asılır' anlamını veren geniş zaman edilgen (passive voice) yapısını seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S04",
+    "prompt": "I am looking for a laptop - - - - has a long battery life and a light design.",
+    "choices": [
+      "who",
+      "where",
+      "which",
+      "when"
+    ],
+    "correct": 2,
+    "explanation": "İnsan dışındaki nesne ve varlıkları (laptop) nitelemek için ilgi zamiri olarak 'which' kullanılır.",
+    "hint": "İpucu: Boşluktan önceki sözcük bir eşya/nesne olduğu için cansız varlıklar için kullanılan ilgi zamirini düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S05",
+    "prompt": "If I - - - - more time, I would join the pottery workshop with you.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "Varsayımsal durumları belirten 2. Tip koşul cümlelerinde (If Clause Type 2) 'If'li cümlecikte Simple Past Tense ('had') kullanılır.",
+    "hint": "İpucu: Ana cümledeki 'would join' yapısından hareketle koşul cümlesinin zaman uyumuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S06",
+    "prompt": "Julia : Are you coming to the concert tonight?\nMark : I wish I - - - - come, but I have to prepare a presentation for tomorrow.",
+    "choices": [
+      "will",
+      "could",
+      "may",
+      "should"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamandaki bir imkânsızlıktan veya gelememe durumundan duyulan dileği ifade etmek için 'wish + could' kalıbı tercih edilir.",
+    "hint": "İpucu: Konsere gidemeyecek olan Mark'ın yetenek veya imkân dileğini gösteren kipi arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T12-S07",
+    "prompt": "Traveling by train is usually - - - - than traveling by bus during long journeys.",
+    "choices": [
+      "comfortable",
+      "more comfortable",
+      "the most comfortable",
+      "as comfortable"
+    ],
+    "correct": 1,
+    "explanation": "İki durum karşılaştırılırken ve cümlede 'than' edatı bulunurken uzun sıfatların başına 'more' getirilir ('more comfortable').",
+    "hint": "İpucu: Boşluktan hemen sonra gelen 'than' sözcüğüne dikkat ederek karşılaştırma (comparative) yapısını seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S08",
+    "prompt": "To make a fresh green salad, first wash all the vegetables thoroughly. Next, chop the lettuce and tomatoes. Then, - - - - some olive oil and lemon juice before serving.",
+    "choices": [
+      "add",
+      "boil",
+      "bake",
+      "crack"
+    ],
+    "correct": 0,
+    "explanation": "Salata yapım adımında zeytinyağı ve limon suyu salataya 'eklenir' (add). Haşlamak (boil) veya fırınlamak (bake) sıvı soslar için uygun değildir.",
+    "hint": "İpucu: Yemek tarifindeki adımlara göre sos malzemelerinin salataya uygulanma eylemini temsil eden fiili bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S09",
+    "prompt": "Customer : Excuse me, do you have this jacket in a smaller size?\nShop assistant : - - - -.",
+    "choices": [
+      "Let me check the stock in the back room for you",
+      "I would like to pay by credit card",
+      "It is made of traditional chocolate",
+      "You should eat more healthy food"
+    ],
+    "correct": 0,
+    "explanation": "Müşterinin ceket için daha küçük beden sorması üzerine tezgahtarın 'Arka odadaki stoğu sizin için kontrol edeyim' demesi diyaloğu anlamca doğru tamamlar.",
+    "hint": "İpucu: Mağazada beden soran bir müşteriye tezgahtarın verebileceği en mantıklı yanıtı seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T12-S10",
+    "prompt": "Marie Curie was born in Warsaw, Poland in 1867. She was a famous physicist and chemist who conducted pioneering research on radioactivity. She was the first woman to win a Nobel Prize and the only person to win Nobel Prizes in two different scientific fields. She passed away in 1934.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where was Marie Curie born?",
+      "In which year did Marie Curie pass away?",
+      "What was the name of Marie Curie's husband?",
+      "In how many different scientific fields did she win Nobel Prizes?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Marie Curie'nin doğduğu yer (Warsaw, Poland), vefat yılı (1934) ve Nobel Ödülü kazandığı alan sayısı (two) belirtilmiştir fakat eşinin ismi (husband's name) verilmemiştir.",
+    "hint": "İpucu: Metni dikkatlice okuyup metinde açıkça bahsedilmeyen seçeneği belirleyiniz."
   }
 ]
