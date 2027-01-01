@@ -3508,5 +3508,265 @@
     "correct": 1,
     "explanation": "Metinde Bell'in doğum yılı (1847), ne icat ettiği (telephone) ve nerede vefat ettiği (Canada) belirtilmiştir; ancak nerede üniversite okuduğundan bahsedilmemiştir.",
     "hint": "İpucu: Metni tarayarak üniversite eğitimi veya diploma ile ilgili bir ifadenin geçip geçmediğini kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S01",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTom : I have an important exam early tomorrow morning.\nMother : Then, you should - - - -.",
+    "choices": [
+      "go to bed early",
+      "eat too much candy",
+      "waste time on the computer",
+      "wake up very late"
+    ],
+    "correct": 0,
+    "explanation": "Sabah erken bir sınavı olan birine verilecek en mantıklı tavsiye erken uyumasıdır ('go to bed early').",
+    "hint": "İpucu: Sınava erken kalkıp dinç gidebilmek için önceki gece ne yapılması gerektiğine odaklanınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S02",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIn many Asian cultures, special food - - - - to celebrate the arrival of spring.",
+    "choices": [
+      "prepares",
+      "is prepared",
+      "was preparing",
+      "will prepare"
+    ],
+    "correct": 1,
+    "explanation": "'Special food' (özel yemek) eylemi kendisi yapmaz, hazırlanır. Geniş zaman edilgen yapı 'am/is/are + V3' gerektirdiğinden 'is prepared' doğru cevaptır.",
+    "hint": "İpucu: Cümlenin öznesinin işi yapan değil, işten etkilenen (edilgen/passive) olduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S03",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nA volunteer is a person - - - - helps other people without expecting money in return.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correct": 1,
+    "explanation": "Nitelenen öge 'a person' (bir insan) olduğu için sıfat cümleciğinde insanları niteleyen 'who' ilgi zamiri kullanılmalıdır.",
+    "hint": "İpucu: Boşluktan önce tanımlanan kelimenin bir nesne mi yoksa bir insan mı olduğuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S04",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIf I - - - - a car, I would drive to work every day instead of taking the bus.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "İkinci cümlecikte 'would drive' (would + V1) kullanıldığından bu bir Type 2 Conditional yapısıdır. 'If' cümlesinde fiilin ikinci hali ('Past Simple') olan 'had' kullanılmalıdır.",
+    "hint": "İpucu: Temel cümledeki 'would + fiil' yapısının Type 2 koşul cümlesi gerektirdiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S05",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nMark : Can you come to my graduation ceremony this afternoon?\nDavid : I’m really sorry. I wish I - - - - free, but I have to attend a business meeting.",
+    "choices": [
+      "am",
+      "were",
+      "will be",
+      "can be"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamana ait bir dilek veya pişmanlık ifade edilirken 'wish' yapısından sonra Past Simple (özellikle 'were') kullanılır.",
+    "hint": "İpucu: 'I wish' yapısından sonra şimdiki zamanı hayal ederken fiilin geçmiş zaman halinin kullanıldığını anımsayınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S06",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nShop assistant : How does the jacket fit?\nCustomer : It’s too small. - - - -?\nShop assistant : Of course, here is a large size.",
+    "choices": [
+      "Do you have a larger size",
+      "Where can I park my car",
+      "How would you like to pay",
+      "What time does the mall close"
+    ],
+    "correct": 0,
+    "explanation": "Ceketin küçük geldiğini söyleyen bir müşteri, tezgâhtardan daha büyük bir beden istemektedir ('Do you have a larger size?'). Tezgâhtar da 'tabii ki, buyrun large beden' diyerek yanıt vermiştir.",
+    "hint": "İpucu: Tezgâhtarın 'Of course, here is a large size' cevabına uygun düşen kıyafet bedeni sorusunu bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S07",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTo make a fresh fruit salad, first wash the apples and pears. Then, - - - - them into small pieces and put them in a bowl.",
+    "choices": [
+      "freeze",
+      "boil",
+      "chop",
+      "bake"
+    ],
+    "correct": 2,
+    "explanation": "Meyve salatası yaparken meyveler yıkanır ve küçük parçalara doğranır ('chop').",
+    "hint": "İpucu: Meyve salatası hazırlarken meyveleri küçük parçalara ayırma eylemini belirten mutfak fiilini arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S08",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nSmartphone A has a battery life of 18 hours, but Smartphone B lasts only 10 hours. Therefore, Smartphone A’s battery life is - - - - than Smartphone B’s.",
+    "choices": [
+      "longer",
+      "longest",
+      "the longest",
+      "very long"
+    ],
+    "correct": 0,
+    "explanation": "İki cihazın pil ömrü karşılaştırılmaktadır ve cümlede 'than' yapısı yer almaktadır. Tek heceli 'long' sıfatı karşılaştırmada 'longer' biçimini alır.",
+    "hint": "İpucu: Boşluktan sonra gelen 'than' sözcüğü iki nesnenin karşılaştırıldığını gösterir."
+  },
+  {
+    "id": "INGILIZCE4-T28-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nEmma : Why do you think spending too much time online is bad for teenagers?\nBrian : Because they - - - -.",
+    "choices": [
+      "can learn foreign languages easily",
+      "keep in touch with relatives abroad",
+      "often have sleep problems and back pain",
+      "find scientific information much faster"
+    ],
+    "correct": 2,
+    "explanation": "İnternetin olumsuz etkileri sorulmuştur. Diğer üç seçenek internetin faydalarından bahsederken, 'often have sleep problems and back pain' (uyku sorunları ve sırt ağrısı yaşamak) olumsuz bir sonuçtur.",
+    "hint": "İpucu: Soruda aşırı ekran kullanımının olumsuz (kötü) yönü sorgulanmaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T28-S10",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nOliver : Would you like to play computer games with us?\nSam : No, thanks. I’d rather - - - - for tomorrow's history exam.",
+    "choices": [
+      "study",
+      "to study",
+      "studying",
+      "studied"
+    ],
+    "correct": 0,
+    "explanation": "İngilizcede tercih bildiren 'would rather' ('d rather) yapısından sonra fiil hiçbir ek almadan yalın hâlde (V1) kullanılır. Bu nedenle boşluğa 'study' getirilmelidir.",
+    "hint": "İpucu: 'Would rather' yapısından sonra fiilin ek alıp almadığına (to, -ing veya -ed) dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T29-S01",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nKevin : These heavy grocery bags are too difficult to carry alone. - - - -?\nPaul : No problem at all, let me take two of them.",
+    "choices": [
+      "Could you give me a hand",
+      "Should I turn off the lights",
+      "Can you lend me your jacket",
+      "Would you like some orange juice"
+    ],
+    "correct": 0,
+    "explanation": "Kevin ağır poşetleri taşımakta zorlandığını belirttiğinde Paul yardım teklifini kabul etmektedir. Bu durumda yardım istemek için 'Could you give me a hand?' (Bana yardım edebilir misin / el atabilir misin?) ifadesi uygundur.",
+    "hint": "İpucu: Ağır eşyaları taşırken birinden yardım rica etmek için kullanılan kalıbı düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T29-S02",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nMillions of traditional paper lanterns - - - - into the sky during the festival in Thailand every year.",
+    "choices": [
+      "released",
+      "are released",
+      "will release",
+      "are releasing"
+    ],
+    "correct": 1,
+    "explanation": "Cümlede her yıl gerçekleşen genel bir eylem (every year) ve eylemi yapan yerine etkilenen nesne (fenerler) özne konumundadır. Bu nedenle Geniş Zaman Edilgen Yapı (Simple Present Passive: am/is/are + V3) olan 'are released' kullanılmalıdır.",
+    "hint": "İpucu: Öznemiz 'fenerler' olduğu için eylemi kendisi yapmaz, başkaları tarafından gökyüzüne bırakılır (edilgen çatı)."
+  },
+  {
+    "id": "INGILIZCE4-T29-S03",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nI bought a new wireless mouse - - - - works much faster than my old one.",
+    "choices": [
+      "who",
+      "whose",
+      "which",
+      "where"
+    ],
+    "correct": 2,
+    "explanation": "Cümlede nitelenen isim 'a new wireless mouse' (yeni bir kablosuz fare) bir nesne/cansız varlık olduğu için bağlaç olarak 'which' (veya 'that') kullanılır.",
+    "hint": "İpucu: Cansız varlıkları ve nesneleri tanımlayan ilgi zamirini (relative pronoun) hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T29-S04",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nCustomer : I want to buy this green sweater, but it is too tight.\nShop assistant : - - - -?\nCustomer : Large, please.",
+    "choices": [
+      "What size do you wear",
+      "How would you like to pay",
+      "Where are the fitting rooms",
+      "How much does this dress cost"
+    ],
+    "correct": 0,
+    "explanation": "Müşteri 'Large, please' (Large beden, lütfen) cevabını verdiğine göre tezgahtar beden ölçüsünü sormuştur. Doğru soru 'What size do you wear?' ifadesidir.",
+    "hint": "İpucu: Verilen yanıtta giysi bedeni (Large) belirtilmiştir."
+  },
+  {
+    "id": "INGILIZCE4-T29-S05",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nModel X weights 150 grams, but Model Y weights 210 grams. Therefore, Model X is - - - - than Model Y.",
+    "choices": [
+      "lighter",
+      "light",
+      "the lightest",
+      "heavier"
+    ],
+    "correct": 0,
+    "explanation": "Model X 150 gram, Model Y ise 210 gramdır. Dolayısıyla Model X, Model Y'den 'daha hafif'tir (lighter than).",
+    "hint": "İpucu: 150 gram, 210 gramdan daha az ağırlıktadır; kıyaslama için 'than' ile kullanılan sıfata dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T29-S06",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTo make a delicious soup, first heat some butter in a pot. - - - -, add the chopped onions and fry them for three minutes.",
+    "choices": [
+      "Finally",
+      "Then",
+      "At last",
+      "To finish"
+    ],
+    "correct": 1,
+    "explanation": "Yemek tariflerinde sıralama adımlarında 'first' (ilk olarak) adımından sonra bir sonraki aşamaya geçerken 'Then' (Daha sonra / Ardından) kullanılır. 'Finally' ve 'At last' son aşama içindir.",
+    "hint": "İpucu: 'İlk olarak' adımından hemen sonra gelen ikinci aşamayı bağlayan sözcüğü arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T29-S07",
+    "prompt": "Spending long hours on the Internet causes many problems. Young people don't go outside to play with their friends, so they feel isolated and lonely. In addition, sitting in front of a monitor all day leads to obesity and severe neck pain.\n\nBu metne getirilebilecek en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "Tips for Faster Internet Connection",
+      "Advantages of Online Education",
+      "Drawbacks of Excessive Internet Use",
+      "Popular Online Video Games"
+    ],
+    "correct": 2,
+    "explanation": "Metinde internette uzun saatler geçirmenin getirdiği sorunlar (yalnızlık, obezite, boyun ağrısı) anlatılmaktadır. Bu nedenle en uygun başlık 'Drawbacks of Excessive Internet Use' (Aşırı İnternet Kullanımının Dezavantajları / Sakıncaları) olmalıdır.",
+    "hint": "İpucu: Metin internetin faydalarını mı yoksa aşırı kullanımın getirdiği olumsuzlukları mı vurguluyor?"
+  },
+  {
+    "id": "INGILIZCE4-T29-S08",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTraditional costumes - - - - by dancers during the national festival every year.",
+    "choices": [
+      "wear",
+      "are worn",
+      "will wear",
+      "were wearing"
+    ],
+    "correct": 1,
+    "explanation": "Cümlede her yıl tekrarlanan bir eylem ('every year') ve eylemi yapan yerine nesnenin öznede olduğu edilgen (passive) bir yapı bulunmaktadır. Çoğul özne olan 'Traditional costumes' için Geniş Zaman edilgen biçimi 'are + fiilin üçüncü hali' (are worn) olmalıdır.",
+    "hint": "İpucu: Cümlede eylemi gerçekleştiren kişi değil, giyilen giysiler vurgulanmaktadır; bu nedenle geniş zamanda edilgen (passive) bir yapı tercih edilmelidir."
+  },
+  {
+    "id": "INGILIZCE4-T29-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nI want to participate in the school chess tournament, but I have a lot of homework. I wish I - - - - more free time after school.",
+    "choices": [
+      "have",
+      "had",
+      "will have",
+      "am having"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamana ait bir durumla ilgili pişmanlık veya dilek belirtirken 'wish + Past Simple' kalıbı kullanılır. Bu nedenle boşluğa 'have' fiilinin geçmiş zaman hali olan 'had' getirilmelidir.",
+    "hint": "İpucu: 'I wish' yapısından sonra şimdiki zamanla ilgili gerçekleşmesi istenen dilekler için fiilin geçmiş zaman (Past Simple) hali kullanılır."
+  },
+  {
+    "id": "INGILIZCE4-T29-S10",
+    "prompt": "Boş bırakılan yere uygun gelen kelime  \nya da ifadeyi işaretleyiniz.\n\nSarah : Shall we eat out tonight?\nDavid : Actually, I am quite tired. I’d rather \n- - - - at home and relax.",
+    "choices": [
+      "staying",
+      "to stay",
+      "stay",
+      "stayed"
+    ],
+    "correct": 2,
+    "explanation": "İngilizcede tercih belirtirken kullanılan 'would rather' yapısından sonra fiil yalın hâlde (V1 / bare infinitive) gelir. Bu yüzden doğru cevap 'stay'dir.",
+    "hint": "İpucu: 'would rather' kalıbından sonra fiilin '-ing' veya 'to' gibi ekler almamış en yalın hâli tercih edilir."
   }
 ]
