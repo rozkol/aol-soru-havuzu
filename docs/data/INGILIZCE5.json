@@ -258,5 +258,265 @@
     "correct": 3,
     "explanation": "Metinde yolcuların gece nerede konakladığına (Where did travelers stay during the night?) dair hiçbir bilgi verilmemiştir.",
     "hint": "İpucu: Parçada binilen hayvanlar, yolculuğun süresi ve neden yavaş olduğu açıklanmış ancak konaklama yerinden bahsedilmemiştir."
+  },
+  {
+    "id": "INGILIZCE5-T03-S01",
+    "prompt": "Paul : I have to finish this painting project before five o’clock, but my hands are shivering.\nLisa : Take a rest. - - - -.",
+    "choices": [
+      "He is going to visit the museum",
+      "I’ll help you with the rest of it",
+      "They used to wake up early",
+      "We had cleaned the whole room"
+    ],
+    "correct": 1,
+    "explanation": "Konuşma anında zor durumda olan birine yardım teklifinde bulunulurken 'will' yapısı kullanılır.",
+    "hint": "İpucu: Zor durumda olan birine o an yardım teklifinde bulunurken 'will' yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T03-S02",
+    "prompt": "Emma is really fond of indoor strategy games. That's why she spends most of her weekends playing - - - -.",
+    "choices": [
+      "scuba diving",
+      "mountain biking",
+      "scrabble",
+      "horse riding"
+    ],
+    "correct": 2,
+    "explanation": "Scrabble kapalı alanda oynanan stratejiye dayalı bir masa oyunudur.",
+    "hint": "İpucu: Kapalı alanda oynanan zihinsel/strateji masa oyunlarını düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T03-S03",
+    "prompt": "While Tom was walking in the park yesterday afternoon, he - - - - an injured bird on the ground.",
+    "choices": [
+      "noticed",
+      "notices",
+      "will notice",
+      "is noticing"
+    ],
+    "correct": 0,
+    "explanation": "'While' ile devam eden geçmiş eylem sürerken gerçekleşen anlık olay 'Simple Past Tense' (noticed) ile ifade edilir.",
+    "hint": "İpucu: 'While' ile kurulan geçmiş zamanlı cümlede bir eylem sürerken araya giren kısa eylem Simple Past Tense ile ifade edilir."
+  },
+  {
+    "id": "INGILIZCE5-T03-S04",
+    "prompt": "A century ago, people didn’t have refrigerators to keep their food cold, so they used to store their meat and dairy products in - - - -.",
+    "choices": [
+      "microwave ovens",
+      "electric dishwashers",
+      "modern supermarkets",
+      "underground cellars"
+    ],
+    "correct": 3,
+    "explanation": "Buzdolaplarının olmadığı dönemlerde insanlar yiyeceklerini serin tutmak için yer altı kilerlerini (underground cellars) kullanırlardı.",
+    "hint": "İpucu: Buzdolabının olmadığı dönemlerde yiyecekleri serin tutmak için kullanılan geleneksel mekanı düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T03-S05",
+    "prompt": "Before my father bought his first car in 2005, he - - - - public transport for nearly twenty years.",
+    "choices": [
+      "has used",
+      "is using",
+      "had used",
+      "will use"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte belirli bir eylemden (bought) önce tamamlanmış eylemler Past Perfect Tense (had + V3) ile anlatılır.",
+    "hint": "İpucu: Geçmişte belirli bir zamandan veya başka bir geçmiş olaydan önce tamamlanmış süreçler Past Perfect Tense (had + V3) ile aktarılır."
+  },
+  {
+    "id": "INGILIZCE5-T03-S06",
+    "prompt": "If Kevin had set his alarm clock properly last night, he - - - - the morning flight.",
+    "choices": [
+      "won’t miss",
+      "wouldn’t have missed",
+      "doesn’t miss",
+      "isn’t missing"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte gerçekleşmemiş durumları anlatan Third Conditional kuralında yan cümlede 'had + V3', ana cümlede 'would have + V3' kullanılır.",
+    "hint": "İpucu: Geçmişteki gerçekleşmemiş bir duruma atıfta bulunan 'Third Conditional' yapısında temel cümlede 'would/could/might have + V3' kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T03-S07",
+    "prompt": "I failed the biology test because I didn’t take any notes during the lectures. I wish I - - - - to the teacher carefully.",
+    "choices": [
+      "listen",
+      "am listening",
+      "will listen",
+      "had listened"
+    ],
+    "correct": 3,
+    "explanation": "Geçmişe yönelik pişmanlık veya dilek bildiren cümlelerde 'wish' yapısından sonra Past Perfect Tense (had + V3) kullanılır.",
+    "hint": "İpucu: Geçmişe yönelik pişmanlıkları belirtirken 'I wish' ifadesinden sonra Past Perfect Tense (had + V3) tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T03-S08",
+    "prompt": "Celine Taylor CV\nFull Name : Celine Taylor\nDate of Birth : 12 March 1993\n- - - - : Sales Manager at ABC Firm (2018–2023)\nSkills : Advanced Spanish, Team Leadership\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Work Experience",
+      "Phone Number",
+      "Place of Birth"
+    ],
+    "correct": 1,
+    "explanation": "Daha önce çalışılan şirket ve pozisyon bilgileri CV'de 'Work Experience' (İş Deneyimi) başlığı altına yazılır.",
+    "hint": "İpucu: Bir şirkette çalışılan pozisyon ve yıllar adayın iş geçmişini gösterir."
+  },
+  {
+    "id": "INGILIZCE5-T03-S09",
+    "prompt": "Oliver : - - - -?\nLiam : I think people will live in underwater cities and drive flying cars.",
+    "choices": [
+      "What are your predictions about life in the future",
+      "Where did you go on your last summer vacation",
+      "Why did you choose to study computer engineering",
+      "When did you buy your new electric bicycle"
+    ],
+    "correct": 0,
+    "explanation": "Liam gelecekte insanların nasıl yaşayacağıyla ilgili tahminlerini açıkladığı için soru geleceğe yönelik öngörüleri sormalıdır.",
+    "hint": "İpucu: Gelecekteki yaşam biçimi ve teknolojilere yönelik tahmin içeren cevaba uygun soruyu bulunuz."
+  },
+  {
+    "id": "INGILIZCE5-T03-S10",
+    "prompt": "In the early twentieth century, school life was quite strict and demanding. Students had to walk long distances to reach the village school every morning regardless of the weather. The classrooms were heated only by a small wood stove, and pupils took turns bringing firewood from their homes. Furthermore, there were no printed workbooks for each child, so students had to memorize their lessons from the blackboard.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How were the classrooms heated in the winter?",
+      "Why did students have to memorize their lessons?",
+      "What time did the school lessons start and finish?",
+      "How did the students reach their village school?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde derslerin saat kaçta başlayıp bittiğine dair hiçbir bilgi yer almamaktadır.",
+    "hint": "İpucu: Parçada öğrencilerin okula nasıl ulaştığı, sınıfların nasıl ısıtıldığı anlatılmış fakat ders saatleriyle ilgili bir bilgi verilmemiştir."
+  },
+  {
+    "id": "INGILIZCE5-T04-S01",
+    "prompt": "George : These heavy boxes are too difficult for me to carry alone.\nDavid : Don’t worry. - - - -.",
+    "choices": [
+      "I’ll help you with them",
+      "He used to work in a bank",
+      "We are going to buy a car",
+      "She had called the police"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında yapılan teklif ve yardımlarda 'will' (I'll) yapısı kullanılır.",
+    "hint": "İpucu: Karşınızdaki kişinin zor bir durumda olduğunu görüp ona o anda yardım teklif ettiğinizi düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T04-S02",
+    "prompt": "Sarah enjoys drawing portraits, making clay sculptures, and painting because she is interested in - - - -.",
+    "choices": [
+      "extreme sports",
+      "visual arts",
+      "foreign languages",
+      "team sports"
+    ],
+    "correct": 1,
+    "explanation": "Resim çizmek, heykel yapmak ve boyama yapmak görsel sanatlar (visual arts) alanına giren uğraşlardır.",
+    "hint": "İpucu: Portre çizmek ve heykel yapmak hangi sanat dalına aittir?"
+  },
+  {
+    "id": "INGILIZCE5-T04-S03",
+    "prompt": "Megan : - - - -?\nLucas : I usually play computer games and chat with my friends online.",
+    "choices": [
+      "Which musical instrument can you play",
+      "Why did you leave the meeting early",
+      "How do you spend your free time",
+      "Where did you buy your new computer"
+    ],
+    "correct": 2,
+    "explanation": "Lucas boş zamanlarında yaptıklarından bahsettiği için Megan boş zamanını nasıl değerlendirdiğini sormuştur.",
+    "hint": "İpucu: Verilen cevapta bilgisayar oyunu oynamak ve arkadaşlarla sohbet etmek gibi serbest zaman etkinlikleri sıralanmıştır."
+  },
+  {
+    "id": "INGILIZCE5-T04-S04",
+    "prompt": "Years ago, there were no television sets or internet in homes, so families gathered around the radio to listen to news and radio dramas in the evenings.\nThe text is mainly about - - - - in the past.",
+    "choices": [
+      "medical treatments",
+      "evening entertainment",
+      "public transportation",
+      "online shopping"
+    ],
+    "correct": 1,
+    "explanation": "Metinde geçmişte televizyon ve internet yokken ailelerin akşamları radyo dinleyerek vakit geçirmesi, yani akşam eğlencesi anlatılmaktadır.",
+    "hint": "İpucu: Akşamları radyo tiyatrosu dinleyip bir araya gelmek hangi aktivite türüdür?"
+  },
+  {
+    "id": "INGILIZCE5-T04-S05",
+    "prompt": "While Samuel was cooking dinner in the kitchen, he accidentally - - - - his finger.",
+    "choices": [
+      "will cut",
+      "is cutting",
+      "cut",
+      "cuts"
+    ],
+    "correct": 2,
+    "explanation": "'While' ile devam eden geçmiş zamanlı bir eylem sırasında anlık gerçekleşen olay Past Simple ile ifade edilir. 'Cut' fiilinin ikinci hali yine 'cut'tır.",
+    "hint": "İpucu: Geçmişte devam eden bir eylem sırasında aniden gerçekleşip onu bölen olayı Simple Past Tense ile ifade ederiz."
+  },
+  {
+    "id": "INGILIZCE5-T04-S06",
+    "prompt": "Before the guests arrived for the party, my mother - - - - a delicious chocolate cake.",
+    "choices": [
+      "has baked",
+      "is baking",
+      "will bake",
+      "had baked"
+    ],
+    "correct": 3,
+    "explanation": "Geçmişte bir olaydan ('before the guests arrived') daha önce tamamlanmış bir eylemi anlatmak için Past Perfect Tense (had + V3) kullanılır.",
+    "hint": "İpucu: 'Before' bağlacının bulunduğu taraf geçmiş zaman (V2) olduğunda, ana cümledeki daha önce tamamlanmış eylemi arayın."
+  },
+  {
+    "id": "INGILIZCE5-T04-S07",
+    "prompt": "If the fire department had arrived a few minutes later, the whole building - - - - down.",
+    "choices": [
+      "would have burned",
+      "is going to burn",
+      "will be burning",
+      "burns"
+    ],
+    "correct": 0,
+    "explanation": "Conditional Type 3 yapısında 'if'li cümlede 'had + V3' kullanıldığında temel cümlede 'would/could/might + have + V3' kullanılır.",
+    "hint": "İpucu: Geçmişteki gerçekleşmemiş bir koşulu anlatan (Type 3) şart cümlesi kuralını hatırlayın."
+  },
+  {
+    "id": "INGILIZCE5-T04-S08",
+    "prompt": "I got completely wet on the way to work because I forgot my umbrella this morning. I wish I - - - - the weather forecast.",
+    "choices": [
+      "check",
+      "had checked",
+      "am checking",
+      "will check"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişe yönelik pişmanlıkları ifade eden 'wish' yapılarında Past Perfect Tense (had + V3) kullanılır.",
+    "hint": "İpucu: 'I wish' yapısıyla geçmişte gerçekleşmiş bir duruma dair pişmanlık belirtirken 'had + V3' kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T04-S09",
+    "prompt": "Robert Miller CV\nFull Name : Robert Miller\nDate of Birth : 14 April 1991\n- - - - : German (Fluent), French (Basic)\nInterests : Swimming, photography\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Languages",
+      "Address",
+      "Education",
+      "Marital Status"
+    ],
+    "correct": 0,
+    "explanation": "Almanca ve Fransızca gibi diller ve seviyeleri öz geçmişte 'Languages' (Diller) başlığı altına yazılır.",
+    "hint": "İpucu: Tablodaki 'German' ve 'French' sözcüklerinin ait olduğu genel kategoriyi düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T04-S10",
+    "prompt": "In the nineteenth century, ordinary people used to travel on horseback or by horse-drawn carriages because there were no airplanes or automobiles. Traveling from one city to another took several days. Therefore, people only traveled long distances when it was truly necessary, such as for trade or family emergencies.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "How did people travel in the nineteenth century?",
+      "How long did it take to travel between cities?",
+      "Where did travelers stay during their journeys?",
+      "Why did people travel long distances?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde insanların neyle seyahat ettiği (at ve at arabası), yolculuğun ne kadar sürdüğü (birkaç gün) ve niçin seyahat ettikleri (ticaret, acil durumlar) belirtilmiştir; ancak nerede konakladıklarından bahsedilmemiştir.",
+    "hint": "İpucu: Metinde seyahat edenlerin nerede uyuduğu veya konakladığıyla ilgili bir bilgi geçip geçmediğini kontrol edin."
   }
 ]
