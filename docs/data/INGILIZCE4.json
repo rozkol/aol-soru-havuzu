@@ -2208,5 +2208,655 @@
     "correct": 1,
     "explanation": "Cümlenin öznesi 'It' (traditional Turkish tea) cansız bir nesne olup eylemi yapan değil, eylemden etkilenendir. Geniş zamanda edilgen (Passive Voice) yapıyı kurmak için 'am/is/are + fiilin 3. hali (V3)' kullanılır. Dolayısıyla doğru ifade 'is served' olmalıdır.",
     "hint": "İpucu: Çayın kendi kendine servis yapamayacağını, başkası tarafından servis edildiğini belirten edilgen (passive) yapıyı düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S01",
+    "prompt": "Sarah : This suitcase is too heavy for me to carry alone. - - - -?\nKevin : No problem, let me carry it for you.",
+    "choices": [
+      "Should I take an umbrella",
+      "Could you please give me a hand",
+      "Can I borrow your notebook",
+      "Would you like to drink some tea"
+    ],
+    "correct": 1,
+    "explanation": "Sarah valizin çok ağır olduğunu belirtip yardım rica etmektedir. 'Could you please give me a hand?' (Bana yardım edebilir misiniz / el atabilir misiniz?) ifadesi bu duruma en uygun kalıptır.",
+    "hint": "İpucu: Birinden fiziksel yardım istemek için kullanılan yaygın kalıba odaklanınız."
+  },
+  {
+    "id": "INGILIZCE4-T18-S02",
+    "prompt": "Delicious sweets and pastries - - - - to guests during religious festivals.",
+    "choices": [
+      "are offered",
+      "offer",
+      "are offering",
+      "offered"
+    ],
+    "correct": 0,
+    "explanation": "Cümlenin öznesi 'Delicious sweets and pastries' çoğul nesnedir ve eylemi yapan değil etkilenendir. Geniş zamanda edilgen (passive) yapı 'am/is/are + V3' olduğundan 'are offered' doğru cevaptır.",
+    "hint": "İpucu: Cümle öznesinin eylemi yapan değil eyleme maruz kalan çoğul bir öge olduğuna ve geniş zaman edilgen yapısına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S03",
+    "prompt": "An architect is a professional - - - - designs modern buildings and houses.",
+    "choices": [
+      "which",
+      "where",
+      "who",
+      "when"
+    ],
+    "correct": 2,
+    "explanation": "Tanımlanan isim 'a professional' (bir uzman/meslek erbabı) bir insan olduğu için sıfat cümleciğinde insanları niteleyen 'who' zamiri kullanılır.",
+    "hint": "İpucu: Boşluktan önce nitelenen ismin bir insan mı yoksa bir nesne mi olduğunu belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S04",
+    "prompt": "If I - - - - more free time this weekend, I would join your cycling club.",
+    "choices": [
+      "have",
+      "had",
+      "will have",
+      "am having"
+    ],
+    "correct": 1,
+    "explanation": "Temel cümlede 'would join' (would + V1) kullanıldığı için bu bir Type 2 (unreal present) şart cümlesidir. Type 2 şart cümleciklerinde 'if'li kısımda Simple Past Tense (V2) yani 'had' kullanılır.",
+    "hint": "İpucu: Ana cümledeki 'would + fiil' yapısının hangi koşul türüne (Conditionals) ait olduğunu düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S05",
+    "prompt": "One of the major disadvantages of spending too much time online is that people - - - -.",
+    "choices": [
+      "make friends all over the world easily",
+      "access useful educational information faster",
+      "can develop back and neck problems",
+      "learn foreign languages more quickly"
+    ],
+    "correct": 2,
+    "explanation": "Soru kökünde internette aşırı vakit geçirmenin olumsuz bir yönü (disadvantage) sorulmaktadır. Sırt ve boyun ağrıları (back and neck problems) olumsuz bir sağlık sonucudur; diğerleri ise olumlu yönlerdir.",
+    "hint": "İpucu: Seçenekler arasından bir avantajı değil, olumsuz bir sağlık sonucunu arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T18-S06",
+    "prompt": "A train ticket is 150 TL, but a plane ticket is 750 TL. Therefore, traveling by plane is - - - - than traveling by train.",
+    "choices": [
+      "cheaper",
+      "expensive",
+      "the cheapest",
+      "more expensive"
+    ],
+    "correct": 3,
+    "explanation": "Uçak bileti 750 TL, tren bileti 150 TL olduğuna göre uçakla seyahat daha pahalıdır. İki ulaşım türü karşılaştırıldığında 'than' ile birlikte çok heceli sıfat 'more expensive' şeklinde kullanılır.",
+    "hint": "İpucu: İki şeyin karşılaştırıldığı (comparative) ve 'than' alan cümlede sıfatın derecelendirilmesine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S07",
+    "prompt": "Tina : Can you come to my house to bake a cake this afternoon?\nHelen : I wish I - - - -, but I have to finish my project.",
+    "choices": [
+      "can",
+      "could",
+      "will",
+      "must"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamana ait bir dilek ya da yetersizliği ifade ederken 'wish' yapısından sonra fiilin geçmiş zaman biçimi kullanılır; 'can' fiili 'could' şeklini alır.",
+    "hint": "İpucu: 'Wish' yapılarında şimdiki zamanla ilgili isteklerin bir derece geçmiş zaman kipiyle ifade edildiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T18-S08",
+    "prompt": "To prepare a fresh salad, first wash the lettuce and tomatoes. Next, chop them into small pieces. Finally, - - - - some olive oil and lemon juice over them and mix well.",
+    "choices": [
+      "pour",
+      "bake",
+      "boil",
+      "roast"
+    ],
+    "correct": 0,
+    "explanation": "Salataya zeytinyağı ve limon suyu gibi sıvı maddeleri eklemek için 'dökmek/akıtmak' anlamına gelen 'pour' fiili kullanılır. Bake (fırında pişirmek), boil (kaynatmak) ve roast (fırında kızartmak) salata sosu için uygun değildir.",
+    "hint": "İpucu: Sıvı malzemeleri (zeytinyağı, limon suyu) bir yiyeceğin üzerine dökmek için kullanılan mutfak fiilini düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S09",
+    "prompt": "After taking the hot pizza out of the oven, slice it into equal pieces. The dish is ready. - - - - while it is warm.",
+    "choices": [
+      "Peel the potatoes",
+      "Serve immediately",
+      "Boil the water first",
+      "Turn off the fridge"
+    ],
+    "correct": 1,
+    "explanation": "Yemeğin hazır olduğunu belirten ifadeden sonra, sıcakken yapılması gereken son aşama hemen servis etmektir ('Serve immediately').",
+    "hint": "İpucu: Yemek piştikten ve dilimlendikten sonra misafirlere ya da masaya sunulma aşamasını anlatan ifadeyi arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T18-S10",
+    "prompt": "Shop assistant : Can I help you?\nCustomer : Yes, please. - - - -?\nShop assistant : Certainly. The changing rooms are on the left.\n\nBoş bırakılan yere uygun gelen ifadeyi işaretleyiniz.",
+    "choices": [
+      "Where can I try this jacket on",
+      "What time does the store close",
+      "How much does this shirt cost",
+      "Which size do you recommend"
+    ],
+    "correct": 0,
+    "explanation": "Mağaza görevlisinin 'Soyunma/kabin odaları solda' cevabına göre müşteri ceketi nerede deneyebileceğini sormuştur.",
+    "hint": "İpucu: Mağaza görevlisinin kabinlerin (changing rooms) yerini tarif ettiğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T19-S01",
+    "prompt": "Fresh bread - - - - by the local baker every morning at six o'clock.",
+    "choices": [
+      "bakes",
+      "is baked",
+      "will bake",
+      "baked"
+    ],
+    "correct": 1,
+    "explanation": "Cümle geniş zamanlı edilgen (Present Simple Passive) yapı gerektirir. 'Bread' tekil olduğu için 'is baked' kullanılır.",
+    "hint": "İpucu: Eylemi yapan kişi 'by' ile belirtilmiş ve ekmeğin pişirilme eylemini edilgen yapıda düşünmelisiniz."
+  },
+  {
+    "id": "INGILIZCE4-T19-S02",
+    "prompt": "Customer : - - - -?\nCashier : We accept both credit card and cash.",
+    "choices": [
+      "What size are these trousers",
+      "How can I pay for this jacket",
+      "Where did you buy that shirt",
+      "Why is this coat so cheap"
+    ],
+    "correct": 1,
+    "explanation": "Kasiyerin nakit ya da kredi kartı kabul edildiğini söylemesi, müşterinin ödeme yöntemini sorduğunu gösterir.",
+    "hint": "İpucu: Kasiyerin cevabındaki nakit ve kredi kartı ifadelerine odaklanınız."
+  },
+  {
+    "id": "INGILIZCE4-T19-S03",
+    "prompt": "A nurse is a healthcare worker - - - - looks after patients in a hospital.",
+    "choices": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correct": 0,
+    "explanation": "'A healthcare worker' bir kişiyi nitelediği için sıfat cümleciğinde 'who' ilgi zamiri kullanılmalıdır.",
+    "hint": "İpucu: Boşluktan önce bir insan (sağlık çalışanı) tanımlanmaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T19-S04",
+    "prompt": "Brian : My car is very old and slow.\nTom : If I had enough money, I - - - - a modern car.",
+    "choices": [
+      "buy",
+      "will buy",
+      "would buy",
+      "bought"
+    ],
+    "correct": 2,
+    "explanation": "İkinci tip koşul cümlelerinde (Type 2 Conditional) 'if'li cümlede geçmiş zaman, ana cümlede 'would + fiilin 1. hali' kullanılır.",
+    "hint": "İpucu: 'If I had' yapısının gerektirdiği ikinci tip şart kuralını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T19-S05",
+    "prompt": "A cheetah can run at 110 km/h, but an elephant runs at 40 km/h. Therefore, an elephant is - - - - than a cheetah.",
+    "choices": [
+      "faster",
+      "the fastest",
+      "slower",
+      "the slowest"
+    ],
+    "correct": 2,
+    "explanation": "Fil çitadan daha yavaş koştuğu için iki varlığı karşılaştırırken 'slower than' ifadesi kullanılır.",
+    "hint": "İpucu: Cümlede iki hayvanın hızları karşılaştırılmakta ve 'than' bağlacı yer almaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T19-S06",
+    "prompt": "Sitting in front of a computer screen for long hours causes health problems. People often experience eye strain, neck pain, and weight gain. In addition, teenagers who play online games late at night have poor sleep quality.\n\nBu metne getirilmesi gereken en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "How to Buy a Modern Computer",
+      "Useful Websites for Students",
+      "Advantages of Online Shopping",
+      "Harmful Effects of Screen Time"
+    ],
+    "correct": 3,
+    "explanation": "Metinde ekran başında uzun süre kalmanın göz, boyun, kilo ve uyku üzerindeki olumsuz etkileri anlatıldığı için en uygun başlık 'Harmful Effects of Screen Time'dır.",
+    "hint": "İpucu: Paragraftaki sağlık sorunlarına ve ekran karşısında geçirilen süreye dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T19-S07",
+    "prompt": "Put all the chopped vegetables into the pot. Add some water, salt, and black pepper. - - - - the soup for twenty minutes on low heat before serving.",
+    "choices": [
+      "Boil",
+      "Freeze",
+      "Crack",
+      "Peel"
+    ],
+    "correct": 0,
+    "explanation": "Tencereye konan sebze ve suyun ocakta kısık ateşte yirmi dakika kaynatılması gerektiğinden 'Boil' fiili uygundur.",
+    "hint": "İpucu: Çorbanın ateşte pişirilme aşamasını anlatan fiili bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T19-S08",
+    "prompt": "“Many volunteers plant young trees in the forest.” cümlesinin edilgen (passive) hâli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Young trees are planted by many volunteers in the forest.",
+      "Volunteers are planted by young trees in the forest.",
+      "The forest plants young trees by many volunteers.",
+      "Young trees plant many volunteers in the forest."
+    ],
+    "correct": 0,
+    "explanation": "Geniş zamanlı aktif cümlenin nesnesi 'young trees' çoğul olduğu için passive yapısı 'are planted by...' şeklinde kurulur.",
+    "hint": "İpucu: Cümlenin nesnesini başa alıp 'am/is/are + V3' kuralını uygulayınız."
+  },
+  {
+    "id": "INGILIZCE4-T19-S09",
+    "prompt": "Doctor : If you want to protect your teeth, you - - - - too many sugary drinks.",
+    "choices": [
+      "should drink",
+      "shouldn't consume",
+      "must prefer",
+      "have to choose"
+    ],
+    "correct": 1,
+    "explanation": "Diş sağlığını korumak için şekerli içeceklerin tüketilmemesi tavsiye edilir, bu yüzden 'shouldn't consume' kullanılmalıdır.",
+    "hint": "İpucu: Diş sağlığını korumak için şekerli içeceklere dair olumsuz bir tavsiye aranmaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T19-S10",
+    "prompt": "Paul : - - - -?\nKevin : The leather jacket. It is warmer and more stylish than the denim one.",
+    "choices": [
+      "Why do people wear traditional clothes",
+      "Which jacket should I buy for winter",
+      "Can I pay for these shoes by credit card",
+      "Where can I find the changing rooms"
+    ],
+    "correct": 1,
+    "explanation": "Kevin yanıtında iki ceket arasında seçim yaparak 'Deri ceket' demekte ve karşılaştırma (warmer and more stylish) yaparak gerekçesini sunmaktadır. Bu nedenle sorulan soru iki seçenek arasında tercih soran 'Which jacket should I buy for winter?' (Kış için hangi ceketi almalıyım?) olmalıdır.",
+    "hint": "İpucu: Cevaptaki 'The leather jacket' ifadesi ve iki ürün arasındaki karşılaştırma (comparative), sorunun bir tercih veya seçim sorması gerektiğini gösterir."
+  },
+  {
+    "id": "INGILIZCE4-T20-S01",
+    "prompt": "Traditional carpets - - - - by skilled women in many Turkish villages.\n\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "weave",
+      "are woven",
+      "will weave",
+      "are weaving"
+    ],
+    "correct": 1,
+    "explanation": "Cümle geniş zamanda edilgen (Passive Voice - Simple Present) yapıdadır; çoğul özne olan 'Traditional carpets'tan sonra 'are + V3 (woven)' gelmelidir.",
+    "hint": "İpucu: Cümlede eylemi yapan değil, eyleme maruz kalan halıların dokunması anlatılmaktadır; geniş zamanın edilgen yapısını düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T20-S02",
+    "prompt": "My brother bought a new smartphone - - - - has a high-resolution camera.\n\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "who",
+      "when",
+      "which",
+      "why"
+    ],
+    "correct": 2,
+    "explanation": "Cansız bir varlık veya nesne olan 'a new smartphone' nitelendirildiği için sıfat cümleciğinde 'which' (veya 'that') ilgi zamiri kullanılır.",
+    "hint": "İpucu: Boşluktan önce bir nesne (akıllı telefon) tanımlanmaktadır; nesneler için hangi ilgi zamirinin kullanıldığını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T20-S03",
+    "prompt": "Daniel : I feel so tired because I sleep very little at night.\nDoctor : If you - - - - to bed earlier, you would feel more energetic during the day.\n\nBu diyalogda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "went",
+      "go",
+      "will go",
+      "have gone"
+    ],
+    "correct": 0,
+    "explanation": "Cümlenin ana cümleciğinde 'would feel' yer aldığından bu bir Type 2 Conditional yapısıdır ve koşul ('if') cümleciğinde Past Simple (went) kullanılmalıdır.",
+    "hint": "İpucu: İkinci kısımda yer alan 'would + fiil' yapısı, koşul cümleciğinde geçmiş zaman kullanımını gerektirir."
+  },
+  {
+    "id": "INGILIZCE4-T20-S04",
+    "prompt": "Emily : Are you coming to the concert with us tonight?\nSarah : I wish I - - - -, but I have to take care of my little sister.\n\nBu diyalogda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "will",
+      "should",
+      "may",
+      "could"
+    ],
+    "correct": 3,
+    "explanation": "Şimdiki veya gelecekteki bir durumla ilgili gerçekleşmesi mümkün olmayan dilekleri ifade ederken 'wish + past/could' yapısı tercih edilir.",
+    "hint": "İpucu: 'I wish' yapısından sonra şimdiki duruma dair pişmanlık veya istek belirtilirken 'can' fiilinin geçmiş hali kullanılır."
+  },
+  {
+    "id": "INGILIZCE4-T20-S05",
+    "prompt": "Mount Ağrı is 5,137 meters high, but Mount Erciyes is 3,917 meters high. Therefore, Mount Ağrı is - - - - than Mount Erciyes.\n\nCümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "high",
+      "higher",
+      "the highest",
+      "very high"
+    ],
+    "correct": 1,
+    "explanation": "İki dağ arasında karşılaştırma yapılmıştır ve cümlede 'than' bulunduğu için tek heceli sıfat olan 'high', 'higher' haline gelir.",
+    "hint": "İpucu: İki nesne kıyaslanırken ve cümlede 'than' kelimesi varken tek heceli sıfatların aldığı eki düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T20-S06",
+    "prompt": "Shop assistant : Can I help you, madam?\nCustomer : - - - -?\nShop assistant : It is on the left, next to the mirrors.\n\nBu diyalogda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Where is the fitting room",
+      "How much is this jacket",
+      "What size do you wear",
+      "Do you accept credit card"
+    ],
+    "correct": 0,
+    "explanation": "Kasiyerin/görevlinin 'Solda, aynaların yanında' şeklinde yer bildiren cevabına uygun soru, prova/giyinme odasının nerede olduğunu soran 'Where is the fitting room?' ifadesidir.",
+    "hint": "İpucu: Mağaza görevlisinin yön ve yer belirten cevabını göz önüne alarak soruyu bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T20-S07",
+    "prompt": "Peel the potatoes and cut them into thin slices. After that, heat the vegetable oil in a pan. Finally, - - - - the potato slices until they turn golden brown.\n\nMetinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "whisk",
+      "knead",
+      "freeze",
+      "fry"
+    ],
+    "correct": 3,
+    "explanation": "Tavada kızgın yağda patates dilimlerini pişirme eylemi 'kızartmak' yani 'fry' fiili ile ifade edilir.",
+    "hint": "İpucu: Sıcak sıvı yağın içine atılan patateslerin pişirilme yöntemini belirten yemek pişirme fiilini seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T20-S08",
+    "prompt": "Teacher : If you want to protect the environment, what should you do?\nStudent : We should - - - -.\n\nBu diyalogda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "cut down green trees",
+      "throw rubbish into rivers",
+      "recycle paper and plastic",
+      "leave the tap water running"
+    ],
+    "correct": 2,
+    "explanation": "Çevreyi korumak için yapılması gereken olumlu davranış 'kâğıt ve plastiği geri dönüştürmek'tir (recycle paper and plastic).",
+    "hint": "İpucu: Doğayı ve çevreyi korumaya yönelik olumlu ve çevre dostu bir eylemi arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T20-S09",
+    "prompt": "Using social media excessively causes people to feel isolated. Spending too much time looking at bright screens leads to severe headaches and sleep disorders. Furthermore, students who waste their hours online often have lower exam scores.\n\nBu metne getirilmesi gereken en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "The History of Social Media",
+      "Useful Mobile Applications",
+      "Harmful Effects of Screen Addiction",
+      "How to Protect Personal Data"
+    ],
+    "correct": 2,
+    "explanation": "Metin tamamen ekran başında fazla vakit geçirmenin ve sosyal medyanın yalnızlık, baş ağrısı, uyku bozukluğu ve ders başarısızlığı gibi zararlı etkilerini anlattığı için başlık 'Harmful Effects of Screen Addiction' olmalıdır.",
+    "hint": "İpucu: Paragrafta dijital ekranların ve sosyal medyanın insan sağlığı ve başarısı üzerindeki olumsuz sonuçları vurgulanmaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T20-S10",
+    "prompt": "I don’t enjoy crowded places. I’d rather - - - - at home and listen to music tonight.",
+    "choices": [
+      "staying",
+      "to stay",
+      "stay",
+      "stayed"
+    ],
+    "correct": 2,
+    "explanation": "İngilizcede 'would rather' (tercih etmek) kalıbından sonra fiil hiçbir ek almadan yalın hâlde (bare infinitive - V1) kullanılır. Bu nedenle doğru seçenek 'stay'dir.",
+    "hint": "İpucu: Tercih bildiren 'would rather' ifadesinden sonra gelen fiilin ek alıp almadığını (yalın hâlini) hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T21-S01",
+    "prompt": "Doctor : If you want to keep your heart healthy, you - - - -.\nPatient : I understand, doctor. I will start jogging every morning.",
+    "choices": [
+      "should exercise regularly",
+      "must smoke cigarettes",
+      "ought to eat fast food",
+      "have to stay in bed all day"
+    ],
+    "correct": 0,
+    "explanation": "Sağlıklı bir kalbe sahip olmak için verilen tavsiye 'should exercise regularly' (düzenli egzersiz yapmalısın) ifadesidir.",
+    "hint": "İpucu: Kalp sağlığını korumak için önerilen olumlu ve sağlıklı yaşam alışkanlığını düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T21-S02",
+    "prompt": "Every year, thousands of letters - - - - to Santa Claus by children all around the world.",
+    "choices": [
+      "send",
+      "are sent",
+      "will send",
+      "have sent"
+    ],
+    "correct": 1,
+    "explanation": "Özne 'thousands of letters' (binlerce mektup) çoğul ve eylemi yapan değil etkilenen konumunda olduğu için geniş zamanda edilgen yapı 'are sent' (are + V3) olmalıdır.",
+    "hint": "İpucu: Öznenin (letters) eylemi yapan değil, eylemden etkilenen olduğunu göz önünde bulundurarak edilgen (passive) yapıyı seçiniz."
+  },
+  {
+    "id": "INGILIZCE4-T21-S03",
+    "prompt": "The technician - - - - repaired our computers yesterday was very polite and helpful.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correct": 1,
+    "explanation": "Boşluktan önce bir insan olan 'The technician' nitelendiği için ilgi zamiri olarak 'who' kullanılır.",
+    "hint": "İpucu: Boşluktan önceki 'technician' (teknisyen) bir insanı nitelediği için uygun ilgi zamirini (relative pronoun) belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE4-T21-S04",
+    "prompt": "Amanda : I really want to visit the Louvre Museum.\nBrian : If I - - - - in Paris right now, I would definitely take you there.",
+    "choices": [
+      "am",
+      "will be",
+      "were",
+      "have been"
+    ],
+    "correct": 2,
+    "explanation": "İkinci tip koşul cümlelerinde (Type 2 Conditional) 'if'li cümlecikte geçmiş zaman (Past Simple / were) kullanılır; temel cümlede ise 'would + V1' bulunur.",
+    "hint": "İpucu: Gerçek dışı şimdiki zaman durumlarını anlatan ikinci tip koşul (Type 2 Conditional) kuralını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T21-S05",
+    "prompt": "George : Are you able to help me fix this bicycle?\nSam : I wish I - - - - how to fix it, but I have no idea about mechanics.",
+    "choices": [
+      "knew",
+      "know",
+      "will know",
+      "am knowing"
+    ],
+    "correct": 0,
+    "explanation": "'Wish' kalıbı şimdiki zamana dair bir istek veya pişmanlık bildirirken fiilin ikinci hâli (Simple Past) ile kullanılır, bu yüzden 'knew' doğrudur.",
+    "hint": "İpucu: Şimdiki zamana ait bir dilek ya da pişmanlık belirtilirken 'wish' yapısından sonra gelen fiil zamanını düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T21-S06",
+    "prompt": "Customer : Excuse me, - - - -?\nShop assistant : You can pay by credit card or in cash.",
+    "choices": [
+      "where can I try these trousers",
+      "what time do you open tomorrow",
+      "how can I pay for this jacket",
+      "which colour do you prefer most"
+    ],
+    "correct": 2,
+    "explanation": "Tezgâhtar ödeme yöntemlerinden (kredi kartı veya nakit) bahsettiği için sorulan soru 'How can I pay for this jacket?' (Bu ceket için nasıl ödeme yapabilirim?) olmalıdır.",
+    "hint": "İpucu: Tezgâhtarın kredi kartı veya nakit ile ödeme seçeneklerinden bahsettiğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T21-S07",
+    "prompt": "I don’t want to go to the cinema tonight. I’d rather - - - - a book quietly in my room.",
+    "choices": [
+      "read",
+      "to read",
+      "reading",
+      "have read"
+    ],
+    "correct": 0,
+    "explanation": "'Would rather' kalıbından sonra fiil hiçbir ek almadan yalın hâlde (V1) gelir.",
+    "hint": "İpucu: 'Would rather' kalıbından sonra fiilin hangi biçimde (yalın, to, -ing) geldiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T21-S08",
+    "prompt": "Plane ticket : 2500 TL\nTrain ticket : 600 TL\nBus ticket : 800 TL\n\nAccording to the prices, the plane ticket is - - - - than the train ticket.",
+    "choices": [
+      "cheap",
+      "cheaper",
+      "more expensive",
+      "the most expensive"
+    ],
+    "correct": 2,
+    "explanation": "Uçak bileti (2500 TL) tren biletinden (600 TL) daha pahalıdır. İki nesne karşılaştırılırken uzun heceli sıfatlar 'more + sıfat + than' kuralına uyar.",
+    "hint": "İpucu: İki farklı bilet fiyatı arasındaki karşılaştırma (comparative) ifadesine ve 'than' kelimesine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T21-S09",
+    "prompt": "First, wash the fresh mint leaves carefully. Next, put them into a glass with lemon juice and ice cubes. Finally, - - - - cold to your guests.",
+    "choices": [
+      "chop",
+      "serve",
+      "boil",
+      "fry"
+    ],
+    "correct": 1,
+    "explanation": "Yemek ve içecek tariflerinin son aşamasında hazırlanan ürünün ikram edilmesi için 'serve' (servis etmek/sunmak) eylemi kullanılır.",
+    "hint": "İpucu: Bir tarifin son aşamasında ('Finally') içeceğin misafirlere nasıl sunulacağını ifade eden kelimeyi arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T21-S10",
+    "prompt": "Online shopping makes our daily lives much easier. People can order clothes, food, or books without leaving their houses. Also, finding the best prices takes only a few minutes. Thanks to delivery services, everything comes directly to our door.\n\nBu metne getirilmesi gereken en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "Dangers of Online Games",
+      "Disadvantages of the Internet",
+      "Advantages of Online Shopping",
+      "History of Modern Computers"
+    ],
+    "correct": 2,
+    "explanation": "Metin tamamen internetten alışveriş yapmanın insanlara sunduğu kolaylıkları ve yararları anlattığı için en uygun başlık 'Advantages of Online Shopping' (İnternetten Alışverişin Avantajları) olur.",
+    "hint": "İpucu: Paragrafta internet üzerinden yapılan alışverişin hayatı kolaylaştıran olumlu yönlerinden bahsedildiğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T22-S01",
+    "prompt": "Millions of e-mails - - - - by business people every single day.\n\nCümlede boş bırakılan yere uygun gelen ifadeyi işaretleyiniz.",
+    "choices": [
+      "are sent",
+      "send",
+      "is sending",
+      "sent"
+    ],
+    "correct": 0,
+    "explanation": "Cümlenin öznesi olan çoğul 'Millions of e-mails', eylemi yapan değil etkilenen durumundadır. Geniş zamanda çoğul nesneler için edilgen (passive) çatı 'are + V3' (are sent) şeklinde kurulur.",
+    "hint": "İpucu: E-postalar kendi kendine gönderilmez; geniş zamanda çoğul özneye göre edilgen (passive) yapı arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T22-S02",
+    "prompt": "Lily : I really want to visit the science museum, but I don’t have a car.\nSam : If I - - - - a car, I would drive you there right now.\n\nDiyalogda boş bırakılan yere uygun gelen ifadeyi işaretleyiniz.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "Şimdiki zamanda gerçekleşmesi mümkün olmayan hayali durumları anlatan Type 2 Conditional yapısında 'if'li cümlecikte Simple Past Tense ('had'), temel cümlede 'would + fiil' kullanılır.",
+    "hint": "İpucu: Temel cümledeki 'would drive' ifadesi cümlenin Type 2 (hayali durum) koşul yapısında olduğunu gösterir."
+  },
+  {
+    "id": "INGILIZCE4-T22-S03",
+    "prompt": "A smartphone - - - - has a long battery life is very useful for travelers.\n\nCümlede boş bırakılan yere uygun gelen kelimeyi işaretleyiniz.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "whose"
+    ],
+    "correct": 0,
+    "explanation": "Cümlede nitelenen 'a smartphone' cansız bir cihaz/nesne olduğu için niteleme sıfat cümleciğinde (relative clause) 'which' (veya 'that') bağlacı kullanılır.",
+    "hint": "İpucu: Boşluktan önceki sözcük bir insanı değil, teknolojik bir cihazı nitelemektedir."
+  },
+  {
+    "id": "INGILIZCE4-T22-S04",
+    "prompt": "Customer : Excuse me, where can I try these trousers on?\nShop assistant : - - - -.\n\nDiyalogda boş bırakılan yere uygun gelen ifadeyi işaretleyiniz.",
+    "choices": [
+      "The changing rooms are over there",
+      "I will pay the bill in cash",
+      "They are eighty-five liras",
+      "I usually wear size medium"
+    ],
+    "correct": 0,
+    "explanation": "Müşteri pantolonu nerede deneyebileceğini ('try on') sormaktadır. Tezgahtar da deneme kabinlerinin yerini ('The changing rooms are over there') tarif etmelidir.",
+    "hint": "İpucu: Kıyafet alışverişinde kıyafetlerin denendiği yerin İngilizce karşılığını düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T22-S05",
+    "prompt": "I feel really tired tonight. I’d rather - - - - at home than go to the party.\n\nCümlede boş bırakılan yere uygun gelen kelimeyi işaretleyiniz.",
+    "choices": [
+      "stay",
+      "to stay",
+      "staying",
+      "stayed"
+    ],
+    "correct": 0,
+    "explanation": "'Would rather' tercih kalıbından sonra fiil hiçbir ek almadan yalın haliyle (V1) kullanılır. Doğru seçenek 'stay'dir.",
+    "hint": "İpucu: 'Would rather' yapısından sonra fiilin herhangi bir ek (-ing, -ed) ya da 'to' alıp almadığını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T22-S06",
+    "prompt": "Car A : 180 km/h\nCar B : 210 km/h\nCar C : 240 km/h\n\nAccording to the information above, Car C is - - - - of all.\n\nCümlede boş bırakılan yere uygun gelen ifadeyi işaretleyiniz.",
+    "choices": [
+      "the fastest",
+      "faster",
+      "fast",
+      "more fast"
+    ],
+    "correct": 0,
+    "explanation": "Tüm arabalar arasında ('of all') bir kıyaslama yapıldığında üstünlük derecesi (superlative) kullanılır. Tek heceli 'fast' sıfatı 'the fastest' biçimini alır.",
+    "hint": "İpucu: İkili bir karşılaştırma değil, tüm grubun en üstün olanı ('of all') ifade edilmektedir."
+  },
+  {
+    "id": "INGILIZCE4-T22-S07",
+    "prompt": "Doctor : You have a severe cough and high fever. You - - - - rest in bed and take your medicine.\nPatient : Thank you, doctor. I will follow your advice.\n\nDiyalogda boş bırakılan yere uygun gelen kelimeyi işaretleyiniz.",
+    "choices": [
+      "should",
+      "mustn't",
+      "can't",
+      "wouldn't"
+    ],
+    "correct": 0,
+    "explanation": "Doktor hastaya sağlığı için tavsiyede bulunmaktadır. İngilizcede tavsiye bildirmek için 'should' kipi kullanılır.",
+    "hint": "İpucu: Hastaya yapılması gereken doğru davranışı tavsiye eden kip hangisidir?"
+  },
+  {
+    "id": "INGILIZCE4-T22-S08",
+    "prompt": "“People celebrate traditional festivals every spring.”\n\nBu cümlenin edilgen (passive) hâli aşağıdakilerden hangisidir?",
+    "choices": [
+      "Traditional festivals are celebrated every spring.",
+      "Traditional festivals celebrate people every spring.",
+      "People are celebrated by traditional festivals.",
+      "Traditional festivals were celebrated every spring."
+    ],
+    "correct": 0,
+    "explanation": "Etken cümlenin nesnesi 'Traditional festivals' çoğul olduğu için geniş zamanda (am/is/are + V3) kuralına göre 'are celebrated' şeklinde edilgenleştirilir.",
+    "hint": "İpucu: Cümlenin nesnesini başa alınız ve geniş zamanın çoğul edilgen kuralını (are + V3) uygulayınız."
+  },
+  {
+    "id": "INGILIZCE4-T22-S09",
+    "prompt": "To make pancakes, first mix flour, milk, and eggs in a bowl. Then, pour the batter into a hot pan. Finally, - - - - with honey or fruit.\n\nMetinde boş bırakılan yere uygun gelen ifadeyi işaretleyiniz.",
+    "choices": [
+      "serve the pancakes",
+      "peel the apples",
+      "chop the onions",
+      "boil the potatoes"
+    ],
+    "correct": 0,
+    "explanation": "Yemek tariflerinin son basamağında ('Finally') yemeğin sunumu veya servisi belirtilir. 'Serve the pancakes with honey or fruit' (krepleri bal veya meyve ile servis edin) anlamı tamamlar.",
+    "hint": "İpucu: Tarifin son aşamasında (Finally) yapılan eylemi ve malzemelerle sunum ilişkisini düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T22-S10",
+    "prompt": "Marie Curie was born in Warsaw, Poland, in 1867. She was a pioneering physicist and chemist. She discovered two elements, polonium and radium. Furthermore, she became the first woman to win a Nobel Prize. Because of her dedication to science, she is considered one of the greatest heroines in modern history.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "When did Marie Curie die?",
+      "Where was Marie Curie born?",
+      "Which elements did Marie Curie discover?",
+      "What made Marie Curie a famous heroine?"
+    ],
+    "correct": 0,
+    "explanation": "Metinde Marie Curie'nin doğum yeri (Warsaw), keşfettiği elementler (polonium ve radium) ve neden kahraman sayıldığı yer almaktadır; ancak ölüm tarihi ('When did Marie Curie die?') belirtilmemiştir.",
+    "hint": "İpucu: Metinde verilen 1867 tarihi doğum yılıdır; vefat bilgisine yer verilip verilmediğine dikkat ediniz."
   }
 ]
