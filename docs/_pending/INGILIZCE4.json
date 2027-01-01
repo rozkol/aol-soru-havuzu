@@ -1,119 +1,106 @@
 [
   {
-    "id": "INGILIZCE4-T13-S01",
-    "prompt": "In Türkiye, tea - - - - in large amounts in the Black Sea region.",
+    "id": "INGILIZCE4-T14-S01",
+    "prompt": "In many Asian countries, rice - - - - with almost every meal.",
     "choices": [
-      "grows",
-      "is grown",
-      "will grow",
-      "is growing"
+      "is served",
+      "was serving",
+      "serves",
+      "to serve"
     ],
-    "correct": 1,
-    "explanation": "Çay kendi kendine yetişmekten ziyade insanlar tarafından yetiştirildiği için Geniş Zaman Edilgen Yapı (is grown) kullanılır.",
-    "hint": "İpucu: Özne nesne konumunda olduğundan 'am/is/are + V3' biçimindeki pasif yapıyı tercih ediniz."
+    "correct": 0,
+    "explanation": "Pirinç kendi kendine servis yapamaz, başkaları tarafından servis edilir. Geniş zamanda edilgen (Passive Voice: am/is/are + V3) yapı gereklidir; bu nedenle 'is served' doğru yanıttır.",
+    "hint": "İpucu: Cümlenin öznesi olan 'rice' (pirinç) eylemi yapan değil, eylemden etkilenen durumundadır."
   },
   {
-    "id": "INGILIZCE4-T13-S02",
-    "prompt": "I enjoy hanging out with friends - - - - have a good sense of humor.",
+    "id": "INGILIZCE4-T14-S02",
+    "prompt": "I need to buy a laptop - - - - has a long battery life for my online classes.",
     "choices": [
       "who",
       "which",
-      "where",
-      "when"
-    ],
-    "correct": 0,
-    "explanation": "İnsanları nitelerken ilgi cümleciklerinde (Relative Clause) 'who' zamiri kullanılır.",
-    "hint": "İpucu: İnsan isimlerini ve kişileri niteleyen ilgi zamirini hatırlayınız."
-  },
-  {
-    "id": "INGILIZCE4-T13-S03",
-    "prompt": "If I had enough money, I - - - - a new bicycle for my brother.",
-    "choices": [
-      "buy",
-      "will buy",
-      "would buy",
-      "am buying"
-    ],
-    "correct": 2,
-    "explanation": "Type 2 Conditional yapısında 'if'li kısımda Simple Past (had), ana cümlede ise 'would + V1' kullanılır.",
-    "hint": "İpucu: Gerçek dışı/varsayımsal durum bildiren koşul cümlelerinde ana cümleye getirilecek yardımcı fiili düşününüz."
-  },
-  {
-    "id": "INGILIZCE4-T13-S04",
-    "prompt": "Helen : Are you coming to my birthday party tonight? Mark : I wish I - - - -, but I have to study for an exam.",
-    "choices": [
-      "can",
-      "could",
-      "will",
-      "may"
+      "whose",
+      "where"
     ],
     "correct": 1,
-    "explanation": "Şimdiki zamana ilişkin yetenek veya imkânsızlık belirten dilek cümlelerinde 'I wish + could' yapısı kullanılır.",
-    "hint": "İpucu: 'Wish' kalıbında yetenek/imkân bildirmek için 'can' fiilinin geçmiş zaman halini seçiniz."
+    "explanation": "Cümlede nitelenen isim bir nesne (laptop) olduğu için ilgi zamiri olarak 'which' veya 'that' kullanılmalıdır.",
+    "hint": "İpucu: Boşluktan önceki sözcük bir insanı değil, cansız bir nesneyi/aygıtı ifade etmektedir."
   },
   {
-    "id": "INGILIZCE4-T13-S05",
-    "prompt": "First, wash all the vegetables carefully. Next, chop the onions and tomatoes into small pieces. Then, fry them in a pan. Finally, - - - - hot.",
+    "id": "INGILIZCE4-T14-S03",
+    "prompt": "If Sam - - - - more free time, he would join the tennis club.",
     "choices": [
-      "heat the oven",
-      "crack the eggs",
-      "serve the meal",
-      "buy some sugar"
-    ],
-    "correct": 2,
-    "explanation": "Yemek tarifinin son aşamasını bildiren 'Finally' ifadesinden sonra yemeğin servis edilmesi (serve the meal) tamamlayıcıdır.",
-    "hint": "İpucu: Yemek hazırlama sürecinin en son adımı olan servis etme eylemini arayınız."
-  },
-  {
-    "id": "INGILIZCE4-T13-S06",
-    "prompt": "Traveling by plane is - - - - than traveling by train because it saves a lot of time.",
-    "choices": [
-      "fast",
-      "faster",
-      "the fastest",
-      "very fast"
+      "has",
+      "had",
+      "will have",
+      "is having"
     ],
     "correct": 1,
-    "explanation": "İki ulaşım aracı kıyaslanırken ve cümlede 'than' yapısı varken sıfatın comparative hali olan 'faster' seçilmelidir.",
-    "hint": "İpucu: Cümledeki 'than' ipucuna bakarak karşılaştırma (comparative) ekini tespit ediniz."
+    "explanation": "İkinci cümlede 'would + V1' (would join) kullanıldığı için bu bir Type 2 Conditional (hayali/gerçek dışı durum) yapısıdır. 'If'li cümlecikte Past Simple (had) gelmelidir.",
+    "hint": "İpucu: Ana cümledeki 'would join' yapısının hangi şart kuralına (Type 2) ait olduğuna dikkat ediniz."
   },
   {
-    "id": "INGILIZCE4-T13-S07",
-    "prompt": "One of the main positive effects of technology is that people can - - - -.",
+    "id": "INGILIZCE4-T14-S04",
+    "prompt": "To make delicious pancakes, put the flour, milk and eggs into a bowl and - - - - them well until smooth.",
     "choices": [
-      "easily access information from anywhere",
-      "suffer from severe back pain",
-      "become addicted to online games",
-      "damage their brain cells"
+      "peel",
+      "whisk",
+      "slice",
+      "boil"
+    ],
+    "correct": 1,
+    "explanation": "Krep yaparken un, süt ve yumurtayı pürüzsüz olana kadar çırpmak gerekir. 'Whisk' çırpmak anlamına gelir.",
+    "hint": "İpucu: Sıvı ve toz malzemeleri kasede homojen hale getirmek için yapılan çırpma eylemini düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T14-S05",
+    "prompt": "Sitting in front of a computer for long hours causes serious backache and neck problems. Looking at digital screens also leads to eye strain and headaches. Moreover, lack of physical activity increases the risk of obesity among teenagers.\n\nBu metne getirilebilecek en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "How to Use Search Engines",
+      "Physical Problems Caused by Screen Time",
+      "The History of Personal Computers",
+      "Online Shopping Advantages"
+    ],
+    "correct": 1,
+    "explanation": "Metinde ekran başında uzun süre kalmanın yol açtığı sırt ağrısı, boyun sorunları, göz yorgunluğu ve obezite gibi fiziksel sağlık problemleri anlatılmaktadır.",
+    "hint": "İpucu: Metinde ekran karşısında uzun süre kalmanın vücudumuzda yarattığı olumsuz sağlık etkileri vurgulanmaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T14-S06",
+    "prompt": "This smartphone is 5,000 TL, but that one is 9,000 TL. \nSo, the first smartphone is - - - - than the second one.",
+    "choices": [
+      "cheaper",
+      "the cheapest",
+      "cheap",
+      "very cheap"
     ],
     "correct": 0,
-    "explanation": "Teknolojinin olumlu etkisi (positive effect) sorulduğu için her yerden bilgiye kolayca erişim seçeneği doğrudur.",
-    "hint": "İpucu: Seçenekler arasından olumsuz bir sağlık veya alışkanlık sorununu değil, faydalı bir durumu arayınız."
+    "explanation": "İki nesne karşılaştırıldığında ve cümlede 'than' yapısı yer aldığında tek heceli sıfatlara '-er' eki gelir (cheaper than).",
+    "hint": "İpucu: İki ürünün fiyatı karşılaştırılmakta ve cümlede 'than' bağlacı yer almaktadır."
   },
   {
-    "id": "INGILIZCE4-T13-S08",
-    "prompt": "Nikola Tesla was born in Croatia in 1856. He was a famous inventor and electrical engineer. He is best known for his contributions to the design of the modern alternating current electricity supply system. He moved to the United States in 1884 to work on his inventions. Bu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "id": "INGILIZCE4-T14-S07",
+    "prompt": "Clara : I really want to visit the city museum today, but it is closed on Mondays.\nBrian : I wish it - - - - open every day of the week.",
     "choices": [
-      "Where was Nikola Tesla born?",
-      "What was Nikola Tesla's profession?",
-      "Why did Nikola Tesla leave the United States?",
-      "When was Nikola Tesla born?"
+      "is",
+      "were",
+      "will be",
+      "has been"
     ],
-    "correct": 2,
-    "explanation": "Metinde Tesla'nın nerede, ne zaman doğduğu ve mesleği anlatılmıştır ancak ABD'den neden ayrıldığına dair bir bilgi yoktur.",
-    "hint": "İpucu: Paragraftaki bilgileri inceleyip yer almayan soru konusunu belirleyiniz."
+    "correct": 1,
+    "explanation": "'Wish' kalıbı şimdiki zamana ait bir dileği belirtirken geçmiş zaman (Past Simple) kipiyle kullanılır ('be' fiili için genellikle 'were' tercih edilir).",
+    "hint": "İpucu: Şimdiki zamana yönelik gerçekleşmesi istenen dileklerde 'wish' yapısından sonra fiilin hangi zamanda çekimlendiğini hatırlayınız."
   },
   {
-    "id": "INGILIZCE4-T13-S09",
-    "prompt": "Sarah : I have a bad headache and I cannot focus on my study.  \nTom : If I were you, I - - - - a doctor immediately.",
+    "id": "INGILIZCE4-T14-S08",
+    "prompt": "Doctor : You look pale and tired. What’s the matter?\nPatient : I have had a high fever since yesterday.\nDoctor : You - - - - take this medicine and rest in bed for a few days.",
     "choices": [
-      "would see",
-      "see",
-      "will see",
-      "saw"
+      "should",
+      "wouldn't",
+      "can't",
+      "don't have to"
     ],
     "correct": 0,
-    "explanation": "'If I were you' (Senin yerinde olsaydım) tavsiye kalıbından sonra 'would + fiilin yalın hali' (Type 2 Conditional) tercih edilir.",
-    "hint": "İpucu: Varsayımsal durum veya tavsiye bildiren koşul cümlelerinde (Type 2) 'would + fiil' kullanılır."
+    "explanation": "Doktor hastaya ilaç almasını ve dinlenmesini tavsiye etmektedir. Tavsiye ve öğüt bildirmek için 'should' kullanılır.",
+    "hint": "İpucu: Bir hekimin hastasına iyileşmesi için verdiği tavsiyeyi ifade eden kipi belirleyiniz."
   }
 ]
