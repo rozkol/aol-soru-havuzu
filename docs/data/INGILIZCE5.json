@@ -1,0 +1,132 @@
+[
+  {
+    "id": "INGILIZCE5-T01-S01",
+    "prompt": "Peter : I am really thirsty, but I don’t have any water with me.\nAmy : Don’t worry. - - - -.",
+    "choices": [
+      "I’ll buy you a bottle of water",
+      "She cleaned the kitchen yesterday",
+      "We used to live in a small village",
+      "He is going to fail the final exam"
+    ],
+    "correct": 0,
+    "explanation": "Peter susadığını ve yanında su olmadığını belirttiğinde, Amy o anda teklif sunarak 'I’ll buy you a bottle of water' (Sana bir şişe su alırım) der.",
+    "hint": "İpucu: Konuşma anında yapılan bir teklif veya yardım bildiren 'will' yapısını arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T01-S02",
+    "prompt": "I really enjoy doing judo, karate, and taekwondo because I’m fond of - - - -.",
+    "choices": [
+      "water sports",
+      "martial arts",
+      "board games",
+      "cooking meals"
+    ],
+    "correct": 1,
+    "explanation": "Judo, karate ve tekvando gibi sporlar 'martial arts' (dövüş/savunma sanatları) kategorisine girmektedir.",
+    "hint": "İpucu: Cümlede verilen spor dallarının ait olduğu ortak spor kategorisini düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T01-S03",
+    "prompt": "While my brother was studying for his exam, the electricity - - - - off.",
+    "choices": [
+      "goes",
+      "went",
+      "will go",
+      "is going"
+    ],
+    "correct": 1,
+    "explanation": "'While' ile devam eden geçmiş zaman eylemi sırasında (past continuous), eylemi bölen kısa süreli olay 'Simple Past' (went) ile ifade edilir.",
+    "hint": "İpucu: 'While'lı cümlede geçmişte devam eden bir eylem varken onu bölen olayın geçmiş zaman hâlini seçiniz."
+  },
+  {
+    "id": "INGILIZCE5-T01-S04",
+    "prompt": "By the time we arrived at the cinema, the film had - - - - started.",
+    "choices": [
+      "already",
+      "tomorrow",
+      "as long as",
+      "next week"
+    ],
+    "correct": 0,
+    "explanation": "Past Perfect Tense ile bir eylemin daha önce çoktan gerçekleştiğini vurgulamak için 'already' (çoktan, zaten) zarfı kullanılır.",
+    "hint": "İpucu: Geçmişte bir andan önce eylemin 'çoktan/zaten' tamamlandığını belirten zaman zarfını bulunuz."
+  },
+  {
+    "id": "INGILIZCE5-T01-S05",
+    "prompt": "If you had told me the truth, I - - - - angry with you.",
+    "choices": [
+      "don't get",
+      "won't get",
+      "wouldn't have been",
+      "am not getting"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişe yönelik gerçekleşmemiş şart yapısında (Type 3 Conditional), 'If + had + V3' yapısının temel cümlesinde 'would have + V3' kullanılır.",
+    "hint": "İpucu: Type 3 (Third Conditional) kuralına göre temel cümlede bulunması gereken yardımcı fiil dizilimini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T01-S06",
+    "prompt": "I feel terrible today because I went to bed very late last night. I wish I had - - - - to sleep earlier.",
+    "choices": [
+      "go",
+      "went",
+      "gone",
+      "going"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişe ait bir pişmanlığı ifade eden 'I wish' yapısından sonra 'had + V3' (fiilin 3. hali) gelir; 'go' fiilinin 3. hali 'gone'dır.",
+    "hint": "İpucu: 'had' yardımcı fiilinden sonra fiilin üçüncü (past participle) hâli kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T01-S07",
+    "prompt": "David : People didn’t have cars or trains two hundred years ago. How did they travel?\nArthur : They used to travel on - - - -.",
+    "choices": [
+      "smartphones",
+      "online websites",
+      "horseback",
+      "social media"
+    ],
+    "correct": 2,
+    "explanation": "Arabaların ve trenlerin olmadığı eski dönemlerde seyahat etmek için 'horseback' (at sırtı) kullanılırdı.",
+    "hint": "İpucu: Soruda geçmişteki ulaşım ve yolculuk şekli sorulmaktadır."
+  },
+  {
+    "id": "INGILIZCE5-T01-S08",
+    "prompt": "Sarah Jenkins CV\nFull Name : Sarah Jenkins\n- - - - : sarah.jenkins@mail.com\nNationality : British\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Hobbies",
+      "Marital Status",
+      "Work Experience",
+      "Email Address"
+    ],
+    "correct": 3,
+    "explanation": "Verilen bilgi bir e-posta adresi olduğundan, başlık 'Email Address' olmalıdır.",
+    "hint": "İpucu: Karşısında verilen '@' işaretli bilginin hangi CV başlığına ait olduğunu belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE5-T01-S09",
+    "prompt": "Hello, my name is Linda. I believe I will become a successful doctor in ten years. I hope I will help many sick people and find cures for diseases. I'm sure I will have a meaningful career.\n\nLinda is talking about her - - - -.",
+    "choices": [
+      "daily chores at home",
+      "future plans and hopes",
+      "past childhood memories",
+      "favourite winter sports"
+    ],
+    "correct": 1,
+    "explanation": "Linda gelecekte doktor olmak, hastalara yardım etmek ve anlamlı bir kariyere sahip olmak istediğini anlatmaktadır; bu da geleceğe dair plan ve umutlarıdır.",
+    "hint": "İpucu: Metindeki 'will, hope, believe' ifadelerinin geçmişe mi yoksa geleceğe mi işaret ettiğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T01-S10",
+    "prompt": "In the nineteenth century, life was quite different for students. They used to write on small slates with chalk because paper was very expensive. Most children had to walk miles to reach their school in the morning. They didn't have computers or internet to do research, so they only learned from their teachers and books.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Why was paper expensive?",
+      "How did children go to school?",
+      "What did students use to write on?",
+      "Where did students learn information from?"
+    ],
+    "correct": 0,
+    "explanation": "Metinde kağıdın pahalı olduğu belirtilmiştir ancak neden pahalı olduğuna dair bir açıklama ('Why was paper expensive?') bulunmamaktadır. Çocukların okula nasıl gittiği (yürüyerek), neyin üzerine yazdıkları (yazı tahtası) ve bilgiyi nereden öğrendikleri (öğretmenler ve kitaplar) yer almaktadır.",
+    "hint": "İpucu: Kağıdın pahalı olduğu söylenmiş olsa da bunun sebebinin verilip verilmediğine bakın."
+  }
+]
