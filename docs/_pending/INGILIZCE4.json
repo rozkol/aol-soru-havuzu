@@ -1,106 +1,106 @@
 [
   {
-    "id": "INGILIZCE4-T14-S01",
-    "prompt": "In many Asian countries, rice - - - - with almost every meal.",
+    "id": "INGILIZCE4-T18-S01",
+    "prompt": "Sarah : This suitcase is too heavy for me to carry alone. - - - -?\nKevin : No problem, let me carry it for you.",
     "choices": [
-      "is served",
-      "was serving",
-      "serves",
-      "to serve"
-    ],
-    "correct": 0,
-    "explanation": "Pirinç kendi kendine servis yapamaz, başkaları tarafından servis edilir. Geniş zamanda edilgen (Passive Voice: am/is/are + V3) yapı gereklidir; bu nedenle 'is served' doğru yanıttır.",
-    "hint": "İpucu: Cümlenin öznesi olan 'rice' (pirinç) eylemi yapan değil, eylemden etkilenen durumundadır."
-  },
-  {
-    "id": "INGILIZCE4-T14-S02",
-    "prompt": "I need to buy a laptop - - - - has a long battery life for my online classes.",
-    "choices": [
-      "who",
-      "which",
-      "whose",
-      "where"
+      "Should I take an umbrella",
+      "Could you please give me a hand",
+      "Can I borrow your notebook",
+      "Would you like to drink some tea"
     ],
     "correct": 1,
-    "explanation": "Cümlede nitelenen isim bir nesne (laptop) olduğu için ilgi zamiri olarak 'which' veya 'that' kullanılmalıdır.",
-    "hint": "İpucu: Boşluktan önceki sözcük bir insanı değil, cansız bir nesneyi/aygıtı ifade etmektedir."
+    "explanation": "Sarah valizin çok ağır olduğunu belirtip yardım rica etmektedir. 'Could you please give me a hand?' (Bana yardım edebilir misiniz / el atabilir misiniz?) ifadesi bu duruma en uygun kalıptır.",
+    "hint": "İpucu: Birinden fiziksel yardım istemek için kullanılan yaygın kalıba odaklanınız."
   },
   {
-    "id": "INGILIZCE4-T14-S03",
-    "prompt": "If Sam - - - - more free time, he would join the tennis club.",
+    "id": "INGILIZCE4-T18-S02",
+    "prompt": "Delicious sweets and pastries - - - - to guests during religious festivals.",
     "choices": [
-      "has",
+      "are offered",
+      "offer",
+      "are offering",
+      "offered"
+    ],
+    "correct": 0,
+    "explanation": "Cümlenin öznesi 'Delicious sweets and pastries' çoğul nesnedir ve eylemi yapan değil etkilenendir. Geniş zamanda edilgen (passive) yapı 'am/is/are + V3' olduğundan 'are offered' doğru cevaptır.",
+    "hint": "İpucu: Cümle öznesinin eylemi yapan değil eyleme maruz kalan çoğul bir öge olduğuna ve geniş zaman edilgen yapısına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S03",
+    "prompt": "An architect is a professional - - - - designs modern buildings and houses.",
+    "choices": [
+      "which",
+      "where",
+      "who",
+      "when"
+    ],
+    "correct": 2,
+    "explanation": "Tanımlanan isim 'a professional' (bir uzman/meslek erbabı) bir insan olduğu için sıfat cümleciğinde insanları niteleyen 'who' zamiri kullanılır.",
+    "hint": "İpucu: Boşluktan önce nitelenen ismin bir insan mı yoksa bir nesne mi olduğunu belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S04",
+    "prompt": "If I - - - - more free time this weekend, I would join your cycling club.",
+    "choices": [
+      "have",
       "had",
       "will have",
-      "is having"
+      "am having"
     ],
     "correct": 1,
-    "explanation": "İkinci cümlede 'would + V1' (would join) kullanıldığı için bu bir Type 2 Conditional (hayali/gerçek dışı durum) yapısıdır. 'If'li cümlecikte Past Simple (had) gelmelidir.",
-    "hint": "İpucu: Ana cümledeki 'would join' yapısının hangi şart kuralına (Type 2) ait olduğuna dikkat ediniz."
+    "explanation": "Temel cümlede 'would join' (would + V1) kullanıldığı için bu bir Type 2 (unreal present) şart cümlesidir. Type 2 şart cümleciklerinde 'if'li kısımda Simple Past Tense (V2) yani 'had' kullanılır.",
+    "hint": "İpucu: Ana cümledeki 'would + fiil' yapısının hangi koşul türüne (Conditionals) ait olduğunu düşününüz."
   },
   {
-    "id": "INGILIZCE4-T14-S04",
-    "prompt": "To make delicious pancakes, put the flour, milk and eggs into a bowl and - - - - them well until smooth.",
+    "id": "INGILIZCE4-T18-S05",
+    "prompt": "One of the major disadvantages of spending too much time online is that people - - - -.",
     "choices": [
-      "peel",
-      "whisk",
-      "slice",
-      "boil"
+      "make friends all over the world easily",
+      "access useful educational information faster",
+      "can develop back and neck problems",
+      "learn foreign languages more quickly"
     ],
-    "correct": 1,
-    "explanation": "Krep yaparken un, süt ve yumurtayı pürüzsüz olana kadar çırpmak gerekir. 'Whisk' çırpmak anlamına gelir.",
-    "hint": "İpucu: Sıvı ve toz malzemeleri kasede homojen hale getirmek için yapılan çırpma eylemini düşününüz."
+    "correct": 2,
+    "explanation": "Soru kökünde internette aşırı vakit geçirmenin olumsuz bir yönü (disadvantage) sorulmaktadır. Sırt ve boyun ağrıları (back and neck problems) olumsuz bir sağlık sonucudur; diğerleri ise olumlu yönlerdir.",
+    "hint": "İpucu: Seçenekler arasından bir avantajı değil, olumsuz bir sağlık sonucunu arayınız."
   },
   {
-    "id": "INGILIZCE4-T14-S05",
-    "prompt": "Sitting in front of a computer for long hours causes serious backache and neck problems. Looking at digital screens also leads to eye strain and headaches. Moreover, lack of physical activity increases the risk of obesity among teenagers.\n\nBu metne getirilebilecek en uygun başlık aşağıdakilerden hangisidir?",
-    "choices": [
-      "How to Use Search Engines",
-      "Physical Problems Caused by Screen Time",
-      "The History of Personal Computers",
-      "Online Shopping Advantages"
-    ],
-    "correct": 1,
-    "explanation": "Metinde ekran başında uzun süre kalmanın yol açtığı sırt ağrısı, boyun sorunları, göz yorgunluğu ve obezite gibi fiziksel sağlık problemleri anlatılmaktadır.",
-    "hint": "İpucu: Metinde ekran karşısında uzun süre kalmanın vücudumuzda yarattığı olumsuz sağlık etkileri vurgulanmaktadır."
-  },
-  {
-    "id": "INGILIZCE4-T14-S06",
-    "prompt": "This smartphone is 5,000 TL, but that one is 9,000 TL. \nSo, the first smartphone is - - - - than the second one.",
+    "id": "INGILIZCE4-T18-S06",
+    "prompt": "A train ticket is 150 TL, but a plane ticket is 750 TL. Therefore, traveling by plane is - - - - than traveling by train.",
     "choices": [
       "cheaper",
+      "expensive",
       "the cheapest",
-      "cheap",
-      "very cheap"
+      "more expensive"
     ],
-    "correct": 0,
-    "explanation": "İki nesne karşılaştırıldığında ve cümlede 'than' yapısı yer aldığında tek heceli sıfatlara '-er' eki gelir (cheaper than).",
-    "hint": "İpucu: İki ürünün fiyatı karşılaştırılmakta ve cümlede 'than' bağlacı yer almaktadır."
+    "correct": 3,
+    "explanation": "Uçak bileti 750 TL, tren bileti 150 TL olduğuna göre uçakla seyahat daha pahalıdır. İki ulaşım türü karşılaştırıldığında 'than' ile birlikte çok heceli sıfat 'more expensive' şeklinde kullanılır.",
+    "hint": "İpucu: İki şeyin karşılaştırıldığı (comparative) ve 'than' alan cümlede sıfatın derecelendirilmesine dikkat ediniz."
   },
   {
-    "id": "INGILIZCE4-T14-S07",
-    "prompt": "Clara : I really want to visit the city museum today, but it is closed on Mondays.\nBrian : I wish it - - - - open every day of the week.",
+    "id": "INGILIZCE4-T18-S07",
+    "prompt": "Tina : Can you come to my house to bake a cake this afternoon?\nHelen : I wish I - - - -, but I have to finish my project.",
     "choices": [
-      "is",
-      "were",
-      "will be",
-      "has been"
+      "can",
+      "could",
+      "will",
+      "must"
     ],
     "correct": 1,
-    "explanation": "'Wish' kalıbı şimdiki zamana ait bir dileği belirtirken geçmiş zaman (Past Simple) kipiyle kullanılır ('be' fiili için genellikle 'were' tercih edilir).",
-    "hint": "İpucu: Şimdiki zamana yönelik gerçekleşmesi istenen dileklerde 'wish' yapısından sonra fiilin hangi zamanda çekimlendiğini hatırlayınız."
+    "explanation": "Şimdiki zamana ait bir dilek ya da yetersizliği ifade ederken 'wish' yapısından sonra fiilin geçmiş zaman biçimi kullanılır; 'can' fiili 'could' şeklini alır.",
+    "hint": "İpucu: 'Wish' yapılarında şimdiki zamanla ilgili isteklerin bir derece geçmiş zaman kipiyle ifade edildiğini hatırlayınız."
   },
   {
-    "id": "INGILIZCE4-T14-S08",
-    "prompt": "Doctor : You look pale and tired. What’s the matter?\nPatient : I have had a high fever since yesterday.\nDoctor : You - - - - take this medicine and rest in bed for a few days.",
+    "id": "INGILIZCE4-T18-S08",
+    "prompt": "To prepare a fresh salad, first wash the lettuce and tomatoes. Next, chop them into small pieces. Finally, - - - - some olive oil and lemon juice over them and mix well.",
     "choices": [
-      "should",
-      "wouldn't",
-      "can't",
-      "don't have to"
+      "pour",
+      "bake",
+      "boil",
+      "roast"
     ],
     "correct": 0,
-    "explanation": "Doktor hastaya ilaç almasını ve dinlenmesini tavsiye etmektedir. Tavsiye ve öğüt bildirmek için 'should' kullanılır.",
-    "hint": "İpucu: Bir hekimin hastasına iyileşmesi için verdiği tavsiyeyi ifade eden kipi belirleyiniz."
+    "explanation": "Salataya zeytinyağı ve limon suyu gibi sıvı maddeleri eklemek için 'dökmek/akıtmak' anlamına gelen 'pour' fiili kullanılır. Bake (fırında pişirmek), boil (kaynatmak) ve roast (fırında kızartmak) salata sosu için uygun değildir.",
+    "hint": "İpucu: Sıvı malzemeleri (zeytinyağı, limon suyu) bir yiyeceğin üzerine dökmek için kullanılan mutfak fiilini düşününüz."
   }
 ]
