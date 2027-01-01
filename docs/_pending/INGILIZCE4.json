@@ -102,5 +102,18 @@
     "correct": 0,
     "explanation": "Salataya zeytinyağı ve limon suyu gibi sıvı maddeleri eklemek için 'dökmek/akıtmak' anlamına gelen 'pour' fiili kullanılır. Bake (fırında pişirmek), boil (kaynatmak) ve roast (fırında kızartmak) salata sosu için uygun değildir.",
     "hint": "İpucu: Sıvı malzemeleri (zeytinyağı, limon suyu) bir yiyeceğin üzerine dökmek için kullanılan mutfak fiilini düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T18-S09",
+    "prompt": "After taking the hot pizza out of the oven, slice it into equal pieces. The dish is ready. - - - - while it is warm.",
+    "choices": [
+      "Peel the potatoes",
+      "Serve immediately",
+      "Boil the water first",
+      "Turn off the fridge"
+    ],
+    "correct": 1,
+    "explanation": "Yemeğin hazır olduğunu belirten ifadeden sonra, sıcakken yapılması gereken son aşama hemen servis etmektir ('Serve immediately').",
+    "hint": "İpucu: Yemek piştikten ve dilimlendikten sonra misafirlere ya da masaya sunulma aşamasını anlatan ifadeyi arayınız."
   }
 ]
