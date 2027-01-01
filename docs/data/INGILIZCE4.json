@@ -2858,5 +2858,655 @@
     "correct": 0,
     "explanation": "Metinde Marie Curie'nin doğum yeri (Warsaw), keşfettiği elementler (polonium ve radium) ve neden kahraman sayıldığı yer almaktadır; ancak ölüm tarihi ('When did Marie Curie die?') belirtilmemiştir.",
     "hint": "İpucu: Metinde verilen 1867 tarihi doğum yılıdır; vefat bilgisine yer verilip verilmediğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T23-S01",
+    "prompt": "Doctor : If you spend too much time in front of the computer screen, your eyes will get tired. You should - - - -.\nPatient : Thank you for your advice, doctor.",
+    "choices": [
+      "take regular breaks",
+      "eat more junk food",
+      "stay awake all night",
+      "play video games continuously"
+    ],
+    "correct": 0,
+    "explanation": "Bilgisayar başında uzun süre kalan ve gözleri yorulan birine verilebilecek en mantıklı tavsiye 'take regular breaks' (düzenli aralar vermek) ifadesidir.",
+    "hint": "İpucu: Sağlıklı kalmak ve gözleri dinlendirmek için yapılması gereken olumlu bir tavsiyeyi aramalısınız."
+  },
+  {
+    "id": "INGILIZCE4-T23-S02",
+    "prompt": "Delicious traditional dishes - - - - by local people during the flower festival every year.",
+    "choices": [
+      "are prepared",
+      "will prepare",
+      "prepare",
+      "was preparing"
+    ],
+    "correct": 0,
+    "explanation": "Cümlede 'every year' zaman ifadesi kullanılmış ve eylemi yapan 'by local people' şeklinde belirtilmiştir. Çoğul özne (dishes) ile Geniş Zaman edilgen yapı (are + V3) 'are prepared' olmalıdır.",
+    "hint": "İpucu: 'Every year' ifadesine ve cümlenin edilgen (passive) olduğuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T23-S03",
+    "prompt": "The young inventor - - - - designed a solar-powered bicycle won the first prize in the competition.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correct": 1,
+    "explanation": "'The young inventor' (genç mucit) bir insan olduğu için niteleme sıfat cümleciğinde insanları bağlamak amacıyla 'who' ilgi zamiri kullanılır.",
+    "hint": "İpucu: Boşluktan önceki kelime bir nesne veya yer değil, bir kişidir."
+  },
+  {
+    "id": "INGILIZCE4-T23-S04",
+    "prompt": "Tom : Why don't you buy that laptop?\nJerry : If it - - - -, I would definitely buy it.",
+    "choices": [
+      "isn't so expensive",
+      "won't be very cheap",
+      "weren't so expensive",
+      "isn't going to be modern"
+    ],
+    "correct": 2,
+    "explanation": "Cümle 2. Tip Koşul Cümlesi (Conditional Type 2) yapısındadır ('would buy'). Bu nedenle 'if'li yan cümlede Simple Past / were (weren't so expensive) kullanılmalıdır.",
+    "hint": "İpucu: Temel cümledeki 'would + fiil' yapısı, koşul cümlesinin Type 2 olduğunu gösterir."
+  },
+  {
+    "id": "INGILIZCE4-T23-S05",
+    "prompt": "Emma : Can you help me fix my tablet?\nOliver : I’m really sorry. I wish I - - - - how to repair electronic devices.",
+    "choices": [
+      "know",
+      "knew",
+      "will know",
+      "am knowing"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamana ait bir dilek veya pişmanlık ifade edilirken 'wish' yapısından sonra fiilin geçmiş zaman hâli (Simple Past) kullanılır: 'I wish I knew'.",
+    "hint": "İpucu: 'Wish' cümlelerinde mevcut durumla ilgili istek belirtilirken fiil bir derece geçmiş zamana çekilir."
+  },
+  {
+    "id": "INGILIZCE4-T23-S06",
+    "prompt": "Customer : Excuse me, this green jacket is too small for me. - - - -?\nShop assistant : Certainly, here is a large one.",
+    "choices": [
+      "How much does it cost",
+      "How can I pay for it",
+      "Do you have a larger size",
+      "Where are the fitting rooms"
+    ],
+    "correct": 2,
+    "explanation": "Müşteri ceketin küçük geldiğini belirttiğinde ve tezgahtar 'büyük beden' sunduğunda, sorulması gereken soru 'Do you have a larger size?' (Daha büyük bedeni var mı?) olur.",
+    "hint": "İpucu: Tezgahtarın 'İşte büyük olanı' cevabına uygun düşen beden sorusunu bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T23-S07",
+    "prompt": "First, peel the potatoes and cut them into thin slices. Then, fry them in hot oil until they turn golden. Finally, - - - - on a clean plate.",
+    "choices": [
+      "boil the water",
+      "add some salt and serve",
+      "heat the oven to 200 degrees",
+      "mix the eggs with flour"
+    ],
+    "correct": 1,
+    "explanation": "Yemek tarifi adımlarında 'Finally' (Son olarak) aşamasında yemek sunuma hazır hâle gelir. 'Add some salt and serve' (Tuz ekleyin ve servis yapın) en uygun ifadedir.",
+    "hint": "İpucu: 'Finally' adımında yemeğin servise hazırlandığı eylemi arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T23-S08",
+    "prompt": "City          Temperature\nAnkara        12 °C\nErzurum       -5 °C\nAntalya       24 °C\n\nAccording to the table, Antalya is - - - - city of all.",
+    "choices": [
+      "warm",
+      "warmer",
+      "the warmest",
+      "very warm"
+    ],
+    "correct": 2,
+    "explanation": "Tabloda üç şehir karşılaştırılmakta ve 'of all' (hepsinin arasında) ifadesiyle en üstünlük bildirilmektedir. Dolayısıyla üstünlük derecesi (superlative) olan 'the warmest' getirilmelidir.",
+    "hint": "İpucu: Cümle sonundaki 'of all' ifadesi süperlatif (en üstünlük) yapısına işaret eder."
+  },
+  {
+    "id": "INGILIZCE4-T23-S09",
+    "prompt": "Nikola Tesla was born in 1856 in Smiljan, Croatia. He studied engineering and physics in Austria and the Czech Republic. In 1884, he moved to the United States to work with Thomas Edison. Tesla is best known for his contributions to the design of the modern alternating current (AC) electricity supply system. He held around 300 patents for his inventions during his lifetime.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "When was Nikola Tesla born?",
+      "Why did he move to the United States?",
+      "What is Tesla’s most famous contribution?",
+      "Where did Nikola Tesla die?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Tesla'nın ne zaman doğduğu (1856), ABD'ye neden gittiği (to work with Thomas Edison) ve en bilinen katkısı (design of alternating current) yer almaktadır; fakat nerede öldüğüne dair bilgi yoktur.",
+    "hint": "İpucu: Paragraftaki doğum tarihi, taşınma nedeni ve buluşları seçeneklerle karşılaştırınız."
+  },
+  {
+    "id": "INGILIZCE4-T23-S10",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIn Japan, green tea - - - - to guests as a symbol of hospitality.",
+    "choices": [
+      "serves",
+      "is served",
+      "will serve",
+      "was serving"
+    ],
+    "correct": 1,
+    "explanation": "Cümlede eylemi yapan kişi değil, yeşil çayın misafirlere 'ikram edilmesi' (genel bir gelenek olarak edilgen durum) anlatılmaktadır. Geniş zamanda tekil nesneler için edilgen (passive) yapı 'is + V3' (is served) şeklinde kurulur.",
+    "hint": "İpucu: Cümlenin öznesi olan 'yeşil çay' bu eylemi kendisi yapmaz, misafirlere 'sunulur/ikram edilir'. Geniş zamanda edilgen (passive) yapıyı düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T24-S01",
+    "prompt": "Sam : I really want to visit the national museum today, but it is raining heavily.\nBrian : If the weather - - - - sunny, we could walk there together.",
+    "choices": [
+      "were",
+      "is",
+      "will be",
+      "has been"
+    ],
+    "correct": 0,
+    "explanation": "İkinci tip şart cümlelerinde (Type 2 Conditional), şu anki gerçek dışı bir durumu ifade etmek için 'if' cümlesinde 'were / Past Simple' kullanılır.",
+    "hint": "İpucu: Temel cümlede 'could walk' yapısı kullanıldığına göre, gerçek dışı şimdiki zamanı anlatan 'If' yapısını düşünmelisin."
+  },
+  {
+    "id": "INGILIZCE4-T24-S02",
+    "prompt": "The chef - - - - prepared the traditional meal won an international award yesterday.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correct": 1,
+    "explanation": "İnsanları niteleyen ilgi zamirlerinde (relative pronoun) 'who' kullanılır.",
+    "hint": "İpucu: Boşluktan önceki kelime bir mesleği (aşçı/insan) tanımlamaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T24-S03",
+    "prompt": "Customer : Excuse me, I like this jacket very much. - - - -?\nShop assistant : You can try it on in the cabin over there.",
+    "choices": [
+      "How much did you pay for it",
+      "Where are the changing rooms",
+      "What time does the mall close",
+      "Do you prefer cash or credit card"
+    ],
+    "correct": 1,
+    "explanation": "Satış görevlisinin kabinin yerini göstererek yanıt vermesi, müşterinin soyunma/deneme kabinlerinin nerede olduğunu sorduğunu gösterir.",
+    "hint": "İpucu: Mağaza görevlisinin 'Oradaki kabinde deneyebilirsiniz' cevabını vermesini sağlayan soruyu ara."
+  },
+  {
+    "id": "INGILIZCE4-T24-S04",
+    "prompt": "Lily : We are going to the music festival this weekend. Why don't you join us?\nMark : I wish I - - - - more free time, but I have to finish my school project.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "Şimdiki zamana yönelik dilek bildiren 'wish' cümlelerinde fiilin geçmiş zaman hâli (Past Simple) kullanılır.",
+    "hint": "İpucu: 'Wish' kalıbından sonra şimdiki zamanla ilgili bir isteksizlik veya imkânsızlık belirtilirken fiilin ikinci hâli tercih edilir."
+  },
+  {
+    "id": "INGILIZCE4-T24-S05",
+    "prompt": "Screen Size\nModel X : 5.5 inches\nModel Y : 6.1 inches\nModel Z : 6.7 inches\n\nAccording to the table, Model Z has - - - - screen of all.",
+    "choices": [
+      "larger",
+      "large",
+      "the largest",
+      "very large"
+    ],
+    "correct": 2,
+    "explanation": "Tüm modeller arasında en büyüğünü ('of all') ifade etmek için üstünlük (superlative) derecesi olan 'the largest' kullanılır.",
+    "hint": "İpucu: Tablodaki tüm seçenekler arasında kıyaslama yapıldığında ve cümlenin sonunda 'of all' bulunduğunda superlative yapısı gerekir."
+  },
+  {
+    "id": "INGILIZCE4-T24-S06",
+    "prompt": "Teacher : If you want to protect your eyes while studying online, you - - - -.\nStudent : You're right, taking short breaks is really helpful.",
+    "choices": [
+      "should look at the screen for hours without resting",
+      "should take regular breaks away from the screen",
+      "must turn off the room light completely",
+      "have to play computer games all night"
+    ],
+    "correct": 1,
+    "explanation": "Öğrencinin mola vermenin faydalı olduğunu söylemesi, öğretmenin ekrandan uzak düzenli aralar verilmesini tavsiye ettiğini gösterir.",
+    "hint": "İpucu: Öğrencinin 'Kısa molalar vermek gerçekten yararlı' cevabına uygun sağlıklı bir tavsiye bulmalısın."
+  },
+  {
+    "id": "INGILIZCE4-T24-S07",
+    "prompt": "Lucas : - - - -?\nDeniz : Special sweets are prepared, and people visit their elderly relatives.",
+    "choices": [
+      "Where is the cinema located",
+      "When did you buy this computer",
+      "How is the festival celebrated",
+      "Who wants to eat fast food"
+    ],
+    "correct": 2,
+    "explanation": "Verilen cevapta özel tatlıların hazırlanması ve akraba ziyaretleri gibi kutlama aşamaları anlatıldığından, festivalin nasıl kutlandığı sorulmuştur.",
+    "hint": "İpucu: Cevaptaki eylemler festivalin kutlanış biçimini açıklamaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T24-S08",
+    "prompt": "Alexander Graham Bell was born in Edinburgh, Scotland, in 1847. He was an inventor and scientist. He is best known for inventing the first practical telephone in 1876. He also worked on communication systems for deaf people.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where was Alexander Graham Bell born?",
+      "When was Alexander Graham Bell born?",
+      "What did Alexander Graham Bell invent in 1876?",
+      "Where did Alexander Graham Bell go to university?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Bell'in doğum yeri (Edinburgh), doğum yılı (1847) ve 1876'da ne icat ettiği (telefon) belirtilmiştir; ancak hangi üniversiteye gittiğinden bahsedilmemiştir.",
+    "hint": "İpucu: Parçada doğum tarihi, yeri ve icadı yer alırken eğitim gördüğü kurum bilgisi geçmemektedir."
+  },
+  {
+    "id": "INGILIZCE4-T24-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.  I am very tired tonight. I’d rather - - - - at home than go to the cinema.",
+    "choices": [
+      "staying",
+      "to stay",
+      "stay",
+      "stayed"
+    ],
+    "correct": 2,
+    "explanation": "İngilizcede tercih belirtmek için kullanılan 'would rather' ('d rather) kalıbından sonra fiil hiçbir ek almadan yalın hâliyle (bare infinitive / V1) kullanılır. Bu nedenle doğru cevap 'stay'dir.",
+    "hint": "İpucu: Tercih bildiren 'would rather' ifadesinden sonra gelen fiilin ek almamış, en yalın hâlini aramalısınız."
+  },
+  {
+    "id": "INGILIZCE4-T24-S10",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIf you want to keep your computer safe from viruses, you - - - -.",
+    "choices": [
+      "should install a security program",
+      "have to click on unknown links",
+      "must share your passwords online",
+      "should download files from unsafe websites"
+    ],
+    "correct": 0,
+    "explanation": "Cümle 'Bilgisayarınızı virüslerden korumak istiyorsanız...' şeklinde bir koşul belirtmektedir. Bir cihazı güvenli tutmak için en uygun tavsiye 'bir güvenlik programı yüklemelisin' (should install a security program) ifadesidir.",
+    "hint": "İpucu: Cihazı virüs ve tehditlere karşı korumak için alınması gereken olumlu ve mantıklı bir güvenlik önlemine odaklanın."
+  },
+  {
+    "id": "INGILIZCE4-T25-S01",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTeacher : If you have a severe headache, you - - - -.\nStudent : You are right, I will go to the clinic now.",
+    "choices": [
+      "should take a rest and see a doctor",
+      "must buy new clothes for the party",
+      "have to surf the Internet all night",
+      "can play video games for hours"
+    ],
+    "correct": 0,
+    "explanation": "Şiddetli baş ağrısı (severe headache) çeken birine sağlık açısından verilebilecek en mantıklı tavsiye dinlenmesi ve doktora gitmesidir (should take a rest and see a doctor).",
+    "hint": "İpucu: Sağlık sorunu yaşayan birine verilebilecek mantıklı bir öneriyi düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T25-S02",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIn traditional ceremonies, Turkish coffee - - - - with a glass of water and Turkish delight.",
+    "choices": [
+      "served",
+      "is served",
+      "will serve",
+      "is serving"
+    ],
+    "correct": 1,
+    "explanation": "Cümle geniş zamanda edilgen (Present Simple Passive) yapı gerektirir. 'Turkish coffee' tekil öznesi için 'is' yardımcı fiili ve fiilin üçüncü hali olan 'served' (is served) kullanılmalıdır.",
+    "hint": "İpucu: Kahvenin kendisi servis yapmaz, başkası tarafından servis edilir (edilgen çatı)."
+  },
+  {
+    "id": "INGILIZCE4-T25-S03",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nI really like the mobile application - - - - helps me learn new English words every day.",
+    "choices": [
+      "who",
+      "which",
+      "whose",
+      "where"
+    ],
+    "correct": 1,
+    "explanation": "Cümlede nitelenen 'the mobile application' (mobil uygulama) bir nesne/cansız varlık olduğu için ilgi zamiri olarak 'which' (veya 'that') kullanılır.",
+    "hint": "İpucu: Cansız bir varlık veya nesneyi tanımlayan ilgi zamirini (relative pronoun) hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T25-S04",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nArthur : It is so cold today. I can’t go outside for a walk.\nHelen : If the weather - - - -, we would spend time in the park.",
+    "choices": [
+      "is",
+      "will be",
+      "were",
+      "has been"
+    ],
+    "correct": 2,
+    "explanation": "Cümlenin ana cümleciğinde 'would spend' yer almaktadır. Bu bir Type 2 Conditional (gerçek dışı şimdiki zaman) cümlesidir. Type 2'nin 'if' kısmında Past Simple kullanılır ve genellikle 'be' fiili için 'were' tercih edilir.",
+    "hint": "İpucu: Ana cümledeki 'would + fiil' yapısına uygun olan koşul kuralını (Type 2) göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE4-T25-S05",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nCustomer : - - - -?\nShop assistant : By credit card, or you can pay in cash if you like.",
+    "choices": [
+      "Where did you buy this shirt",
+      "What size do you have in stock",
+      "How can I make the payment",
+      "Which colour looks better on me"
+    ],
+    "correct": 2,
+    "explanation": "Mağaza görevlisi kredi kartıyla veya nakit ödenebileceğini belirttiğine göre müşteri ödemenin nasıl yapılacağını sormuştur (How can I make the payment?).",
+    "hint": "İpucu: Mağaza görevlisinin nakit veya kartla ilgili cevabına yönelik bir ödeme yöntemi sorusu arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T25-S06",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTom : Shall we eat out at an expensive restaurant tonight?\nEmma : No, thanks. I’d rather - - - - a simple vegetable soup at home.",
+    "choices": [
+      "cooking",
+      "to cook",
+      "cooked",
+      "cook"
+    ],
+    "correct": 3,
+    "explanation": "'Would rather' kalıbından sonra fiil hiçbir ek almadan yalın hâlde (bare infinitive / V1) kullanılır. Bu nedenle doğru cevap 'cook'tur.",
+    "hint": "İpucu: 'Would rather' ifadesinden sonra gelen fiilin yalın biçimde kullanıldığını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T25-S07",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nPaul : Do you know how to fix this broken laptop?\nKevin : Unfortunately, no. I wish I - - - - more about computer hardware.",
+    "choices": [
+      "knew",
+      "know",
+      "will know",
+      "am knowing"
+    ],
+    "correct": 0,
+    "explanation": "Şu anki bir durumla ilgili dilek veya pişmanlık belirtilirken 'wish' yapısından sonra Past Simple (V2) kullanılır. 'Know' fiilinin ikinci hali 'knew'dir.",
+    "hint": "İpucu: 'I wish' yapısından sonra şimdiki zaman dilekleri için fiilin geçmiş zaman halinin kullanıldığını düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T25-S08",
+    "prompt": "Marie Curie was born in Warsaw, Poland, in 1867. She studied physics and mathematics at the Sorbonne in Paris. She discovered two new chemical elements, polonium and radium. In 1903, she became the first woman to win a Nobel Prize. Her remarkable scientific research changed modern medicine and physics forever.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where was Marie Curie born?",
+      "Which elements did she discover?",
+      "What time did she usually wake up?",
+      "When did she win a Nobel Prize?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde doğum yeri (Warsaw), keşfettiği elementler (polonium, radium) ve Nobel kazandığı yıl (1903) yer alırken, ne zaman uyandığına (What time did she usually wake up?) dair bir bilgi yoktur.",
+    "hint": "İpucu: Metindeki biyografik bilgileri (tarih, yer, keşif) şıklardaki soru sözcükleriyle eşleştiriniz."
+  },
+  {
+    "id": "INGILIZCE4-T25-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nDuring the harvest festival, fresh grapes - - - - to make traditional fruit juice.",
+    "choices": [
+      "collect",
+      "are collected",
+      "is collecting",
+      "collected"
+    ],
+    "correct": 1,
+    "explanation": "Cümlenin öznesi 'fresh grapes' (taze üzümler) çoğul bir isimdir ve eylemi yapan değil eylemden etkilenendir. Geniş zaman edilgen çatı (Present Simple Passive) yapısı 'am/is/are + fiilin 3. hâli' şeklinde kurulduğundan doğru ifade 'are collected' olmalıdır.",
+    "hint": "İpucu: Cümlenin öznesinin çoğul olduğuna ve eylemi kendisinin yapmayıp edilgen durumda bulunduğuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T25-S10",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nBrian : I have an important exam tomorrow, but I feel very tired.\nKevin : If I were you, I - - - - some rest tonight.",
+    "choices": [
+      "will get",
+      "would get",
+      "am getting",
+      "have got"
+    ],
+    "correct": 1,
+    "explanation": "'If I were you' (Senin yerinde olsaydım) ifadesi tavsiye bildiren 2. Tip Koşul Cümlesidir (Type 2 Conditional). Bu kalıptan sonra ana cümlede 'would + fiilin birinci hâli (V1)' kullanılır.",
+    "hint": "İpucu: 'If I were you' yapısının devamındaki ana cümlede hangi yardımcı fiilin tercih edildiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T26-S01",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIn autumn, hazelnuts - - - - by local farmers in the Black Sea region.",
+    "choices": [
+      "collect",
+      "are collected",
+      "will collect",
+      "are collecting"
+    ],
+    "correct": 1,
+    "explanation": "Cümlenin öznesi 'hazelnuts' (fındıklar) cansızdır ve eylemi yapan değil eylemden etkilenendir; bu nedenle Geniş Zaman Edilgen (Simple Present Passive: am/is/are + V3) yapısı olan 'are collected' gelmelidir.",
+    "hint": "İpucu: Fındık kendi kendini toplayamaz, çiftçiler tarafından toplanır; bu yüzden edilgen (passive) bir yapı gereklidir."
+  },
+  {
+    "id": "INGILIZCE4-T26-S02",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nA surgeon is a medical doctor - - - - performs difficult operations in hospitals.",
+    "choices": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correct": 0,
+    "explanation": "Boşluktan önce bir insan (a medical doctor) tanımlandığı için sıfat cümlesinde (relative clause) 'who' zamiri kullanılır.",
+    "hint": "İpucu: Tanımlanan varlık bir insan ya da meslek sahibi olduğunda hangi ilgi zamiri (relative pronoun) kullanılır?"
+  },
+  {
+    "id": "INGILIZCE4-T26-S03",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nSam : I don't know how to play the guitar.\nDavid : If I - - - - musical talent, I would start a rock band.",
+    "choices": [
+      "have",
+      "had",
+      "will have",
+      "am having"
+    ],
+    "correct": 1,
+    "explanation": "İkinci cümlede 'would start' kullanıldığı için bu bir Type 2 Conditional (gerçek dışı şimdiki zaman) cümlesidir; 'if' tarafında Past Simple (had) kullanılmalıdır.",
+    "hint": "İpucu: Temel cümlecikteki 'would start' yapısı koşul kısmında geçmiş zaman gerektirir."
+  },
+  {
+    "id": "INGILIZCE4-T26-S04",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTina : Are you coming to the concert tonight?\nClara : I wish I - - - - a ticket, but they are all sold out.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "Şimdiki zamana ait bir pişmanlık veya dilek ifade edilirken 'wish' yapısından sonra fiilin geçmiş zaman (Simple Past) hali kullanılır (wish + had).",
+    "hint": "İpucu: 'I wish' cümlelerinde şimdiki zamanla ilgili ulaşılamayan bir istek ifade edilirken fiilin geçmiş biçimi tercih edilir."
+  },
+  {
+    "id": "INGILIZCE4-T26-S05",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nShop assistant : May I help you find your size?\nCustomer : Yes, please. - - - -?\nShop assistant : Sure, they are right next to the mirror.",
+    "choices": [
+      "Where are the changing rooms",
+      "How would you like to pay",
+      "What size do you wear",
+      "Do you have this in blue"
+    ],
+    "correct": 0,
+    "explanation": "Tezgâhtar 'Aynanın hemen yanında' diyerek bir yer tarif ettiği için müşteri soyunma/deneme kabinlerinin nerede olduğunu sormuştur.",
+    "hint": "İpucu: Cevaptaki yer belirten ifadeye (right next to the mirror) dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T26-S06",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nFirst, boil the pasta in water for ten minutes. Next, drain the water. Then, add some tomato sauce. Finally, - - - - and enjoy your meal.",
+    "choices": [
+      "turn on the oven",
+      "slice the carrots",
+      "serve it warm",
+      "buy the ingredients"
+    ],
+    "correct": 2,
+    "explanation": "Yemek tarifi akışında 'Finally' (Son olarak) ve 'enjoy your meal' (afiyet olsun) ifadeleri arasında servis etme aşaması (serve it warm) gelmelidir.",
+    "hint": "İpucu: Tarifin son aşamasında ve afiyet olsun demeden önce yemekle ilgili ne yapılır?"
+  },
+  {
+    "id": "INGILIZCE4-T26-S07",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTravelling by bus is usually - - - - than travelling by plane, but it takes more time.",
+    "choices": [
+      "cheap",
+      "cheaper",
+      "the cheapest",
+      "more cheap"
+    ],
+    "correct": 1,
+    "explanation": "'Than' kelimesi iki şeyin karşılaştırıldığını gösterir. 'Cheap' tek heceli bir sıfat olduğu için sonuna '-er' eki alarak 'cheaper' biçiminde comparative olur.",
+    "hint": "İpucu: Cümledeki 'than' karşılaştırma belirtecine ve sıfatın tek heceli oluşuna odaklanınız."
+  },
+  {
+    "id": "INGILIZCE4-T26-S08",
+    "prompt": "Nikola Tesla was born in Smiljan in 1856. He studied engineering in Graz and Prague. He was a famous inventor and electrical engineer. He developed the alternating current (AC) electrical system. Tesla spent his later years working on wireless energy transfer in New York. He died in 1943.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where was Nikola Tesla born?",
+      "When did Nikola Tesla die?",
+      "What did Nikola Tesla develop?",
+      "How much money did Nikola Tesla earn?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde Tesla'nın doğum yeri (Smiljan), ölüm yılı (1943) ve geliştirdiği sistem (AC electrical system) belirtilmiştir; ancak icatlarından ne kadar para kazandığına dair bir bilgi yoktur.",
+    "hint": "İpucu: Metinde doğum yeri, ölüm tarihi ve başarıları yer alırken kazancıyla ilgili bir miktar verilip verilmediğini kontrol ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T26-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nSarah : I really want to join the dance course, but the fee is very high.\nEmily : If I - - - - enough money, I would pay for your course.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "Şimdiki zamanda gerçekleşmesi mümkün olmayan ya da hayali durumları anlatan 'Type 2 Conditional' yapısında, 'if' cümlesinde Simple Past Tense (had) ve ana cümlede 'would + fiilin 1. hali' kullanılır.",
+    "hint": "İpucu: Ana cümledeki 'would pay' yapısına dikkat ederek şart cümlelerindeki zaman kuralını gözden geçirin."
+  },
+  {
+    "id": "INGILIZCE4-T26-S10",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nCustomer : Excuse me, - - - -?\nShop assistant : The changing rooms are right over there, near the mirrors.",
+    "choices": [
+      "what color is this jacket",
+      "how much does this jacket cost",
+      "where can I try this jacket on",
+      "how would you like to pay for it"
+    ],
+    "correct": 2,
+    "explanation": "Mağaza görevlisinin deneme kabinlerinin (changing rooms) yerini tarif etmesi, müşterinin kıyafeti nerede deneyebileceğini sorduğunu gösterir.",
+    "hint": "İpucu: Mağaza görevlisinin kabinlerin (changing rooms) konumunu belirttiği cevabına odaklanın."
+  },
+  {
+    "id": "INGILIZCE4-T27-S01",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nArthur : These heavy boxes are too difficult to move alone. - - - -?\nBenjamin : Of course, let me grab the other side.",
+    "choices": [
+      "Could you lend me a hand",
+      "Should I buy a new computer",
+      "Why don't we turn off the lights",
+      "Would you like to drink some tea"
+    ],
+    "correct": 0,
+    "explanation": "\"Could you lend me a hand?\" (Bana yardım edebilir misin?) kalıbı yardım istemek için kullanılır ve karşı tarafın olumlu cevabıyla anlamca bütünlük sağlar.",
+    "hint": "İpucu: Arthur ağır kutuları tek başına taşıyamadığı için Benjamin'den yardım rica etmektedir."
+  },
+  {
+    "id": "INGILIZCE4-T27-S02",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIn traditional Turkish culture, tea - - - - to guests in tulip-shaped glasses.",
+    "choices": [
+      "is served",
+      "serves",
+      "served",
+      "is serving"
+    ],
+    "correct": 0,
+    "explanation": "Cümle geniş zamanda edilgen (Passive Voice) yapıdadır (\"çay ikram edilir / servis edilir\"); özne tekil olduğu için \"is served\" kullanılır.",
+    "hint": "İpucu: Çay eylemi kendisi yapmaz, başkaları tarafından sunulur. Bu nedenle geniş zaman edilgen (am/is/are + V3) yapı gereklidir."
+  },
+  {
+    "id": "INGILIZCE4-T27-S03",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIf I - - - - enough money right now, I would travel all around the world.",
+    "choices": [
+      "will have",
+      "am having",
+      "had",
+      "have"
+    ],
+    "correct": 2,
+    "explanation": "İkinci tip şart cümlelerinde (Type 2 Conditional) hayali veya gerçekleşmesi zor durumlar için 'if' cümlesinde Simple Past Tense (had) kullanılır.",
+    "hint": "İpucu: Ana cümlede 'would travel' yer aldığından, bu cümle bir Type 2 Conditional yapısıdır."
+  },
+  {
+    "id": "INGILIZCE4-T27-S04",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nA dictionary is a useful book - - - - explains the meanings of different words.",
+    "choices": [
+      "who",
+      "which",
+      "where",
+      "whose"
+    ],
+    "correct": 1,
+    "explanation": "Cansız bir varlık olan \"a book\" (kitap) ismini tanımlamak için sıfat cümleciklerinde nesnelerle kullanılan \"which\" ilgi zamiri getirilir.",
+    "hint": "İpucu: Boşluktan önce nitelenen sözcük insan dışı bir varlık (nesne) olduğu için ona uygun ilgi zamirini seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE4-T27-S05",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nLiam : The weather is terrible, and we are stuck inside.\nNoah : I know. I wish it - - - - sunny today so we could play outside.",
+    "choices": [
+      "is",
+      "were",
+      "will be",
+      "has been"
+    ],
+    "correct": 1,
+    "explanation": "\"I wish\" ile şimdiki zamanla ilgili bir dilek ifade edilirken fiilin geçmiş zaman biçimi kullanılır; be fiili için kurallı olarak \"were\" tercih edilir.",
+    "hint": "İpucu: 'I wish' yapısından sonra şu anki durumun tersi dilenirken Past Simple (geçmiş zaman) kullanılır."
+  },
+  {
+    "id": "INGILIZCE4-T27-S06",
+    "prompt": "Spending hours in front of screens without taking breaks leads to serious eye strain and headaches. Sitting in the same position for a long time also results in severe back and neck pain.\n\nBu metne getirilebilecek en uygun başlık aşağıdakilerden hangisidir?",
+    "choices": [
+      "The History of Modern Computers",
+      "How to Download Mobile Applications",
+      "Physical Health Problems Caused by Screens",
+      "Safe Ways to Shop on the Internet"
+    ],
+    "correct": 2,
+    "explanation": "Metin, ekran başında mola vermeden uzun süre oturmanın yol açtığı göz yorgunluğu, baş, sırt ve boyun ağrısı gibi fiziksel sağlık sorunlarını ele almaktadır.",
+    "hint": "İpucu: Metinde teknolojinin vücut ve sağlık üzerindeki olumsuz bedensel etkileri vurgulanmaktadır."
+  },
+  {
+    "id": "INGILIZCE4-T27-S07",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nChef : How should we prepare the potatoes for the soup?\nAssistant : First, we need to - - - - their skins with a sharp knife.",
+    "choices": [
+      "whisk",
+      "peel",
+      "freeze",
+      "bake"
+    ],
+    "correct": 1,
+    "explanation": "Sebzelerin kabuğunu soymak için kullanılan mutfak eylemi \"peel\" (kabuğunu soymak) fiilidir.",
+    "hint": "İpucu: Bıçak yardımıyla patatesin kabuğunu ayırma işlemine karşılık gelen eylemi düşününüz."
+  },
+  {
+    "id": "INGILIZCE4-T27-S08",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nShop assistant : Your total comes to 150 TL. - - - -?\nCustomer : By credit card, please.",
+    "choices": [
+      "Where is the fitting room",
+      "What color would you like",
+      "How would you like to pay",
+      "What size do you wear"
+    ],
+    "correct": 2,
+    "explanation": "Müşterinin \"Kredi kartıyla lütfen\" cevabına karşılık mağaza görevlisinin ödeme şeklini sorması (\"How would you like to pay?\") gerekir.",
+    "hint": "İpucu: Cevapta bir ödeme türü (kredi kartı) belirtilmiştir."
+  },
+  {
+    "id": "INGILIZCE4-T27-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nDesktop computers are powerful, but portable laptops are usually - - - - to carry to the office.",
+    "choices": [
+      "easier",
+      "easy",
+      "the easiest",
+      "easiest"
+    ],
+    "correct": 0,
+    "explanation": "İki cihaz türü (masaüstü ve dizüstü bilgisayarlar) kıyaslandığı için üstünlük derecesi (comparative) olan \"easier\" (daha kolay) kullanılmalıdır.",
+    "hint": "İpucu: İki varlık arasındaki taşınabilirlik karşılaştırılmaktadır; karşılaştırma (comparative) sıfat biçimi gerekir."
+  },
+  {
+    "id": "INGILIZCE4-T27-S10",
+    "prompt": "Alexander Graham Bell was born in Edinburgh, Scotland, in 1847. He was an educator of the deaf and a scientist. In 1876, he was awarded the first patent for the electric telephone. His invention changed modern communication completely. He passed away in Canada in 1922.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "When was Alexander Graham Bell born?",
+      "Where did he receive his university degree?",
+      "What did Alexander Graham Bell invent?",
+      "Where did Alexander Graham Bell pass away?"
+    ],
+    "correct": 1,
+    "explanation": "Metinde Bell'in doğum yılı (1847), ne icat ettiği (telephone) ve nerede vefat ettiği (Canada) belirtilmiştir; ancak nerede üniversite okuduğundan bahsedilmemiştir.",
+    "hint": "İpucu: Metni tarayarak üniversite eğitimi veya diploma ile ilgili bir ifadenin geçip geçmediğini kontrol ediniz."
   }
 ]

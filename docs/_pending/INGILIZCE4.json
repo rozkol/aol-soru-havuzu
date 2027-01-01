@@ -1,0 +1,119 @@
+[
+  {
+    "id": "INGILIZCE4-T28-S01",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTom : I have an important exam early tomorrow morning.\nMother : Then, you should - - - -.",
+    "choices": [
+      "go to bed early",
+      "eat too much candy",
+      "waste time on the computer",
+      "wake up very late"
+    ],
+    "correct": 0,
+    "explanation": "Sabah erken bir sınavı olan birine verilecek en mantıklı tavsiye erken uyumasıdır ('go to bed early').",
+    "hint": "İpucu: Sınava erken kalkıp dinç gidebilmek için önceki gece ne yapılması gerektiğine odaklanınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S02",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIn many Asian cultures, special food - - - - to celebrate the arrival of spring.",
+    "choices": [
+      "prepares",
+      "is prepared",
+      "was preparing",
+      "will prepare"
+    ],
+    "correct": 1,
+    "explanation": "'Special food' (özel yemek) eylemi kendisi yapmaz, hazırlanır. Geniş zaman edilgen yapı 'am/is/are + V3' gerektirdiğinden 'is prepared' doğru cevaptır.",
+    "hint": "İpucu: Cümlenin öznesinin işi yapan değil, işten etkilenen (edilgen/passive) olduğunu göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S03",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nA volunteer is a person - - - - helps other people without expecting money in return.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correct": 1,
+    "explanation": "Nitelenen öge 'a person' (bir insan) olduğu için sıfat cümleciğinde insanları niteleyen 'who' ilgi zamiri kullanılmalıdır.",
+    "hint": "İpucu: Boşluktan önce tanımlanan kelimenin bir nesne mi yoksa bir insan mı olduğuna dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S04",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nIf I - - - - a car, I would drive to work every day instead of taking the bus.",
+    "choices": [
+      "had",
+      "have",
+      "will have",
+      "am having"
+    ],
+    "correct": 0,
+    "explanation": "İkinci cümlecikte 'would drive' (would + V1) kullanıldığından bu bir Type 2 Conditional yapısıdır. 'If' cümlesinde fiilin ikinci hali ('Past Simple') olan 'had' kullanılmalıdır.",
+    "hint": "İpucu: Temel cümledeki 'would + fiil' yapısının Type 2 koşul cümlesi gerektirdiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S05",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nMark : Can you come to my graduation ceremony this afternoon?\nDavid : I’m really sorry. I wish I - - - - free, but I have to attend a business meeting.",
+    "choices": [
+      "am",
+      "were",
+      "will be",
+      "can be"
+    ],
+    "correct": 1,
+    "explanation": "Şimdiki zamana ait bir dilek veya pişmanlık ifade edilirken 'wish' yapısından sonra Past Simple (özellikle 'were') kullanılır.",
+    "hint": "İpucu: 'I wish' yapısından sonra şimdiki zamanı hayal ederken fiilin geçmiş zaman halinin kullanıldığını anımsayınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S06",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nShop assistant : How does the jacket fit?\nCustomer : It’s too small. - - - -?\nShop assistant : Of course, here is a large size.",
+    "choices": [
+      "Do you have a larger size",
+      "Where can I park my car",
+      "How would you like to pay",
+      "What time does the mall close"
+    ],
+    "correct": 0,
+    "explanation": "Ceketin küçük geldiğini söyleyen bir müşteri, tezgâhtardan daha büyük bir beden istemektedir ('Do you have a larger size?'). Tezgâhtar da 'tabii ki, buyrun large beden' diyerek yanıt vermiştir.",
+    "hint": "İpucu: Tezgâhtarın 'Of course, here is a large size' cevabına uygun düşen kıyafet bedeni sorusunu bulunuz."
+  },
+  {
+    "id": "INGILIZCE4-T28-S07",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nTo make a fresh fruit salad, first wash the apples and pears. Then, - - - - them into small pieces and put them in a bowl.",
+    "choices": [
+      "freeze",
+      "boil",
+      "chop",
+      "bake"
+    ],
+    "correct": 2,
+    "explanation": "Meyve salatası yaparken meyveler yıkanır ve küçük parçalara doğranır ('chop').",
+    "hint": "İpucu: Meyve salatası hazırlarken meyveleri küçük parçalara ayırma eylemini belirten mutfak fiilini arayınız."
+  },
+  {
+    "id": "INGILIZCE4-T28-S08",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nSmartphone A has a battery life of 18 hours, but Smartphone B lasts only 10 hours. Therefore, Smartphone A’s battery life is - - - - than Smartphone B’s.",
+    "choices": [
+      "longer",
+      "longest",
+      "the longest",
+      "very long"
+    ],
+    "correct": 0,
+    "explanation": "İki cihazın pil ömrü karşılaştırılmaktadır ve cümlede 'than' yapısı yer almaktadır. Tek heceli 'long' sıfatı karşılaştırmada 'longer' biçimini alır.",
+    "hint": "İpucu: Boşluktan sonra gelen 'than' sözcüğü iki nesnenin karşılaştırıldığını gösterir."
+  },
+  {
+    "id": "INGILIZCE4-T28-S09",
+    "prompt": "Boş bırakılan yere uygun gelen kelime ya da ifadeyi işaretleyiniz.\n\nEmma : Why do you think spending too much time online is bad for teenagers?\nBrian : Because they - - - -.",
+    "choices": [
+      "can learn foreign languages easily",
+      "keep in touch with relatives abroad",
+      "often have sleep problems and back pain",
+      "find scientific information much faster"
+    ],
+    "correct": 2,
+    "explanation": "İnternetin olumsuz etkileri sorulmuştur. Diğer üç seçenek internetin faydalarından bahsederken, 'often have sleep problems and back pain' (uyku sorunları ve sırt ağrısı yaşamak) olumsuz bir sonuçtur.",
+    "hint": "İpucu: Soruda aşırı ekran kullanımının olumsuz (kötü) yönü sorgulanmaktadır."
+  }
+]
