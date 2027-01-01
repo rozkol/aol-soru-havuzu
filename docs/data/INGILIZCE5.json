@@ -518,5 +518,1305 @@
     "correct": 2,
     "explanation": "Metinde insanların neyle seyahat ettiği (at ve at arabası), yolculuğun ne kadar sürdüğü (birkaç gün) ve niçin seyahat ettikleri (ticaret, acil durumlar) belirtilmiştir; ancak nerede konakladıklarından bahsedilmemiştir.",
     "hint": "İpucu: Metinde seyahat edenlerin nerede uyuduğu veya konakladığıyla ilgili bir bilgi geçip geçmediğini kontrol edin."
+  },
+  {
+    "id": "INGILIZCE5-T05-S01",
+    "prompt": "Peter : I forgot my wallet at the office, so I can't pay for lunch.\nFrank : Don't worry. - - - -.",
+    "choices": [
+      "I'll pay for your meal",
+      "He had already called the waiter",
+      "We used to eat fast food",
+      "She is going to wash the dishes"
+    ],
+    "correct": 0,
+    "explanation": "Frank, cüzdanını unutan arkadaşına anlık bir yardım teklifinde bulunmakta ve 'I'll pay for your meal' (Senin yemeğini ben öderim) ifadesini kullanmaktadır.",
+    "hint": "İpucu: Konuşma anında yapılan bir yardım teklifini veya kararını bildiren ifadeyi arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T05-S02",
+    "prompt": "Emily loves scuba diving, windsurfing, and sailing because she is crazy about - - - -.",
+    "choices": [
+      "water sports",
+      "board games",
+      "doing puzzles",
+      "making pottery"
+    ],
+    "correct": 0,
+    "explanation": "Scuba diving (tüplü dalış), windsurfing (rüzgâr sörfü) ve sailing (yelkencilik) birer su sporudur (water sports).",
+    "hint": "İpucu: Cümlede sıralanan dalış, sörf ve yelkencilik gibi etkinliklerin ortak kategorisini düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T05-S03",
+    "prompt": "Alex : - - - -?\nBrian : I usually go jogging in the park and do yoga.",
+    "choices": [
+      "How do you keep fit",
+      "When did you move here",
+      "Why did you fail the test",
+      "Where did you buy that bike"
+    ],
+    "correct": 0,
+    "explanation": "Brian parkta koşu yaptığını ve yoga yaptığını belirterek formunu nasıl koruduğunu anlatmaktadır. Bu cevaba en uygun soru 'How do you keep fit?' (Nasıl formda kalırsın?) sorusudur.",
+    "hint": "İpucu: Verilen cevapta spor ve egzersiz türlerinin yer aldığını göz önünde bulundurunuz."
+  },
+  {
+    "id": "INGILIZCE5-T05-S04",
+    "prompt": "While the students were taking the exam, the fire alarm suddenly - - - -.",
+    "choices": [
+      "rang",
+      "is ringing",
+      "will ring",
+      "rings"
+    ],
+    "correct": 0,
+    "explanation": "'While' ile kurulan geçmiş zaman cümlesinde devam eden bir eylem (taking the exam) varken, onu kesen anlık eylem Past Simple (rang) ile ifade edilir.",
+    "hint": "İpucu: 'While' bağlacından sonra geçmişte devam eden bir eylem varken diğer cümlede anlık meydana gelen geçmiş eylemi seçiniz."
+  },
+  {
+    "id": "INGILIZCE5-T05-S05",
+    "prompt": "After the mechanic - - - - the car, Mr. Davis drove it back home.",
+    "choices": [
+      "will repair",
+      "had repaired",
+      "is repairing",
+      "repairs"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte gerçekleşen iki olaydan daha önce olanı anlatmak için 'after' bağlacıyla birlikte Past Perfect Tense (had repaired) kullanılır.",
+    "hint": "İpucu: Arabanın tamir edilmesinin, eve sürülmesinden daha önce gerçekleştiğini belirten geçmiş zaman yapısına odaklanınız."
+  },
+  {
+    "id": "INGILIZCE5-T05-S06",
+    "prompt": "Before modern refrigerators were invented, people used to keep their food cold in iceboxes or cellars. They had to buy blocks of ice from local dealers regularly.\n\nAccording to the text, how did people preserve their food before refrigerators?",
+    "choices": [
+      "By ordering frozen food online",
+      "By using iceboxes and cellars",
+      "By going to restaurants every day",
+      "By keeping food in electrical coolers"
+    ],
+    "correct": 1,
+    "explanation": "Metinde buzdolabı icat edilmeden önce insanların yiyeceklerini soğuk tutmak için buz kutuları ve kilerleri (iceboxes or cellars) kullandıkları açıkça belirtilmiştir.",
+    "hint": "İpucu: Metinde yiyecekleri soğuk tutmak için hangi mekân ve eşyaların kullanıldığına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T05-S07",
+    "prompt": "If they had known the museum was closed on Mondays, they - - - - there yesterday.",
+    "choices": [
+      "wouldn't have gone",
+      "are not going",
+      "won't go",
+      "don't go"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte gerçekleşmemiş durumları ifade eden Third Conditional (Koşul 3) yapısında; If + Past Perfect temel cümlede 'would/could/might have + V3' ile tamamlanır.",
+    "hint": "İpucu: 'If' kısmında geçmişe ait gerçekleşmemiş bir koşul (had known) bulunduğundan, temel cümledeki 'would have + V3' kalıbını arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T05-S08",
+    "prompt": "I have a terrible toothache today because I ate too much candy at the party. I wish I - - - - so many sweets.",
+    "choices": [
+      "hadn't eaten",
+      "don't eat",
+      "will not eat",
+      "am eating"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişe yönelik pişmanlık ve dilek bildiren 'I wish' cümlelerinde Past Perfect Tense (had + V3 / hadn't + V3) kullanılır.",
+    "hint": "İpucu: Geçmişte yapılan bir eyleme dair pişmanlığı bildirmek için 'wish' sonrasında hangi geçmiş zaman kalıbının geldiğini hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T05-S09",
+    "prompt": "Arthur Jenkins CV\nFull Name : Arthur Jenkins\nDate of Birth : 18 August 1996\n- - - - : Single\nContact : arthur.jenkins@email.com\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Education",
+      "Work Experience",
+      "References"
+    ],
+    "correct": 0,
+    "explanation": "'Single' (bekâr) kelimesi kişinin medeni durumunu belirttiği için bu başlık 'Marital Status' (Medeni Durum) olmalıdır.",
+    "hint": "İpucu: 'Single' veya 'married' gibi bilgilerin özgeçmişte hangi başlık altında yer aldığını düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T05-S10",
+    "prompt": "In the eighteenth century, people didn't have electricity in their houses, so they used candles and oil lamps for lighting. They usually went to sleep early when it got dark. Most families heated their rooms by burning firewood in big fireplaces because there were no central heating systems.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "What did people use for lighting?",
+      "How did families heat their rooms?",
+      "Why did people go to bed early?",
+      "How much did oil lamps cost?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde aydınlatma için ne kullanıldığı (candles and oil lamps), evlerin nasıl ısıtıldığı (fireplaces), neden erken yatıldığı (when it got dark) belirtilmiştir; ancak gaz lambalarının fiyatına (cost) dair hiçbir bilgi yoktur.",
+    "hint": "İpucu: Şıklardaki sorulardan hangisinin fiyat veya maliyet sorduğuna ve metinde para/fiyat bilgisi geçip geçmediğine bakınız."
+  },
+  {
+    "id": "INGILIZCE5-T06-S01",
+    "prompt": "1 - 9. sorularda boş bırakılan  \nyere/yerlere uygun gelen kelime  \nya da ifadeyi işaretleyiniz.\n\n1.  Jason : \tI missed the last bus and I don't have enough money for a taxi.\nMark : \tDon't panic. - - - - you home in my car.",
+    "choices": [
+      "I'll drive",
+      "I used to take",
+      "I had driven",
+      "I was driving"
+    ],
+    "correct": 0,
+    "explanation": "Mark anlık bir karar verip yardım teklifinde bulunmaktadır. Konuşma anında verilen kararlarda \"will\" (I'll drive) yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında verilen anlık yardım kararlarında \"will\" yapısı tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T06-S02",
+    "prompt": "2.  Linda enjoys mountain biking, rock climbing, and trekking because she is really into - - - -.",
+    "choices": [
+      "indoor activities",
+      "outdoor sports",
+      "board games",
+      "water sports"
+    ],
+    "correct": 1,
+    "explanation": "Dağ bisikleti, kaya tırmanışı ve doğa yürüyüşü doğada yapılan açık hava sporlarıdır (outdoor sports).",
+    "hint": "İpucu: Dağ bisikleti, kaya tırmanışı ve doğa yürüyüşü gibi açık alanda yapılan spor türlerini düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T06-S03",
+    "prompt": "3.  Tom : \t- - - -?\nPaul : \tI usually read books, play chess, or listen to music.",
+    "choices": [
+      "What is your dream job for the future",
+      "Why did you fail the English exam",
+      "What do you like doing in your spare time",
+      "Where did you go on holiday last summer"
+    ],
+    "correct": 2,
+    "explanation": "Paul cevabında kitap okuma, satranç oynama gibi boş zaman aktivitelerinden bahsettiği için soru \"Boş vakitlerinde ne yapmayı seversin?\" olmalıdır.",
+    "hint": "İpucu: Cevaptaki kitap okuma, satranç oynama gibi hobiler boş zamanlarda yapılan aktivitelerdir."
+  },
+  {
+    "id": "INGILIZCE5-T06-S04",
+    "prompt": "4.  Before modern medical technology developed, doctors didn't have advanced machines to diagnose diseases easily. They had to rely on basic tools and traditional methods to treat patients.\n\nThis paragraph is mainly about the - - - - system in the past.",
+    "choices": [
+      "health",
+      "transport",
+      "banking",
+      "entertainment"
+    ],
+    "correct": 0,
+    "explanation": "Metinde doktorlar, hastalar, teşhis ve tedavi gibi konular ele alındığı için geçmişteki sağlık (health) sisteminden bahsedilmektedir.",
+    "hint": "İpucu: Metindeki doktor, hastalık teşhisi ve tedavi etmek gibi tıbbi kavramlara odaklanınız."
+  },
+  {
+    "id": "INGILIZCE5-T06-S05",
+    "prompt": "5.  While my mother - - - - dinner in the kitchen, the lights suddenly went out.",
+    "choices": [
+      "is cooking",
+      "was cooking",
+      "will cook",
+      "cooks"
+    ],
+    "correct": 1,
+    "explanation": "\"While\" cümlesi geçmişte devam etmekte olan bir eylemi anlattığı için Past Continuous Tense (was cooking) kullanılır.",
+    "hint": "İpucu: \"While\" bağlacından sonra geçmişte devam etmekte olan eylemleri anlatırken \"was/were + V-ing\" yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T06-S06",
+    "prompt": "6.  After the students - - - - all the questions in the test, they handed in their exam papers.",
+    "choices": [
+      "answer",
+      "had answered",
+      "will answer",
+      "are answering"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte gerçekleşen bir eylemden önce tamamlanmış bir olayı ifade etmek için \"After\" ile Past Perfect Tense (had answered) kullanılır.",
+    "hint": "İpucu: \"After\" bağlacının bağlı olduğu cümlede, geçmişteki diğer eylemden önce tamamlanmış bir olay (Past Perfect Tense) anlatılır."
+  },
+  {
+    "id": "INGILIZCE5-T06-S07",
+    "prompt": "7.  By the time the fire brigade reached the house, the neighbors had - - - - extinguished the small fire.",
+    "choices": [
+      "already",
+      "tomorrow",
+      "next week",
+      "yet"
+    ],
+    "correct": 0,
+    "explanation": "Past Perfect Tense ile eylemin geçmişte bir andan önce çoktan gerçekleştiğini ifade etmek için \"already\" kullanılır.",
+    "hint": "İpucu: Past Perfect Tense ile geçmişte eylemin tamamlanma anına vurgu yaparken \"zaten/çoktan\" anlamına gelen zarf kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T06-S08",
+    "prompt": "8.  If you had given me your address yesterday, I - - - - you a postcard.",
+    "choices": [
+      "would have sent",
+      "will send",
+      "am sending",
+      "send"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişteki varsayımsal durumları belirten Third Conditional yapısında temel cümlede \"would have + V3\" kullanılır.",
+    "hint": "İpucu: \"If + Past Perfect (had + V3)\" ile kurulan şart cümlelerinin sonuç kısmında \"would have + V3\" kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T06-S09",
+    "prompt": "9.  I spent all my money on expensive clothes yesterday, and now I cannot buy my course books. I wish I - - - - so much money.",
+    "choices": [
+      "don't spend",
+      "wouldn't spend",
+      "hadn't spent",
+      "am not spending"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte yapılmış bir eylemden duyulan pişmanlığı ifade etmek için \"I wish + Past Perfect (hadn't spent)\" yapısı kullanılır.",
+    "hint": "İpucu: Geçmişte yapılmış bir eylemden duyulan pişmanlık ifade edilirken \"I wish + had / hadn't + V3\" kalıbı tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T06-S10",
+    "prompt": "10.  \nJane Miller CV\nFull Name : Jane Miller\nDate of Birth : 22 September 1993\n- - - - : Married\nContact : jane.miller@email.com\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Place of Birth",
+      "Educational History",
+      "Work Experience"
+    ],
+    "correct": 0,
+    "explanation": "\"Married\" (Evli) ifadesi kişinin medeni durumunu belirttiği için doğru başlık \"Marital Status\" olmalıdır.",
+    "hint": "İpucu: Tablodaki \"Married\" (Evli) kelimesi kişisel medeni hali ifade etmektedir."
+  },
+  {
+    "id": "INGILIZCE5-T07-S01",
+    "prompt": "1 - 9. sorularda boş bırakılan  \nyere/yerlere uygun gelen kelime  \nya da ifadeyi işaretleyiniz.\n\n1.  Oliver : \tI can’t lift this heavy suitcase, it’s too heavy for me. \nDavid : \tDon’t worry. - - - -.",
+    "choices": [
+      "I will help you carry it",
+      "He is going to sleep early",
+      "They used to travel by bus",
+      "She was reading a book"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında sunulan yardım tekliflerinde ve anlık kararlarda 'will' yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında karşı tarafa aniden teklif edilen veya sunulan yardım ifadelerine odaklanın."
+  },
+  {
+    "id": "INGILIZCE5-T07-S02",
+    "prompt": "2.  Sam loves camping, trekking, and rock climbing because he is really interested in - - - -.",
+    "choices": [
+      "indoor board games",
+      "outdoor activities",
+      "playing musical instruments",
+      "cooking traditional meals"
+    ],
+    "correct": 1,
+    "explanation": "Kamp yapma, doğa yürüyüşü ve kaya tırmanışı açık hava etkinlikleridir (outdoor activities).",
+    "hint": "İpucu: Kamp yapma ve tırmanış gibi açık havada yapılan aktiviteleri kapsayan genel kategori seçeneğini arayın."
+  },
+  {
+    "id": "INGILIZCE5-T07-S03",
+    "prompt": "3.  Helen : \t- - - -?\nFiona : \tI usually go swimming and sunbathe on the beach.",
+    "choices": [
+      "Why did you fail your history exam last week",
+      "Which instrument would you like to play at home",
+      "What do you usually do on summer vacations",
+      "How often do you visit your grandparents"
+    ],
+    "correct": 2,
+    "explanation": "Fiona'nın 'Yüzmeye giderim ve güneşlenirim' cevabı yaz tatilinde genel olarak ne yapıldığını soran soruya uygundur.",
+    "hint": "İpucu: Yüzmek ve plajda güneşlenmek gibi tatil aktivitelerine yönelik soruyu belirleyin."
+  },
+  {
+    "id": "INGILIZCE5-T07-S04",
+    "prompt": "4.  In the past, people couldn't travel from one city to another quickly because there were no high-speed trains or airplanes. They had to travel on foot or use horses. \n\nThis text is mainly about the - - - - system in the past.",
+    "choices": [
+      "education",
+      "health",
+      "communication",
+      "transportation"
+    ],
+    "correct": 3,
+    "explanation": "Metin trenler, uçaklar, yürüyerek veya atla seyahat etme gibi geçmişteki ulaşım (transportation) imkânlarından bahsetmektedir.",
+    "hint": "İpucu: Seyahat etmek, tren ve uçak gibi araçlar hangi sistem veya sektörle ilgilidir düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T07-S05",
+    "prompt": "5.  While my brother - - - - the street, he found a lost wallet on the ground.",
+    "choices": [
+      "is crossing",
+      "was crossing",
+      "will cross",
+      "crosses"
+    ],
+    "correct": 1,
+    "explanation": "'While' bağlacından sonra geçmişte devam eden bir eylemi anlatmak için Past Continuous Tense (was/were V-ing) kullanılır.",
+    "hint": "İpucu: 'While' kalıbının geçmiş zamandaki eylemler için Past Continuous (was/were + V-ing) ile kullanıldığını hatırlayın."
+  },
+  {
+    "id": "INGILIZCE5-T07-S06",
+    "prompt": "6.  After the chef - - - - all the fresh ingredients, he started cooking the meal.",
+    "choices": [
+      "had prepared",
+      "prepares",
+      "will prepare",
+      "is preparing"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte gerçekleşen iki eylemden daha önce tamamlananı belirtmek için 'After' ile Past Perfect Tense (had + V3) yapısı kullanılır.",
+    "hint": "İpucu: Geçmişteki iki olaydan ilk gerçekleşeni ifade etmek için öncelik belirten zaman yapısını (had + V3) göz önüne alın."
+  },
+  {
+    "id": "INGILIZCE5-T07-S07",
+    "prompt": "7.  By the time the guests arrived at the party hall, the music performance had - - - - started.",
+    "choices": [
+      "since",
+      "already",
+      "as soon as",
+      "until"
+    ],
+    "correct": 1,
+    "explanation": "Past Perfect Tense cümle yapısında 'had' ile fiilin 3. hali arasında çoktan/zaten anlamı katmak için 'already' zarfı kullanılır.",
+    "hint": "İpucu: Eylemin çoktan/zaten tamamlanmış olduğunu vurgulayan zarfı seçin."
+  },
+  {
+    "id": "INGILIZCE5-T07-S08",
+    "prompt": "8.  If the weather had been nice yesterday, we - - - - a picnic in the park.",
+    "choices": [
+      "would have had",
+      "will have",
+      "have",
+      "are having"
+    ],
+    "correct": 0,
+    "explanation": "Third Conditional (Type 3) kalıbında 'If + Past Perfect' (had V3) yan cümlesini temel cümlede 'would have + V3' takip eder.",
+    "hint": "İpucu: 'If + had V3' yapısının temel cümlesinde 'would have + V3' kullanıldığını dikkate alın."
+  },
+  {
+    "id": "INGILIZCE5-T07-S09",
+    "prompt": "9.  I woke up late this morning and missed the school bus. I wish I had - - - - an alarm last night.",
+    "choices": [
+      "set",
+      "setting",
+      "sets",
+      "to set"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişe dönük pişmanlık belirten 'I wish I had...' yapısından sonra fiilin 3. hali (past participle) gelir. 'Set' fiilinin 3. hali yine 'set'tir.",
+    "hint": "İpucu: Geçmişteki bir pişmanlığı ifade eden 'had' kelimesinden sonra fiilin 3. halinin (V3) gelmesi gerektiğini unutmayın."
+  },
+  {
+    "id": "INGILIZCE5-T07-S10",
+    "prompt": "10.  \n- - - - : Single\nLanguage Skills : English, German\nWork Experience : Tour Guide at City Agency (2018-2022)\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Phone Number",
+      "Email Address",
+      "Marital Status",
+      "Place of Birth"
+    ],
+    "correct": 2,
+    "explanation": "'Single' (Bekâr) veya 'Married' (Evli) bilgisi özgeçmişlerde 'Marital Status' (Medeni Hal) başlığı altında verilir.",
+    "hint": "İpucu: 'Bekâr' anlamına gelen 'Single' sözcüğünün hangi kişisel durum kategorisine ait olduğunu düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T08-S01",
+    "prompt": "2.  I enjoy playing guitar, piano, and violin because I am really keen on - - - -.",
+    "choices": [
+      "winter sports",
+      "musical instruments",
+      "outdoor activities",
+      "board games"
+    ],
+    "correct": 1,
+    "explanation": "Gitar, piyano ve keman birer müzik aletidir (musical instruments).",
+    "hint": "İpucu: Gitar, piyano ve keman kelimelerini kapsayan genel kategori alanını belirleyin."
+  },
+  {
+    "id": "INGILIZCE5-T08-S02",
+    "prompt": "3.  Liam : ⁠- - - -?\nNoah : ⁠I usually visit historical places and take photos.",
+    "choices": [
+      "What instrument can you play",
+      "Why are you staying at home today",
+      "What do you like doing on vacation",
+      "When do you wash your clothes"
+    ],
+    "correct": 2,
+    "explanation": "Tarihi yerleri gezmek ve fotoğraf çekmek tatil (vacation) eylemleridir.",
+    "hint": "İpucu: Noah'ın verdiği gezi ve fotoğraf çekme yanıtına karşılık gelen soruyu bulun."
+  },
+  {
+    "id": "INGILIZCE5-T08-S03",
+    "prompt": "4.  Before the invention of modern engines, people had to use horses or walk long distances to travel between cities. \n\nThis text is about the - - - - system in the past.",
+    "choices": [
+      "health",
+      "transportation",
+      "education",
+      "communication"
+    ],
+    "correct": 1,
+    "explanation": "Şehirler arası yolculuk yapılması ve at kullanımı ulaşım (transportation) ile ilgilidir.",
+    "hint": "İpucu: Metinde geçen atlarla yolculuk yapma ve şehirler arası seyahat ifadelerine odaklanın."
+  },
+  {
+    "id": "INGILIZCE5-T08-S04",
+    "prompt": "6.  After Mr. Davis - - - - his car, he drove it to the city center.",
+    "choices": [
+      "repairs",
+      "will repair",
+      "had repaired",
+      "is repairing"
+    ],
+    "correct": 2,
+    "explanation": "'After' bağlacı geçmişte diğer eylemden daha önce tamamlanmış olaylar için Past Perfect (had + V3) alır.",
+    "hint": "İpucu: 'After' yapısından sonra geçmişte daha önce tamamlanmış olan eylem Past Perfect ile ifade edilir."
+  },
+  {
+    "id": "INGILIZCE5-T08-S05",
+    "prompt": "7.  By the time the manager arrived at the office, the secretary had - - - - prepared the reports.",
+    "choices": [
+      "since",
+      "already",
+      "until",
+      "as soon as"
+    ],
+    "correct": 1,
+    "explanation": "Past Perfect zamanda eylemin zaten/çoktan tamamlandığını vurgulamak için 'already' kelimesi kullanılır.",
+    "hint": "İpucu: Eylemin çoktan bittiğini belirten zaman zarfını tercih edin."
+  },
+  {
+    "id": "INGILIZCE5-T08-S06",
+    "prompt": "8.  If Tom had studied harder for the final exam, he - - - - a higher score.",
+    "choices": [
+      "would have got",
+      "gets",
+      "is getting",
+      "will get"
+    ],
+    "correct": 0,
+    "explanation": "Type 3 Conditional yapısında 'If + Past Perfect' cümlesini 'would have V3' yapısı izler.",
+    "hint": "İpucu: Geçmişteki varsayımsal durumlar için 'If + had V3 ..., would have V3' kalıbını hatırlayın."
+  },
+  {
+    "id": "INGILIZCE5-T08-S07",
+    "prompt": "9.  I left my umbrella at home, and I got completely wet in the rain. I wish I - - - - my umbrella with me.",
+    "choices": [
+      "take",
+      "had taken",
+      "am taking",
+      "will take"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte yapılmış bir eylemden duyulan pişmanlık 'I wish + had V3' yapısıyla anlatılır.",
+    "hint": "İpucu: Geçmişe dönük pişmanlıkları ifade ederken 'wish' kalıbında Past Perfect kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T08-S08",
+    "prompt": "10.  Personal Details CV\nFirst Name : Alex\nLast Name : Turner\n- - - - : 14 April 1988\nOccupation : Accountant\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Date of Birth",
+      "Email Address",
+      "Marital Status",
+      "Phone Number"
+    ],
+    "correct": 0,
+    "explanation": "'14 April 1988' bilgisi kişinin doğum tarihini (Date of Birth) belirtir.",
+    "hint": "İpucu: Verilen gün, ay ve yıl bilgisi özgeçmişteki hangi alana karşılık gelir?"
+  },
+  {
+    "id": "INGILIZCE5-T08-S09",
+    "prompt": "While we - - - - lunch in the garden, it suddenly started to rain heavily.",
+    "choices": [
+      "are having",
+      "were having",
+      "will have",
+      "have had"
+    ],
+    "correct": 1,
+    "explanation": "'While' (iken) bağlacından sonra geçmişte bir süre devam etmekte olan eylemleri anlatmak için Past Continuous Tense (was/were + V-ing) kullanılır.",
+    "hint": "İpucu: Geçmişte bir eylem gerçekleşirken devam etmekte olan diğer eylemi belirtmek için hangi zaman kalıbı kullanılır?"
+  },
+  {
+    "id": "INGILIZCE5-T08-S10",
+    "prompt": "David :\tI’m\tfeeling\tvery\tthirsty,\tand\tI\tforgot\tto\tbring\ta\tbottle\tof\twater.\nSarah :\tDon’t\tworry.\t-\t-\t-\t-.",
+    "choices": [
+      "I’ll buy you one",
+      "He is sleeping now",
+      "We used to live here",
+      "They had finished the work"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında verilen anlık kararlarda veya yardım tekliflerinde 'will (I'll)' kip eki kullanılır. Sarah, arkadaşına su almayı teklif etmektedir.",
+    "hint": "İpucu: Konuşma anında aniden verilen kararlarda veya tekliflerde hangi gelecek zaman kipi tercih edilir?"
+  },
+  {
+    "id": "INGILIZCE5-T09-S01",
+    "prompt": "Paul : I can't lift this heavy box by myself. Carol : Don’t worry. - - - -.",
+    "choices": [
+      "I washed the car yesterday",
+      "She was reading a book",
+      "I’ll help you carry it",
+      "They will travel to Paris"
+    ],
+    "correct": 2,
+    "explanation": "Konuşma anında teklif edilen yardım ifadelerinde 'will (I'll)' yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında aniden önerilen bir yardım cümlesini seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE5-T09-S02",
+    "prompt": "I enjoy painting, drawing, and sculpting because I’m interested in - - - -.",
+    "choices": [
+      "visual arts",
+      "team sports",
+      "extreme weather",
+      "fast food"
+    ],
+    "correct": 0,
+    "explanation": "Resim yapma, çizim ve heykel tıraşlık görsel sanatlar (visual arts) kategorisine girer.",
+    "hint": "İpucu: Resim, çizim ve heykel gibi sanat dallarının genel adını düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T09-S03",
+    "prompt": "Emma : - - - -? Oliver : I usually go camping in the forest and sit by the campfire.",
+    "choices": [
+      "What kind of music do you listen to",
+      "How do you usually spend your summer holidays",
+      "Why did you sell your bicycle",
+      "Which language do you want to learn"
+    ],
+    "correct": 1,
+    "explanation": "Cevapta kamp yapıp kamp ateşinin yanında oturmaktan bahsedildiği için soru tatil alışkanlıkları hakkındadır.",
+    "hint": "İpucu: Yanıtta verilen kamp yapma etkinliği hangi soruya cevap olabilir?"
+  },
+  {
+    "id": "INGILIZCE5-T09-S04",
+    "prompt": "In the past, people didn't have modern medicines or advanced hospitals. When somebody got sick, they used traditional herbs and remedies at home. This text is about the - - - - conditions in the past.",
+    "choices": [
+      "communication",
+      "health",
+      "entertainment",
+      "transport"
+    ],
+    "correct": 1,
+    "explanation": "Metin geçmişteki ilaç, hastane ve hastalık tedavileri gibi sağlık (health) konularından bahsetmektedir.",
+    "hint": "İpucu: İlaç, hastane ve hastalık kavramları hangi alanla ilgilidir?"
+  },
+  {
+    "id": "INGILIZCE5-T09-S05",
+    "prompt": "While my mother was reading a book, the telephone - - - -.",
+    "choices": [
+      "rings",
+      "is ringing",
+      "rang",
+      "will ring"
+    ],
+    "correct": 2,
+    "explanation": "While yapısından sonra Past Continuous (was reading) kullanıldığında diğer cümlecikte geçmişte anlık gerçekleşen eylem için Simple Past (rang) kullanılır.",
+    "hint": "İpucu: 'While' ile başlayan geçmiş zaman cümlesinde kısa süreli kesen eylem Past Simple (V2) gerektirir."
+  },
+  {
+    "id": "INGILIZCE5-T09-S06",
+    "prompt": "After the mechanic - - - - the engine, he handed the keys back to the owner.",
+    "choices": [
+      "repaired",
+      "had repaired",
+      "will repair",
+      "is repairing"
+    ],
+    "correct": 1,
+    "explanation": "'After' kalıbından sonra tamamlanmış ilk geçmiş eylem Past Perfect Tense (had + V3) ile ifade edilir.",
+    "hint": "İpucu: Geçmişte diğer olaydan daha önce tamamlanan eylem için 'had + V3' yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T09-S07",
+    "prompt": "If they had left the house earlier, they - - - - the train.",
+    "choices": [
+      "wouldn't miss",
+      "will catch",
+      "would have caught",
+      "are catching"
+    ],
+    "correct": 2,
+    "explanation": "Third Conditional (If + Past Perfect) yapısında ana cümlede 'would/could/might have + V3' yapısı kullanılır.",
+    "hint": "İpucu: Geçmişte gerçekleşmemiş şart cümlelerinde (If + had V3) sonuç kısmı 'would have V3' olur."
+  },
+  {
+    "id": "INGILIZCE5-T09-S08",
+    "prompt": "I ate too much fast food last night and now my stomach hurts. I wish I - - - - so much junk food.",
+    "choices": [
+      "don't eat",
+      "hadn't eaten",
+      "won't eat",
+      "am eating"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişle ilgili pişmanlık belirtirken 'I wish + Past Perfect (hadn't V3)' yapısı kullanılır.",
+    "hint": "İpucu: Dün gece yapılan bir eylemden duyulan pişmanlık 'hadn't + V3' biçiminde ifade edilir."
+  },
+  {
+    "id": "INGILIZCE5-T09-S09",
+    "prompt": "CV Profile Name: Sarah Jenkins - - - - : Married Skills: Graphic Design, Photography Bu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Date of Birth",
+      "Educational Background",
+      "Phone Number"
+    ],
+    "correct": 0,
+    "explanation": "'Married' (Evli) ifadesi medeni durumu gösterdiğinden başlık 'Marital Status' olmalıdır.",
+    "hint": "İpucu: 'Evli' veya 'Bekar' bilgilerinin yazıldığı CV başlığını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T09-S10",
+    "prompt": "Hello, my name is Jason. In the past, people didn't have cars or buses, so they used to travel on foot or ride horses. Journeying between cities took days or even weeks.\n\nJason is talking about - - - - in the past.",
+    "choices": [
+      "education methods",
+      "transportation ways",
+      "entertainment tools",
+      "communication systems"
+    ],
+    "correct": 1,
+    "explanation": "Metinde geçmişte insanların araba ve otobüslere sahip olmadığı, yürüyerek veya at sırtında seyahat ettikleri anlatılmaktadır. Bu nedenle Jason geçmişteki ulaşım yollarından (transportation ways) bahsetmektedir.",
+    "hint": "İpucu: Metindeki 'travel', 'cars', 'buses' ve 'ride horses' ifadelerinin hangi kavram alanına ait olduğunu düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T10-S01",
+    "prompt": "1 - 9. sorularda boş bırakılan  \nyere/yerlere uygun gelen kelime  \nya da ifadeyi işaretleyiniz.\n\n1.  George : I can't reach that high shelf to get the file.\nArthur : Don’t worry. - - - -.",
+    "choices": [
+      "I'll help you get it",
+      "He is going to sleep early",
+      "They used to live in Paris",
+      "She was driving a red car"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında sunulan yardım tekliflerinde 'will' ('ll) yapısı kullanılır.",
+    "hint": "İpucu: Karşınızdaki kişiye anlık bir yardım teklifinde bulunurken hangi zaman yapısının kullanıldığını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T10-S02",
+    "prompt": "2.  I enjoy playing tennis, basketball, and volleyball because I’m keen on - - - -.",
+    "choices": [
+      "team sports",
+      "cooking desserts",
+      "digital arts",
+      "playing instruments"
+    ],
+    "correct": 0,
+    "explanation": "Tenis, basketbol ve voleybol spor branşları ile ilgili olduğu için 'team sports' ifadesi uygundur.",
+    "hint": "İpucu: Verilen eylemlerin (tennis, basketball, volleyball) dahil olduğu ortak kategoriyi belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE5-T10-S03",
+    "prompt": "4.  Fifty years ago, people didn't have fast trains or airplanes. When they wanted to travel to another city, they used to spend days on horses or in wooden wagons.\n\nThis text is mainly about the - - - - system in the past.",
+    "choices": [
+      "health",
+      "education",
+      "transportation",
+      "communication"
+    ],
+    "correct": 2,
+    "explanation": "Uçak, tren, at ve vagon gibi araçlardan bahseden metin geçmişteki ulaşım (transportation) sistemi hakkındadır.",
+    "hint": "İpucu: Metindeki at, vagon, tren ve uçak gibi kavramların hangi alana ait olduğunu düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T10-S04",
+    "prompt": "5.  While we were driving to the airport, our car - - - - down on the highway.",
+    "choices": [
+      "will break",
+      "broke",
+      "is breaking",
+      "breaks"
+    ],
+    "correct": 1,
+    "explanation": "'While' ile başlayan Past Continuous cümlesinde süregelen eylemi yarıda kesen olay Simple Past Tense (V2) ile ifade edilir.",
+    "hint": "İpucu: 'While'lı geçmiş zaman cümlesinde kesintiye uğratan eylem için Simple Past (geçmiş zaman fiil ikinci hali) yapısını tercih ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T10-S05",
+    "prompt": "6.  After the doctor - - - - the patient, he explained the treatment to her family.",
+    "choices": [
+      "had examined",
+      "examines",
+      "is examining",
+      "will examine"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte gerçekleşen iki eylemden daha önce yapılanı anlatmak için 'After + Past Perfect (had + V3)' yapısı kullanılır.",
+    "hint": "İpucu: Geçmişteki başka bir olaydan daha önce tamamlanmış eylemi ifade etmek için 'had + V3' yapısını arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T10-S06",
+    "prompt": "7.  By the time the guests arrived at the party, the host had - - - - prepared all the meals.",
+    "choices": [
+      "since",
+      "already",
+      "as soon as",
+      "until"
+    ],
+    "correct": 1,
+    "explanation": "'By the time... had already + V3' yapısı geçmişteki belirli bir andan önce eylemin çoktan tamamlandığını belirtir.",
+    "hint": "İpucu: 'Had' ile fiilin 3. hali arasında 'çoktan, zaten' anlamı katarak eylemin tamamlandığını vurgulayan sözcüğü bulunuz."
+  },
+  {
+    "id": "INGILIZCE5-T10-S07",
+    "prompt": "8.  If they had checked the weather forecast, they - - - - their camping trip.",
+    "choices": [
+      "wouldn't have canceled",
+      "don't cancel",
+      "won't cancel",
+      "aren't canceling"
+    ],
+    "correct": 0,
+    "explanation": "Type 3 Conditional yapısında temel cümlede 'would/wouldn't + have + V3' yapısı bulunur.",
+    "hint": "İpucu: 'If + had + V3' ile başlayan 3. tip koşul cümlesinin ana tümce yapısını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T10-S08",
+    "prompt": "9.  I bought a cheap pair of shoes last week, and they broke on the first day. I wish I had - - - - a higher quality pair.",
+    "choices": [
+      "bought",
+      "buying",
+      "buy",
+      "buys"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişe dönük pişmanlıklarda 'I wish + had + V3' kullanılır. 'Buy' fiilinin 3. hali 'bought'tur.",
+    "hint": "İpucu: 'I wish I had...' kalıbından sonra fiilin üçüncü halinin (V3) geldiğini unutmayınız."
+  },
+  {
+    "id": "INGILIZCE5-T10-S09",
+    "prompt": "10.  Job Application Form\nFull Name : Kevin Miller\nDate of Birth : 12 August 1992\n- - - - : Single\nLanguage Skills : English, German\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Phone Number",
+      "Work Experience",
+      "Email Address"
+    ],
+    "correct": 0,
+    "explanation": "'Single' (bekar) kelimesi medeni durum anlamına gelen 'Marital Status' başlığı altına yazılır.",
+    "hint": "İpucu: Tablodaki 'Single' (Bekar) bilgisinin hangi özlük kategorisini belirttiğini değerlendiriniz."
+  },
+  {
+    "id": "INGILIZCE5-T10-S10",
+    "prompt": "Arthur : Would you like to take up windsurfing or sailing?\nLeo : Yes, I love ocean activities because I’m very keen on - - - -.",
+    "choices": [
+      "winter sports",
+      "water sports",
+      "indoor games",
+      "martial arts"
+    ],
+    "correct": 1,
+    "explanation": "\"Windsurfing\" (rüzgâr sörfü) ve \"sailing\" (yelkencilik) denizle bağlantılı sporlar olduğu için boşluğa su sporları anlamına gelen \"water sports\" ifadesi getirilmelidir.",
+    "hint": "İpucu: Diyalogda geçen \"windsurfing\" (rüzgâr sörfü) ve \"sailing\" (yelkencilik) kavramlarının hangi spor türüne ait olduğuna odaklanın."
+  },
+  {
+    "id": "INGILIZCE5-T11-S01",
+    "prompt": "Mark : I don't have enough money to buy a train ticket.\nPaul : Don't worry. - - - -.",
+    "choices": [
+      "I'll pay for your ticket",
+      "They went to the cinema",
+      "He used to travel by bus",
+      "She is going to sleep early"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında sunulan yardım tekliflerinde ve anlık kararlarda 'will ('ll)' yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında yapılan teklif ve yardım sözlerinde 'will ('ll)' yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T11-S02",
+    "prompt": "Tom : - - - -?\nAlex : I usually go hiking and camp in the forest.",
+    "choices": [
+      "How often do you wash your car",
+      "What do you usually do on your summer vacation",
+      "Which languages can you speak fluently",
+      "Why did you sell your bicycle"
+    ],
+    "correct": 1,
+    "explanation": "Alex'in verdiği 'Genellikle doğa yürüyüşüne çıkarım ve ormanda kamp yaparım' cevabına uygun soru 'Yaz tatilinde genellikle ne yaparsın?' sorusudur.",
+    "hint": "İpucu: Alex'in doğa yürüyüşü ve kamp yapmakla ilgili cevabına uygun soru kalıbını arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T11-S03",
+    "prompt": "In the nineteenth century, people couldn't use refrigerators to keep their food fresh. Instead, they used iceboxes or underground cellars to store their meat and dairy products.\n\nThis passage is mainly about food - - - - methods in the past.",
+    "choices": [
+      "preservation",
+      "transportation",
+      "communication",
+      "education"
+    ],
+    "correct": 0,
+    "explanation": "Metinde geçmişte yiyecekleri saklama ve tazeliğini koruma (food preservation) yöntemlerinden bahsedilmektedir.",
+    "hint": "İpucu: Metinde yiyeceklerin bozulmadan saklanması ve korunması yöntemlerinden bahsedilmektedir."
+  },
+  {
+    "id": "INGILIZCE5-T11-S04",
+    "prompt": "The teacher gave the exam results after she - - - - all the papers.",
+    "choices": [
+      "had checked",
+      "checks",
+      "is checking",
+      "will check"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte gerçekleşen iki eylemden daha önce tamamlanmış olanı ifade etmek için 'after' sonrasında Past Perfect Tense (had + V3) kullanılır.",
+    "hint": "İpucu: 'After' bağlacının bulunduğu yan cümlede daha önce gerçekleşmiş geçmiş eylemi ifade etmek için Past Perfect Tense (had + V3) tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T11-S05",
+    "prompt": "By the time we got to the theater, the movie had - - - - started.",
+    "choices": [
+      "since",
+      "already",
+      "until",
+      "as soon as"
+    ],
+    "correct": 1,
+    "explanation": "Geçmiş bir andan önce eylemin 'zaten / çoktan' tamamlanmış olduğunu vurgulamak için 'already' kelimesi kullanılır.",
+    "hint": "İpucu: Geçmişte 'çoktan / zaten' tamamlanmış eylemleri vurgulamak için kullanılan zarfı arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T11-S06",
+    "prompt": "Job Application Form\n\nFull Name : Robert Smith\n- - - - : 14 April 1990\nAddress : 42 Green Street, London\nPhone : 555-0199\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Date of Birth",
+      "Marital Status",
+      "Email Address",
+      "Work Experience"
+    ],
+    "correct": 0,
+    "explanation": "'14 April 1990' bir doğum tarihi olduğu için boş bırakılan başlık 'Date of Birth' (Doğum Tarihi) olmalıdır.",
+    "hint": "İpucu: Verilen '14 April 1990' bilgisi bir tarih belirttiği için buna uygun özgeçmiş başlığını seçiniz."
+  },
+  {
+    "id": "INGILIZCE5-T11-S07",
+    "prompt": "1.  David :  I forgot to bring my notebook to the class today.\nEmma :  Don’t worry. - - - -.",
+    "choices": [
+      "I’ll share mine with you",
+      "She was sleeping deeply",
+      "We used to buy books",
+      "They will build a bridge"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında verilen ani kararlarda ve yardım tekliflerinde 'will' yapısı kullanılır. 'Don't worry' ifadesinden sonra 'I'll share mine with you' (Benimkini seninle paylaşırım) şıkkı uygundur.",
+    "hint": "İpucu: Konuşma anında karşındakine yardım teklif etmek için hangi zaman kalıbının kullanıldığını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T11-S08",
+    "prompt": "2.  While the children were playing in the garden, it - - - - to rain heavily.",
+    "choices": [
+      "starts",
+      "is starting",
+      "started",
+      "will start"
+    ],
+    "correct": 2,
+    "explanation": "'While' bağlacı geçmişte devam eden bir eylemi (Past Continuous Tense - were playing) bildirirken, bu süreci bölen anlık eylem için Simple Past Tense (V2 - started) kullanılır.",
+    "hint": "İpucu: 'While'lı cümlede geçmişte devam eden bir olay anlatılırken yarıda kesen kısa eylem için Simple Past Tense (Geçmiş Zaman) kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T11-S09",
+    "prompt": "3.  If you had set your alarm clock last night, you - - - - the morning flight.",
+    "choices": [
+      "wouldn’t have missed",
+      "are not missing",
+      "won’t miss",
+      "don’t miss"
+    ],
+    "correct": 0,
+    "explanation": "Type 3 Conditional (Şart Cümlesi Tip 3) geçmişte gerçekleşmemiş durumları anlatır. 'If + had V3' yapısından sonra sonuç cümlesinde 'would / wouldn't have + V3' kullanılır.",
+    "hint": "İpucu: 'If + had V3' yapısı geçmişte gerçekleşmemiş durumları ifade eden 3. Tip Şart (Conditional Type 3) cümlesidir ve temel cümlecikte 'would / wouldn't have + V3' kalıbı gerektirir."
+  },
+  {
+    "id": "INGILIZCE5-T11-S10",
+    "prompt": "4.  In the mid-twentieth century, people didn’t have modern washing machines. Therefore, they used to - - - -.",
+    "choices": [
+      "watch 3D movies online",
+      "wash their clothes by hand",
+      "order food from mobile apps",
+      "travel by high-speed trains"
+    ],
+    "correct": 1,
+    "explanation": "Metinde geçmişteki imkânsızlıklardan bahsedilmektedir. Çamaşır makinesi yokken insanlar kıyafetlerini elle yıkarlardı ('wash their clothes by hand').",
+    "hint": "İpucu: Geçmişteki teknolojik imkânsızlıklar ve eski alışkanlıklar ('used to') bağlamında çamaşır makinesi yokken ne yapılmış olabileceğini düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T12-S01",
+    "prompt": "Sarah :\tI\tcannot\treach\tthe\ttop\tshelf\tto\tget\tthat\tbook.\nJason :\tDon’t\tworry.\t-\t-\t-\t-.",
+    "choices": [
+      "I\twill\thelp\tyou\tget\tit",
+      "You\tused\tto\tread\ta\tlot",
+      "They\twere\teating\tlunch",
+      "She\thas\tgone\tto\twork"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında teklif ve yardım kararları verilirken 'will' (I'll) kalıbı kullanılır.",
+    "hint": "İpucu: Konuşma anında yapılan bir teklif veya yardım kararı için 'will' yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T12-S02",
+    "prompt": "I enjoy playing basketball, volleyball, and handball because I’m very fond of - - - -.",
+    "choices": [
+      "team\tsports",
+      "winter\tactivities",
+      "cooking\trecipes",
+      "solo\thandicrafts"
+    ],
+    "correct": 0,
+    "explanation": "Basketbol, voleybol ve hentbol birer takım sporudur (team sports).",
+    "hint": "İpucu: Basketbol, voleybol ve hentbol sporlarının ortak özelliğini açıklayan bir kavram aramalısınız."
+  },
+  {
+    "id": "INGILIZCE5-T12-S03",
+    "prompt": "Brian :\t-\t-\t-\t-?\nGrace :\tI\tusually\tvisit\tancient\tsites\tand\ttake\tphotos\tof\thistorical\tplaces.",
+    "choices": [
+      "How\toften\tdo\tyou\tpractice\tplaying\tthe\tviolin",
+      "What\tdo\tyou\tprefer\tdoing\tduring\tyour\ttravels",
+      "Why\tdid\tyou\tsell\tyour\tcamera\tlast\tmonth",
+      "When\tdo\tyou\tusually\twake\tup\ton\tweekdays"
+    ],
+    "correct": 1,
+    "explanation": "Grace tatil/seyahat esnasında yaptıklarını anlattığı için soru 'What do you prefer doing during your travels?' olmalıdır.",
+    "hint": "İpucu: Grace'in cevabındaki 'seyahatlerde tarihi yerleri gezmek ve fotoğraf çekmek' ifadesine uygun bir soru bulunmalıdır."
+  },
+  {
+    "id": "INGILIZCE5-T12-S04",
+    "prompt": "In the early twentieth century, people didn't have modern cars or fast trains, so they had to travel long distances on horseback or by horse-drawn carriages.\n\nThis text describes the - - - - conditions in the past.",
+    "choices": [
+      "healthcare",
+      "education",
+      "transportation",
+      "communication"
+    ],
+    "correct": 2,
+    "explanation": "Metinde arabalar, trenler ve atlı arabalarla yapılan yolculuklardan bahsedildiği için geçmişteki ulaşım (transportation) şartları anlatılmaktadır.",
+    "hint": "İpucu: Metinde atlar ve at arabalarıyla yapılan yolculuklardan bahsedilmektedir."
+  },
+  {
+    "id": "INGILIZCE5-T12-S05",
+    "prompt": "Before Mr. Harrison started his presentation, he - - - - all the necessary documents for the meeting.",
+    "choices": [
+      "prepares",
+      "will\tprepare",
+      "had\tprepared",
+      "is\tpreparing"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte başka bir eylemden (started) daha önce yapılmış eylem Past Perfect (had prepared) tense ile gösterilir.",
+    "hint": "İpucu: Geçmişteki bir eylemden daha önce tamamlanmış olan eylemi ifade etmek için Past Perfect Tense (had + V3) kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T12-S06",
+    "prompt": "By the time the train reached the station, the rain had - - - - stopped.",
+    "choices": [
+      "already",
+      "since",
+      "until",
+      "as\tsoon\tas"
+    ],
+    "correct": 0,
+    "explanation": "Tren istasyona varana kadar yağmur 'çoktan / zaten' durmuştu anlamı katmak için 'already' kullanılır.",
+    "hint": "İpucu: 'By the time...' kalıbıyla birlikte 'çoktan, zaten' anlamında eylemin tamamlandığını vurgulayan zarfı seçmelisiniz."
+  },
+  {
+    "id": "INGILIZCE5-T12-S07",
+    "prompt": "If the driver had seen the traffic sign, he - - - - the red light.",
+    "choices": [
+      "wouldn't\thave\tpassed",
+      "isn't\tgoing\tto\tpass",
+      "doesn't\tpass",
+      "won't\tpass"
+    ],
+    "correct": 0,
+    "explanation": "Third Conditional yapısında 'If + had V3' yapısını sonuç cümlesinde 'would/wouldn't have + V3' takip eder.",
+    "hint": "İpucu: Geçmişte gerçekleşmemiş bir durumun sonuçlarını anlatırken 'If + had V3, would/wouldn't have V3' yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T12-S08",
+    "prompt": "I failed the English exam because I didn't study enough. I wish I had - - - - for the test last night.",
+    "choices": [
+      "revision",
+      "study",
+      "studied",
+      "studying"
+    ],
+    "correct": 2,
+    "explanation": "Geçmiş pişmanlık belirten 'I wish I had...' kalıbından sonra fiilin 3. hali (V3) yani 'studied' gelir.",
+    "hint": "İpucu: Geçmişteki bir pişmanlığı dile getirirken 'I wish I had...' yapısından sonra fiilin 3. hali (past participle) gelir."
+  },
+  {
+    "id": "INGILIZCE5-T12-S09",
+    "prompt": "Job Application Form\n\nFull Name : Jennifer Taylor\nDate of Birth : October 24, 1994\n- - - - : Married\nEmail : jennifer@email.com\nPhone : 555-4321\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital\tStatus",
+      "Education",
+      "Work\tExperience",
+      "Driving\tLicense"
+    ],
+    "correct": 0,
+    "explanation": "'Married' (Evli) ya da 'Single' (Bekâr) durumunu CV üzerinde tanımlayan başlık 'Marital Status' (Medeni Hal) ifadesidir.",
+    "hint": "İpucu: 'Married' (Evli) veya 'Single' (Bekâr) bilgisini başlık olarak ifade eden terim sorulmaktadır."
+  },
+  {
+    "id": "INGILIZCE5-T12-S10",
+    "prompt": "Oliver : What kind of activities do you prefer doing in your free time?  Liam : I really enjoy painting, drawing, and sculpting because I’m very interested in - - - -.",
+    "choices": [
+      "winter sports",
+      "art and crafts",
+      "board games",
+      "team sports"
+    ],
+    "correct": 1,
+    "explanation": "Liam, resim yapma (painting), çizim yapma (drawing) ve heykeltıraşlık (sculpting) gibi faaliyetlerden bahsettiği için bu eylemler 'art and crafts' (sanat ve el sanatları) kategorisine girmektedir.",
+    "hint": "İpucu: Resim yapma ve çizim gibi yaratıcı eylemlerin hangi hobi alanıyla ilişkili olduğunu düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T13-S01",
+    "prompt": "Arthur : I can’t carry these heavy boxes by myself.\nGeorge : Don’t worry. - - - -.",
+    "choices": [
+      "They used to live in a village",
+      "I’ll help you carry them",
+      "She was sleeping in her room",
+      "We are going to fail the exam"
+    ],
+    "correct": 1,
+    "explanation": "Konuşma anında yapılan anlık yardım tekliflerinde 'will ('ll)' yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında teklif edilen yardım cümlelerinde 'will' yapısı tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T13-S02",
+    "prompt": "Linda : What kind of hobbies do you like?\nPaul : I’d like to join a choir because I’m - - - -.",
+    "choices": [
+      "keen on music",
+      "afraid of animals",
+      "tired of running",
+      "bad at singing"
+    ],
+    "correct": 0,
+    "explanation": "'Choir' (koro) müzik ile ilgilidir. 'keen on music' (müziğe meraklı/düşkün) ifadesi cümleyi anlamca doğru tamamlar.",
+    "hint": "İpucu: Koro etkinliği müziğe olan ilgiyle ilgilidir; düşkünlük/ilgi belirten sıfat yapısını aramalısınız."
+  },
+  {
+    "id": "INGILIZCE5-T13-S03",
+    "prompt": "Alex : - - - -?\nBetty : I usually go camping and sit around a campfire with my friends.",
+    "choices": [
+      "How often do you wash your car",
+      "What do you prefer doing on your outdoor trips",
+      "Why did you leave the meeting early",
+      "When will you finish your university education"
+    ],
+    "correct": 1,
+    "explanation": "Betty kamp yapmaktan ve kamp ateşi etrafında oturmaktan bahsettiği için Alex dış mekan gezilerinde ne yapmayı tercih ettiğini sormuştur.",
+    "hint": "İpucu: Yanıtta açık havada yapılan bir etkinlik (kamp yapma) anlatılmaktadır."
+  },
+  {
+    "id": "INGILIZCE5-T13-S04",
+    "prompt": "In the nineteenth century, people didn't have refrigerators to keep food fresh. Therefore, preserving food was a major challenge in their daily - - - -.",
+    "choices": [
+      "education",
+      "lifestyle",
+      "space",
+      "flight"
+    ],
+    "correct": 1,
+    "explanation": "Buzdolabı olmaması geçmişteki insanların günlük yaşam biçimlerini (lifestyle) doğrudan etkileyen bir durumdur.",
+    "hint": "İpucu: Günlük yaşam tarzı ve hayat biçimi anlamına gelen kelimeyi seçiniz."
+  },
+  {
+    "id": "INGILIZCE5-T13-S05",
+    "prompt": "While Susan was cooking dinner in the kitchen, she - - - - her finger with a sharp knife.",
+    "choices": [
+      "cut",
+      "cuts",
+      "will cut",
+      "is cutting"
+    ],
+    "correct": 0,
+    "explanation": "'While' kalıbında geçmişte devam eden bir eylem (was cooking) sırasında gerçekleşen anlık kesintiler Past Simple (cut - V2) ile ifade edilir.",
+    "hint": "İpucu: Geçmişte devam eden bir eylem sırasında anlık gerçekleşen olay Past Simple (V2) ile ifade edilir."
+  },
+  {
+    "id": "INGILIZCE5-T13-S06",
+    "prompt": "The team lost the match yesterday because they - - - - enough before the tournament started.",
+    "choices": [
+      "hadn’t trained",
+      "won’t train",
+      "are training",
+      "don’t train"
+    ],
+    "correct": 0,
+    "explanation": "Turnuva başlamadan önce gerçekleşmeyen antrenman eksikliği geçmişin de öncesini ifade ettiği için Past Perfect Tense (hadn't trained) gerektirir.",
+    "hint": "İpucu: Geçmişteki bir olaydan daha önce tamamlanmamış eylemler için Past Perfect (had + V3) yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T13-S07",
+    "prompt": "If Mark had - - - - the safety rules, he wouldn't have had an accident on the construction site.",
+    "choices": [
+      "follow",
+      "followed",
+      "follows",
+      "following"
+    ],
+    "correct": 1,
+    "explanation": "Type 3 koşul cümlesinin 'if' tarafında 'had' yardımcı fiilinden sonra fiilin 3. hali (followed) kullanılmalıdır.",
+    "hint": "İpucu: 'If + had' yapısından sonra fiilin geçmiş zaman ortacı (V3) biçimi gelmelidir."
+  },
+  {
+    "id": "INGILIZCE5-T13-S08",
+    "prompt": "I got a very low score on the science test today. I wish I had - - - - harder last night.",
+    "choices": [
+      "study",
+      "studied",
+      "studying",
+      "studies"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişe dönük pişmanlık belirten 'I wish I had...' kalıbından sonra fiilin 3. hali (studied) kullanılır.",
+    "hint": "İpucu: Geçmişle ilgili pişmanlıklarda 'I wish I had' kalıbından sonra fiilin 3. hali (V3) tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T13-S09",
+    "prompt": "Curriculum Vitae (CV)\n\nFull Name : Sarah Connor\nDate of Birth : May 12, 1988\n- - - - : Single\nLanguage : English, French\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Phone Number",
+      "Home Address",
+      "Marital Status",
+      "Work Experience"
+    ],
+    "correct": 2,
+    "explanation": "'Single' (bekar) kelimesi kişisel medeni durumu ifade ettiği için başlık 'Marital Status' (Medeni Durum) olmalıdır.",
+    "hint": "İpucu: 'Single' (bekar) veya 'Married' (evli) yanıtı verilen başlık medeni durumu gösterir."
+  },
+  {
+    "id": "INGILIZCE5-T13-S10",
+    "prompt": "In the past, people didn't have cars or high-speed trains, so traveling between cities took many weeks. They used to go on foot or ride horses. Therefore, long journeys were quite difficult and slow.\n\nThe text is mainly about - - - - in the past.",
+    "choices": [
+      "health systems",
+      "communication tools",
+      "transportation methods",
+      "educational achievements"
+    ],
+    "correct": 2,
+    "explanation": "Metinde insanların geçmişte araba veya hızlı trenleri olmadığı, yürüyerek ya da ata binerek seyahat ettikleri anlatılmaktadır. Bu nedenle paragraf geçmişteki ulaşım yöntemlerinden (transportation methods) bahsetmektedir.",
+    "hint": "İpucu: Paragrafta geçen 'cars', 'trains', 'travel' ve 'ride horses' ifadelerinin hangi alanla ilgili olduğunu düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T14-S01",
+    "prompt": "David : I can't find my keys, and I'm late for work!  Emma : Don't panic. - - - -.",
+    "choices": [
+      "He used to travel by bus",
+      "They bought a new car yesterday",
+      "I'll help you look for them",
+      "She is going to cook dinner"
+    ],
+    "correct": 2,
+    "explanation": "Emma, David'e o anda yardım teklif ettiği için konuşma anında alınan kararlarda kullanılan 'I'll help you...' ifadesi doğrudur.",
+    "hint": "İpucu: Konuşma anında sunulan bir yardım teklifini veya anlık kararı ifade eden seçeneğe odaklanın."
+  },
+  {
+    "id": "INGILIZCE5-T14-S02",
+    "prompt": "Jason : - - - -?  Brian : I usually go hiking and take nature photos.",
+    "choices": [
+      "When did you learn how to drive a car",
+      "What do you usually do in your spare time",
+      "Why did you miss the morning bus",
+      "Which language are you planning to learn"
+    ],
+    "correct": 1,
+    "explanation": "Brian serbest zamanlarında doğa yürüyüşü yapıp fotoğraf çektiğini belirttiği için Jason 'Boş zamanlarında ne yaparsın?' sorusunu sormalıdır.",
+    "hint": "İpucu: Yanıtta verilen boş zaman aktivitelerine yönelik sorulan soruyu arayın."
+  },
+  {
+    "id": "INGILIZCE5-T14-S03",
+    "prompt": "In the past, people couldn't travel fast between cities because there were no high-speed trains or airplanes. They had to travel on horseback or by carriages.  This text is mainly about the - - - - system in the past.",
+    "choices": [
+      "health",
+      "education",
+      "transportation",
+      "entertainment"
+    ],
+    "correct": 2,
+    "explanation": "Metin geçmişteki yolculuk araçları ve seyahat imkânları hakkında olduğu için 'transportation' (ulaşım) kelimesi uygundur.",
+    "hint": "İpucu: Parçada bahsi geçen seyahat ve taşıt yöntemlerinin hangi alana ait olduğunu belirleyin."
+  },
+  {
+    "id": "INGILIZCE5-T14-S04",
+    "prompt": "While Tom was reading a book in his room, the lights - - - - out.",
+    "choices": [
+      "go",
+      "went",
+      "will go",
+      "are going"
+    ],
+    "correct": 1,
+    "explanation": "'While' ile kullanılan Past Continuous zaman diliminde devam eden bir eylemi yarıda kesen olay Past Simple (went) ile ifade edilir.",
+    "hint": "İpucu: 'While'lı geçmiş zaman cümlesini bölen kısa süreli anlık eylem için Past Simple yapısını arayın."
+  },
+  {
+    "id": "INGILIZCE5-T14-S05",
+    "prompt": "Julia : Why was the teacher angry with Tim?  Kevin : Because he - - - - his homework.",
+    "choices": [
+      "hasn't forgotten",
+      "won't finish",
+      "hadn't completed",
+      "is going to do"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte gerçekleşen bir olayın gerekçesini daha önceki bir eyleme bağlarken Past Perfect Tense (hadn't completed) kullanılır.",
+    "hint": "İpucu: Geçmişteki bir durumdan daha önce gerçekleşmiş (veya gerçekleşmemiş) olayı bildiren Past Perfect yapısını tercih edin."
+  },
+  {
+    "id": "INGILIZCE5-T14-S06",
+    "prompt": "By the time the guests arrived at the party, the cake had - - - - been cut.",
+    "choices": [
+      "already",
+      "since",
+      "as soon as",
+      "until"
+    ],
+    "correct": 0,
+    "explanation": "Past Perfect Tense yapısında bir eylemin çoktan tamamlanmış olduğunu vurgulamak için 'had' ile V3 arasında 'already' kullanılır.",
+    "hint": "İpucu: Konuklar gelmeden önce eylemin 'çoktan' yapılmış olduğunu belirten zaman zarfını seçin."
+  },
+  {
+    "id": "INGILIZCE5-T14-S07",
+    "prompt": "If we had taken a map with us, we - - - - lost in the forest.",
+    "choices": [
+      "won't get",
+      "wouldn't have got",
+      "don't get",
+      "aren't getting"
+    ],
+    "correct": 1,
+    "explanation": "Type 3 Conditional yapısında 'If + Past Perfect (had taken)' yan cümlesini ana cümlede 'wouldn't have + V3' kalıbı takip eder.",
+    "hint": "İpucu: Geçmişteki gerçekleşmemiş koşul yapılarındaki (Type 3) ana cümle kalıbına dikkat edin."
+  },
+  {
+    "id": "INGILIZCE5-T14-S08",
+    "prompt": "I got a severe sunburn on the beach yesterday. I wish I had - - - - sunscreen.",
+    "choices": [
+      "applied",
+      "apply",
+      "applying",
+      "applies"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişle ilgili pişmanlık bildiren 'I wish I had...' yapısından sonra fiilin 3. hali (applied) gelir.",
+    "hint": "İpucu: 'I wish I had...' ifadesinden sonra fiilin hangi halinin kullanıldığını hatırlayın."
+  },
+  {
+    "id": "INGILIZCE5-T14-S09",
+    "prompt": "Curriculum Vitae (CV)  Full Name : Robert Miller  - - - - : July 19, 1991  Marital Status : Single  Occupation : Software Engineer  Bu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Phone Number",
+      "Email Address",
+      "Date of Birth",
+      "Educational Background"
+    ],
+    "correct": 2,
+    "explanation": "'July 19, 1991' bir doğum tarihi gösterdiğinden CV tablosundaki ilgili başlık 'Date of Birth' olmalıdır.",
+    "hint": "İpucu: Verilen tarih bilgisinin öz geçmişte hangi kavrama karşılık geldiğini düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T14-S10",
+    "prompt": "Liam : I can’t lift this heavy suitcase by myself.\nNoah : Don’t worry. I - - - - you.",
+    "choices": [
+      "used to help",
+      "had helped",
+      "will help",
+      "was helping"
+    ],
+    "correct": 2,
+    "explanation": "Konuşma anında ortaya çıkan yardım tekliflerinde ve anlık kararlarda \"will\" yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında kendiliğinden sunulan bir yardım teklifini ifade eden zaman yapısını tercih ediniz."
   }
 ]
