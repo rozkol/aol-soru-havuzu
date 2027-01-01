@@ -128,5 +128,135 @@
     "correct": 0,
     "explanation": "Metinde kağıdın pahalı olduğu belirtilmiştir ancak neden pahalı olduğuna dair bir açıklama ('Why was paper expensive?') bulunmamaktadır. Çocukların okula nasıl gittiği (yürüyerek), neyin üzerine yazdıkları (yazı tahtası) ve bilgiyi nereden öğrendikleri (öğretmenler ve kitaplar) yer almaktadır.",
     "hint": "İpucu: Kağıdın pahalı olduğu söylenmiş olsa da bunun sebebinin verilip verilmediğine bakın."
+  },
+  {
+    "id": "INGILIZCE5-T02-S01",
+    "prompt": "George : These shopping bags are very heavy, I can't carry all of them.\nArthur : Don't worry. - - - -.",
+    "choices": [
+      "I'll help you carry them",
+      "They were watching TV",
+      "She is going to be late",
+      "We used to live in a village"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında yapılan teklif ve anlık kararlarda 'will / 'll' kalıbı kullanılır.",
+    "hint": "İpucu: Karşısındaki kişinin yükünü hafifletmek için o an yapılan bir yardım teklifini arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T02-S02",
+    "prompt": "Sue : What type of games do you like playing with your family in the evenings?\nMark : We usually play - - - - such as Monopoly and Scrabble.",
+    "choices": [
+      "board games",
+      "winter sports",
+      "martial arts",
+      "water polo"
+    ],
+    "correct": 0,
+    "explanation": "Monopoly ve Scrabble gibi masa üzerinde oynanan kutu oyunları 'board games' olarak adlandırılır.",
+    "hint": "İpucu: Masa veya oyun tahtası üzerinde oynanan kutu oyunlarının İngilizce karşılığını düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T02-S03",
+    "prompt": "When the teacher entered the classroom, the students - - - - about the science project.",
+    "choices": [
+      "will talk",
+      "are talking",
+      "were talking",
+      "have talked"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte bir eylem gerçekleştiğinde (entered) devam etmekte olan diğer eylemi belirtmek için Past Continuous Tense (were talking) kullanılır.",
+    "hint": "İpucu: 'When' ile kurulan geçmiş zaman cümlesinde devam etmekte olan eylemi ifade eden 'was/were + V-ing' yapısını arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T02-S04",
+    "prompt": "In the past, there was no electricity in the villages, so people used to light their houses with - - - -.",
+    "choices": [
+      "candles",
+      "laptops",
+      "smartphones",
+      "radios"
+    ],
+    "correct": 0,
+    "explanation": "Elektriğin olmadığı geçmiş zamanlarda evleri aydınlatmak için mumlar (candles) kullanılırdı.",
+    "hint": "İpucu: Elektrik yokken aydınlatma amacıyla kullanılan geleneksel nesneyi bulunuz."
+  },
+  {
+    "id": "INGILIZCE5-T02-S05",
+    "prompt": "Before the doctor arrived at the clinic, the secretary - - - - all the patient files.",
+    "choices": [
+      "had prepared",
+      "will prepare",
+      "prepares",
+      "is preparing"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte doktorun gelmesinden daha önce tamamlanan bir eylemi ifade etmek için Past Perfect Tense (had prepared) kullanılır.",
+    "hint": "İpucu: 'Before' ile verilen geçmişteki bir andan daha önce gerçekleşen eylem için 'had + V3' yapısı gerekir."
+  },
+  {
+    "id": "INGILIZCE5-T02-S06",
+    "prompt": "If Mark had studied harder for the driving test, he - - - - his license last week.",
+    "choices": [
+      "will get",
+      "would have got",
+      "gets",
+      "is getting"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişte gerçekleşmemiş bir durumu anlatan Type 3 Conditional yapısında 'If + Past Perfect' temel cümlede 'would have + V3' ile tamamlanır.",
+    "hint": "İpucu: Geçmişe yönelik gerçekleşmemiş koşullarda (Type 3) ana cümlenin aldığı modal yapısını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T02-S07",
+    "prompt": "I have a terrible stomach ache because I ate too much fast food. I wish I - - - - that much junk food.",
+    "choices": [
+      "haven't eaten",
+      "don't eat",
+      "hadn't eaten",
+      "am not eating"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişte yapılmış bir eylemden duyulan pişmanlık 'wish + had/hadn't + V3' yapısıyla anlatılır.",
+    "hint": "İpucu: Geçmişteki bir eylemden kaynaklanan pişmanlığı ifade ederken 'Past Perfect' biçimi kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T02-S08",
+    "prompt": "Alan Parker CV\nFull Name : Alan Parker\nDate of Birth : May 14, 1990\n- - - - : Married, two children\nSkills : Fluent in English and German\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Work Experience",
+      "Education",
+      "Email Address"
+    ],
+    "correct": 0,
+    "explanation": "Kişinin evli ya da bekar olduğunu belirten CV başlığı 'Marital Status' (Medeni Durum) olarak adlandırılır.",
+    "hint": "İpucu: 'Evli, iki çocuklu' ifadesi bir öz geçmişte kişinin medeni halini gösterir."
+  },
+  {
+    "id": "INGILIZCE5-T02-S09",
+    "prompt": "Tina : What are you keen on doing in your free time?\nBrian : I love spending time outdoors and sleeping in a tent, so I’m fond of - - - -.",
+    "choices": [
+      "camping",
+      "baking cakes",
+      "solving puzzles",
+      "playing violin"
+    ],
+    "correct": 0,
+    "explanation": "Açık havada çadırda kalmayı seven biri kamp yapmaktan (camping) hoşlanır.",
+    "hint": "İpucu: Açık hava ve çadır sözcükleriyle doğrudan ilişkili doğa aktivitesini seçiniz."
+  },
+  {
+    "id": "INGILIZCE5-T02-S10",
+    "prompt": "Centuries ago, traveling between distant cities was extremely slow and exhausting. People didn't have motor vehicles, airplanes, or modern highways. Most travelers had to walk on foot or ride horses and camels. A journey that takes only two hours by car today used to take several weeks.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Which animals did travelers use to ride?",
+      "How long did a journey use to take?",
+      "Why was traveling slow and exhausting?",
+      "Where did travelers stay during the night?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde yolcuların gece nerede konakladığına (Where did travelers stay during the night?) dair hiçbir bilgi verilmemiştir.",
+    "hint": "İpucu: Parçada binilen hayvanlar, yolculuğun süresi ve neden yavaş olduğu açıklanmış ancak konaklama yerinden bahsedilmemiştir."
   }
 ]
