@@ -1,0 +1,119 @@
+[
+  {
+    "id": "INGILIZCE5-T17-S01",
+    "prompt": "Paul : I have a terrible headache, but I don't have any medicine.\nDavid : Don't worry. - - - -.",
+    "choices": [
+      "I'll bring you a painkiller",
+      "You used to take medicine",
+      "I had already seen a doctor",
+      "He is going to fail the exam"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında anlık verilen kararlarda ve yardım tekliflerinde 'will' (I'll...) yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında teklif edilen yardım cümlelerinde 'will' yapısı tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T17-S02",
+    "prompt": "I enjoy scuba diving, windsurfing, and sailing because I am very keen on - - - -.",
+    "choices": [
+      "winter sports",
+      "water sports",
+      "indoor games",
+      "cooking meals"
+    ],
+    "correct": 1,
+    "explanation": "Tüplü dalış (scuba diving), rüzgar sörfü (windsurfing) ve yelken (sailing) su sporları (water sports) kategorisine girer.",
+    "hint": "İpucu: Dalış, sörf ve yelken gibi aktivitelerin yapıldığı ortamı düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T17-S03",
+    "prompt": "Lisa : What do you like doing in your spare time?\nKevin : I love playing the guitar and the piano because I am - - - -.",
+    "choices": [
+      "interested in music",
+      "good at basketball",
+      "fond of gardening",
+      "keen on history"
+    ],
+    "correct": 0,
+    "explanation": "Gitar ve piyano çalmayı seven bir kişi müzikle ilgileniyor (interested in music) demektir.",
+    "hint": "İpucu: Enstrüman çalmak hangi ilgi alanına dâhildir?"
+  },
+  {
+    "id": "INGILIZCE5-T17-S04",
+    "prompt": "In the past, people couldn't travel long distances quickly because there were no airplanes or high-speed trains. They used to travel on horseback or in horse-drawn carriages.\n\nThis text is mainly about the - - - - system in the past.",
+    "choices": [
+      "health",
+      "transportation",
+      "communication",
+      "education"
+    ],
+    "correct": 1,
+    "explanation": "Metinde uçak, hızlı tren ve at arabası gibi ögelerden bahsedildiği için geçmişteki ulaşım (transportation) sistemi anlatılmaktadır.",
+    "hint": "İpucu: At arabaları ve trenler hangi alan ile ilgilidir?"
+  },
+  {
+    "id": "INGILIZCE5-T17-S05",
+    "prompt": "If they had checked the weather forecast before leaving, they - - - - the storm.",
+    "choices": [
+      "would have avoided",
+      "will avoid",
+      "are avoiding",
+      "used to avoid"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte gerçekleşmemiş şartlı durumlar (Type 3 Conditional) için 'If + had V3, would have V3' kalıbı kullanılır.",
+    "hint": "İpucu: Yan cümlede 'had + V3' yapısı olduğunda temel cümlede 'would have + V3' aranmalıdır."
+  },
+  {
+    "id": "INGILIZCE5-T17-S06",
+    "prompt": "I spent all my money on expensive clothes and now I can't pay my rent. I wish I had - - - -.",
+    "choices": [
+      "bought more shoes",
+      "saved my money",
+      "eaten out every day",
+      "sold my computer"
+    ],
+    "correct": 1,
+    "explanation": "Parasını kıyafetlere harcayıp kirasını ödeyemeyen kişi geçmişle ilgili bir pişmanlık belirterek parasını biriktirmiş/tasarruf etmiş (saved my money) olmayı diler.",
+    "hint": "İpucu: Kirasını ödeyemeyen bir kişinin geçmişteki harcama davranışı hakkında ne tür bir pişmanlığı olabilir?"
+  },
+  {
+    "id": "INGILIZCE5-T17-S07",
+    "prompt": "Curriculum Vitae (CV)\nFull Name : Clara Evans\nDate of Birth : July 12, 1992\n- - - - : English, German, Spanish\nWork Experience : Tour Guide (2015-2020)\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Phone Number",
+      "Marital Status",
+      "Languages",
+      "Address"
+    ],
+    "correct": 2,
+    "explanation": "İngilizce, Almanca ve İspanyolca bir kişinin bildiği dilleri (Languages) ifade eder.",
+    "hint": "İpucu: Listelenen İngilizce, Almanca ve İspanyolca ögeleri CV'de hangi başlık altına girer?"
+  },
+  {
+    "id": "INGILIZCE5-T17-S08",
+    "prompt": "In the early 20th century, classrooms were very different from today. Teachers used blackboards and chalk to explain lessons, and students took notes in notebooks with ink pens. There were no computers, tablets, or interactive whiteboards in schools. Students had to rely entirely on printed books and libraries to do research for their assignments.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "What tools did teachers use to explain lessons?",
+      "Where did students go to do research for assignments?",
+      "How much money did students spend on printed books?",
+      "Were there computers in schools in the early 20th century?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde öğretmenlerin ne kullandığı, öğrencilerin nerede araştırma yaptığı ve bilgisayar olup olmadığı anlatılmıştır ancak öğrencilerin kitaplara ne kadar para harcadığına (How much money...) dair bir bilgi yoktur.",
+    "hint": "İpucu: Metni okuyarak şıklardaki sorulardan hangisinin parasal bir harcamayla ilgili olduğunu ve metinde geçmediğini belirleyiniz."
+  },
+  {
+    "id": "INGILIZCE5-T17-S09",
+    "prompt": "Tom : I really want to learn how to play chess and checkers.\nJerry : Oh, you must be interested in - - - -.",
+    "choices": [
+      "winter sports",
+      "board games",
+      "outdoor activities",
+      "water sports"
+    ],
+    "correct": 1,
+    "explanation": "Satranç (chess) ve dama (checkers) masa üstü oyunları kategorisinde yer aldığından 'board games' ifadesi doğru tamamlayıcıdır.",
+    "hint": "İpucu: Satranç ve dama gibi oyunlar bir tahta veya masa üzerinde oynanan zekâ oyunlarıdır."
+  }
+]

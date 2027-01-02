@@ -1818,5 +1818,265 @@
     "correct": 2,
     "explanation": "Konuşma anında ortaya çıkan yardım tekliflerinde ve anlık kararlarda \"will\" yapısı kullanılır.",
     "hint": "İpucu: Konuşma anında kendiliğinden sunulan bir yardım teklifini ifade eden zaman yapısını tercih ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T15-S01",
+    "prompt": "Arthur : I have a terrible headache, and there is no medicine at home.\nCeline : Don’t worry. - - - -.",
+    "choices": [
+      "I'll buy some for you from the pharmacy",
+      "He used to visit the doctor regularly",
+      "They were sleeping in their room",
+      "She has already eaten breakfast"
+    ],
+    "correct": 0,
+    "explanation": "Konuşma anında verilen ani kararlar ve yardım teklifleri için 'will' (future simple) yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında karşımızdakine yapılan ani bir yardım teklifini ifade eden seçeneğe odaklanınız."
+  },
+  {
+    "id": "INGILIZCE5-T15-S02",
+    "prompt": "George spends most of his free time playing the violin, guitar, and piano because he is interested in - - - -.",
+    "choices": [
+      "board games",
+      "outdoor sports",
+      "cooking traditional meals",
+      "musical instruments"
+    ],
+    "correct": 3,
+    "explanation": "Keman (violin), gitar (guitar) ve piyano (piano) birer müzik aletidir (musical instruments).",
+    "hint": "İpucu: Cümlede bahsi geçen enstrümanların ortak ait olduğu kategoriye dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T15-S03",
+    "prompt": "In the past, there were no refrigerators or supermarkets. People had to preserve meat and vegetables by drying or salting them. They also grew their own organic food in their small gardens.\n\nThis text is mainly about - - - - in the past.",
+    "choices": [
+      "space travel",
+      "modern entertainment",
+      "food and nutrition",
+      "online shopping"
+    ],
+    "correct": 2,
+    "explanation": "Metinde buzdolaplarının olmadığı dönemde yiyeceklerin nasıl saklandığı ve yetiştirildiği, yani beslenme ve yiyecek (food and nutrition) anlatılmaktadır.",
+    "hint": "İpucu: Metinde sıkça geçen 'refrigerators', 'preserve meat and vegetables' ve 'food' kelimelerinin ilişkili olduğu alana bakınız."
+  },
+  {
+    "id": "INGILIZCE5-T15-S04",
+    "prompt": "David couldn't enter his apartment last night because he - - - - his keys at the office.",
+    "choices": [
+      "had left",
+      "is leaving",
+      "will leave",
+      "has left"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte yaşanan bir durumdan (couldn't enter) daha önce gerçekleşen bir eylemi belirtmek için Past Perfect Tense (had + V3) kullanılır.",
+    "hint": "İpucu: Geçmişteki bir eylemden daha önce meydana gelen sebebi ifade etmek için gereken zaman yapısını hatırlayınız."
+  },
+  {
+    "id": "INGILIZCE5-T15-S05",
+    "prompt": "If the driver had noticed the red traffic light, he - - - - the car immediately.",
+    "choices": [
+      "stops",
+      "is going to stop",
+      "would have stopped",
+      "will stop"
+    ],
+    "correct": 2,
+    "explanation": "Geçmişteki gerçekleşmemiş koşulları anlatan Third Conditional yapısında temel cümlede 'would have + V3' kullanılır.",
+    "hint": "İpucu: 'If' cümlesindeki 'had noticed' (Past Perfect) yapısının temel cümlede hangi kalıpla tamamlandığına dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T15-S06",
+    "prompt": "I woke up late and missed the morning train today. I wish I - - - - to sleep earlier last night.",
+    "choices": [
+      "go",
+      "had gone",
+      "will go",
+      "have gone"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişe yönelik pişmanlıkları ve keşkeleri ifade etmek için 'wish + had + V3' (Past Perfect) yapısı kullanılır.",
+    "hint": "İpucu: 'Last night' ifadesiyle geçmişe ait bir pişmanlığı anlatan 'wish' kuralını düşününüz."
+  },
+  {
+    "id": "INGILIZCE5-T15-S07",
+    "prompt": "- - - - the fire brigade arrived at the building, the neighbors had already put out the fire.",
+    "choices": [
+      "By the time",
+      "While",
+      "Since",
+      "Until"
+    ],
+    "correct": 0,
+    "explanation": "Bir eylemin gerçekleştiği ana kadar başka bir eylemin tamamlanmış olduğunu belirtmek için Simple Past ile birlikte 'By the time' (-e kadar) kullanılır.",
+    "hint": "İpucu: '...gelene kadar diğer eylem çoktan tamamlanmıştı' anlamını veren zaman bağlacını seçiniz."
+  },
+  {
+    "id": "INGILIZCE5-T15-S08",
+    "prompt": "Curriculum Vitae (CV)\nFull Name : Arthur Doyle\nDate of Birth : March 15, 1990\nEducation : Oxford University\n- - - - : English, French, Spanish\n\nBu tabloda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "choices": [
+      "Marital Status",
+      "Languages",
+      "Address",
+      "Hobbies"
+    ],
+    "correct": 1,
+    "explanation": "İngilizce, Fransızca ve İspanyolca dilleri gösterdiğinden başlık 'Languages' (Diller) olmalıdır.",
+    "hint": "İpucu: 'English, French, Spanish' gibi dillerin yer aldığı CV başlığını arayınız."
+  },
+  {
+    "id": "INGILIZCE5-T15-S09",
+    "prompt": "A century ago, people did not have modern household appliances, so daily chores took an entire day. People used to carry water from the village well because there was no running water at home. In addition, they illuminated their houses with oil lamps before electricity became widespread.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Where did people carry water from?",
+      "How did people illuminate their houses?",
+      "Which sports did young people play?",
+      "Why did daily chores take an entire day?"
+    ],
+    "correct": 2,
+    "explanation": "Metinde suyun nereden taşındığı (village well), evlerin nasıl aydınlatıldığı (oil lamps) ve ev işlerinin neden uzun sürdüğü belirtilmiş ancak spor faaliyetlerinden hiç bahsedilmemiştir.",
+    "hint": "İpucu: Parçada su temini, aydınlatma ve ev işleri geçmektedir; metinde yer almayan konuyu bulunuz."
+  },
+  {
+    "id": "INGILIZCE5-T15-S10",
+    "prompt": "Hello, my name is Oliver. After I graduate from university, I will start my own software company. I hope I’ll invent a new application and become successful. I am sure I will live a happy life.\n\nOliver is talking about his - - - -.",
+    "choices": [
+      "health problems",
+      "daily routines",
+      "future plans",
+      "past experiences"
+    ],
+    "correct": 2,
+    "explanation": "Metinde Oliver gelecekte kurmayı hedeflediği şirket, umduğu başarılar ve yaşamı hakkında konuşmaktadır. Dolayısıyla 'future plans' (gelecek planları) ifadesi boşluğa uygun düşmektedir.",
+    "hint": "İpucu: Oliver'ın 'will', 'hope' gibi yapılarla geleceğe yönelik hedeflerinden bahsettiğine dikkat ediniz."
+  },
+  {
+    "id": "INGILIZCE5-T16-S01",
+    "prompt": "Jack : I need to return these books to the library today, but I don't have time.\nLily : Don't worry. - - - -.",
+    "choices": [
+      "They bought a new car",
+      "I'll take them for you",
+      "She used to live in Paris",
+      "We are going to fail"
+    ],
+    "correct": 1,
+    "explanation": "Konuşma anında aniden verilen yardım teklifleri ve kararlar için 'will ('ll)' yapısı kullanılır.",
+    "hint": "İpucu: Konuşma anında kendiliğinden sunulan bir yardım teklifi belirten cümleyi bulunuz."
+  },
+  {
+    "id": "INGILIZCE5-T16-S02",
+    "prompt": "Sue : What kind of activities do you enjoy in your free time?\nTim : I love hiking, camping, and rock climbing because I'm keen on - - - -.",
+    "choices": [
+      "indoor games",
+      "outdoor sports",
+      "playing instruments",
+      "doing handicrafts"
+    ],
+    "correct": 1,
+    "explanation": "Hiking (doğa yürüyüşü), camping (kamp) ve rock climbing (tırmanış) açık havada yapılan doğa sporları (outdoor sports) grubuna girer.",
+    "hint": "İpucu: Doğa yürüyüşü, kampçılık ve tırmanış gibi açık alanda yapılan spor türünü düşünün."
+  },
+  {
+    "id": "INGILIZCE5-T16-S03",
+    "prompt": "Many years ago, students didn't have internet access or online databases, so they had to spend long hours in libraries to find information for their projects. They also used to write their reports using paper and pens.\n\nThis text describes the - - - - system in the past.",
+    "choices": [
+      "transportation",
+      "communication",
+      "education",
+      "health"
+    ],
+    "correct": 2,
+    "explanation": "Metinde öğrencilerin internet olmadan kütüphanelerde araştırma yapması ve ödev yazması anlatıldığından konu eğitim (education) sistemidir.",
+    "hint": "İpucu: Öğrenciler, projeler, kütüphane araştırmaları doğrudan hangi toplumsal alanla ilgilidir?"
+  },
+  {
+    "id": "INGILIZCE5-T16-S04",
+    "prompt": "Mark was very hungry during the meeting because he - - - - any breakfast in the morning.",
+    "choices": [
+      "doesn't eat",
+      "won't eat",
+      "hasn't eaten",
+      "hadn't eaten"
+    ],
+    "correct": 3,
+    "explanation": "Geçmişte gerçekleşen bir olaydan (was hungry) daha önce tamamlanmış veya yapılmamış durumu ifade etmek için Past Perfect Tense (hadn't eaten) kullanılır.",
+    "hint": "İpucu: Geçmişteki bir durumun öncesindeki nedeni açıklamak için Past Perfect (had + V3) yapısı kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T16-S05",
+    "prompt": "- - - - the train arrived at the station, the passengers had already waited for almost two hours.",
+    "choices": [
+      "By the time",
+      "Since",
+      "Until",
+      "As soon as"
+    ],
+    "correct": 0,
+    "explanation": "'By the time' (…… olduğu zaman/olana kadar) bağlacı, devamında geçmiş zaman alıp ana cümlede Past Perfect (had waited) kullandırır.",
+    "hint": "İpucu: Ana cümlede 'had + V3' yapısı varken '... olduğu ana kadar' anlamını katan bağlacı seçin."
+  },
+  {
+    "id": "INGILIZCE5-T16-S06",
+    "prompt": "I failed the driving test yesterday because I was too nervous. I wish I - - - - more before the exam.",
+    "choices": [
+      "practice",
+      "had practiced",
+      "will practice",
+      "am practicing"
+    ],
+    "correct": 1,
+    "explanation": "Geçmişteki bir olayla ilgili pişmanlık ifade edilirken 'I wish' yapısından sonra Past Perfect Tense (had practiced) getirilir.",
+    "hint": "İpucu: Geçmişte yaşanmış pişmanlıkları ifade ederken 'I wish' kalıbından sonra Past Perfect Tense kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T16-S07",
+    "prompt": "In the past, traveling between cities was very difficult and took days. People didn't have fast trains or airplanes. Instead, they used to travel on horseback or by horse-drawn carriages. Because the roads were rough and dangerous, travelers often stayed at small roadside inns at night to rest and sleep safely.\n\nBu metinde aşağıdaki sorulardan hangisinin cevabı yoktur?",
+    "choices": [
+      "Why was traveling difficult in the past?",
+      "How did people travel between cities?",
+      "Where did travelers stay at night?",
+      "How much did a carriage ticket cost?"
+    ],
+    "correct": 3,
+    "explanation": "Metinde seyahatin neden zor olduğu, ulaşım şekilleri ve nerede konaklandığı açıklanmıştır ancak at arabası bilet fiyatına (carriage ticket cost) ilişkin bir bilgi yoktur.",
+    "hint": "İpucu: Metni okuyarak seyahat araçları, konaklama yerleri ve zorluk nedenlerinin bulunup ücret/bilet bilgisi olup olmadığını kontrol edin."
+  },
+  {
+    "id": "INGILIZCE5-T16-S08",
+    "prompt": "By the time the manager started the meeting, the secretary - - - - all the necessary documents.",
+    "choices": [
+      "has prepared",
+      "had prepared",
+      "prepares",
+      "will prepare"
+    ],
+    "correct": 1,
+    "explanation": "'By the time' geçmiş zaman bağlamında kullanıldığında, o andan önce tamamlanmış eylemi ifade etmek için Past Perfect Tense (had + V3) kullanılır.",
+    "hint": "İpucu: Geçmişte belirli bir andan daha önce gerçekleşip tamamlanmış eylemleri anlatmak için Past Perfect Tense tercih edilir."
+  },
+  {
+    "id": "INGILIZCE5-T16-S09",
+    "prompt": "I didn't study enough for the history exam and got a low grade. I wish I - - - - harder last week.",
+    "choices": [
+      "had studied",
+      "study",
+      "am studying",
+      "will study"
+    ],
+    "correct": 0,
+    "explanation": "Geçmişte yaşanmış bir olaydan veya yapılan bir hatadan duyulan pişmanlığı belirtmek için 'I wish' kalıbından sonra Past Perfect Tense (had + V3) yapısı kullanılır.",
+    "hint": "İpucu: Geçmişe dönük pişmanlık cümlelerinde 'wish' kelimesinden sonra Past Perfect Tense (had + V3) kullanılır."
+  },
+  {
+    "id": "INGILIZCE5-T16-S10",
+    "prompt": "Hello, my name is Arthur. In the 19th century, doctors did not have modern devices or medicine, so they couldn't treat many serious diseases easily. People often suffered from epidemics.\n\nArthur is talking about the - - - - system in the past.",
+    "choices": [
+      "education",
+      "transport",
+      "health",
+      "entertainment"
+    ],
+    "correct": 2,
+    "explanation": "Metinde 19. yüzyıldaki doktorlar, ilaçlar ve hastalıklardan bahsedildiği için Arthur geçmişteki sağlık (health) sistemini anlatmaktadır.",
+    "hint": "İpucu: Metinde doktorlar, ilaçlar ve hastalıklardan bahsedildiğine dikkat ederek doğru kavram alanını seçiniz."
   }
 ]
